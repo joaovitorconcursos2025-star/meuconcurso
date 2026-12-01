@@ -1,5 +1,12 @@
 # Diário da equipe
 
+## 2026-12-01 · Relatório do mentor (colado pelo João)
+- Geral: 530/1048 respondidas, 58% na 1ª tentativa, 166 em erro. Nota estimada: Analista de RH 31,2/60 (corte de referência 48,1); Técnico Parlamentar 24,5/60 (corte 52,6). Relatório gerado antes de o app baixar os 7 pacotes de 01/12.
+- Por matéria: Português 16/122, **38%**, 0 nos últimos 7 dias · RLM 82/82, 59% · Informática 21/56, 67% · Direito 25/103, 64% · Legislação Específica 207/207, **49%** · Cargo RH 179/192, 70% · Cargo TP 0/286.
+- **Tópicos abaixo de 50% (furam a fila da Esteira):** Português › Pontuação 20% (ttop_373) · Português › Estrutura e formação das palavras 20% (só Técnico) · RLM › Conjuntos numéricos 33% · RLM › Análise combinatória e probabilidade 40% · Direito › CF: direitos sociais 40% · Direito › CF: organização do Estado 43% · Leg. Específica › Regimento Interno 46% · RH › 7 · LRF 47% · Leg. Específica › Estatuto 48%.
+- Próxima rodada (formato enxuto): Português › Pontuação (arquivo de banca já existe); RLM › Análise combinatória e probabilidade ou Conjuntos numéricos; Direito › CF: direitos sociais (salvar arts. 6º-11 da CF); Leg. Específica › Estatuto ou RI (artigos ainda sem questão); RH › LRF (lc101 já salvo; ampliar arts. 1º-2º, 59, 65 se preciso); Informática › Word/Excel (nenhum < 50%); TP › item 4 Redação Oficial.
+- Cronograma: 65 tarefas pendentes de dias anteriores; o mentor orientou o João a não correr atrás do atraso e seguir a missão diária por pontos.
+
 ## 2026-12-01
 - **Meta cumprida: as 7 matérias, 162 questões no total, todas com 20 ou mais. Nenhuma falta a compensar.** São 7 pacotes da Esteira (commit ae10cdf, data-v 2805564832). Os revisores acertaram 24/24 às cegas em todas as matérias, e o confere_esteira.py deu 0 reprovadas. Engenheiro: JSON válido, checa_scripts OK, aplicarPacote 2x sem duplicar, 0 tópicos novos, resumos intactos.
 - **Limite de uso (conversa com o João, 01/12):** a rodada parou no meio porque bateu o limite de 5 horas. Gastou ~2,3 milhões de tokens só em agentes, mais da metade na pesquisa de banca. A pedido do João, a equipe passou ao **formato enxuto** (ver EQUIPE.md): sem Distribuidor separado, pesquisa só para item novo, 4 elaboradores, 4 revisores e 1 engenheiro. Os revisores de hoje já rodaram nesse formato (4 agentes para 7 matérias). As questões vetadas saíram sem voltar ao Elaborador, porque todas as matérias continuaram com 20 ou mais.
