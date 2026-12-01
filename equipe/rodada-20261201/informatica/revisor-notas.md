@@ -1,0 +1,36 @@
+# Revisor · informatica (navegadores) · fase 1 às cegas
+- 01-01: B (Edge InPrivate = Ctrl+Shift+N). Única.
+- 01-02: D (Firefox Ctrl+Shift+N = desfazer fechar janela). Única.
+- 01-03: C (F, V, F: Ctrl+N = nova janela; Ctrl+Shift+W fecha janela; Ctrl+W fecha guia). Única.
+- 01-04: A (Ctrl+Shift+T). Única.
+- 01-05: D (Ctrl+J). Única.
+- 01-06: B (Firefox Ctrl+J = Downloads, não Histórico). Única.
+- 01-07: A (Edge Ctrl+Shift+Y = Coleções). Dúvida: o recurso Coleções do Edge segue existindo na versão atual? Conferir na fase 2.
+- 01-08: C (Ctrl+Shift+B). Única.
+- 01-09: D (Ctrl+B = painel lateral de favoritos; a barra é Ctrl+Shift+B). Única.
+- 01-10: B (Ctrl+Shift+D). Única.
+- 01-11: A (Shift+F5). Única.
+- 01-12: C (Ctrl+F5). Única.
+- 01-13: B (I e II; favoritos criados no anônimo são mantidos). Depende do texto exato da Ajuda do Chrome.
+- 01-14: D (arquivos baixados permanecem; só o registro some). Única.
+- 01-15: D. Única.
+- 01-16: A (limpar histórico de downloads não apaga os arquivos). Única.
+- 01-17: C (Ctrl+I = Informações da página). Única.
+- 01-18: C (SmartScreen). Única.
+- 01-19: A (I e II). Dúvida: no Firefox, Ctrl+Tab pode seguir a ordem de uso recente se a opção estiver ativada; conferir o padrão.
+- 01-20: B (I e II; administrador pode travar o SmartScreen). Única.
+- 01-21: C. Única.
+- 01-22: D (Shift+Esc). Única.
+- 01-23: A. Mesma ressalva do Ctrl+Tab no Firefox.
+- 01-24: B (F9 = Leitura Avançada). Única.
+
+# Fase 2 · conferência
+- Conferidor: "24 questões · reprovadas 0 · gabarito A-D [6, 6, 6, 6]". Às cegas 24/24 iguais ao gabarito (nenhuma correção).
+- Item do edital: todas sobre Edge, Firefox ou Chrome; nenhum navegador fora do edital. Modelos: três cadernos de Cotia 2024 listados no arquivo de banca (sem gabarito oficial; nenhuma explanation cita "gabarito oficial").
+- Páginas abertas (3): Ajuda do Chrome sobre o modo anônimo (95464), atalhos do Firefox, atalhos do Edge.
+- 01-13: texto literal confirmado: cookies de terceiros bloqueados por padrão; sessão termina ao fechar todas as janelas anônimas; "O Chrome retém os favoritos salvos e os arquivos baixados". Gabarito B certo. Aprovada.
+- 01-15: D certa; a página 95464 não diz literalmente que o modo anônimo não apaga dados das janelas comuns (dedução correta). Aprovada com ajuste.
+- 01-07/01-24: Edge Ctrl+Shift+Y "Open Collections" e F9 "Immersive Reader" constam na página atual; nenhum aviso de descontinuação.
+- 01-19 VETO: no Firefox, Ctrl+Shift+T reabre a última aba OU janela fechada (página oficial), então a III pode ser verdadeira e D fica defensável; Ctrl+Tab tem ressalva de configuração.
+- 01-23: ressalva do Ctrl+Tab no Firefox; A continua única. Aprovada com ajuste.
+- Questões sobre o que a janela privativa do Firefox salva ou sobre posição de menu: não há nenhuma no lote.

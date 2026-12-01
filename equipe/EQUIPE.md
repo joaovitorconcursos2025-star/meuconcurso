@@ -38,6 +38,13 @@ Concurso: Edital nº 1/2026, Instituto Consulplan, prova em 20/12/2026 (Técnico
 5. Engenheiro monta, testa e publica.
 6. Comandante atualiza `estado.json` e acrescenta ao topo de `diario.md`: data, o que entrou no app, o que foi barrado e por quê, o que a pesquisa de banca achou, e a recomendação de estudo para o dia.
 
+## Formato enxuto da equipe · desde 01/12/2026 (pedido do João: o limite de uso estava acabando)
+- O Comandante faz as ordens da noite (sem Distribuidor separado).
+- Analista de banca só para item que ainda não tem arquivo em `equipe/banca/`; no máximo 3 por noite, ~25 buscas cada. Item com pesquisa já feita reaproveita o arquivo.
+- 4 Elaboradores agrupados: Português · RLM + Informática · Direito + Legislação Específica · RH + Técnico Parlamentar.
+- 4 Revisores às cegas, um por grupo (resolvem uma matéria inteira antes de abrir a próxima). O Revisor nunca é o mesmo agente do Elaborador.
+- 1 Engenheiro. Questão vetada sai sem voltar ao Elaborador quando a matéria ainda fica com 20 ou mais.
+
 ## Esteira de questões do edital · desde 21/11/2026 (pedido do João)
 Toda rodada segue a skill **`equipe/skills/esteira-questoes-edital/SKILL.md`** (leia inteira antes de começar): pesquisa de provas reais da Consulplan → questões gêmeas → revisor às cegas → `confere_esteira.py` → um pacote por matéria.
 **Meta (reforçada pelo João em 22/11): TODAS as 7 matérias toda noite, no mínimo 20 questões cada; o que faltar numa noite é compensado na seguinte** (Português, Raciocínio Lógico, Informática, Direito Adm. e Constitucional, Legislação Específica, Cargo · Analista de RH, Cargo · Técnico Parlamentar). Qualidade vem antes da meta: o que for barrado sai e é completado na rodada seguinte.

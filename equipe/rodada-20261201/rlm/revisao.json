@@ -1,0 +1,37 @@
+{
+ "aprovadas": [
+  "rlm01-01",
+  "rlm01-02",
+  "rlm01-03",
+  "rlm01-04",
+  "rlm01-05",
+  "rlm01-06",
+  "rlm01-07",
+  "rlm01-08",
+  "rlm01-09",
+  "rlm01-10",
+  "rlm01-11",
+  "rlm01-12",
+  "rlm01-13",
+  "rlm01-14",
+  "rlm01-15",
+  "rlm01-16",
+  "rlm01-17",
+  "rlm01-18",
+  "rlm01-19",
+  "rlm01-20",
+  "rlm01-21",
+  "rlm01-22",
+  "rlm01-23",
+  "rlm01-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rlm01-07": "base expr \"10*12/12\" dá 10 (o número da alternativa falsa); melhor provar o gabarito: \"10*12/15\" = 8 ≠ 10.",
+  "rlm01-23": "base expr \"240/48\" dá 5 (a alternativa falsa); melhor \"80*3/50\" = 4.8 ≠ 5.",
+  "rlm01-05": "base \"1+0+1+1\" só soma V/F; acrescentar a conta da IV: \"5*(240/180)*(6/4)\" = 10.",
+  "rlm01-21": "base só soma V/F; acrescentar contas: 45*20=900, 2*45*10=900, 2700/(3*45)=20, 2700/(45*30)=2.",
+  "rlm01-24": "base só soma V/F; acrescentar 9*6*8/(12*6)=6, 9*6*8/(6*6)=12, 9*6*8/(12*8)=4.5.",
+  "rlm01-09": "cabe no item como inversa disfarçada (padrão Cotia Q11 com gabarito pós-recursos), mas exige equação do 2º grau; se faltar margem, é a primeira a cortar."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "aprovadas": [
+  "informatica01-01",
+  "informatica01-02",
+  "informatica01-03",
+  "informatica01-04",
+  "informatica01-05",
+  "informatica01-06",
+  "informatica01-07",
+  "informatica01-08",
+  "informatica01-09",
+  "informatica01-10",
+  "informatica01-11",
+  "informatica01-12",
+  "informatica01-13",
+  "informatica01-14",
+  "informatica01-15",
+  "informatica01-16",
+  "informatica01-17",
+  "informatica01-18",
+  "informatica01-20",
+  "informatica01-21",
+  "informatica01-22",
+  "informatica01-23",
+  "informatica01-24"
+ ],
+ "vetadas": {
+  "informatica01-19": "Duas defensáveis (A e D). A página oficial de atalhos do Firefox (conferida em 01/12) descreve Ctrl+Shift+T ('Desfazer fechar aba') como reabrir a última ABA OU JANELA fechada, na ordem de fechamento; logo a III ('reabre a última janela fechada') pode ser verdadeira e a explanation ('III está errada') e a base contrariam a fonte. Além disso, a mesma página condiciona Ctrl+Tab ('se estiver desativada a opção Ctrl+Tab alternar entre abas por ordem de uso'), o que enfraquece a I. Para salvar: trocar a III por afirmação inequivocamente falsa (ex.: 'Ctrl+Shift+P abre uma nova janela comum') e a I por 'Ctrl+Page Down leva à aba seguinte, à direita'."
+ },
+ "ajustes_sugeridos": {
+  "informatica01-23": "No Firefox, a página oficial ressalva que Ctrl+Tab só vai à aba da direita se estiver desativada a opção 'Ctrl+Tab alternar entre abas por ordem de uso'. Gabarito A continua único, mas a explanation deveria registrar a ressalva (ou citar Ctrl+Page Down como alternativa).",
+  "informatica01-02": "Opcional: a explanation pode acrescentar que no Firefox Ctrl+Shift+T também reabre janela fechada (ordem de fechamento), para não induzir que só Ctrl+Shift+N faz isso.",
+  "informatica01-15": "A frase de A ('modo anônimo não apaga o que as janelas comuns gravaram') não está literalmente na página 95464; é dedução correta, mas a explanation não deve atribuí-la à Ajuda."
+ }
+}

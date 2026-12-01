@@ -1,6 +1,6 @@
 {
   "prova": "2026-12-20",
-  "atualizado": "2026-11-26",
+  "atualizado": "2026-12-01",
   "regras": {
     "min_questoes_por_materia_por_noite": 20,
     "materias_objetivas": [
@@ -18,11 +18,12 @@
       "bacen": "1 (um por cargo só na rodada do edital)"
     },
     "qualidade_antes_da_meta": true,
-    "faltas_a_compensar": {}
+    "faltas_a_compensar": {},
+    "formato_enxuto": "Pedido do João em 01/12 (limite de uso): Comandante faz as ordens (sem Distribuidor); Analista só para item sem arquivo em equipe/banca (no máx. 3 por noite, ~25 buscas cada); 4 Elaboradores (Português; RLM+Informática; Direito+Legislação; RH+TP); 4 Revisores às cegas (mesmos pares, Legislação separada se preciso); 1 Engenheiro. Vetada sai sem voltar ao Elaborador se a matéria ainda tiver 20+."
   },
   "banco_atual": {
     "legislacao_especifica": {
-      "lei_organica": 62,
+      "lei_organica": 86,
       "regimento_interno": 81,
       "estatuto": 64
     },
@@ -90,7 +91,41 @@
         "76",
         "86",
         "90",
-        "112"
+        "112",
+        "1",
+        "4",
+        "5",
+        "12",
+        "13",
+        "15",
+        "16",
+        "17",
+        "57",
+        "58",
+        "68",
+        "74",
+        "78",
+        "81",
+        "83-A",
+        "84",
+        "85",
+        "87",
+        "88",
+        "89",
+        "91",
+        "93",
+        "95",
+        "97",
+        "98",
+        "99",
+        "100",
+        "114",
+        "123",
+        "134",
+        "136",
+        "137-A",
+        "138",
+        "165"
       ],
       "ri": [
         "4",
@@ -369,7 +404,19 @@
       "cf": "arts. 18, 19, 22, 23, 24, 25, 29, 29-A, 30, 34, 35, 36 (faltam 20, 21, 26-28, 31 (EC 139/2026), 32, 33, 37-41, 169)",
       "lc101": "arts. 18-23 (falta 2º RCL, 59, 65)",
       "l9784": "arts. 2º, 11-15, 17-20, 50, 53-57, 59, 63, 64",
-      "obs": "redigidos e conferidos contra o Planalto via WebFetch (proxy bloqueia download); revisor confirma cada trecho no Planalto"
+      "obs": "redigidos e conferidos contra o Planalto via WebFetch (proxy bloqueia download); revisor confirma cada trecho no Planalto",
+      "l14133": "arts. 5, 11, 17, 28-31, 33, 72, 74, 75 (parcial: caput, I, II, III a/b, VIII, §§1-4, 6, 7), 89, 95, 105, 125",
+      "l8159": "arts. 1-12, 17, 21, 25 (não usar como base art. 8º §1º nem art. 17 §§1º-2º: divergência entre Planalto e Câmara/Senado)",
+      "d9991": "não salvo (ferramenta recusou transcrição literal); usar base regra com URL do Planalto"
+    },
+    "esteira_por_topico_20261201": {
+      "Língua Portuguesa › Crase (ttop_376)": "3 → 26",
+      "Raciocínio Lógico › Regra de três simples e composta (ttop_382)": "2 → 26",
+      "Informática › Navegadores: Edge, Firefox, Chrome (ttop_398)": "3 → 26",
+      "Direito › Licitações e contratos (Lei 14.133/2021) (ttop_412)": "3 → 27",
+      "Legislação Específica › Lei Orgânica (ttop_416)": "62 → 86",
+      "Analista de RH › 6 · Educação corporativa e equipes (ttop_424)": "9 → 32",
+      "Técnico Parlamentar › 3.2 · Arquivo, protocolo e fluxo documental (tp4)": "18 → 39"
     }
   },
   "fila": [
@@ -399,7 +446,7 @@
         "Raciocínio Lógico Matemático › Sequências lógicas (números, letras, figuras)",
         "Raciocínio Lógico Matemático › Lógica dedutiva, argumentativa e quantitativa"
       ],
-      "status": "em andamento · 26/11: 7 matérias, 168 questões (24 por matéria), nenhuma falta a compensar. Próximos itens sugeridos: Português › Compreensão e interpretação (3) ou Crase; RLM › Regra de três (2); Informática › outro item com 3 (Word/Excel); Direito › Licitações 14.133 (3); Leg. Específica › Lei Orgânica (62); RH › item de gestão de pessoas com menos questões (ver BANCA-RH); TP › tp3 Rotinas (12) se houver fonte oficial, senão item 4 Redação Oficial (Manual da PR)."
+      "status": "em andamento · 01/12: 7 matérias, 162 questões (Port 23, RLM 24, Info 23, Dir 24, LE 24, RH 23, TP 21), nenhuma falta. Próximos: Português › Regência (2); RLM › Razões especiais; Informática › Word/Excel (ttop_396, 5); Direito › LAI/LGPD; LE › Estatuto ou RI ainda sem questão; RH › item 1 (ver equipe/banca/rh-mapa-itens.md); TP › item 4 Redação Oficial (tp5, 34) ou item 2."
     },
     {
       "id": "BANCA-RH",
@@ -407,7 +454,7 @@
       "papel": "analista_banca",
       "frente": "cristalina",
       "tarefa": "Pedido do João (26/11): mapear, item por item do Quadro III (Conhecimentos do Cargo · Analista de RH), o que a Consulplan mais cobra, com link da prova e gabarito quando houver (Araraquara 2025 AGP, Cotia 2024 ASP e outras). Gravar equipe/banca/rh-mapa-itens.md e usar para escolher os itens de RH das próximas rodadas, começando pelos de gestão de pessoas.",
-      "status": "pendente · fazer na próxima rodada junto com o pacote de RH"
+      "status": "feita em 01/12: equipe/banca/rh-mapa-itens.md. Ordem recomendada dos itens de RH: 1, 2, 3, 6 (equipes e motivação), 5, 4, 7."
     },
     {
       "id": "PLANO-1",
@@ -485,7 +532,7 @@
       "papel": "analista_banca",
       "frente": "bacen",
       "tarefa": "Toda rodada, conferir se o edital do Bacen 2026 (FGV) foi publicado: bcb.gov.br (Acesso à informação > Concursos) e conhecimento.fgv.br. Se saiu: salvar o texto em equipe/fontes/bacen-edital-2026.txt, registrar no diário (data da prova, matérias, nº de questões e pesos de Auditor e Técnico, áreas do Auditor) e, na mesma rodada, montar o pacote bcb-<cargo>-edital-AAAAMMDD com as matérias/tópicos oficiais e concurso.dataProva preenchida; tópicos da previsão que ficaram fora do edital vão em removerTopicos (só saem se não tiverem questão). Não apagar questões do João.",
-      "status": "pendente · checado em 26/11: edital ainda não publicado (contrato FGV 18/11; prazo 30/12/2026 ou 03/01/2027; 100 Auditor, 50 Técnico, 20 Procurador em edital separado). Detalhes em equipe/rodada-20261126/bacen-checagem.md."
+      "status": "pendente · checado em 01/12: edital ainda não publicado (FGV; prazo 30/12/2026, limite 03/01/2027). Detalhes em equipe/rodada-20261201/bacen-checagem.md."
     },
     {
       "id": "BCB-1",
@@ -521,6 +568,13 @@
     "cristalina-direito-20261126",
     "cristalina-legislacao-especifica-20261126",
     "cristalina-rh-20261126",
-    "cristalina-tecnico-parlamentar-20261126"
+    "cristalina-tecnico-parlamentar-20261126",
+    "cristalina-portugues-20261201",
+    "cristalina-raciocinio-logico-20261201",
+    "cristalina-informatica-20261201",
+    "cristalina-direito-20261201",
+    "cristalina-legislacao-especifica-20261201",
+    "cristalina-rh-20261201",
+    "cristalina-tecnico-parlamentar-20261201"
   ]
 }

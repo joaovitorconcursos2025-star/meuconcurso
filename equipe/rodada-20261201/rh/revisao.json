@@ -1,0 +1,35 @@
+{
+ "aprovadas": [
+  "rh01-01",
+  "rh01-02",
+  "rh01-03",
+  "rh01-04",
+  "rh01-05",
+  "rh01-06",
+  "rh01-07",
+  "rh01-08",
+  "rh01-09",
+  "rh01-10",
+  "rh01-11",
+  "rh01-12",
+  "rh01-13",
+  "rh01-14",
+  "rh01-15",
+  "rh01-16",
+  "rh01-17",
+  "rh01-18",
+  "rh01-19",
+  "rh01-21",
+  "rh01-22",
+  "rh01-23",
+  "rh01-24"
+ ],
+ "vetadas": {
+  "rh01-20": "Questão de juízo ('medida mais adequada' para baixa adesão): o Guia do PDP não trata de adesão nem diz que a causa da baixa procura é a falta de levantamento de necessidades; o gabarito B só se sustenta por bom senso (distratores absurdos), não é objetivamente demonstrável pela base. Para salvar: perguntar algo literal do Guia/Decreto (ex.: a quem cabe validar as necessidades identificadas pela equipe, ou que o PDP parte do levantamento de necessidades ligadas aos objetivos institucionais) sem repetir rh01-13, ou excluir."
+ },
+ "ajustes_sugeridos": {
+  "rh01-12": "Alternativa B e explanation falam em 'comprovação do aproveitamento'; o art. 20 §2º exige comprovação da 'participação efetiva' até a data do pedido, e a dispensa de ressarcimento por caso fortuito/força maior é ligada à interrupção a pedido. Trocar 'aproveitamento' por 'participação efetiva'. Gabarito não muda.",
+  "rh01-11": "Explanation cita 'art. 25' para língua estrangeira; o inciso III foi revogado pelo Dec. 10.506/2020 e a regra 'somente presencial' está no art. 25, §5º. Citar o parágrafo.",
+  "rh01-24": "Base é a monografia de Tavares (2003) no repositório Enap; manter sempre 'segundo a literatura' e nunca 'segundo a Enap'. Aprovada porque os distratores são falsos por si (lucro, dispensa de alinhamento, só ingresso)."
+ }
+}

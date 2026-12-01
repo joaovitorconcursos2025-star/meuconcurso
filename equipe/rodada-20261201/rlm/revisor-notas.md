@@ -1,0 +1,34 @@
+# Revisor · rlm · fase 1 (às cegas)
+- rlm01-01: B (3 folhas/scanner/min ×5 = 15). Sem dúvida.
+- rlm01-02: D (1.500 L/bomba/h; 12.000 L/h → 8). Sem dúvida.
+- rlm01-03: A (4 apost/serv-h; 6×8×4=192/dia; 1440/192=7,5). "Contratou mais 2" claro (passam a 6). Sem dúvida.
+- rlm01-04: C (400). Sem dúvida.
+- rlm01-05: C (I V, II F – inversas, III V, IV V = 10 dias → 3). Sem dúvida.
+- rlm01-06: A (total 15, contratar 3 além dos 12). Enunciado explícito "além dos que já trabalham"; C=15 é a pegadinha do total.
+- rlm01-07: D (120 serv-dia; 15 serv → 8 dias, não 10). Só uma falsa.
+- rlm01-08: B (5 m/serv-h; 200/25=8 h). Sem dúvida.
+- rlm01-09: A (v=90 km/h → 4 h). Sem dúvida.
+- rlm01-10: B (1/6+1/12=1/4 → 4 h). Sem dúvida.
+- rlm01-11: D (6 proc/analista-dia; 360/24=15). Sem dúvida.
+- rlm01-12: C (120/6=20 min). Sem dúvida.
+- rlm01-13: A (50 cópias/máq-h; 600 máq-h /(4×15)=10 h). Sem dúvida.
+- rlm01-14: D (10 doc/serv-h; 480 → 4.800). Sem dúvida.
+- rlm01-15: B (60 L). Sem dúvida.
+- rlm01-16: C (2/3 cert/min por assistente; 216 → 324 min). Sem dúvida.
+- rlm01-17: B (240/80 = 3 centos = 300). Sem dúvida.
+- rlm01-18: A (8 at/at-h; 9600/(4×8×8)=37,5 dias). Sem dúvida.
+- rlm01-19: D (8.000 + 9.600 = 17.600). Sem dúvida.
+- rlm01-20: C (54/4=13,5). Sem dúvida.
+- rlm01-21: A (I V; II F=900; III F=8.100/20 min; IV F=2 impressoras → 1). Sem dúvida.
+- rlm01-22: C (180 km/90 = 120 min). Sem dúvida.
+- rlm01-23: D (240 km/50 = 4,8 h, não 5). Só uma falsa.
+- rlm01-24: B (432 serv-h-dia; I V, II V, III F=12 dias, IV F=4,5 dias → 2). Sem dúvida.
+
+# Fase 2 (conferência)
+- Conferidor: "24 questões · reprovadas 0 · gabarito A-D [6, 6, 6, 6]". Às cegas: 24/24 iguais ao gabarito; nenhuma correção no revisor.json.
+- (a) Nenhuma com duas/zero corretas; INCORRETA (07, 23) com só uma falsa; assertivas (05, 21, 24) conferidas uma a uma.
+- (b) Todas as expr recalculadas; 07 e 23 têm expr que dá o número da alternativa falsa (ajuste sugerido), 05/21/24 só somam V/F.
+- (c) Item "Regra de três simples e compostas": todas cabem; 09 (v×t com equação do 2º grau) e 10 (trabalho conjunto) são inversa disfarçada, padrão Consulplan Cotia 2024 registrado no arquivo de banca.
+- (d) Todos os modelo.url estão em equipe/banca/rlm-regra-de-tres.md. (e) Nenhuma explanation cita "gabarito oficial"; 09/10 citam "gabarito pós-recursos" de Cotia, que o arquivo de banca confirma.
+- 06: "contratar além dos que já trabalham" é explícito → sem ambiguidade (3; o total 15 é distrator).
+- Resultado: 24 aprovadas, 0 vetadas.

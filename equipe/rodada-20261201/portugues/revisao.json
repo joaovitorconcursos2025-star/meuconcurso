@@ -1,0 +1,34 @@
+{
+ "aprovadas": [
+  "portugues01-01",
+  "portugues01-02",
+  "portugues01-03",
+  "portugues01-04",
+  "portugues01-05",
+  "portugues01-06",
+  "portugues01-07",
+  "portugues01-08",
+  "portugues01-09",
+  "portugues01-10",
+  "portugues01-11",
+  "portugues01-12",
+  "portugues01-13",
+  "portugues01-14",
+  "portugues01-15",
+  "portugues01-16",
+  "portugues01-17",
+  "portugues01-18",
+  "portugues01-20",
+  "portugues01-21",
+  "portugues01-22",
+  "portugues01-23",
+  "portugues01-24"
+ ],
+ "vetadas": {
+  "portugues01-19": "Base não prova o gabarito e a explanation afirma o contrário da fonte: o Guia GO (Parte IV, d, p. 13, conferido em 01/12) diz que, com ou sem determinação, o acento antes de 'distância' é RECOMENDADO (não obrigatório) na redação oficial; a explanation diz 'a crase se impõe' e a base diz 'recebe quando determinada'. Com a crase tratada como recomendação, a alternativa C ('é facultativo') fica defensável ao lado de B. O próprio arquivo de banca (linha 18 da tabela de moldes) mandou não fazer gabarito único que dependa disso. Para salvar: trocar por contraste sem disputa (ex.: frase com 'a distância' indeterminada sem acento x outro caso pacífico) ou reescrever C/B para que só uma seja verdadeira e citar o Guia literalmente ('recomenda-se')."
+ },
+ "ajustes_sugeridos": {
+  "portugues01-15": "Na base, citar também o Guia GO p. 8 (intervalo de dias: 'só cabe a preposição a'); a p. 9 cobre só as horas.",
+  "portugues01-11": "Opcional: na explanation de C, dizer 'aqui \"ficar\" e \"permanecer\" não regem o termo com \"a\"' (evita generalizar a regência dos verbos)."
+ }
+}

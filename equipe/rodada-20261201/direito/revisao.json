@@ -1,0 +1,37 @@
+{
+ "aprovadas": [
+  "direito01-01",
+  "direito01-02",
+  "direito01-03",
+  "direito01-04",
+  "direito01-05",
+  "direito01-06",
+  "direito01-07",
+  "direito01-08",
+  "direito01-09",
+  "direito01-10",
+  "direito01-11",
+  "direito01-12",
+  "direito01-13",
+  "direito01-14",
+  "direito01-15",
+  "direito01-16",
+  "direito01-17",
+  "direito01-18",
+  "direito01-19",
+  "direito01-20",
+  "direito01-21",
+  "direito01-22",
+  "direito01-23",
+  "direito01-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "direito01-03": "base.trecho junta incisos em uma linha; conteúdo literal, mas não é substring do arquivo (quebras de linha). Gravar com quebras ou um trecho por inciso.",
+  "direito01-19": "idem 03 (art. 33, incisos juntos).",
+  "direito01-22": "idem 03 (art. 30, caput + inciso I).",
+  "direito01-23": "idem 03 (art. 72, VI e VII).",
+  "direito01-05": "gabarito não depende da ADI 6890 (cobra prazo/prorrogação, não recontratação); manter a observação da explanation como está.",
+  "direito01-11": "objetivos/governança (art. 11), forma eletrônica (17, art. 17) e critérios de julgamento (19, art. 33) não estão nominalmente nos subitens do edital (princípios, definições, modalidades, limites, inexigibilidade, dispensa, contratos), mas cabem no título \"Licitações e Contratos Administrativos (Lei 14.133/2021)\"; se houver corte, cortar estas antes."
+ }
+}

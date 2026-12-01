@@ -1,0 +1,33 @@
+# Revisor · portugues (crase) · fase 1 às cegas
+- 01-01: C (regência nominal de "obediência"). Única.
+- 01-02: A (regência de "referir-se" + artigo). Única.
+- 01-03: D (adesão a + a vacinação). Única.
+- 01-04: B ("À partir" indevido; falta crase em "à população"). Única.
+- 01-05: D ("à prazo" indevido: masculino). Única.
+- 01-06: C ("à analisar": crase antes de verbo). Única.
+- 01-07: A (não há crase antes de pronome pessoal nem de pronome de tratamento). Única.
+- 01-08: B (a + plural sem artigo). C erra (reunião determinada exigiria "à"). Única.
+- 01-09: D (A própria / reduzido a uma / à demanda / à rotina). Única.
+- 01-10: C (I, III e IV; II erra "à quem"). Única.
+- 01-11: B (locuções prepositivas femininas; regência de "aderir"). Única.
+- 01-12: D (locução adverbial feminina). Única.
+- 01-13: A (À medida que / à Procuradoria / às pressas). Única.
+- 01-14: C (às dez horas / devido à chuva / a cavalo). Única.
+- 01-15: B ("de... a" sem artigo e "das... às" com artigo, paralelismo). A, C, D quebram o paralelismo. Única.
+- 01-16: D ("à uma servidora": artigo indefinido). A é hora: correta. Única.
+- 01-17: A (voltou a casa = lar / à casa do prefeito / à Câmara). Única.
+- 01-18: C ("voltaram à terra" no sentido de terra firme, oposto a bordo: sem crase). Única.
+- 01-19: B (distância determinada admite crase). Ponto discutível na doutrina, mas nenhuma outra alternativa defensável (C mistura com possessivo; D falsa).
+- 01-20: A (cidade determinada por modificador + "levar a"). Única.
+- 01-21: D. Única.
+- 01-22: B ("até à": facultativo). Única.
+- 01-23: C (demonstrativo "esta" não admite artigo). D tem a forma certa com motivo falso ("nenhum demonstrativo": aquele admite). Exatamente uma correta.
+- 01-24: A (I e II corretas; "mencionar" é transitivo direto). Única.
+
+# Fase 2 · conferência
+- Conferidor: "24 questões · reprovadas 0 · gabarito A-D [6, 6, 6, 6]". Às cegas 24/24 iguais ao gabarito (nenhuma correção no revisor.json).
+- Item do edital: todas em "crase" (Quadro II/III). Modelos: todos os 7 cadernos citados estão na tabela A de equipe/banca/portugues-crase.md com gabarito pós-recursos; nenhuma explanation cita "gabarito oficial".
+- Página aberta (1): Guia GO do acento grave. Confirmado: p. 3 cidade com modificador; p. 8 dias "de... a" sem crase; pp. 8–9 horas "das... às"; p. 10 "até" facultativo; pp. 11–12 terra/casa. 
+- 01-19 VETO: Guia p. 13 diz que o acento antes de "distância", com ou sem determinação, é "recomendado" (não obrigatório). Explanation ("a crase se impõe") e base ("quando determinada") contrariam a fonte; C ("facultativo") fica defensável. O arquivo de banca já avisava para não fazer gabarito único sobre isso.
+- 01-23: exatamente uma correta (C). D tem a forma certa, mas o motivo é falso (aquele/aquela/aquilo admitem acento). Aprovada.
+- 01-15: só B mantém o paralelismo (de…a / das…às); confirmado no Guia p. 8–9. Aprovada (ajuste: citar p. 8 na base).

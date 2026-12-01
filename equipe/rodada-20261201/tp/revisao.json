@@ -1,0 +1,34 @@
+{
+ "aprovadas": [
+  "tp01-01",
+  "tp01-02",
+  "tp01-04",
+  "tp01-05",
+  "tp01-06",
+  "tp01-07",
+  "tp01-08",
+  "tp01-09",
+  "tp01-10",
+  "tp01-11",
+  "tp01-12",
+  "tp01-14",
+  "tp01-15",
+  "tp01-16",
+  "tp01-17",
+  "tp01-18",
+  "tp01-20",
+  "tp01-21",
+  "tp01-22",
+  "tp01-23",
+  "tp01-24"
+ ],
+ "vetadas": {
+  "tp01-13": "Repete a ideia de questão já existente no tp4 (tp4_1, conteudo.json: caso de atraso por falta de registro imediato -> fluxo com registro, triagem e distribuição com rastreamento), inclusive com distratores quase iguais (centralizar no gabinete; cada setor buscar no protocolo, sem distribuição). Trocar por outro ponto da Portaria ainda não cobrado (ex.: NUP/registro de documento digital, sobrestamento, desmembramento) ou excluir.",
+  "tp01-19": "Repete a ideia de questão existente no tp4 (tp4_1: 'principal função do protocolo' = registrar, classificar, distribuir e controlar a tramitação, com distrator 'avaliar e eliminar documentos'). Mesmo núcleo: avaliação/eliminação não é atividade de protocolo. Excluir ou trocar por item da Portaria não coberto.",
+  "tp01-03": "Repete a ideia de questão existente no tp4 (tp4_3: eliminar processos após digitalizar -> depende de autorização da instituição arquivística competente), com o mesmo distrator da digitalização (B). Para salvar: cobrar outro dispositivo da Lei 8.159 ainda não usado (ex.: art. 6º, indenização por violação de sigilo, ou art. 5º) ou excluir; tp01-04 já cobre a contraposição com o art. 10."
+ },
+ "ajustes_sugeridos": {
+  "tp01-01": "Mesmo artigo (8º) da questão existente sobre 'permanentes' no tp4, mas com categoria diferente (intermediários); aprovada. Explanation cita o §1º só para afastar B, sem usar 'objeto'; manter assim.",
+  "tp01-07": "Alternativa C troca a lista legal de hipóteses de sigilo por 'nas hipóteses legais'; aceitável, mas pode-se usar o texto literal do art. 4º (segurança da sociedade e do Estado; intimidade, vida privada, honra e imagem)."
+ }
+}

@@ -1,0 +1,34 @@
+# Revisor · direito · fase 1 (às cegas; texto: equipe/fontes/federal/l14133.txt)
+- 01: C ("vantajosidade absoluta" não está no art. 5º). Sem dúvida.
+- 02: B (art. 11, I literal). Sem dúvida.
+- 03: D (tomada de preços não está no art. 28). Sem dúvida.
+- 04: A (celeridade, economicidade, motivação no art. 5º; verdade material, oficialidade, gratuidade não). Sem dúvida.
+- 05: C (art. 75, VIII). Atenção: inciso tem "(Vide ADI 6890)"; a ADI trata da vedação de recontratação, e a alternativa C só cita vedação de prorrogação → gabarito não depende da ADI, mas conferir explanation.
+- 06: A (art. 75, I e II, valores do texto; enunciado diz "segundo o texto da lei"). Sem dúvida.
+- 07: B (art. 28, § 2º). Sem dúvida.
+- 08: D (segregação de funções, art. 5º). Sem dúvida.
+- 09: B (art. 74, § 2º). Sem dúvida.
+- 10: B (art. 89 caput). Sem dúvida.
+- 11: A (art. 11, p.ú.; III erra ao excluir a alta administração). Sem dúvida.
+- 12: D (art. 31, § 4º). Sem dúvida.
+- 13: A (1-2-1-2: art. 74 IV; 75 III a; 74 V; 75 VIII). Sem dúvida.
+- 14: A (art. 29, p.ú.). Sem dúvida.
+- 15: C (art. 95, II, "independentemente de seu valor"). Sem dúvida.
+- 16: D (I, II, IV; § 2º diz duplicados, não triplicados). Sem dúvida.
+- 17: C (art. 17, § 2º). Sem dúvida.
+- 18: A é a INCORRETA (art. 95, § 2º); B, C, D corretas. Sem dúvida.
+- 19: B (menor prazo não está no art. 33). Sem dúvida.
+- 20: C é a INCORRETA (art. 74, III, veda publicidade). Sem dúvida.
+- 21: B (art. 125, reforma de edifício 50% para acréscimos). Sem dúvida.
+- 22: C (art. 30, p.ú.). Sem dúvida.
+- 23: D (art. 72 não exige ata de lances). Sem dúvida.
+- 24: D (art. 105). Sem dúvida.
+
+# Fase 2 (conferência)
+- Conferidor: "24 questões · reprovadas 0 · gabarito A-D [6, 6, 6, 6]". Às cegas: 24/24 iguais; nenhuma correção.
+- (a) Nenhuma com duas/zero corretas. (b) Todos os artigos citados estão gravados (5, 11, 17, 28-31, 33, 72, 74, 75 I/II/III/VIII/§§1-2, 89, 95, 105, 125); trechos literais (03, 19, 22, 23 só diferem por quebra de linha). Nenhum uso de inciso do art. 75 não gravado.
+- ADI 6890: só a 05 toca o art. 75, VIII; gabarito (prazo de 1 ano, vedada prorrogação) independe da ADI (que trata da recontratação). OK.
+- Valores de decreto: 06 pede "segundo o texto da lei"; 18 não cobra valor (explanation fala em valor atualizado por decreto, sem número). 15 é "independentemente do valor". OK.
+- (d) Todos os modelo.url estão em equipe/banca/direito-licitacoes-14133.md. (e) Nenhuma cita "gabarito oficial"; 06 explica bem os valores da 8.666 (33.000/17.600, Decreto 9.412/2018).
+- Planalto (3 trechos, via WebFetch em partes, abriu): art. 75 § 2º ("duplicados ... consórcio público ou por autarquia ou fundação qualificadas como agências executivas") = arquivo; art. 95, II ("... independentemente de seu valor") = arquivo; art. 125 ("reforma de edifício ou de equipamento, o limite para os acréscimos será de 50%") = arquivo.
+- Resultado: 24 aprovadas, 0 vetadas.

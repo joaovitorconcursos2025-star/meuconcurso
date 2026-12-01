@@ -1,0 +1,33 @@
+{
+ "aprovadas": [
+  "legislacao01-01",
+  "legislacao01-02",
+  "legislacao01-03",
+  "legislacao01-04",
+  "legislacao01-05",
+  "legislacao01-06",
+  "legislacao01-07",
+  "legislacao01-08",
+  "legislacao01-09",
+  "legislacao01-10",
+  "legislacao01-11",
+  "legislacao01-12",
+  "legislacao01-13",
+  "legislacao01-14",
+  "legislacao01-15",
+  "legislacao01-16",
+  "legislacao01-17",
+  "legislacao01-18",
+  "legislacao01-19",
+  "legislacao01-20",
+  "legislacao01-21",
+  "legislacao01-22",
+  "legislacao01-23",
+  "legislacao01-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "legislacao01-10": "Afirmativa III: incluir \"imóveis inteiros\" para ficar literal ao art. 97, § 2º (não altera o gabarito).",
+  "legislacao01-12": "Opcional: dizer que técnico em contabilidade é cargo técnico (nível técnico), para blindar a premissa da alínea b do art. 81, XVI."
+ }
+}
