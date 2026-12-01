@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "direito01-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Na aplicação da Lei nº 14.133/2021, devem ser observados os princípios expressamente enumerados pelo legislador. Assinale a alternativa que NÃO corresponde a princípio expresso no rol da lei.",
+  "options": [
+   "Princípio do planejamento.",
+   "Princípio da segregação de funções.",
+   "Princípio da vantajosidade absoluta da proposta de menor preço.",
+   "Princípio do desenvolvimento nacional sustentável."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 5º enumera, entre outros, os princípios \"do planejamento\", \"da segregação de funções\" e \"do desenvolvimento nacional sustentável\" (A, B e D estão no rol). Não existe no rol o \"princípio da vantajosidade absoluta da proposta de menor preço\": a lei fala em resultado de contratação mais vantajoso (art. 11, I), considerando inclusive o ciclo de vida do objeto, e não em menor preço a qualquer custo. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · princípios",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 5º",
+    "trecho": "da igualdade, do planejamento, da transparência, da eficácia, da segregação de funções"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 5º",
+    "trecho": "da celeridade, da economicidade e do desenvolvimento nacional sustentável"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 5º",
+    "termo": "vantajosidade"
+   }
+  ]
+ },
+ {
+  "id": "direito01-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 14.133/2021, constitui objetivo do processo licitatório",
+  "options": [
+   "assegurar a seleção da proposta de menor preço nominal, desconsiderado o ciclo de vida do objeto.",
+   "assegurar a seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a Administração Pública, inclusive no que se refere ao ciclo de vida do objeto.",
+   "assegurar tratamento preferencial aos licitantes sediados no Município, como forma de fomentar o desenvolvimento local.",
+   "evitar contratações com sobrepreço, sendo irrelevante, para esse fim, a apresentação de preços manifestamente inexequíveis."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 11, I: o processo licitatório tem por objetivo \"assegurar a seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a Administração Pública, inclusive no que se refere ao ciclo de vida do objeto\". A erra porque reduz a vantajosidade ao menor preço nominal e afasta o ciclo de vida. C contraria o inciso II (tratamento isonômico e justa competição). D erra porque o inciso III manda evitar tanto o sobrepreço quanto os preços manifestamente inexequíveis. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · objetivos do processo licitatório",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 11",
+    "trecho": "resultado de contratação mais vantajoso para a Administração Pública, inclusive no que se refere ao ciclo de vida do objeto"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 11",
+    "trecho": "evitar contratações com sobrepreço ou com preços manifestamente inexequíveis"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 11",
+    "termo": "sediados"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 11",
+    "termo": "preferencial"
+   }
+  ]
+ },
+ {
+  "id": "direito01-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "O servidor responsável pelo planejamento das compras da Câmara Municipal fictícia de Morro Verde listou, num parecer, as modalidades de licitação disponíveis segundo a Lei nº 14.133/2021. Todas as modalidades abaixo poderiam constar corretamente dessa lista, EXCETO",
+  "options": [
+   "diálogo competitivo.",
+   "concurso.",
+   "leilão.",
+   "tomada de preços."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 28: são modalidades de licitação o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo. A tomada de preços (assim como o convite) era modalidade da antiga Lei 8.666/1993 e não existe na Lei 14.133/2021; além disso, o § 2º do art. 28 veda a criação de outras modalidades. Diálogo competitivo (A), concurso (B) e leilão (C) estão expressamente no rol. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · modalidades",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 28",
+    "trecho": "São modalidades de licitação: I - pregão; II - concorrência; III - concurso; IV - leilão; V - diálogo competitivo."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 28",
+    "termo": "tomada de preços"
+   }
+  ]
+ },
+ {
+  "id": "direito01-04",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que TODOS os princípios citados estão expressamente previstos na Lei nº 14.133/2021.",
+  "options": [
+   "Celeridade, economicidade e motivação.",
+   "Eficiência, competitividade e verdade material.",
+   "Transparência, oficialidade e razoabilidade.",
+   "Proporcionalidade, gratuidade e segurança jurídica."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 5º traz, entre outros, os princípios da motivação, da celeridade e da economicidade, todos expressos (A). B erra por \"verdade material\", C por \"oficialidade\" e D por \"gratuidade\": nenhum deles está no rol do art. 5º (são termos usados pela doutrina do processo administrativo, não pela Lei 14.133/2021). Eficiência, competitividade, transparência, razoabilidade, proporcionalidade e segurança jurídica estão no rol, por isso cada distrator mistura um termo verdadeiro com um intruso. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · princípios",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 5º",
+    "trecho": "da segregação de funções, da motivação, da vinculação ao edital"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 5º",
+    "trecho": "da celeridade, da economicidade"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 5º",
+    "termo": "verdade material"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 5º",
+    "termo": "oficialidade"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 5º",
+    "termo": "gratuidade"
+   }
+  ]
+ },
+ {
+  "id": "direito01-05",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Em março de 2026, um temporal destruiu parte da ponte que liga dois bairros do Município fictício de Vale Azul, comprometendo o transporte escolar e a segurança dos moradores. O Prefeito decidiu contratar diretamente a recuperação da ponte, com base na dispensa de licitação por emergência. Segundo o texto da Lei nº 14.133/2021, essa contratação direta",
+  "options": [
+   "poderá abranger obras e serviços concluídos no prazo máximo de 180 dias consecutivos e ininterruptos, contados da ocorrência da emergência, vedada a prorrogação.",
+   "poderá abranger qualquer obra que o Município pretenda realizar no ano, desde que iniciada durante a situação emergencial.",
+   "somente poderá abranger as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 1 (um) ano, contado da data de ocorrência da emergência, vedada a prorrogação do respectivo contrato.",
+   "poderá ter o contrato prorrogado enquanto perdurar a situação emergencial, desde que o prazo inicial seja de 1 (um) ano contado da assinatura do contrato."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 75, VIII: a dispensa emergencial vale \"somente para aquisição dos bens necessários ao atendimento da situação emergencial ou calamitosa e para as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 1 (um) ano, contado da data de ocorrência da emergência ou da calamidade, vedadas a prorrogação dos respectivos contratos\" e a recontratação de empresa já contratada com base no inciso. A usa o prazo de 180 dias da antiga Lei 8.666/1993. B estende a dispensa a obras que não atendem à emergência. D admite prorrogação, que o texto veda, e conta o prazo da assinatura, não da ocorrência da emergência. Observação: a questão não cobra a recontratação, cujo alcance foi interpretado pelo STF na ADI 6890 (o Planalto anota \"Vide ADI 6890\" no inciso). Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · dispensa emergencial",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "trecho": "para as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 1 (um) ano, contado da data de ocorrência da emergência"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "trecho": "vedadas a prorrogação dos respectivos contratos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "termo": "180"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "termo": "assinatura"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "termo": "enquanto perdurar"
+   }
+  ]
+ },
+ {
+  "id": "direito01-06",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Segundo o texto da Lei nº 14.133/2021, é dispensável a licitação para contratação que envolva valores inferiores a",
+  "options": [
+   "R$ 100.000,00, no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores, e R$ 50.000,00, no caso de outros serviços e compras.",
+   "R$ 50.000,00, no caso de obras e serviços de engenharia, e R$ 100.000,00, no caso de outros serviços e compras.",
+   "R$ 33.000,00, no caso de obras e serviços de engenharia, e R$ 17.600,00, no caso de outros serviços e compras.",
+   "R$ 100.000,00, para obras, serviços e compras de qualquer natureza, sem distinção de objeto."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 75, I e II (texto da lei): dispensa para valores inferiores a R$ 100.000,00 em obras e serviços de engenharia ou serviços de manutenção de veículos automotores, e inferiores a R$ 50.000,00 para outros serviços e compras. B inverte os valores. C traz valores da antiga Lei 8.666/1993 (já atualizados), que não constam da Lei 14.133/2021. D apaga a distinção entre os dois incisos. Atenção: esses valores são atualizados anualmente por decreto (art. 182 da lei; o Planalto remete aos Decretos nº 12.343/2024 e nº 12.807/2025); a questão cobra só o valor escrito no texto da lei, não o valor atualizado. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · dispensa por valor",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "trecho": "valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "trecho": "valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "termo": "33.000"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "termo": "17.600"
+   }
+  ]
+ },
+ {
+  "id": "direito01-07",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Acerca das modalidades de licitação disciplinadas pela Lei nº 14.133/2021, assinale a afirmativa correta.",
+  "options": [
+   "Regulamento municipal pode criar nova modalidade de licitação, desde que destinada a contratações de pequeno valor.",
+   "É vedada a criação de outras modalidades de licitação, bem como a combinação das modalidades previstas na lei.",
+   "Admite-se a combinação do pregão com a concorrência quando o objeto for complexo, mediante justificativa da autoridade competente.",
+   "Os procedimentos auxiliares previstos na lei são considerados modalidades de licitação, ao lado do pregão e da concorrência."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 28, § 2º: \"É vedada a criação de outras modalidades de licitação ou, ainda, a combinação daquelas referidas no caput deste artigo\". A e C contrariam essa vedação (criação e combinação). D erra porque o § 1º trata os procedimentos auxiliares do art. 78 como algo \"além das modalidades\", e não como modalidades. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · modalidades",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 28",
+    "trecho": "É vedada a criação de outras modalidades de licitação ou, ainda, a combinação daquelas referidas no caput deste artigo"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 28",
+    "trecho": "Além das modalidades referidas no caput deste artigo, a Administração pode servir-se dos procedimentos auxiliares"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 28",
+    "termo": "regulamento"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 28",
+    "termo": "complexo"
+   }
+  ]
+ },
+ {
+  "id": "direito01-08",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Na Câmara Municipal fictícia de Alto Paraíso do Leste, uma mesma servidora solicitava as compras, conduzia a seleção do fornecedor, recebia o material e atestava a nota fiscal. O controle interno recomendou distribuir essas atividades entre agentes diferentes, para reduzir o risco de erros e fraudes. Essa recomendação concretiza, de forma direta, o princípio expresso na Lei nº 14.133/2021 denominado",
+  "options": [
+   "princípio da celeridade.",
+   "princípio da economicidade.",
+   "princípio do desenvolvimento nacional sustentável.",
+   "princípio da segregação de funções."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 5º inclui expressamente o princípio \"da segregação de funções\", que impede a concentração, num mesmo agente, de funções sucessivas e sensíveis do processo (solicitar, selecionar, receber e atestar), justamente para evitar erros e fraudes. A (celeridade) trata da rapidez do procedimento; B (economicidade), da relação custo-benefício; C (desenvolvimento nacional sustentável), da dimensão socioambiental e econômica das contratações. Todos estão no rol, mas nenhum corresponde à divisão de tarefas entre agentes. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · princípios",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 5º",
+    "trecho": "da eficácia, da segregação de funções, da motivação"
+   }
+  ]
+ },
+ {
+  "id": "direito01-09",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "O Município fictício de Serra Clara pretende contratar, para a festa de aniversário da cidade, cantor consagrado pela opinião pública. A proposta foi apresentada por um empresário que exibiu carta de exclusividade de representação válida apenas para a data e o local daquele evento. Segundo a Lei nº 14.133/2021, a contratação direta por inexigibilidade, nessas condições,",
+  "options": [
+   "é regular, pois a consagração do artista pela opinião pública basta, qualquer que seja a forma de representação.",
+   "não é admitida, pois a lei afasta a inexigibilidade por meio de empresário com representação restrita a evento ou local específico.",
+   "é regular, desde que a carta de exclusividade seja registrada em cartório antes do evento.",
+   "não é admitida, pois a contratação de profissional do setor artístico só pode ser feita diretamente com o próprio artista, nunca por empresário."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 74, § 2º: empresário exclusivo é quem atesta \"exclusividade permanente e contínua de representação, no País ou em Estado específico\", \"afastada a possibilidade de contratação direta por inexigibilidade por meio de empresário com representação restrita a evento ou local específico\". A ignora essa exigência. C inventa requisito (registro em cartório) que não resolve a exclusividade restrita ao evento. D erra porque o inciso II admite a contratação \"diretamente ou por meio de empresário exclusivo\". Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · inexigibilidade",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 74",
+    "trecho": "afastada a possibilidade de contratação direta por inexigibilidade por meio de empresário com representação restrita a evento ou local específico"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 74",
+    "trecho": "contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 74",
+    "termo": "cartório"
+   }
+  ]
+ },
+ {
+  "id": "direito01-10",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 14.133/2021, os contratos administrativos regulam-se",
+  "options": [
+   "pelas suas cláusulas e pelos preceitos de direito privado, aplicando-se a eles, supletivamente, os preceitos de direito público.",
+   "pelas suas cláusulas e pelos preceitos de direito público, aplicando-se a eles, supletivamente, os princípios da teoria geral dos contratos e as disposições de direito privado.",
+   "exclusivamente pelos preceitos de direito público, vedada a aplicação de qualquer disposição de direito privado.",
+   "apenas pelo edital, dispensadas cláusulas que definam direitos, obrigações e responsabilidades das partes."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 89, caput: os contratos \"regular-se-ão pelas suas cláusulas e pelos preceitos de direito público, e a eles serão aplicados, supletivamente, os princípios da teoria geral dos contratos e as disposições de direito privado\". A inverte o papel do direito público e do privado. C erra ao vedar o direito privado, que se aplica supletivamente. D contraria o § 2º: os contratos devem estabelecer com clareza as condições de execução em cláusulas que definam os direitos, as obrigações e as responsabilidades das partes. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · contratos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 89",
+    "trecho": "regular-se-ão pelas suas cláusulas e pelos preceitos de direito público, e a eles serão aplicados, supletivamente"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 89",
+    "trecho": "expressas em cláusulas que definam os direitos, as obrigações e as responsabilidades das partes"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 89",
+    "termo": "exclusivamente"
+   }
+  ]
+ },
+ {
+  "id": "direito01-11",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Sobre a governança das contratações, segundo a Lei nº 14.133/2021, analise as afirmativas a seguir.\nI. A alta administração do órgão ou entidade é responsável pela governança das contratações.\nII. A governança deve implementar processos e estruturas, inclusive de gestão de riscos e controles internos, para avaliar, direcionar e monitorar os processos licitatórios e os respectivos contratos.\nIII. A governança busca assegurar o alinhamento das contratações ao planejamento estratégico e às leis orçamentárias, mas sua responsabilidade cabe exclusivamente ao agente de contratação, e não à alta administração.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 11, parágrafo único: \"A alta administração do órgão ou entidade é responsável pela governança das contratações e deve implementar processos e estruturas, inclusive de gestão de riscos e controles internos, para avaliar, direcionar e monitorar os processos licitatórios e os respectivos contratos\". I e II reproduzem a regra. III começa certa (alinhamento ao planejamento estratégico e às leis orçamentárias é finalidade da governança) e termina errada: a responsabilidade é da alta administração, não do agente de contratação. Por isso B, C e D, que incluem a III, estão erradas. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · governança das contratações",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 11",
+    "trecho": "A alta administração do órgão ou entidade é responsável pela governança das contratações"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 11",
+    "trecho": "inclusive de gestão de riscos e controles internos, para avaliar, direcionar e monitorar os processos licitatórios"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 11",
+    "termo": "agente de contratação"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 11",
+    "termo": "exclusivamente"
+   }
+  ]
+ },
+ {
+  "id": "direito01-12",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 14.133/2021, sobre o leilão, é correto afirmar que",
+  "options": [
+   "só pode ser conduzido por leiloeiro oficial, vedada a designação de servidor.",
+   "o leiloeiro oficial será escolhido mediante concorrência, pelo critério de maior lance para as comissões.",
+   "exige registro cadastral prévio dos interessados e fase de habilitação anterior aos lances.",
+   "não terá fase de habilitação e deverá ser homologado assim que concluída a fase de lances, superada a fase recursal e efetivado o pagamento pelo licitante vencedor."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 31, § 4º: \"O leilão não exigirá registro cadastral prévio, não terá fase de habilitação e deverá ser homologado assim que concluída a fase de lances, superada a fase recursal e efetivado o pagamento pelo licitante vencedor\". A erra: o caput permite leiloeiro oficial ou servidor designado. B erra: o leiloeiro é selecionado por credenciamento ou pregão, com critério de maior desconto para as comissões (§ 1º). C contraria o próprio § 4º. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · leilão",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 31",
+    "trecho": "O leilão não exigirá registro cadastral prévio, não terá fase de habilitação e deverá ser homologado"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 31",
+    "trecho": "O leilão poderá ser cometido a leiloeiro oficial ou a servidor designado pela autoridade competente"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 31",
+    "trecho": "mediante credenciamento ou licitação na modalidade pregão e adotar o critério de julgamento de maior desconto"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 31",
+    "termo": "concorrência"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 31",
+    "termo": "maior lance"
+   }
+  ]
+ },
+ {
+  "id": "direito01-13",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Relacione cada hipótese de contratação direta à sua natureza, segundo a Lei nº 14.133/2021.\n1. Inexigibilidade de licitação.\n2. Dispensa de licitação.\n( ) Objetos que devam ou possam ser contratados por meio de credenciamento.\n( ) Contratação que mantenha todas as condições do edital de licitação realizada há menos de 1 (um) ano, na qual não surgiram licitantes interessados.\n( ) Locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha.\n( ) Aquisição dos bens necessários ao atendimento de situação de calamidade pública que possa comprometer a segurança de pessoas.\nA sequência está correta em",
+  "options": [
+   "1, 2, 1, 2.",
+   "2, 2, 1, 1.",
+   "1, 1, 2, 2.",
+   "2, 1, 1, 2."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Credenciamento (art. 74, IV) e aquisição ou locação de imóvel com características que tornem necessária sua escolha (art. 74, V) são inexigibilidade (1): há inviabilidade de competição. Licitação anterior, há menos de 1 ano, sem licitantes interessados (art. 75, III, \"a\") e calamidade pública (art. 75, VIII) são dispensa (2): a competição seria possível, mas a lei autoriza não licitar. Sequência: 1, 2, 1, 2. As demais trocam pelo menos uma dessas naturezas. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · dispensa x inexigibilidade",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 74",
+    "trecho": "IV - objetos que devam ou possam ser contratados por meio de credenciamento"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 74",
+    "trecho": "V - aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "trecho": "a) não surgiram licitantes interessados ou não foram apresentadas propostas válidas"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "trecho": "VIII - nos casos de emergência ou de calamidade pública"
+   }
+  ]
+ },
+ {
+  "id": "direito01-14",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Sobre o pregão, segundo a Lei nº 14.133/2021, é correto afirmar que",
+  "options": [
+   "não se aplica às contratações de serviços técnicos especializados de natureza predominantemente intelectual nem às de obras, ressalvados os serviços de engenharia indicados na própria lei.",
+   "segue rito procedimental próprio, distinto do rito comum aplicado à concorrência.",
+   "é obrigatório para obras de engenharia, desde que o projeto básico seja padronizado.",
+   "aplica-se aos serviços técnicos especializados de natureza predominantemente intelectual, como pareceres e perícias."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 29, parágrafo único: \"O pregão não se aplica às contratações de serviços técnicos especializados de natureza predominantemente intelectual e de obras e serviços de engenharia\", exceto os serviços de engenharia da alínea \"a\" do inciso XXI do art. 6º. B erra porque o caput do art. 29 diz que concorrência e pregão seguem o mesmo rito procedimental comum do art. 17. C e D contrariam diretamente o parágrafo único (obras e serviços intelectuais ficam fora do pregão). Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · pregão",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 29",
+    "trecho": "O pregão não se aplica às contratações de serviços técnicos especializados de natureza predominantemente intelectual e de obras"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 29",
+    "trecho": "A concorrência e o pregão seguem o rito procedimental comum a que se refere o art. 17 desta Lei"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 29",
+    "termo": "padronizado"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 29",
+    "termo": "rito procedimental próprio"
+   }
+  ]
+ },
+ {
+  "id": "direito01-15",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "A Câmara Municipal fictícia de Lagoa Bonita comprou 30 cadeiras de escritório, com entrega imediata e integral, das quais não resulta nenhuma obrigação futura, inclusive quanto a assistência técnica. O valor da compra supera o limite de dispensa de licitação em razão do valor. Segundo a Lei nº 14.133/2021, quanto à formalização dessa contratação,",
+  "options": [
+   "o instrumento de contrato é obrigatório, pois a compra supera o limite de dispensa em razão do valor.",
+   "a Administração poderá firmar contrato verbal, por se tratar de compra de pronto pagamento.",
+   "a Administração poderá substituir o instrumento de contrato por outro instrumento hábil, como a nota de empenho de despesa, independentemente do valor.",
+   "a substituição do instrumento de contrato só é possível nas contratações diretas por inexigibilidade."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 95, II: o instrumento de contrato pode ser substituído por outro instrumento hábil (carta-contrato, nota de empenho de despesa, autorização de compra ou ordem de execução de serviço) nas \"compras com entrega imediata e integral dos bens adquiridos e dos quais não resultem obrigações futuras, inclusive quanto a assistência técnica, independentemente de seu valor\". A ignora o \"independentemente de seu valor\". B erra: o contrato verbal só é admitido em pequenas compras ou serviços de pronto pagamento de pequeno valor (§ 2º), e esta compra supera até o limite de dispensa. D inventa restrição: as hipóteses do art. 95 são a dispensa em razão de valor e a compra com entrega imediata, não a inexigibilidade. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · contratos",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 95",
+    "trecho": "compras com entrega imediata e integral dos bens adquiridos e dos quais não resultem obrigações futuras"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 95",
+    "trecho": "inclusive quanto a assistência técnica, independentemente de seu valor"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 95",
+    "trecho": "carta-contrato, nota de empenho de despesa, autorização de compra ou ordem de execução de serviço"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 95",
+    "termo": "inexigibilidade"
+   }
+  ]
+ },
+ {
+  "id": "direito01-16",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Sobre a aferição e a aplicação dos limites de dispensa de licitação em razão do valor (art. 75, I e II, da Lei nº 14.133/2021), analise as afirmativas a seguir.\nI. Deve ser observado o somatório do que for despendido no exercício financeiro pela respectiva unidade gestora.\nII. Deve ser observado o somatório da despesa realizada com objetos de mesma natureza, entendidos como aqueles relativos a contratações no mesmo ramo de atividade.\nIII. Os valores serão triplicados para compras, obras e serviços contratados por consórcio público.\nIV. Os valores serão duplicados para compras, obras e serviços contratados por autarquia ou fundação qualificadas como agências executivas na forma da lei.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II e IV, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 75, § 1º: na aferição dos limites observam-se \"o somatório do que for despendido no exercício financeiro pela respectiva unidade gestora\" (I) e \"o somatório da despesa realizada com objetos de mesma natureza\" (II). § 2º: os valores \"serão duplicados\" para consórcio público e para autarquia ou fundação qualificadas como agências executivas (IV correta). III erra ao dizer \"triplicados\": para consórcio público os valores também são duplicados. A omite a IV; B e C incluem a III. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · limites de dispensa",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "trecho": "o somatório do que for despendido no exercício financeiro pela respectiva unidade gestora"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "trecho": "o somatório da despesa realizada com objetos de mesma natureza"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "trecho": "serão duplicados para compras, obras e serviços contratados por consórcio público ou por autarquia ou fundação qualificadas como agências executivas"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "termo": "triplicad"
+   }
+  ]
+ },
+ {
+  "id": "direito01-17",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Sobre a forma de realização das licitações, segundo a Lei nº 14.133/2021, assinale a afirmativa correta.",
+  "options": [
+   "As licitações devem ser realizadas exclusivamente sob a forma eletrônica, vedada em qualquer caso a forma presencial.",
+   "A forma presencial pode ser livremente escolhida pelo agente de contratação, dispensada a motivação, desde que a sessão seja registrada em ata.",
+   "Admite-se a forma presencial, desde que motivada, devendo a sessão pública ser registrada em ata e gravada em áudio e vídeo.",
+   "Na licitação presencial, a gravação da sessão pública é facultativa e, quando feita, deve ser arquivada fora dos autos do processo licitatório."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 17, § 2º: as licitações serão realizadas \"preferencialmente sob a forma eletrônica, admitida a utilização da forma presencial, desde que motivada, devendo a sessão pública ser registrada em ata e gravada em áudio e vídeo\". A erra ao trocar \"preferencialmente\" por \"exclusivamente\". B erra ao dispensar a motivação. D contraria o § 5º: a gravação é obrigatória e será juntada aos autos do processo licitatório depois do encerramento da sessão. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · forma da licitação",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 17",
+    "trecho": "admitida a utilização da forma presencial, desde que motivada, devendo a sessão pública ser registrada em ata e gravada em áudio e vídeo"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 17",
+    "trecho": "a gravação será juntada aos autos do processo licitatório depois de seu encerramento"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 17",
+    "termo": "exclusivamente"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 17",
+    "termo": "facultativa"
+   }
+  ]
+ },
+ {
+  "id": "direito01-18",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Sobre o instrumento de contrato e o contrato verbal na Lei nº 14.133/2021, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O contrato verbal com a Administração é admitido em qualquer contratação direta por dispensa de licitação, independentemente do valor.",
+   "O instrumento de contrato pode ser substituído por carta-contrato na dispensa de licitação em razão de valor.",
+   "É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras ou o de prestação de serviços de pronto pagamento, nos termos da lei.",
+   "Às hipóteses de substituição do instrumento de contrato aplica-se, no que couber, o disposto no art. 92 da lei."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 95, § 2º: \"É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras ou o de prestação de serviços de pronto pagamento\", de pequeno valor fixado na própria lei (valor atualizado anualmente por decreto). Logo, A é a incorreta: o contrato verbal não é admitido em qualquer dispensa, nem independentemente do valor. B está certa (art. 95, I: dispensa em razão de valor). C reproduz o § 2º. D reproduz o § 1º. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · contratos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 95",
+    "trecho": "É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 95",
+    "trecho": "I - dispensa de licitação em razão de valor;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 95",
+    "trecho": "Às hipóteses de substituição do instrumento de contrato, aplica-se, no que couber, o disposto no art. 92 desta Lei."
+   }
+  ]
+ },
+ {
+  "id": "direito01-19",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "O julgamento das propostas, na Lei nº 14.133/2021, será realizado de acordo com critérios expressamente previstos. São critérios de julgamento previstos na lei, EXCETO",
+  "options": [
+   "maior retorno econômico.",
+   "menor prazo de execução.",
+   "melhor técnica ou conteúdo artístico.",
+   "maior desconto."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 33: os critérios de julgamento são menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance (no caso de leilão) e maior retorno econômico. \"Menor prazo de execução\" não é critério de julgamento previsto na lei. A, C e D estão no rol. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · critérios de julgamento",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 33",
+    "trecho": "I - menor preço; II - maior desconto; III - melhor técnica ou conteúdo artístico; IV - técnica e preço;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 33",
+    "trecho": "VI - maior retorno econômico."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 33",
+    "termo": "prazo"
+   }
+  ]
+ },
+ {
+  "id": "direito01-20",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Considerando a inexigibilidade de licitação para contratação de serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização, prevista na Lei nº 14.133/2021, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Treinamento e aperfeiçoamento de pessoal estão entre os serviços que podem ser contratados com esse fundamento.",
+   "Considera-se de notória especialização o profissional ou a empresa cujo conceito no campo de sua especialidade permita inferir que o seu trabalho é essencial e reconhecidamente adequado à plena satisfação do objeto do contrato.",
+   "Serviços de publicidade e divulgação podem ser contratados por inexigibilidade, desde que a agência tenha notória especialização.",
+   "É vedada a subcontratação de empresas ou a atuação de profissionais distintos daqueles que tenham justificado a inexigibilidade."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 74, III: a inexigibilidade para serviços técnicos especializados é admitida, \"vedada a inexigibilidade para serviços de publicidade e divulgação\"; por isso C é a incorreta, mesmo com notória especialização. A está certa (alínea \"f\", treinamento e aperfeiçoamento de pessoal). B reproduz o conceito do § 3º. D reproduz a vedação do § 4º. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · inexigibilidade",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 74",
+    "trecho": "vedada a inexigibilidade para serviços de publicidade e divulgação"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 74",
+    "trecho": "f) treinamento e aperfeiçoamento de pessoal;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 74",
+    "trecho": "é vedada a subcontratação de empresas ou a atuação de profissionais distintos daqueles que tenham justificado a inexigibilidade"
+   }
+  ]
+ },
+ {
+  "id": "direito01-21",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "A Câmara Municipal fictícia de Rio Claro do Norte contratou a reforma do seu edifício-sede pelo valor inicial atualizado de R$ 400.000,00. Durante a execução, a Administração decidiu, unilateralmente, acrescer serviços no valor de R$ 160.000,00, o que corresponde a 40% do valor inicial atualizado. Segundo a Lei nº 14.133/2021, o contratado",
+  "options": [
+   "não é obrigado a aceitar o acréscimo, pois o limite para acréscimos unilaterais é de 25% para qualquer objeto.",
+   "é obrigado a aceitar o acréscimo, nas mesmas condições contratuais, pois, em reforma de edifício, o limite para os acréscimos é de 50% do valor inicial atualizado.",
+   "é obrigado a aceitar o acréscimo somente se ele for compensado por supressão de igual valor em outros itens do contrato.",
+   "não é obrigado a aceitar o acréscimo, pois, em reforma de edifício, o limite de 50% aplica-se apenas às supressões."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 125: nas alterações unilaterais, o contratado é obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25% do valor inicial atualizado, e, \"no caso de reforma de edifício ou de equipamento, o limite para os acréscimos será de 50%\". Como 40% está abaixo de 50% e o objeto é reforma de edifício, o contratado deve aceitar. A aplica o limite geral de 25%, ignorando a regra da reforma. C inventa exigência de compensação. D inverte a regra: os 50% valem para acréscimos; as supressões seguem o limite de 25%. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · contratos",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 125",
+    "trecho": "no caso de reforma de edifício ou de equipamento, o limite para os acréscimos será de 50% (cinquenta por cento)"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 125",
+    "trecho": "acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial atualizado do contrato"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 125",
+    "termo": "compensad"
+   }
+  ]
+ },
+ {
+  "id": "direito01-22",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "A Câmara Municipal fictícia de Pedra Alta realizará licitação na modalidade concurso para escolher o projeto arquitetônico do seu novo plenário, com prêmio ao vencedor. Segundo a Lei nº 14.133/2021, nesse caso,",
+  "options": [
+   "o edital poderá deixar de indicar a qualificação exigida dos participantes, que será definida após a entrega dos trabalhos.",
+   "o vencedor conservará todos os direitos patrimoniais sobre o projeto, cabendo à Administração apenas licença temporária de uso.",
+   "o vencedor deverá ceder à Administração Pública todos os direitos patrimoniais relativos ao projeto e autorizar sua execução conforme juízo de conveniência e oportunidade das autoridades competentes.",
+   "o concurso dispensa edital, bastando aviso que indique o valor do prêmio."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 30, parágrafo único: nos concursos destinados à elaboração de projeto, \"o vencedor deverá ceder à Administração Pública, nos termos do art. 93 desta Lei, todos os direitos patrimoniais relativos ao projeto e autorizar sua execução\". B diz o contrário. A e D contrariam o caput: o concurso observa as regras e condições previstas em edital, que indicará a qualificação exigida dos participantes, as diretrizes e formas de apresentação do trabalho e o prêmio ou remuneração. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · concurso",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 30",
+    "trecho": "o vencedor deverá ceder à Administração Pública, nos termos do art. 93 desta Lei, todos os direitos patrimoniais relativos ao projeto"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 30",
+    "trecho": "O concurso observará as regras e condições previstas em edital, que indicará: I - a qualificação exigida dos participantes"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 30",
+    "termo": "licença"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 30",
+    "termo": "aviso"
+   }
+  ]
+ },
+ {
+  "id": "direito01-23",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 14.133/2021, o processo de contratação direta, que compreende os casos de inexigibilidade e de dispensa de licitação, deverá ser instruído com os documentos abaixo, EXCETO",
+  "options": [
+   "razão da escolha do contratado.",
+   "justificativa de preço.",
+   "demonstração da compatibilidade da previsão de recursos orçamentários com o compromisso a ser assumido.",
+   "ata da sessão pública de lances, assinada pelos fornecedores que participaram da disputa."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 72: o processo de contratação direta é instruído, entre outros, com a demonstração da compatibilidade da previsão de recursos orçamentários (IV), a razão da escolha do contratado (VI) e a justificativa de preço (VII), além da autorização da autoridade competente (VIII). Não há \"ata da sessão pública de lances\": na contratação direta não existe disputa por lances entre fornecedores, que é própria da licitação. A, B e C estão na lista do art. 72. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · contratação direta",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 72",
+    "trecho": "VI - razão da escolha do contratado; VII - justificativa de preço;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 72",
+    "trecho": "demonstração da compatibilidade da previsão de recursos orçamentários com o compromisso a ser assumido"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 72",
+    "termo": "lances"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 72",
+    "termo": "sessão pública"
+   }
+  ]
+ },
+ {
+  "id": "direito01-24",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 14.133/2021, sobre a duração dos contratos, é correto afirmar que",
+  "options": [
+   "não pode exceder 12 (doze) meses, vedada qualquer prorrogação.",
+   "é fixada livremente pelo gestor do contrato, sem vinculação ao edital, desde que haja dotação no primeiro exercício.",
+   "a disponibilidade de créditos orçamentários é verificada apenas no momento da contratação, dispensada a verificação nos exercícios seguintes.",
+   "será a prevista em edital, observadas, no momento da contratação e a cada exercício financeiro, a disponibilidade de créditos orçamentários e, quando ultrapassar 1 (um) exercício financeiro, a previsão no plano plurianual."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 105: \"A duração dos contratos regidos por esta Lei será a prevista em edital, e deverão ser observadas, no momento da contratação e a cada exercício financeiro, a disponibilidade de créditos orçamentários, bem como a previsão no plano plurianual, quando ultrapassar 1 (um) exercício financeiro\". A traz limite que o artigo não fixa. B desvincula a duração do edital. C dispensa a verificação anual que a lei exige \"a cada exercício financeiro\". Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Licitações (Lei 14.133/2021) · contratos",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 105",
+    "trecho": "A duração dos contratos regidos por esta Lei será a prevista em edital"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 105",
+    "trecho": "no momento da contratação e a cada exercício financeiro, a disponibilidade de créditos orçamentários"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 105",
+    "termo": "12 (doze)"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 105",
+    "termo": "livremente"
+   }
+  ]
+ }
+]

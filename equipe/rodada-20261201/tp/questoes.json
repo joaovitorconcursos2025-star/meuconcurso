@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "tp01-01",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "No arquivo da Secretaria Legislativa de uma Câmara Municipal estão guardadas pastas de contratos de manutenção encerrados há quatro anos. Elas não são mais usadas no dia a dia do setor que as produziu, mas, por razões de interesse administrativo, aguardam o prazo para serem eliminadas ou recolhidas à guarda permanente. Segundo a Lei nº 8.159/1991, esses documentos são classificados como",
+  "options": [
+   "intermediários.",
+   "correntes.",
+   "permanentes.",
+   "privados de interesse público e social."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 8º, § 2º, da Lei 8.159/1991 define como intermediários os documentos que, 'não sendo de uso corrente nos órgãos produtores, por razões de interesse administrativo, aguardam a sua eliminação ou recolhimento para guarda permanente' — exatamente a situação das pastas. B erra: correntes são os documentos em curso ou de consulta frequente (art. 8º, § 1º), e as pastas já não são usadas no dia a dia. C erra: permanentes são os de valor histórico, probatório e informativo que devem ser definitivamente preservados (art. 8º, § 3º); essas pastas ainda podem ser eliminadas. D erra: são documentos de um órgão público, portanto públicos (art. 7º), e não arquivos privados (arts. 11 e 12). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 8.159/1991 · documentos intermediários",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 8º",
+    "trecho": "não sendo de uso corrente nos órgãos produtores, por razões de interesse administrativo"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 8º",
+    "trecho": "aguardam a sua eliminação ou recolhimento para guarda permanente"
+   }
+  ]
+ },
+ {
+  "id": "tp01-02",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Ao implantar um programa de gestão documental, a Câmara Municipal precisa adotar o conceito legal de gestão de documentos. Segundo a Lei nº 8.159/1991, considera-se gestão de documentos o conjunto de procedimentos e operações técnicas referentes à",
+  "options": [
+   "guarda definitiva dos documentos de valor histórico, desde a sua produção até o recolhimento à instituição arquivística, com o objetivo de impedir qualquer eliminação.",
+   "produção, tramitação, uso, avaliação e arquivamento em fase corrente, intermediária e permanente, visando ao acesso irrestrito de qualquer cidadão.",
+   "produção, tramitação, uso, avaliação e arquivamento em fase corrente e intermediária, visando a sua eliminação ou recolhimento para guarda permanente.",
+   "recepção, registro, distribuição e expedição de documentos avulsos e processos, visando a sua autuação pela unidade de protocolo."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 3º da Lei 8.159/1991 define gestão de documentos como o conjunto de procedimentos e operações técnicas 'referentes à sua produção, tramitação, uso, avaliação e arquivamento em fase corrente e intermediária, visando a sua eliminação ou recolhimento para guarda permanente'. A erra: a gestão alcança todos os documentos e prevê a eliminação, não só a guarda definitiva do que é histórico. B erra: inclui a fase permanente, que fica fora da gestão (o recolhimento é o seu objetivo), e troca a finalidade legal. D erra: descreve atividades de protocolo, que são só uma parte da gestão. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 8.159/1991 · gestão de documentos",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 3º",
+    "trecho": "referentes à sua produção, tramitação, uso, avaliação e arquivamento em fase corrente e intermediária"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 3º",
+    "trecho": "visando a sua eliminação ou recolhimento para guarda permanente"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8159",
+    "artigo": "Art. 3º",
+    "termo": "acesso irrestrito"
+   },
+   {
+    "lei": "l8159",
+    "artigo": "Art. 3º",
+    "termo": "autuação"
+   }
+  ]
+ },
+ {
+  "id": "tp01-03",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Para liberar espaço, o Presidente de uma Câmara Municipal pretende baixar ato próprio determinando a eliminação imediata de processos administrativos antigos, já em fase intermediária, guardados no arquivo da Casa. Segundo a Lei nº 8.159/1991, a eliminação de documentos produzidos por instituições públicas",
+  "options": [
+   "pode ser determinada pelo Presidente da Câmara, por ser ele a autoridade máxima do órgão produtor dos documentos.",
+   "depende apenas de prévia digitalização dos processos, que passam a substituir os originais para todos os fins.",
+   "é vedada em qualquer caso, pois todo documento público é inalienável e imprescritível.",
+   "será realizada mediante autorização da instituição arquivística pública, na sua específica esfera de competência."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 9º da Lei 8.159/1991 dispõe que a eliminação de documentos produzidos por instituições públicas e de caráter público 'será realizada mediante autorização da instituição arquivística pública, na sua específica esfera de competência'. A erra: ato isolado do Presidente não supre essa autorização. B erra: a lei não troca a autorização pela digitalização. C erra: a inalienabilidade e a imprescritibilidade são só dos documentos de valor permanente (art. 10); documentos intermediários podem ser eliminados, com autorização (art. 8º, § 2º, e art. 9º). Modelo: Câmara de Mariana/MG · Arquivista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 8.159/1991 · eliminação de documentos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Arquivista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 9º",
+    "trecho": "será realizada mediante autorização da instituição arquivística pública, na sua específica esfera de competência"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8159",
+    "artigo": "Art. 9º",
+    "termo": "Presidente"
+   },
+   {
+    "lei": "l8159",
+    "artigo": "Art. 9º",
+    "termo": "digitaliza"
+   }
+  ]
+ },
+ {
+  "id": "tp01-04",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Uma fundação cultural ofereceu à Câmara Municipal uma quantia em dinheiro para comprar os livros de atas originais das primeiras legislaturas do município, documentos de valor histórico guardados definitivamente no arquivo da Casa. Diante da Lei nº 8.159/1991, a proposta",
+  "options": [
+   "pode ser aceita, desde que os livros tenham mais de trinta anos e sejam antes microfilmados.",
+   "não pode ser aceita, pois os documentos de valor permanente são inalienáveis e imprescritíveis.",
+   "pode ser aceita mediante autorização da instituição arquivística pública, como ocorre com a eliminação.",
+   "não pode ser aceita apenas porque a fundação é entidade privada; a doação a outro órgão público seria livre."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 10 da Lei 8.159/1991 diz: 'Os documentos de valor permanente são inalienáveis e imprescritíveis.' Livros de atas das primeiras legislaturas, guardados definitivamente por seu valor histórico, são permanentes (art. 8º, § 3º), e por isso não podem ser vendidos. A erra: a lei não prevê prazo de trinta anos nem microfilmagem que autorize a venda. C erra: a autorização da instituição arquivística (art. 9º) é para eliminar documentos, não para alienar documentos permanentes. D erra: a proibição vale para qualquer alienação, e não depende de quem é o comprador. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 8.159/1991 · documentos permanentes",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 10",
+    "trecho": "Os documentos de valor permanente são inalienáveis e imprescritíveis."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8159",
+    "artigo": "Art. 10",
+    "termo": "trinta"
+   },
+   {
+    "lei": "l8159",
+    "artigo": "Art. 10",
+    "termo": "microfilm"
+   }
+  ]
+ },
+ {
+  "id": "tp01-05",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 8.159/1991, que trata da política nacional de arquivos públicos e privados, são Arquivos Municipais",
+  "options": [
+   "o arquivo do Poder Executivo, o arquivo do Poder Legislativo e o arquivo do Poder Judiciário.",
+   "o arquivo do Poder Executivo e o arquivo do Poder Legislativo.",
+   "apenas o arquivo do Poder Executivo, ao qual se vincula a documentação da Câmara Municipal.",
+   "o arquivo do Poder Legislativo e o Arquivo Nacional, na sua esfera de competência."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 17, § 4º, da Lei 8.159/1991 diz: 'São Arquivos Municipais o arquivo do Poder Executivo e o arquivo do Poder Legislativo.' O arquivo da Câmara Municipal é, portanto, um Arquivo Municipal próprio. A erra: o município não tem Poder Judiciário; os três arquivos aparecem nos Arquivos do Distrito Federal (§ 3º), não nos municipais. C erra: deixa de fora o arquivo do Legislativo. D erra: o Arquivo Nacional não é arquivo municipal. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 8.159/1991 · arquivos municipais",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 17",
+    "trecho": "São Arquivos Municipais o arquivo do Poder Executivo e o arquivo do Poder Legislativo."
+   }
+  ]
+ },
+ {
+  "id": "tp01-06",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Sobre os arquivos públicos, segundo a Lei nº 8.159/1991, analise as afirmativas a seguir.\nI. São arquivos públicos os conjuntos de documentos produzidos e recebidos por órgãos públicos municipais em decorrência de suas funções administrativas, legislativas e judiciárias.\nII. São também públicos os conjuntos de documentos produzidos e recebidos por entidades privadas encarregadas da gestão de serviços públicos, no exercício de suas atividades.\nIII. Os documentos produzidos pela Câmara Municipal no exercício da função legislativa ficam fora do conceito de arquivo público, porque pertencem ao gabinete de cada vereador.\nIV. A cessação de atividades de instituição pública implica o recolhimento de sua documentação à instituição arquivística pública ou a sua transferência à instituição sucessora.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II e IV, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I está correta: o art. 7º inclui os documentos produzidos e recebidos por órgãos públicos municipais 'em decorrência de suas funções administrativas, legislativas e judiciárias'. II está correta: o § 1º diz que são também públicos os documentos produzidos e recebidos 'por entidades privadas encarregadas da gestão de serviços públicos no exercício de suas atividades'. IV está correta: o § 2º prevê o recolhimento à instituição arquivística pública ou a transferência à instituição sucessora. III está errada: a função legislativa está expressamente no art. 7º, e o documento da Câmara é público. Por isso A (omite IV), B e C (incluem III) erram. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 8.159/1991 · arquivos públicos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 7º",
+    "trecho": "em decorrência de suas funções administrativas, legislativas e judiciárias"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 7º",
+    "trecho": "por entidades privadas encarregadas da gestão de serviços públicos no exercício de suas atividades"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 7º",
+    "trecho": "implica o recolhimento de sua documentação à instituição arquivística pública ou a sua transferência à instituição sucessora"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8159",
+    "artigo": "Art. 7º",
+    "termo": "gabinete"
+   },
+   {
+    "lei": "l8159",
+    "artigo": "Art. 7º",
+    "termo": "vereador"
+   }
+  ]
+ },
+ {
+  "id": "tp01-07",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Um cidadão compareceu ao protocolo da Câmara Municipal pedindo informações de interesse coletivo contidas em documentos do arquivo da Casa. Considerando o direito à informação previsto na Lei nº 8.159/1991, assinale a afirmativa correta.",
+  "options": [
+   "O cidadão só pode receber informações de seu interesse particular; as de interesse coletivo ficam restritas aos vereadores.",
+   "As informações só podem ser prestadas mediante autorização expressa do titular do órgão, que decide segundo a sua conveniência.",
+   "Todos têm direito a receber dos órgãos públicos informações de seu interesse particular ou de interesse coletivo ou geral, prestadas no prazo da lei, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível nas hipóteses legais.",
+   "Todas as informações contidas em documentos públicos devem ser prestadas, sem nenhuma ressalva, pois a lei não admite sigilo de documentos de arquivo."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 4º da Lei 8.159/1991 diz: 'Todos têm direito a receber dos órgãos públicos informações de seu interesse particular ou de interesse coletivo ou geral', 'que serão prestadas no prazo da lei, sob pena de responsabilidade', ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado e à inviolabilidade da intimidade, da vida privada, da honra e da imagem das pessoas. A erra: o direito abrange também o interesse coletivo ou geral. B erra: a lei não condiciona o acesso à conveniência do titular; o art. 5º manda a Administração franquear a consulta. D erra: a própria lei ressalva o sigilo imprescindível. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 8.159/1991 · direito de acesso à informação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 4º",
+    "trecho": "Todos têm direito a receber dos órgãos públicos informações de seu interesse particular ou de interesse coletivo ou geral"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 4º",
+    "trecho": "que serão prestadas no prazo da lei, sob pena de responsabilidade"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 4º",
+    "trecho": "ressalvadas aquelas cujos sigilo seja imprescindível à segurança da sociedade e do Estado"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8159",
+    "artigo": "Art. 4º",
+    "termo": "vereador"
+   },
+   {
+    "lei": "l8159",
+    "artigo": "Art. 4º",
+    "termo": "conveniência"
+   }
+  ]
+ },
+ {
+  "id": "tp01-08",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Durante uma reforma no prédio da Câmara Municipal, um servidor, sem nenhuma autorização, mandou destruir caixas com documentos de valor permanente que estavam no depósito do arquivo. Segundo a Lei nº 8.159/1991, quem desfigurar ou destruir documentos de valor permanente ou considerado como de interesse público e social",
+  "options": [
+   "ficará sujeito à responsabilidade penal, civil e administrativa, na forma da legislação em vigor.",
+   "ficará sujeito apenas à responsabilidade administrativa, apurada em processo disciplinar.",
+   "só responderá se a destruição tiver ocorrido depois do recolhimento à instituição arquivística pública.",
+   "ficará sujeito apenas à responsabilidade civil, limitada ao valor de mercado dos documentos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 25 da Lei 8.159/1991 diz: 'Ficará sujeito à responsabilidade penal, civil e administrativa, na forma da legislação em vigor, aquele que desfigurar ou destruir documentos de valor permanente ou considerado como de interesse público e social.' B e D erram ao reduzir a responsabilidade a uma só esfera (as três se somam). C erra: a lei não exige recolhimento prévio; basta o documento ser de valor permanente ou de interesse público e social. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 8.159/1991 · responsabilidade por destruição",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 25",
+    "trecho": "Ficará sujeito à responsabilidade penal, civil e administrativa, na forma da legislação em vigor"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 25",
+    "trecho": "aquele que desfigurar ou destruir documentos de valor permanente ou considerado como de interesse público e social"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8159",
+    "artigo": "Art. 25",
+    "termo": "apenas"
+   },
+   {
+    "lei": "l8159",
+    "artigo": "Art. 25",
+    "termo": "mercado"
+   }
+  ]
+ },
+ {
+  "id": "tp01-09",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Considerando as disposições gerais da Lei nº 8.159/1991 sobre arquivos, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Consideram-se arquivos os conjuntos de documentos produzidos e recebidos por órgãos públicos, instituições de caráter público e entidades privadas, em decorrência de suas atividades específicas.",
+   "A gestão documental e a proteção especial a documentos de arquivos servem de instrumento de apoio à administração, à cultura e ao desenvolvimento científico, e os documentos são elementos de prova e informação.",
+   "A Administração Pública franqueará a consulta aos documentos públicos na forma da lei.",
+   "A gestão documental é uma faculdade do Poder Público, que pode deixar de exercê-la segundo critérios de conveniência e oportunidade."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A alternativa D é a incorreta: o art. 1º da Lei 8.159/1991 diz que 'É dever do Poder Público a gestão documental e a proteção especial a documentos de arquivos'. É dever, e não faculdade sujeita a conveniência. A está correta (art. 2º, conceito de arquivos). B está correta (art. 1º: 'como instrumento de apoio à administração, à cultura, ao desenvolvimento científico e como elementos de prova e informação'). C está correta (art. 5º: 'A Administração Pública franqueará a consulta aos documentos públicos na forma desta Lei'). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 8.159/1991 · disposições gerais",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 1º",
+    "trecho": "É dever do Poder Público a gestão documental e a proteção especial a documentos de arquivos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 1º",
+    "trecho": "como instrumento de apoio à administração, à cultura, ao desenvolvimento científico e como elementos de prova e informação"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 5º",
+    "trecho": "A Administração Pública franqueará a consulta aos documentos públicos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8159",
+    "artigo": "Art. 1º",
+    "termo": "faculdade"
+   },
+   {
+    "lei": "l8159",
+    "artigo": "Art. 1º",
+    "termo": "conveniência"
+   }
+  ]
+ },
+ {
+  "id": "tp01-10",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Um ex-vereador doou à biblioteca de uma associação local seu acervo pessoal de cartas e fotografias sobre a fundação do município. Sobre os arquivos privados, segundo a Lei nº 8.159/1991, analise as afirmativas a seguir.\nI. Consideram-se arquivos privados os conjuntos de documentos produzidos ou recebidos por pessoas físicas ou jurídicas, em decorrência de suas atividades.\nII. Os arquivos privados podem ser identificados pelo Poder Público como de interesse público e social, desde que considerados conjuntos de fontes relevantes para a história e o desenvolvimento científico nacional.\nIII. Identificado como de interesse público e social, o arquivo privado passa automaticamente a integrar o patrimônio do Município, que deve recolhê-lo ao arquivo da Câmara.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta (art. 11: 'Consideram-se arquivos privados os conjuntos de documentos produzidos ou recebidos por pessoas físicas ou jurídicas, em decorrência de suas atividades'). II está correta (art. 12: os arquivos privados 'podem ser identificados pelo Poder Público como de interesse público e social', desde que sejam fontes relevantes para a história e o desenvolvimento científico nacional). III está errada: o art. 12 não transfere a propriedade nem manda recolher o acervo; o arquivo continua privado. Por isso B, C e D, que incluem III, erram. Modelo: Câmara de Mariana/MG · Arquivista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 8.159/1991 · arquivos privados",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Arquivista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 11",
+    "trecho": "Consideram-se arquivos privados os conjuntos de documentos produzidos ou recebidos por pessoas físicas ou jurídicas"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 12",
+    "trecho": "podem ser identificados pelo Poder Público como de interesse público e social"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 12",
+    "trecho": "desde que sejam considerados como conjuntos de fontes relevantes para a história e desenvolvimento científico nacional"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8159",
+    "artigo": "Art. 12",
+    "termo": "patrimônio"
+   },
+   {
+    "lei": "l8159",
+    "artigo": "Art. 12",
+    "termo": "automaticamente"
+   }
+  ]
+ },
+ {
+  "id": "tp01-11",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "A Mesa Diretora de uma Câmara Municipal quer definir, por norma local, como o arquivo da Casa será organizado e vinculado, e como serão a gestão e o acesso aos seus documentos. Segundo a Lei nº 8.159/1991, essa matéria",
+  "options": [
+   "é de competência exclusiva da União, cabendo ao município apenas aplicar as resoluções do Arquivo Nacional.",
+   "só pode ser tratada por lei estadual, que organiza de forma única os arquivos do Estado e de seus municípios.",
+   "será definida pela legislação municipal, observado o disposto na Constituição Federal e na própria Lei nº 8.159/1991.",
+   "dispensa qualquer norma, pois a Lei nº 8.159/1991 já fixou em detalhe a organização de cada arquivo municipal."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 21 da Lei 8.159/1991 dispõe que a 'Legislação estadual, do Distrito Federal e municipal definirá os critérios de organização e vinculação dos arquivos estaduais e municipais, bem como a gestão e o acesso aos documentos', observado o disposto na Constituição Federal e na própria lei. A erra: a lei dá esse papel à legislação local, não à União com exclusividade. B erra: a legislação municipal cuida dos arquivos municipais; não há lei estadual única para eles. D erra: a lei federal não detalha a organização de cada arquivo municipal; ela remete à norma local. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 8.159/1991 · legislação municipal sobre arquivos",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 21",
+    "trecho": "Legislação estadual, do Distrito Federal e municipal definirá os critérios de organização e vinculação dos arquivos estaduais e municipais"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 21",
+    "trecho": "bem como a gestão e o acesso aos documentos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8159",
+    "artigo": "Art. 21",
+    "termo": "exclusiva"
+   },
+   {
+    "lei": "l8159",
+    "artigo": "Art. 21",
+    "termo": "Arquivo Nacional"
+   }
+  ]
+ },
+ {
+  "id": "tp01-12",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_3",
+  "tipo": "abcd",
+  "text": "Um servidor da Câmara Municipal afirmou que apenas os papéis guardados em pastas no depósito são arquivo, e que as mensagens eletrônicas e as gravações das sessões ficam fora desse conceito. À luz da Lei nº 8.159/1991, essa afirmação está",
+  "options": [
+   "correta, pois a lei considera arquivo somente o conjunto de documentos em papel produzidos por órgãos públicos.",
+   "incorreta, pois são arquivos os conjuntos de documentos produzidos e recebidos em decorrência de atividades específicas, qualquer que seja o suporte da informação ou a natureza dos documentos.",
+   "correta quanto às gravações das sessões, que são arquivos privados dos vereadores, e incorreta quanto às mensagens eletrônicas.",
+   "incorreta, pois só os documentos digitais formam arquivo; os papéis são classificados como documentos avulsos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 2º da Lei 8.159/1991 considera arquivos os conjuntos de documentos produzidos e recebidos por órgãos públicos, instituições de caráter público e entidades privadas, em decorrência do exercício de atividades específicas, bem como por pessoa física, 'qualquer que seja o suporte da informação ou a natureza dos documentos'. Papel, mensagem eletrônica e gravação são suportes, e todos formam arquivo. A erra ao limitar ao papel. C erra: a gravação da sessão é produzida pela Câmara no exercício da função legislativa, e por isso é documento público (art. 7º). D erra ao excluir o papel e confunde arquivo com documento avulso, termo de protocolo. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 8.159/1991 · conceito de arquivo e suporte",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 2º",
+    "trecho": "qualquer que seja o suporte da informação ou a natureza dos documentos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 2º",
+    "trecho": "em decorrência do exercício de atividades específicas"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8159",
+    "artigo": "Art. 2º",
+    "termo": "papel"
+   },
+   {
+    "lei": "l8159",
+    "artigo": "Art. 2º",
+    "termo": "avulso"
+   }
+  ]
+ },
+ {
+  "id": "tp01-13",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "No Protocolo Geral de uma Câmara Municipal, que adota como referência as normas de protocolo da administração pública federal, constatou-se que requerimentos de cidadãos eram entregues diretamente aos gabinetes, sem nenhum lançamento no sistema, e que depois ninguém sabia informar onde estavam. A medida adequada para corrigir o problema é",
+  "options": [
+   "centralizar todos os documentos no gabinete da Presidência, que decide, sem registro, a quem cada um será entregue.",
+   "permitir que cada gabinete retire os documentos no protocolo quando quiser, dispensando a distribuição.",
+   "registrar apenas os documentos considerados urgentes, para não sobrecarregar o protocolo com os demais.",
+   "registrar cada documento no recebimento e registrar a distribuição e cada tramitação, com número de protocolo, remetente, destinatário, datas e responsáveis."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Segundo as normas de protocolo da administração pública federal (Procedimentos Gerais de Protocolo, itens 2, 2.2 e 2.3), o protocolo recebe, classifica, registra, distribui, controla a tramitação e expede documentos, e a distribuição e a tramitação são registradas com NUP, remetente, destinatário, especificações do documento, datas e responsáveis pelo encaminhamento e pelo recebimento. Só isso permite saber onde o documento está. A erra: concentra o fluxo sem registro e tira a rastreabilidade. B erra: elimina a distribuição, que é atividade do protocolo. C erra: a urgência só dá prioridade (item 2.1.1, e); não dispensa o registro dos demais. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo · registro e controle da tramitação",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Procedimentos Gerais de Protocolo da administração pública federal (anexo da Portaria Interministerial MJ/MP nº 1.677/2015), gov.br/compras",
+    "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/portarias/anexoportariaprocedimentosdeprotocolo.pdf",
+    "regra": "O protocolo recebe, classifica, registra, distribui, controla a tramitação e expede documentos (item 2). A distribuição e o controle da tramitação são registrados em sistema (ou, excepcionalmente, em formulário) com NUP, remetente/interessado, destinatário, especificações do documento, data e responsável pelo encaminhamento e pelo recebimento e providências (itens 2.2 e 2.3). Documento marcado 'Urgente' é identificado para ter prioridade (item 2.1.1, e)."
+   }
+  ]
+ },
+ {
+  "id": "tp01-14",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "Segundo as normas de protocolo da administração pública federal, a juntada de processos pode ocorrer por anexação ou por apensação. Sobre essas duas formas de juntada, assinale a afirmativa correta.",
+  "options": [
+   "A anexação une processos de forma definitiva, desde que tenham o mesmo interessado e o mesmo assunto; a apensação une processos de forma temporária, para estudo e instrução conjunta, e cada um mantém a sua identidade.",
+   "A anexação une processos de forma temporária, para estudo conjunto; a apensação é definitiva e faz desaparecer a identidade do processo acessório.",
+   "Anexação e apensação são sinônimos: ambas unem processos de forma definitiva e só se desfazem por eliminação.",
+   "A apensação exige o mesmo interessado e o mesmo assunto e é irreversível; a anexação pode ser desfeita a qualquer tempo, sem despacho."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Segundo as normas de protocolo da administração pública federal (glossário e itens 2.10.1 e 2.10.2), a juntada por anexação é a união definitiva de documento ou processo a outro processo com o mesmo interessado e o mesmo assunto, e a juntada por apensação é a união temporária de processos para estudo e instrução conjunta, em que cada processo mantém a sua identidade e que se desfaz pela desapensação. B e D invertem as duas figuras. C erra: são formas diferentes, e a apensação é temporária. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo · juntada por anexação e por apensação",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Procedimentos Gerais de Protocolo da administração pública federal (anexo da Portaria Interministerial MJ/MP nº 1.677/2015), gov.br/compras",
+    "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/portarias/anexoportariaprocedimentosdeprotocolo.pdf",
+    "regra": "Juntada por anexação: união definitiva de documento(s) ou processo(s) a outro processo, desde que pertençam a um mesmo interessado e tratem do mesmo assunto (item 2.10.1). Juntada por apensação: união temporária de processos para estudo e uniformidade de tratamento, em que cada processo mantém sua identidade; desfaz-se pela desapensação (itens 2.10.2 e 2.11)."
+   }
+  ]
+ },
+ {
+  "id": "tp01-15",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "Num processo administrativo da Câmara Municipal foi juntado por engano um documento que pertence a outro interessado, e será preciso retirá-lo de forma definitiva. Segundo as normas de protocolo da administração pública federal, essa operação denomina-se",
+  "options": [
+   "desapensação, e pode ser feita por qualquer servidor que esteja com o processo, sem despacho.",
+   "desmembramento, e as folhas retiradas são eliminadas logo em seguida.",
+   "desentranhamento, autorizado pela autoridade competente em despacho justificado e executado pela unidade protocolizadora.",
+   "anexação reversa, que dispensa registro porque o documento volta à condição de avulso."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo as normas de protocolo da administração pública federal (glossário e item 2.12), desentranhamento é a retirada definitiva de folhas ou documentos de um processo, mediante justificativa. Ele é autorizado pela autoridade competente, em despacho que justifique a operação, e executado pela unidade protocolizadora. A anexação indevida é um dos motivos previstos. A erra: desapensação é separar processos que estavam apensados, e também exige despacho. B erra: desmembramento é a retirada de folhas para formar um novo processo, e as folhas são autuadas, não eliminadas. D erra: 'anexação reversa' não existe nas normas, e toda movimentação é registrada. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo · desentranhamento",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Procedimentos Gerais de Protocolo da administração pública federal (anexo da Portaria Interministerial MJ/MP nº 1.677/2015), gov.br/compras",
+    "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/portarias/anexoportariaprocedimentosdeprotocolo.pdf",
+    "regra": "Desentranhamento: retirada definitiva de folhas ou documentos de um processo, mediante justificativa (por exemplo, anexação indevida). É autorizado pela autoridade competente em despacho justificado e executado pela unidade protocolizadora (glossário e item 2.12). Desapensação: separação de processos apensados (item 2.11). Desmembramento: retirada de folhas para formar novo processo, que é autuado (item 2.13)."
+   }
+  ]
+ },
+ {
+  "id": "tp01-16",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "Segundo as normas de protocolo da administração pública federal, o ato de reunir e ordenar documentos avulsos, na unidade protocolizadora, para formar um processo denomina-se",
+  "options": [
+   "registro.",
+   "autuação.",
+   "classificação.",
+   "distribuição."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Segundo as normas de protocolo da administração pública federal (glossário e item 2.6), autuação é o ato de reunir e ordenar, na unidade protocolizadora, documentos avulsos para formar um processo. Ela é obrigatória quando o assunto exige análise, informação, despacho, parecer ou decisão. A erra: registro é o cadastro de informações para controlar a tramitação. C erra: classificação é atribuir descritor e/ou código aos documentos. D erra: distribuição é a primeira tramitação dentro do órgão. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo · autuação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Procedimentos Gerais de Protocolo da administração pública federal (anexo da Portaria Interministerial MJ/MP nº 1.677/2015), gov.br/compras",
+    "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/portarias/anexoportariaprocedimentosdeprotocolo.pdf",
+    "regra": "Autuação: reunir e ordenar documentos avulsos, na unidade protocolizadora, para formar processo (glossário; item 2.6). Registro: cadastro de informações para controle da tramitação. Classificação: atribuição de descritor e/ou código. Distribuição: primeira tramitação dentro do órgão."
+   }
+  ]
+ },
+ {
+  "id": "tp01-17",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "Um ofício chegou ao Protocolo Geral da Câmara Municipal, foi registrado e, em seguida, encaminhado pela primeira vez à Diretoria Legislativa, que é a destinatária dentro da própria Câmara. Segundo as normas de protocolo da administração pública federal, essa primeira remessa interna chama-se",
+  "options": [
+   "expedição.",
+   "juntada.",
+   "autuação.",
+   "distribuição."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Segundo as normas de protocolo da administração pública federal (glossário e item 2.2), distribuição é a primeira tramitação do documento ou processo ao destinatário dentro do órgão, e deve ser registrada. A erra: expedição é o envio do documento para fora, após classificação e registro (item 2.4). B erra: juntada é a união de documento ou processo a outro processo. C erra: autuação é a formação de processo a partir de documentos avulsos. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo · distribuição",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Procedimentos Gerais de Protocolo da administração pública federal (anexo da Portaria Interministerial MJ/MP nº 1.677/2015), gov.br/compras",
+    "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/portarias/anexoportariaprocedimentosdeprotocolo.pdf",
+    "regra": "Distribuição: primeira tramitação do documento ou processo ao destinatário dentro do órgão, registrada em sistema (glossário; item 2.2). Expedição: envio do documento ou processo, após classificação e registro (item 2.4). Juntada: união de processo a processo ou de avulso a processo. Autuação: formação de processo a partir de avulsos."
+   }
+  ]
+ },
+ {
+  "id": "tp01-18",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "O servidor do Protocolo Geral de uma Câmara Municipal recebe diariamente correspondências em papel. Considerando os procedimentos de recebimento previstos nas normas de protocolo da administração pública federal, analise as afirmativas a seguir.\nI. Deve-se verificar se o documento é destinado ao órgão; se não for, ele deve ser devolvido.\nII. Se o invólucro chegar danificado, o fato deve ser registrado e comunicado à autoridade competente.\nIII. A correspondência de caráter particular deve ser aberta pelo protocolo e registrada como documento oficial, com número de protocolo.\nIV. Os documentos marcados como 'Urgente' devem ser identificados, para que tenham prioridade.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Segundo as normas de protocolo da administração pública federal (item 2.1.1), no recebimento de documentos não digitais o protocolo verifica se o documento é destinado ao órgão e devolve o que não for (I correta); verifica a integridade do invólucro e, se houver dano, registra e comunica à autoridade competente (II correta); e identifica os documentos marcados 'Urgente' para priorizá-los (IV correta). III está errada: os documentos particulares são separados dos oficiais e seguem procedimento próprio do órgão; não são registrados como documento oficial. Por isso A (omite IV), C e D (incluem III) erram. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo · recebimento de documentos não digitais",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Procedimentos Gerais de Protocolo da administração pública federal (anexo da Portaria Interministerial MJ/MP nº 1.677/2015), gov.br/compras",
+    "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/portarias/anexoportariaprocedimentosdeprotocolo.pdf",
+    "regra": "Recebimento de documentos não digitais (item 2.1.1): a) verificar se o documento é destinado ao órgão e devolver o que não for; b) verificar a integridade do invólucro e, havendo dano, registrar e comunicar à autoridade competente; c) separar os documentos oficiais dos particulares, que seguem procedimento próprio do órgão; d) separar ostensivos e sigilosos; e) identificar os marcados 'Urgente' para priorização."
+   }
+  ]
+ },
+ {
+  "id": "tp01-19",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "Segundo as normas de protocolo da administração pública federal, são atividades de protocolo, EXCETO:",
+  "options": [
+   "avaliar os documentos e decidir sobre a sua eliminação.",
+   "autuar documentos avulsos para formação de processos.",
+   "controlar a tramitação dos documentos.",
+   "classificar e registrar os documentos recebidos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Segundo as normas de protocolo da administração pública federal (item 2), são atividades de protocolo o recebimento, a classificação, o registro, a distribuição, o controle da tramitação, a expedição e a autuação de documentos avulsos para formação de processos (por isso B, C e D são atividades de protocolo). A avaliação e a decisão sobre eliminação não estão nessa lista. Elas fazem parte da gestão de documentos (Lei 8.159/1991, art. 3º), e a eliminação depende de autorização da instituição arquivística pública (art. 9º). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo · atividades de protocolo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Procedimentos Gerais de Protocolo da administração pública federal (anexo da Portaria Interministerial MJ/MP nº 1.677/2015), gov.br/compras",
+    "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/portarias/anexoportariaprocedimentosdeprotocolo.pdf",
+    "regra": "São atividades de protocolo: recebimento, classificação, registro, distribuição, controle da tramitação, expedição e autuação de documentos avulsos para formação de processos (item 2). A avaliação e a eliminação não estão entre elas."
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 9º",
+    "trecho": "será realizada mediante autorização da instituição arquivística pública"
+   }
+  ]
+ },
+ {
+  "id": "tp01-20",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "Um processo físico da Câmara Municipal já tem 180 folhas no volume em curso, e será juntado a ele um documento de 50 folhas que não é o documento de conclusão do processo. Seguindo as normas de protocolo da administração pública federal, o servidor deve",
+  "options": [
+   "juntar as 50 folhas ao volume em curso, que passará a ter 230 folhas, porque o limite de folhas por volume é só uma recomendação.",
+   "dividir o documento, juntando 19 folhas ao volume em curso para completar 200 e as 31 restantes a um novo volume.",
+   "encerrar o volume em curso com as 180 folhas, lavrando o termo de encerramento, e abrir novo volume, com termo de abertura, que receberá o documento de 50 folhas.",
+   "autuar o documento de 50 folhas como processo novo, porque um processo não pode ter mais de um volume."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo as normas de protocolo da administração pública federal (item 2.8), cada volume tem no máximo duzentas folhas, incluindo o Termo de Encerramento. O próprio texto dá o exemplo: com 180 folhas e um documento de 50, encerra-se o volume com 180 folhas e abre-se um novo volume com o documento de 50. A erra: o limite é regra. B erra: o documento não é dividido entre dois volumes; só se divide o avulso que, sozinho, passa de 200 folhas. D erra: o processo pode ter vários volumes, que tramitam juntos. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo · limite de folhas por volume",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Procedimentos Gerais de Protocolo da administração pública federal (anexo da Portaria Interministerial MJ/MP nº 1.677/2015), gov.br/compras",
+    "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/portarias/anexoportariaprocedimentosdeprotocolo.pdf",
+    "regra": "Volume de processo não digital: no máximo duzentas folhas, incluindo o Termo de Encerramento. Exemplo do texto: volume com 180 folhas que receberia documento de 50 folhas é encerrado com 180, e abre-se novo volume com o documento de 50 (termo de encerramento e termo de abertura). A exceção é o documento de conclusão do processo com até 20 folhas. Os volumes tramitam juntos (item 2.8)."
+   }
+  ]
+ },
+ {
+  "id": "tp01-21",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "Sobre a numeração de folhas de processos não digitais, segundo as normas de protocolo da administração pública federal, assinale a afirmativa INCORRETA.",
+  "options": [
+   "A capa do processo não é numerada.",
+   "O verso de cada folha recebe número próprio, em sequência ao da frente, para impedir a inserção de documentos.",
+   "Havendo erro na numeração, o número errado é inutilizado com um 'X' e aplica-se novo carimbo com o número correto.",
+   "É vedado repetir números, rasurar, usar líquido corretivo e diferenciar folhas com letras, como '10-A'."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A alternativa B é a incorreta: segundo as normas de protocolo da administração pública federal (item 2.7), o verso da folha não é numerado; quando é preciso citá-lo, usa-se a letra 'v' depois do número da folha. A está correta (a capa não é numerada). C está correta (o número errado é inutilizado com 'X' e aplica-se novo carimbo). D está correta (são vedadas a repetição de números, a rasura, o uso de corretivo e a diferenciação por letras). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo · numeração de folhas",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Procedimentos Gerais de Protocolo da administração pública federal (anexo da Portaria Interministerial MJ/MP nº 1.677/2015), gov.br/compras",
+    "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/portarias/anexoportariaprocedimentosdeprotocolo.pdf",
+    "regra": "Numeração de folhas (item 2.7): a capa não é numerada; o verso não é numerado e é citado com a letra 'v' após o número da folha; erro de numeração é inutilizado com 'X' e recebe novo carimbo com o número correto; são vedadas a repetição de números, rasuras, líquido corretivo e a diferenciação por letras e números."
+   }
+  ]
+ },
+ {
+  "id": "tp01-22",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "Um servidor da Câmara Municipal levou ao setor de expedição uma carta pessoal sua, dirigida a um parente, e pediu que ela fosse enviada junto com os ofícios do dia. A Câmara adota como referência as normas de protocolo da administração pública federal. Segundo essas normas, o pedido",
+  "options": [
+   "deve ser atendido, desde que a carta receba número de protocolo e seja registrada como documento oficial.",
+   "deve ser atendido apenas se a carta for entregue fechada e marcada como 'Urgente'.",
+   "deve ser atendido, porque a expedição deve tratar da mesma forma todo documento que chegar ao setor.",
+   "não deve ser atendido, porque documentos de caráter particular não são expedidos pelo órgão."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Segundo as normas de protocolo da administração pública federal (item 2.4, observação, e item 2.1.1, c), documentos de caráter particular não são expedidos pelo órgão, e no recebimento eles são separados dos documentos oficiais. A erra: registrar a carta como oficial seria tratar como público um documento particular. B erra: a marca 'Urgente' só dá prioridade a documento oficial; não torna o particular expedível. C erra: as normas tratam de forma diferente os documentos oficiais e os particulares. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo · documento particular e expedição",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Procedimentos Gerais de Protocolo da administração pública federal (anexo da Portaria Interministerial MJ/MP nº 1.677/2015), gov.br/compras",
+    "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/portarias/anexoportariaprocedimentosdeprotocolo.pdf",
+    "regra": "Documentos de caráter particular não são expedidos pelo órgão (item 2.4, observação). No recebimento, os documentos oficiais são separados dos particulares, que seguem procedimento próprio do órgão (item 2.1.1, c). A marcação 'Urgente' serve para priorizar (item 2.1.1, e)."
+   }
+  ]
+ },
+ {
+  "id": "tp01-23",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "Considerando a rotina de expedição de documentos não digitais prevista nas normas de protocolo da administração pública federal, enumere as etapas a seguir na ordem em que devem ocorrer.\n( ) Registrar a expedição no sistema.\n( ) Classificar o documento.\n( ) Expedir o documento em invólucro com etiqueta de identificação, com medidas contra perda ou extravio.\n( ) Encaminhar o documento à unidade de protocolo, que confere registro, classificação, anexos e volumes.\n( ) Registrar o documento no sistema.\nA sequência está correta em",
+  "options": [
+   "1, 2, 5, 3, 4.",
+   "3, 1, 5, 2, 4.",
+   "4, 1, 5, 3, 2.",
+   "5, 1, 4, 3, 2."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo as normas de protocolo da administração pública federal (item 2.4.1), a expedição de documento não digital segue esta ordem: 1) classificar o documento; 2) registrá-lo no sistema; 3) encaminhá-lo à unidade de protocolo, que confere registro, classificação, anexos e volumes; 4) registrar a expedição; 5) expedi-lo em invólucro com etiqueta, com medidas contra perda ou extravio. Na ordem dos parênteses, fica 4, 1, 5, 3, 2. A erra: põe o registro da expedição antes da classificação. B erra: põe o encaminhamento à unidade de protocolo e o registro da expedição antes do registro do documento. D erra: põe a expedição em invólucro antes do registro da expedição. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo · expedição de documentos não digitais",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Procedimentos Gerais de Protocolo da administração pública federal (anexo da Portaria Interministerial MJ/MP nº 1.677/2015), gov.br/compras",
+    "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/portarias/anexoportariaprocedimentosdeprotocolo.pdf",
+    "regra": "Expedição de documentos não digitais (item 2.4.1), nesta ordem: a) classificar; b) registrar o documento no sistema; c) encaminhar à unidade de protocolo, que verifica registro, classificação, anexos e volumes; d) registrar a expedição; e) expedir em invólucro com etiqueta de identificação, com medidas contra perda ou extravio."
+   }
+  ]
+ },
+ {
+  "id": "tp01-24",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_3",
+  "tipo": "abcd",
+  "text": "O protocolo de uma Câmara Municipal, que adota como referência as normas de protocolo da administração pública federal, recebeu por sistema um documento digital cujo anexo não abre, porque o arquivo chegou corrompido. Segundo essas normas, o servidor deve",
+  "options": [
+   "solicitar ao remetente o reenvio, pois no recebimento verifica-se a integridade dos arquivos e dos anexos e pede-se novo envio quando houver perda ou corrupção.",
+   "registrar o documento normalmente e distribuí-lo sem o anexo, pois a integridade dos arquivos é verificada só pelo setor de destino.",
+   "eliminar o documento recebido, pois arquivos digitais corrompidos podem ser descartados pelo próprio protocolo.",
+   "imprimir a parte legível e arquivar o documento como avulso não digital, dispensando o registro no sistema."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Segundo as normas de protocolo da administração pública federal (item 2.1.2.1), no recebimento de documentos digitais verificam-se os anexos e a integridade dos arquivos, e pede-se novo envio ao remetente quando houver perda ou corrupção. O recebimento é confirmado pelo sistema, com data e responsável. B erra: a verificação de integridade é feita no recebimento, não depois. C erra: a eliminação de documentos públicos depende de autorização da instituição arquivística pública (Lei 8.159/1991, art. 9º), e o protocolo não descarta por conta própria. D erra: troca o suporte e dispensa o registro, que é obrigatório. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo · recebimento de documentos digitais",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Procedimentos Gerais de Protocolo da administração pública federal (anexo da Portaria Interministerial MJ/MP nº 1.677/2015), gov.br/compras",
+    "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/portarias/anexoportariaprocedimentosdeprotocolo.pdf",
+    "regra": "Recebimento de documentos digitais (item 2.1.2.1): verificar o destinatário; confirmar o recebimento pelo sistema, com data e responsável; separar sigilosos e urgentes; verificar os anexos e a integridade dos arquivos e solicitar novo envio em caso de perda ou corrupção; autuar, se for o caso; classificar e registrar."
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 9º",
+    "trecho": "será realizada mediante autorização da instituição arquivística pública"
+   }
+  ]
+ }
+]

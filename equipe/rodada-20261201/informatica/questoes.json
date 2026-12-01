@@ -1,0 +1,866 @@
+[
+ {
+  "id": "informatica01-01",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Marta, servidora do setor de protocolo de uma Câmara Municipal, usa o Microsoft Edge no Windows 11. O suporte pediu que ela testasse o acesso a um sistema em uma janela InPrivate, para que o histórico e os cookies da sessão de teste não fiquem salvos no computador. Considerando os atalhos padrão do Edge, Marta deve pressionar",
+  "options": [
+   "Ctrl + Shift + P.",
+   "Ctrl + Shift + N.",
+   "Ctrl + Shift + K.",
+   "Ctrl + N."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Na página oficial de atalhos do Edge, Ctrl+Shift+N abre uma nova janela InPrivate ('Open a new InPrivate window'). A erra: no Edge, Ctrl+Shift+P imprime usando a caixa de diálogo do sistema; ele só abre janela privativa no Firefox. C erra: Ctrl+Shift+K duplica a guia atual. D erra: Ctrl+N abre uma nova janela comum, que grava histórico e cookies normalmente. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Edge: janela InPrivate (atalho)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Keyboard shortcuts in Microsoft Edge",
+    "url": "https://support.microsoft.com/en-gb/edge/keyboard-shortcuts-in-microsoft-edge",
+    "regra": "No Edge, Ctrl+Shift+N abre nova janela InPrivate; Ctrl+Shift+P imprime pela caixa de diálogo do sistema; Ctrl+Shift+K duplica a guia atual; Ctrl+N abre nova janela."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-02",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Um assessor parlamentar acostumado ao Google Chrome passou a usar o Mozilla Firefox no computador do gabinete. Querendo abrir uma janela privativa, ele pressionou Ctrl + Shift + N, como fazia no Chrome. Considerando os atalhos padrão do Firefox para Windows, o resultado desse comando é",
+  "options": [
+   "abrir uma nova janela privativa, como no Chrome.",
+   "abrir uma nova janela comum, sem modo privativo.",
+   "abrir o painel Histórico na lateral da janela.",
+   "reabrir a última janela que havia sido fechada."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Na lista oficial de atalhos do Firefox, Ctrl+Shift+N corresponde a 'Desfazer fechar janela' (reabrir a última janela fechada); a nova janela privativa é Ctrl+Shift+P. A erra porque transfere ao Firefox o atalho do modo anônimo do Chrome. B erra: nova janela comum é Ctrl+N. C erra: o painel Histórico é Ctrl+H. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Firefox: Ctrl+Shift+N",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Mozilla — Atalhos de teclado do Firefox",
+    "url": "https://support.mozilla.org/pt-BR/kb/atalhos-teclado-execute-tarefas-comuns-rapidamente",
+    "regra": "No Firefox, Ctrl+Shift+N = desfazer fechar janela (reabrir a última janela fechada); Ctrl+Shift+P = nova janela privativa; Ctrl+N = nova janela; Ctrl+H = painel Histórico."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-03",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Sobre os atalhos de teclado do Google Chrome no Windows, julgue as afirmativas a seguir e marque V para as verdadeiras e F para as falsas.\n( ) Ctrl + N abre uma nova guia na janela atual.\n( ) Ctrl + Shift + W fecha a janela atual.\n( ) Ctrl + W fecha a janela atual com todas as suas guias.\nA sequência está correta em",
+  "options": [
+   "V, V, F.",
+   "F, F, V.",
+   "F, V, F.",
+   "V, F, F."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Pela página oficial de atalhos do Chrome: Ctrl+N 'Abrir uma nova janela' (a nova guia é Ctrl+T), logo a 1ª é F; Ctrl+Shift+W 'Fechar a janela atual', logo a 2ª é V; Ctrl+W 'Fechar a guia atual' (não a janela), logo a 3ª é F. Sequência F, V, F. A e D erram ao aceitar Ctrl+N como nova guia; B erra ao inverter as funções de Ctrl+W e Ctrl+Shift+W. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Chrome: atalhos de janela e guia",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Ajuda do Google Chrome — Atalhos de teclado do Chrome",
+    "url": "https://support.google.com/chrome/answer/157179?hl=pt-br",
+    "regra": "Chrome: Ctrl+N abre nova janela; Ctrl+T abre nova guia; Ctrl+W fecha a guia atual; Ctrl+Shift+W fecha a janela atual."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-04",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Durante a conferência de um edital publicado no portal da Câmara, Paulo fechou por engano, no Microsoft Edge, a guia em que trabalhava. Para reabrir a última guia fechada e passar a ela, com os atalhos padrão do Edge, Paulo deve pressionar",
+  "options": [
+   "Ctrl + Shift + T.",
+   "Ctrl + Shift + N.",
+   "Ctrl + Shift + D.",
+   "Ctrl + Shift + K."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A página oficial de atalhos do Edge lista Ctrl+Shift+T para 'Reopen the last closed tab, and switch to it'. B erra: Ctrl+Shift+N abre nova janela InPrivate. C erra: Ctrl+Shift+D salva todas as guias abertas como favoritos em uma nova pasta. D erra: Ctrl+Shift+K duplica a guia atual, que ainda está aberta, e não recupera a que foi fechada. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Edge: reabrir guia fechada",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Keyboard shortcuts in Microsoft Edge",
+    "url": "https://support.microsoft.com/en-gb/edge/keyboard-shortcuts-in-microsoft-edge",
+    "regra": "Edge: Ctrl+Shift+T reabre a última guia fechada; Ctrl+Shift+N abre janela InPrivate; Ctrl+Shift+D salva todas as guias como favoritos em nova pasta; Ctrl+Shift+K duplica a guia atual."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-05",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Joana, do setor de Recursos Humanos, baixou pelo Google Chrome (Windows 11) o arquivo PDF de uma portaria e agora quer abrir a página de downloads para localizar o arquivo. O atalho padrão do Chrome que abre a página de downloads em uma nova guia é",
+  "options": [
+   "Ctrl + D.",
+   "Ctrl + H.",
+   "Ctrl + Shift + J.",
+   "Ctrl + J."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Na página oficial de atalhos do Chrome, Ctrl+J consta como 'Abrir a página de downloads em uma nova guia'. A erra: Ctrl+D salva a página atual como favorito. B erra: Ctrl+H abre a página do histórico. C erra: Ctrl+Shift+J abre as ferramentas para desenvolvedores; a semelhança com Ctrl+J é a pegadinha. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Chrome: downloads (Ctrl+J)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Ajuda do Google Chrome — Atalhos de teclado do Chrome",
+    "url": "https://support.google.com/chrome/answer/157179?hl=pt-br",
+    "regra": "Chrome: Ctrl+J abre a página de downloads em nova guia; Ctrl+D salva favorito; Ctrl+H abre o histórico; Ctrl+Shift+J abre as ferramentas para desenvolvedores."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-06",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Considerando os atalhos de teclado padrão do Mozilla Firefox no Windows, todas as associações a seguir estão corretas, EXCETO:",
+  "options": [
+   "Ctrl + H abre o painel Histórico.",
+   "Ctrl + J abre o painel Histórico na lateral da janela.",
+   "Ctrl + Shift + H abre a janela Biblioteca, na parte do Histórico.",
+   "Ctrl + Shift + Del abre a opção de apagar o histórico recente."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pela página oficial do Firefox: Ctrl+H = 'Painel Histórico'; Ctrl+Shift+H = 'Janela Biblioteca (Histórico)'; Ctrl+Shift+Del = 'Apagar histórico recente'. A associação errada é a de B, porque Ctrl+J, no Firefox, abre os Downloads, e não o histórico. A, C e D reproduzem a lista oficial. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Firefox: atalhos de histórico",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Mozilla — Atalhos de teclado do Firefox",
+    "url": "https://support.mozilla.org/pt-BR/kb/atalhos-teclado-execute-tarefas-comuns-rapidamente",
+    "regra": "Firefox: Ctrl+H painel Histórico; Ctrl+Shift+H janela Biblioteca (Histórico); Ctrl+Shift+Del apagar histórico recente; Ctrl+J abre Downloads."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-07",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "No Microsoft Edge para Windows, considerando os atalhos de teclado padrão divulgados pelo fabricante, está corretamente descrito o atalho:",
+  "options": [
+   "Ctrl + Shift + Y abre as Coleções.",
+   "Ctrl + Shift + Y abre a lista de Downloads.",
+   "Ctrl + H abre os Favoritos.",
+   "Ctrl + Shift + O abre o Histórico."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Na página oficial de atalhos do Edge: Ctrl+Shift+Y 'Open Collections'; Ctrl+J 'Open Downloads'; Ctrl+H 'Open History'; Ctrl+Shift+O 'Open Favorites'. B erra porque os Downloads são Ctrl+J. C e D trocam entre si as funções: Ctrl+H abre o Histórico e Ctrl+Shift+O abre os Favoritos. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Edge: Coleções e outros atalhos",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Keyboard shortcuts in Microsoft Edge",
+    "url": "https://support.microsoft.com/en-gb/edge/keyboard-shortcuts-in-microsoft-edge",
+    "regra": "Edge: Ctrl+Shift+Y abre Coleções; Ctrl+J abre Downloads; Ctrl+H abre Histórico; Ctrl+Shift+O abre Favoritos."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-08",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Um servidor da Secretaria Legislativa usa o Google Chrome e quer que a barra de favoritos, onde guardou os links do Diário Oficial e do portal da transparência, passe a ser exibida logo abaixo da barra de endereço. Pelos atalhos padrão do Chrome, ele deve usar",
+  "options": [
+   "Ctrl + D.",
+   "Ctrl + Shift + O.",
+   "Ctrl + Shift + B.",
+   "Ctrl + Shift + Delete."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A página oficial de atalhos do Chrome indica Ctrl+Shift+B para 'Exibir ou ocultar a barra de favoritos'. A erra: Ctrl+D salva a página atual como favorito, sem exibir a barra. B erra: Ctrl+Shift+O abre o Gerenciador de favoritos. D erra: Ctrl+Shift+Delete abre as opções de excluir dados de navegação. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Chrome: barra de favoritos",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Ajuda do Google Chrome — Atalhos de teclado do Chrome",
+    "url": "https://support.google.com/chrome/answer/157179?hl=pt-br",
+    "regra": "Chrome: Ctrl+Shift+B exibe ou oculta a barra de favoritos; Ctrl+D salva favorito; Ctrl+Shift+O abre o Gerenciador de favoritos; Ctrl+Shift+Delete abre a exclusão de dados de navegação."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-09",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Sobre os atalhos de teclado padrão do Mozilla Firefox no Windows relacionados aos favoritos, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Ctrl + D adiciona a página atual aos favoritos.",
+   "Ctrl + Shift + D adiciona todas as abas abertas aos favoritos.",
+   "Ctrl + Shift + O mostra os favoritos na janela Biblioteca.",
+   "Ctrl + B exibe ou oculta a barra de favoritos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Pela página oficial do Firefox: Ctrl+D 'Adicionar a página atual aos favoritos'; Ctrl+Shift+D 'Adicionar todas as abas aos favoritos'; Ctrl+Shift+O 'Mostrar favoritos na janela Biblioteca'; Ctrl+B 'Painel lateral de favoritos'. D é a incorreta: quem exibe ou oculta a barra de favoritos no Firefox é Ctrl+Shift+B; Ctrl+B abre o painel lateral. A, B e C conferem com a lista oficial. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Firefox: atalhos de favoritos",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Mozilla — Atalhos de teclado do Firefox",
+    "url": "https://support.mozilla.org/pt-BR/kb/atalhos-teclado-execute-tarefas-comuns-rapidamente",
+    "regra": "Firefox: Ctrl+D favorita a página; Ctrl+Shift+D favorita todas as abas; Ctrl+Shift+O mostra favoritos na Biblioteca; Ctrl+B abre o painel lateral de favoritos; Ctrl+Shift+B exibe/oculta a barra de favoritos."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-10",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Luíza, analista de uma Câmara Municipal, está com cinco guias abertas no Microsoft Edge, cada uma com uma lei usada em um parecer. Ela quer salvar, de uma só vez, todas as guias abertas como favoritos em uma nova pasta. Pelos atalhos padrão do Edge, o comando adequado é",
+  "options": [
+   "Ctrl + D.",
+   "Ctrl + Shift + D.",
+   "Ctrl + Shift + B.",
+   "Ctrl + Shift + O."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Na página oficial do Edge, Ctrl+Shift+D 'Save all open tabs as favorites in a new folder'. A erra: Ctrl+D salva apenas a guia atual como favorito. C erra: Ctrl+Shift+B mostra ou oculta a barra de favoritos. D erra: Ctrl+Shift+O abre os Favoritos, sem salvar nada. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Edge: salvar guias como favoritos",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Keyboard shortcuts in Microsoft Edge",
+    "url": "https://support.microsoft.com/en-gb/edge/keyboard-shortcuts-in-microsoft-edge",
+    "regra": "Edge: Ctrl+Shift+D salva todas as guias abertas como favoritos em nova pasta; Ctrl+D salva só a guia atual; Ctrl+Shift+B mostra/oculta a barra de favoritos; Ctrl+Shift+O abre Favoritos."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-11",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "O portal de uma Câmara foi atualizado, mas no computador de Renato, que usa o Google Chrome 64 bits no Windows 11, a página continua aparecendo com a versão antiga. O suporte suspeita do conteúdo armazenado em cache e pede que ele atualize a página ignorando esse conteúdo. Pelos atalhos padrão do Chrome, Renato deve pressionar",
+  "options": [
+   "Shift + F5.",
+   "F5.",
+   "Ctrl + R.",
+   "F6."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A página oficial de atalhos do Chrome lista Shift+F5 ou Ctrl+Shift+R para 'Atualizar a página atual, ignorando o conteúdo armazenado em cache'. B e C erram: F5 e Ctrl+R fazem a atualização comum, que a página não descreve como ignorando o cache. D erra: F6 leva o foco para a barra de endereço. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Chrome: atualizar ignorando o cache",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Ajuda do Google Chrome — Atalhos de teclado do Chrome",
+    "url": "https://support.google.com/chrome/answer/157179?hl=pt-br",
+    "regra": "Chrome: Shift+F5 ou Ctrl+Shift+R atualiza ignorando o cache; F5 ou Ctrl+R atualiza a página; F6 (ou Ctrl+L, Alt+D) vai para a barra de endereço."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-12",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "No Mozilla Firefox para Windows, um usuário quer recarregar a página atual ignorando o cache, porque a tabela de diárias publicada no site ainda aparece desatualizada. Pelos atalhos padrão do Firefox, uma combinação que executa essa ação é",
+  "options": [
+   "F5.",
+   "Alt + Home.",
+   "Ctrl + F5.",
+   "Ctrl + R."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Na lista oficial do Firefox, 'Recarregar página (ignorar cache)' corresponde a Ctrl+F5 ou Ctrl+Shift+R. A e D erram: F5 e Ctrl+R constam como 'Recarregar página', a recarga comum. B erra: Alt+Home abre a página inicial. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Firefox: recarregar ignorando o cache",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Mozilla — Atalhos de teclado do Firefox",
+    "url": "https://support.mozilla.org/pt-BR/kb/atalhos-teclado-execute-tarefas-comuns-rapidamente",
+    "regra": "Firefox: Ctrl+F5 ou Ctrl+Shift+R recarrega ignorando o cache; F5 ou Ctrl+R recarrega a página; Alt+Home abre a página inicial."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-13",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Sobre o modo de navegação anônima do Google Chrome, segundo a Ajuda oficial do navegador, analise as afirmativas a seguir.\nI. No modo anônimo, os cookies de terceiros são bloqueados por padrão.\nII. A sessão anônima só termina quando todas as janelas anônimas abertas são fechadas.\nIII. Os favoritos salvos durante a sessão anônima são descartados quando o usuário sai desse modo.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A Ajuda do Chrome informa que, no modo anônimo, os cookies de terceiros são bloqueados por padrão (I correta) e que a sessão acaba quando se fecham todas as janelas anônimas (II correta). III está errada: o Chrome retém os favoritos salvos e os arquivos baixados quando o usuário sai do modo anônimo. A omite II; C e D incluem III. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Chrome: modo anônimo",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Ajuda do Google Chrome — Navegação anônima",
+    "url": "https://support.google.com/chrome/answer/95464?hl=pt-BR",
+    "regra": "Chrome anônimo: cookies de terceiros bloqueados por padrão; a sessão termina ao fechar todas as janelas anônimas; favoritos salvos e arquivos baixados são mantidos ao sair."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-14",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Segundo o suporte oficial da Microsoft sobre a navegação InPrivate no Microsoft Edge, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Ao fechar as janelas InPrivate, o histórico de navegação da sessão não fica salvo no computador.",
+   "Os cookies e os arquivos temporários de internet da sessão InPrivate não ficam salvos no computador.",
+   "Os favoritos salvos durante a sessão InPrivate continuam disponíveis depois que ela termina.",
+   "Os arquivos baixados durante a sessão InPrivate são apagados automaticamente quando ela termina."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A página 'Browse InPrivate in Microsoft Edge' diz que, ao terminar a sessão, o Edge não salva no computador o histórico, os arquivos temporários de internet e os cookies (A e B corretas), mas a navegação InPrivate continua permitindo salvar downloads e favoritos (C correta). D é a incorreta: os arquivos baixados permanecem no computador. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Edge: navegação InPrivate",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Browse InPrivate in Microsoft Edge",
+    "url": "https://support.microsoft.com/en-US/edge/browse-inprivate-in-microsoft-edge",
+    "regra": "InPrivate (Edge): ao terminar, histórico, arquivos temporários de internet e cookies não ficam salvos; downloads e favoritos continuam salvos."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-15",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Em um computador de atendimento ao público, usado por vários servidores, o Google Chrome guardou histórico e cookies das últimas semanas. A chefia pede que esses dados sejam excluídos, mas que as senhas salvas sejam mantidas. Considerando os recursos do Chrome, a providência adequada é",
+  "options": [
+   "abrir uma janela anônima com Ctrl + Shift + N, o que apaga os dados já gravados nas janelas comuns.",
+   "pressionar Ctrl + H, o que apaga, de imediato, todo o histórico e os cookies.",
+   "pressionar Ctrl + Shift + T, que restaura o navegador ao estado original.",
+   "pressionar Ctrl + Shift + Delete e, nas opções de excluir dados de navegação, marcar apenas os tipos de dados desejados."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A página oficial de atalhos do Chrome indica que Ctrl+Shift+Delete abre as opções de 'Excluir dados de navegação', onde se escolhem os tipos de dados a apagar. A erra: o modo anônimo só deixa de reter os dados da própria sessão anônima; não apaga o que as janelas comuns já gravaram. B erra: Ctrl+H apenas abre a página do histórico em nova guia. C erra: Ctrl+Shift+T reabre guias fechadas. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Chrome: excluir dados de navegação",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Ajuda do Google Chrome — Atalhos de teclado do Chrome",
+    "url": "https://support.google.com/chrome/answer/157179?hl=pt-br",
+    "regra": "Chrome: Ctrl+Shift+Delete abre as opções de Excluir dados de navegação; Ctrl+H abre o histórico em nova guia; Ctrl+Shift+T reabre guias fechadas."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Ajuda do Google Chrome — Navegação anônima",
+    "url": "https://support.google.com/chrome/answer/95464?hl=pt-BR",
+    "regra": "O modo anônimo não retém dados do site nem registro dos sites visitados durante a sessão anônima."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-16",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Sobre a limpeza de dados de navegação no Microsoft Edge, segundo o suporte oficial da Microsoft, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Ao limpar o histórico de downloads, os arquivos baixados são excluídos da pasta em que foram salvos.",
+   "O usuário escolhe um intervalo de tempo e os tipos de dados que deseja limpar.",
+   "Entre os tipos de dados que podem ser limpos estão cookies, arquivos e imagens em cache e senhas.",
+   "Com a sincronização ativada, os itens sincronizados são limpos em todos os dispositivos sincronizados."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A página 'Exibir e excluir o histórico do navegador no Microsoft Edge' explica que se escolhem o intervalo de tempo e os tipos de dados (B correta); lista, entre os tipos, cookies e outros dados do site, arquivos e imagens em cache e senhas (C correta); e avisa que os itens sincronizados serão limpos em todos os dispositivos sincronizados (D correta). A é a incorreta: no histórico de downloads, apenas a lista é excluída, e não os arquivos efetivamente baixados. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Edge: limpar dados de navegação",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Exibir e excluir o histórico do navegador no Microsoft Edge",
+    "url": "https://support.microsoft.com/pt-br/edge/view-and-delete-browser-history-in-microsoft-edge",
+    "regra": "Edge: escolhe-se intervalo de tempo e tipos de dados; tipos incluem cookies, cache, senhas; histórico de downloads apaga só a lista, não os arquivos; itens sincronizados são limpos em todos os dispositivos sincronizados."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-17",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Ao revisar um formulário on-line no Mozilla Firefox, um servidor quer consultar a janela de informações da página que está aberta. Pelos atalhos padrão do Firefox para Windows, ele deve pressionar",
+  "options": [
+   "Ctrl + U.",
+   "Ctrl + P.",
+   "Ctrl + I.",
+   "Ctrl + Shift + K."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Na lista oficial de atalhos do Firefox, Ctrl+I abre as 'Informações da página'. A erra: Ctrl+U exibe o código-fonte da página. B erra: Ctrl+P imprime. D erra: Ctrl+Shift+K abre o console web. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Firefox: informações da página",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Mozilla — Atalhos de teclado do Firefox",
+    "url": "https://support.mozilla.org/pt-BR/kb/atalhos-teclado-execute-tarefas-comuns-rapidamente",
+    "regra": "Firefox: Ctrl+I abre Informações da página; Ctrl+U código-fonte; Ctrl+P imprimir; Ctrl+Shift+K console web."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-18",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Ao clicar em um link recebido por e-mail, um servidor que usa o Microsoft Edge viu um aviso de que o site havia sido bloqueado por constar entre os sites de phishing denunciados. O recurso do Edge responsável por esse aviso, que compara os sites visitados com uma lista dinâmica de sites de phishing e de software malicioso, é o",
+  "options": [
+   "bloqueador de pop-ups.",
+   "recurso Coleções.",
+   "Microsoft Defender SmartScreen.",
+   "Leitura Avançada."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo o suporte da Microsoft, o SmartScreen 'compara os sites visitados com uma lista dinâmica de sites de phishing e de software malicioso denunciados' e, se houver correspondência, mostra um aviso de que o site foi bloqueado. A erra: o bloqueador de pop-ups trata de janelas e redirecionamentos, não de sites denunciados. B erra: Coleções servem para organizar conteúdo. D erra: a Leitura Avançada (F9) é um modo de leitura. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Edge: SmartScreen",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Como o SmartScreen pode ajudar a me proteger no Microsoft Edge?",
+    "url": "https://support.microsoft.com/pt-br/edge/how-can-smartscreen-help-protect-me-in-microsoft-edge",
+    "regra": "SmartScreen compara os sites visitados com lista dinâmica de sites de phishing e software malicioso denunciados e mostra aviso de bloqueio."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Keyboard shortcuts in Microsoft Edge",
+    "url": "https://support.microsoft.com/en-gb/edge/keyboard-shortcuts-in-microsoft-edge",
+    "regra": "Edge: Ctrl+Shift+Y abre Coleções; F9 entra ou sai da Leitura Avançada."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-19",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Sobre a navegação por abas no Mozilla Firefox para Windows, considerando os atalhos padrão, analise as afirmativas a seguir.\nI. Ctrl + Tab leva à aba seguinte, à direita da aba atual.\nII. Ctrl + 9 leva à última aba.\nIII. Ctrl + Shift + T reabre a última janela fechada.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pela página oficial do Firefox: Ctrl+Tab = 'Ir uma aba para a direita' (I correta); Ctrl+9 = 'Ir para a última aba' (II correta). III está errada: Ctrl+Shift+T é 'Desfazer fechar aba'; reabrir a última janela fechada é Ctrl+Shift+N. B e C incluem III e omitem uma das corretas; D inclui III. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Firefox: navegação entre abas",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Mozilla — Atalhos de teclado do Firefox",
+    "url": "https://support.mozilla.org/pt-BR/kb/atalhos-teclado-execute-tarefas-comuns-rapidamente",
+    "regra": "Firefox: Ctrl+Tab vai uma aba para a direita; Ctrl+9 vai para a última aba; Ctrl+Shift+T desfaz fechar aba; Ctrl+Shift+N reabre a última janela fechada."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-20",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Sobre os recursos de proteção do Microsoft Edge, segundo o suporte oficial da Microsoft, analise as afirmativas a seguir.\nI. O bloqueio de pop-ups vem ativado por padrão.\nII. O SmartScreen verifica os downloads e avisa quando o arquivo não está em uma lista de downloads conhecidos e populares.\nIII. Em uma rede de trabalho, o SmartScreen só pode ser ligado ou desligado pelo próprio usuário, sem possibilidade de o administrador travar a configuração.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A página sobre pop-ups do Edge afirma que o recurso 'is turned on by default' (I correta). A página do SmartScreen diz que ele verifica os downloads e avisa se o arquivo não estiver na lista de downloads conhecidos e populares (II correta). III está errada: a mesma página informa que, em rede de trabalho ou escola, o administrador pode travar a configuração. A omite II; C e D incluem III. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Edge: pop-ups e SmartScreen",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Block pop-ups in Microsoft Edge",
+    "url": "https://support.microsoft.com/en-us/edge/block-pop-ups-in-microsoft-edge",
+    "regra": "Edge: o bloqueio de pop-ups vem ativado por padrão."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Como o SmartScreen pode ajudar a me proteger no Microsoft Edge?",
+    "url": "https://support.microsoft.com/pt-br/edge/how-can-smartscreen-help-protect-me-in-microsoft-edge",
+    "regra": "SmartScreen verifica downloads contra lista de downloads conhecidos e populares; em rede de trabalho ou escola o administrador pode travar a opção."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-21",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Considerando os atalhos de teclado padrão do Google Chrome, do Microsoft Edge e do Mozilla Firefox no Windows, assinale a afirmativa correta.",
+  "options": [
+   "No Firefox, Ctrl + Shift + N abre uma nova janela privativa.",
+   "No Edge, Ctrl + Shift + P abre uma nova janela InPrivate.",
+   "No Chrome e no Edge, Ctrl + Shift + N abre, respectivamente, uma janela anônima e uma janela InPrivate; no Firefox, a janela privativa é aberta com Ctrl + Shift + P.",
+   "No Chrome, Ctrl + Shift + N reabre a última janela fechada."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Pelas páginas oficiais: Chrome, Ctrl+Shift+N 'Abrir uma nova janela no modo de navegação anônima'; Edge, Ctrl+Shift+N 'Open a new InPrivate window'; Firefox, Ctrl+Shift+P 'Nova janela privativa'. A erra: no Firefox, Ctrl+Shift+N reabre a última janela fechada. B erra: no Edge, Ctrl+Shift+P imprime pela caixa de diálogo do sistema. D erra ao atribuir ao Chrome a função que Ctrl+Shift+N tem no Firefox. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Comparativo: janelas privativas",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Ajuda do Google Chrome — Atalhos de teclado do Chrome",
+    "url": "https://support.google.com/chrome/answer/157179?hl=pt-br",
+    "regra": "Chrome: Ctrl+Shift+N abre janela anônima."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Keyboard shortcuts in Microsoft Edge",
+    "url": "https://support.microsoft.com/en-gb/edge/keyboard-shortcuts-in-microsoft-edge",
+    "regra": "Edge: Ctrl+Shift+N abre janela InPrivate; Ctrl+Shift+P imprime pela caixa do sistema."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Mozilla — Atalhos de teclado do Firefox",
+    "url": "https://support.mozilla.org/pt-BR/kb/atalhos-teclado-execute-tarefas-comuns-rapidamente",
+    "regra": "Firefox: Ctrl+Shift+P nova janela privativa; Ctrl+Shift+N reabre a última janela fechada."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-22",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "O sistema de folha de pagamento da Câmara está lento no Google Chrome, e o técnico quer abrir o Gerenciador de tarefas do próprio Chrome para ver quais guias e extensões estão consumindo mais recursos. O atalho padrão do Chrome para isso é",
+  "options": [
+   "Ctrl + Shift + Esc.",
+   "Ctrl + Shift + J.",
+   "Alt + F4.",
+   "Shift + Esc."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A página oficial de atalhos do Chrome lista Shift+Esc para 'Abrir o Gerenciador de tarefas do Chrome'. A erra: Ctrl+Shift+Esc abre o Gerenciador de Tarefas do Windows, não o do Chrome. B erra: Ctrl+Shift+J abre as ferramentas para desenvolvedores. C erra: Alt+F4 fecha a janela atual. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Chrome: Gerenciador de tarefas",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Ajuda do Google Chrome — Atalhos de teclado do Chrome",
+    "url": "https://support.google.com/chrome/answer/157179?hl=pt-br",
+    "regra": "Chrome: Shift+Esc abre o Gerenciador de tarefas do Chrome; Ctrl+Shift+J abre ferramentas para desenvolvedores; Alt+F4 fecha a janela atual."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Atalhos de teclado no Windows",
+    "url": "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+    "regra": "Windows: Ctrl+Shift+Esc abre o Gerenciador de Tarefas do sistema."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-23",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Complete a frase com os termos adequados.\nNo Google Chrome, no Microsoft Edge e no Mozilla Firefox, várias páginas podem ficar abertas ao mesmo tempo em uma única janela, cada uma em sua própria ________; para passar à seguinte, à direita, usa-se o atalho ________.",
+  "options": [
+   "guia (aba) — Ctrl + Tab",
+   "janela — Ctrl + Tab",
+   "guia (aba) — Ctrl + 9",
+   "cache — Ctrl + N"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. As páginas oficiais dos três navegadores tratam as páginas abertas numa mesma janela como guias (tabs/abas) e indicam Ctrl+Tab para ir à próxima guia (Chrome: 'Acessar a próxima guia aberta'; Edge: próxima guia; Firefox: 'Ir uma aba para a direita'). B erra o termo: janela é o contêiner que reúne as guias (Ctrl+N abre uma nova). C erra o atalho: Ctrl+9 vai para a última guia, não para a seguinte. D erra os dois termos: cache é armazenamento de conteúdo, e Ctrl+N abre nova janela. Modelo: Câmara de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Guias (abas) e Ctrl+Tab",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Ajuda do Google Chrome — Atalhos de teclado do Chrome",
+    "url": "https://support.google.com/chrome/answer/157179?hl=pt-br",
+    "regra": "Chrome: Ctrl+Tab acessa a próxima guia; Ctrl+9 vai para a última guia; Ctrl+N abre nova janela."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Keyboard shortcuts in Microsoft Edge",
+    "url": "https://support.microsoft.com/en-gb/edge/keyboard-shortcuts-in-microsoft-edge",
+    "regra": "Edge: Ctrl+Tab vai para a próxima guia; Ctrl+9 para a última."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Mozilla — Atalhos de teclado do Firefox",
+    "url": "https://support.mozilla.org/pt-BR/kb/atalhos-teclado-execute-tarefas-comuns-rapidamente",
+    "regra": "Firefox: Ctrl+Tab vai uma aba para a direita; Ctrl+9 vai para a última aba."
+   }
+  ]
+ },
+ {
+  "id": "informatica01-24",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Para revisar com mais conforto um texto longo publicado no site da Câmara, um servidor quer abrir a página no modo Leitura Avançada (Immersive Reader) do Microsoft Edge, que exibe o conteúdo sem distrações. Pelos atalhos padrão do Edge, ele deve pressionar",
+  "options": [
+   "F11.",
+   "F9.",
+   "Ctrl + Shift + U.",
+   "Ctrl + Shift + Y."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A página oficial de atalhos do Edge lista F9 para 'Enter or exit Immersive Reader' (entrar ou sair da Leitura Avançada). A erra: F11 entra no modo de tela cheia, sem mudar a formatação do conteúdo. C erra: Ctrl+Shift+U inicia ou para o recurso Ler em voz alta. D erra: Ctrl+Shift+Y abre as Coleções. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Edge: Leitura Avançada",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Keyboard shortcuts in Microsoft Edge",
+    "url": "https://support.microsoft.com/en-gb/edge/keyboard-shortcuts-in-microsoft-edge",
+    "regra": "Edge: F9 entra ou sai da Leitura Avançada (Immersive Reader); F11 tela cheia; Ctrl+Shift+U Ler em voz alta; Ctrl+Shift+Y Coleções."
+   }
+  ]
+ }
+]

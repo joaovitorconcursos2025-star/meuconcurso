@@ -1,0 +1,858 @@
+[
+ {
+  "id": "rh01-01",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "A Instrução Normativa SGP-ENAP/SEDGG/ME nº 21/2021, que regulamenta a política de desenvolvimento de pessoas da administração pública federal, define \"necessidade de desenvolvimento\" como",
+  "options": [
+   "a diferença entre a remuneração do servidor e a média salarial paga pelo mercado para funções semelhantes.",
+   "a lacuna entre o desempenho esperado e o desempenho atual, que repercute nos resultados.",
+   "o interesse pessoal do servidor por cursos de sua preferência, independentemente da área em que atua.",
+   "o total de horas de capacitação que falta ao servidor para completar uma carga anual mínima."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A IN 21/2021, art. 2º, I, define necessidade de desenvolvimento como a lacuna entre o desempenho esperado e o atual, com reflexo nos resultados. A erra: diferença salarial é tema de remuneração, não de desenvolvimento. C erra: o interesse meramente pessoal, desligado do trabalho, não é necessidade de desenvolvimento. D erra: a norma não mede a necessidade por horas faltantes. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Necessidade de desenvolvimento (IN 21/2021)",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "IN SGP-ENAP/SEDGG/ME nº 21/2021, compilada (gov.br/servidor)",
+    "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/pndp/pndp-1/INsCompiladas20241.pdf",
+    "regra": "Art. 2º, I: necessidade de desenvolvimento é a lacuna entre o desempenho esperado e o desempenho atual, que repercute nos resultados."
+   }
+  ]
+ },
+ {
+  "id": "rh01-02",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "Sobre a \"ação de desenvolvimento\", conforme a IN SGP-ENAP/SEDGG/ME nº 21/2021, aplicável à administração pública federal, analise as afirmativas a seguir.\nI. É atividade de aprendizagem estruturada, alinhada aos objetivos organizacionais, voltada ao desenvolvimento de competências.\nII. Pode ser realizada na modalidade presencial, a distância ou híbrida.\nIII. Só se considera comprovada mediante certificado emitido por instituição de ensino externa ao órgão.\nIV. É também denominada \"capacitação ou treinamento regularmente instituído\".\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e III, apenas.",
+   "III e IV, apenas.",
+   "I, II e IV, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. IN 21/2021, art. 2º, II: ação de desenvolvimento (capacitação ou treinamento regularmente instituído) é atividade de aprendizagem estruturada, alinhada aos objetivos organizacionais, para desenvolver competências, a distância, presencial ou híbrida (I, II e IV corretas). III está errada: o acompanhamento pode ser didático (certificado) ou hierárquico, comprovado por relatório aprovado pela chefia, sem exigir certificado externo. A omite IV; B inclui III; C inclui III e omite I e II. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Ação de desenvolvimento (IN 21/2021)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "IN SGP-ENAP/SEDGG/ME nº 21/2021, compilada (gov.br/servidor)",
+    "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/pndp/pndp-1/INsCompiladas20241.pdf",
+    "regra": "Art. 2º, II: ação de desenvolvimento (capacitação ou treinamento regularmente instituído) é atividade de aprendizagem estruturada, alinhada aos objetivos organizacionais, presencial, a distância ou híbrida, com acompanhamento didático (certificado) ou hierárquico (relatório aprovado pela chefia)."
+   }
+  ]
+ },
+ {
+  "id": "rh01-03",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "A chefe da unidade de gestão de pessoas de uma Câmara Municipal pretende usar como referência de boa prática o Plano de Desenvolvimento de Pessoas (PDP), instrumento da política federal. Segundo o Decreto nº 9.991/2019, aplicável à administração pública federal, o PDP de cada órgão deve ser elaborado",
+  "options": [
+   "anualmente, com base no levantamento das necessidades de desenvolvimento relacionadas aos objetivos institucionais.",
+   "a cada dois anos, com base no catálogo de cursos oferecidos pelo mercado no período.",
+   "anualmente, com base apenas nas preferências individuais declaradas pelos servidores, sem vínculo com os objetivos do órgão.",
+   "somente quando houver servidores recém-empossados, com base no programa de integração."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Decreto 9.991/2019, art. 3º: cada órgão elabora anualmente o PDP a partir do levantamento das necessidades de desenvolvimento relacionadas à consecução dos objetivos institucionais. B erra a periodicidade (bienal) e o ponto de partida (oferta do mercado, e não a necessidade). C desliga o plano dos objetivos institucionais. D restringe o plano ao ingresso. A regra é federal; para a Câmara serve só como referência. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "PDP: elaboração anual e levantamento de necessidades",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Art. 3º: os órgãos e entidades elaboram anualmente o PDP, a partir do levantamento das necessidades de desenvolvimento relacionadas à consecução dos objetivos institucionais."
+   }
+  ]
+ },
+ {
+  "id": "rh01-04",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "Segundo o Decreto nº 9.991/2019, que institui a Política Nacional de Desenvolvimento de Pessoas (PNDP) da administração pública federal direta, autárquica e fundacional, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O PDP é elaborado anualmente por cada órgão ou entidade.",
+   "O diagnóstico de competências identifica o conjunto de conhecimentos, habilidades e condutas necessários ao exercício do cargo ou da função.",
+   "A elaboração do PDP deve ser obrigatoriamente precedida de diagnóstico de competências, sob pena de nulidade do plano.",
+   "Entre os objetivos do PDP está alinhar as necessidades de desenvolvimento à estratégia do órgão ou da entidade."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Gabarito C (a incorreta): o art. 3º, § 2º, diz que o PDP será precedido, PREFERENCIALMENTE, de diagnóstico de competências; não há obrigatoriedade nem nulidade. A está certa (art. 3º, caput: elaboração anual). B está certa (art. 3º, § 3º). D está certa (art. 3º, § 1º: alinhar as necessidades à estratégia). Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "PDP e diagnóstico de competências",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Art. 3º: PDP anual; § 1º: um dos objetivos é alinhar as necessidades à estratégia; § 2º: precedido preferencialmente de diagnóstico de competências; § 3º: o diagnóstico identifica conhecimentos, habilidades e condutas necessários ao cargo ou função."
+   }
+  ]
+ },
+ {
+  "id": "rh01-05",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "Considere os objetivos do Plano de Desenvolvimento de Pessoas (PDP) previstos no Decreto nº 9.991/2019, aplicável à administração pública federal.\nI. Ofertar as ações de desenvolvimento de forma equânime aos servidores.\nII. Preparar os servidores para substituições decorrentes de afastamentos e vacâncias.\nIII. Atender exclusivamente às necessidades presentes, uma vez que as necessidades futuras ficam fora do plano.\nIV. Analisar o custo-benefício das despesas com desenvolvimento realizadas no exercício anterior.\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 3º, § 1º, do Decreto 9.991/2019 lista, entre os objetivos do PDP: ofertar as ações de forma equânime (I), preparar servidores para substituições em afastamentos e vacâncias (II) e analisar o custo-benefício das despesas do exercício anterior (IV). III erra ao absolutizar: o decreto manda atender às necessidades operacionais, táticas e estratégicas, presentes E futuras. A, B e D incluem III. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Objetivos do PDP",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Art. 3º, § 1º: objetivos do PDP incluem atender necessidades presentes e futuras, preparar servidores para substituições por afastamentos e vacâncias, ofertar ações de forma equânime e analisar o custo-benefício das despesas do exercício anterior."
+   }
+  ]
+ },
+ {
+  "id": "rh01-06",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "Segundo o Decreto nº 9.991/2019, que institui a Política Nacional de Desenvolvimento de Pessoas (PNDP) da administração pública federal direta, autárquica e fundacional, o PDP deverá conter, no mínimo,",
+  "options": [
+   "as necessidades de desenvolvimento do exercício seguinte, inclusive as de direção e chefia, o público-alvo de cada necessidade e o custo estimado das ações.",
+   "a relação nominal dos servidores selecionados para cada curso e as notas obtidas por eles na avaliação de desempenho.",
+   "somente o custo global estimado, dispensada a indicação do público-alvo.",
+   "as preferências individuais de cada servidor, dispensada a estimativa de custo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 4º do Decreto 9.991/2019: o PDP contém a descrição das necessidades de desenvolvimento do exercício seguinte, incluídas as de direção, chefia, coordenação e supervisão, o público-alvo de cada necessidade e o custo estimado. B inventa lista nominal e notas de desempenho. C exclui o público-alvo, que é exigido. D troca necessidades institucionais por preferências pessoais e dispensa o custo, que é exigido. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Conteúdo mínimo do PDP",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Art. 4º: o PDP contém as necessidades de desenvolvimento do exercício seguinte (inclusive de direção, chefia, coordenação e supervisão), o público-alvo de cada necessidade e o custo estimado."
+   }
+  ]
+ },
+ {
+  "id": "rh01-07",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "Em um órgão da administração pública federal, um servidor pediu o pagamento da inscrição em um curso que não constava do PDP já aprovado. Segundo o Decreto nº 9.991/2019, aplicável à administração federal, a despesa com a ação de desenvolvimento",
+  "options": [
+   "pode ser paga livremente, bastando incluir o curso no PDP do ano seguinte.",
+   "pode ser autorizada pela chefia imediata, por decisão verbal, se o curso for útil ao setor.",
+   "é vedada em qualquer hipótese, sem possibilidade de exceção.",
+   "somente pode ser realizada após a aprovação do PDP, admitida exceção pela autoridade máxima do órgão, em processo justificado."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 16 do Decreto 9.991/2019: a despesa com ação de desenvolvimento (inscrição, mensalidade, diárias, passagens) só pode ser realizada após a aprovação do PDP, e a autoridade máxima pode excepcionar a regra em processo justificado. A ignora a exigência de aprovação prévia. B atribui a exceção à chefia imediata, sem processo. C nega a exceção que o decreto prevê. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Despesa com ação de desenvolvimento só após aprovação do PDP",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Art. 16: a despesa com ação de desenvolvimento só ocorre após a aprovação do PDP e deve ser divulgada na internet; a autoridade máxima pode excepcionar em processo justificado."
+   }
+  ]
+ },
+ {
+  "id": "rh01-08",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "Segundo o Decreto nº 9.991/2019, que institui a Política Nacional de Desenvolvimento de Pessoas (PNDP) da administração pública federal direta, autárquica e fundacional, como regra, as despesas com diárias e passagens para participação em ação de desenvolvimento são admitidas quando",
+  "options": [
+   "o custo total for superior ao de evento similar na localidade, pois o custo maior indica melhor qualidade.",
+   "o custo total for inferior ao de evento similar na localidade de exercício do servidor.",
+   "o servidor ocupar cargo em comissão, independentemente do custo.",
+   "o evento ocorrer em outro Estado, independentemente de haver evento similar na localidade."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 17 do Decreto 9.991/2019: diárias e passagens só são admitidas se o custo total for menor que o de evento similar na localidade de exercício; exceções exigem justificativa e aprovação. A inverte a regra (maior). C e D trocam o critério de custo por cargo ou distância, que o decreto não prevê. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Diárias e passagens em ação de desenvolvimento",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Art. 17: despesas com diárias e passagens só são admitidas se o custo total for inferior ao de evento similar na localidade de exercício; exceções com justificativa e aprovação."
+   }
+  ]
+ },
+ {
+  "id": "rh01-09",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "O Decreto nº 9.991/2019 regulamenta a licença para capacitação dos servidores da administração pública federal. Segundo ele, essa licença pode ser parcelada em",
+  "options": [
+   "até seis períodos, cada um com, no mínimo, quinze dias.",
+   "até três períodos, cada um com, no mínimo, trinta dias.",
+   "nenhuma hipótese, devendo ser usufruída de uma só vez.",
+   "até seis períodos, cada um com, no mínimo, cinco dias."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 25, § 3º, do Decreto 9.991/2019: a licença para capacitação pode ser parcelada em até seis períodos, e o menor deles não pode ser inferior a quinze dias. B troca os dois números. C nega o parcelamento previsto. D reduz o período mínimo para cinco dias. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Licença para capacitação: parcelamento",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Art. 25: a licença para capacitação pode ser parcelada em até seis períodos, cada um de no mínimo quinze dias."
+   }
+  ]
+ },
+ {
+  "id": "rh01-10",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "Um analista de RH de uma Câmara Municipal, ao estudar o Decreto nº 9.991/2019 (que vale para a administração pública federal), simulou a regra que limita o número de servidores em licença para capacitação ao mesmo tempo. Para um órgão federal com 130 servidores em exercício, aplicando o limite de 5% e a regra de arredondamento do decreto, o número máximo de servidores simultaneamente em licença é de",
+  "options": [
+   "6 servidores.",
+   "13 servidores.",
+   "7 servidores.",
+   "5 servidores."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 27 do Decreto 9.991/2019: no máximo 5% dos servidores em exercício podem usufruir a licença ao mesmo tempo, e a fração é arredondada para o número inteiro imediatamente superior. 130 × 5% = 6,5 → 7. A arredonda para baixo. B aplica 10%. D usa o próprio percentual como número de servidores. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Licença para capacitação: limite de 5% (conta)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-(-130*5//100)"
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Art. 27: até 5% dos servidores em exercício em licença para capacitação simultaneamente; fração arredondada para o inteiro imediatamente superior."
+   }
+  ]
+ },
+ {
+  "id": "rh01-11",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "Sobre a licença para capacitação disciplinada pelo Decreto nº 9.991/2019, no âmbito da administração pública federal, assinale a afirmativa INCORRETA.",
+  "options": [
+   "A licença pode ser usada para a elaboração de monografia, trabalho de conclusão de curso, dissertação ou tese.",
+   "A ação de desenvolvimento deve ter carga horária total de, no mínimo, trinta horas semanais.",
+   "A licença para curso de língua estrangeira somente é admitida na modalidade presencial.",
+   "O servidor pode afastar-se assim que protocolar o pedido, antes da publicação do ato de concessão."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Gabarito D (a incorreta): pelo art. 29, o servidor só se afasta após a publicação do ato de concessão. A está certa (art. 25: monografia, TCC, dissertação ou tese). B está certa (art. 26: no mínimo 30 horas semanais). C está certa (art. 25: língua estrangeira só presencial). Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Licença para capacitação: regras do decreto",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Arts. 25, 26 e 29: licença para elaboração de monografia, TCC, dissertação ou tese; língua estrangeira só presencial; carga horária mínima de 30 horas semanais; afastamento só após a publicação do ato."
+   }
+  ]
+ },
+ {
+  "id": "rh01-12",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "Um servidor de órgão federal, afastado para participar de ação de desenvolvimento, abandonou o curso no meio, sem nenhuma justificativa. Segundo o Decreto nº 9.991/2019, aplicável à administração federal, o servidor",
+  "options": [
+   "não deve ressarcir valor algum, porque o afastamento foi regularmente autorizado.",
+   "deve ressarcir o gasto com a ação, pois a dispensa do ressarcimento se limita a caso fortuito ou força maior, com comprovação do aproveitamento.",
+   "deve ressarcir apenas se a chefia imediata considerar que o abandono prejudicou o setor.",
+   "só poderia ter o afastamento interrompido a pedido próprio, nunca no interesse da administração."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 20 do Decreto 9.991/2019: o afastamento pode ser interrompido a pedido do servidor ou no interesse da administração; quem abandona ou não conclui a ação ressarce o gasto, salvo caso fortuito ou força maior, com aproveitamento comprovado. A dispensa o ressarcimento que a norma exige. C condiciona o ressarcimento a juízo da chefia, que o decreto não prevê. D nega a interrupção no interesse da administração. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Afastamento: abandono e ressarcimento",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Art. 20: o afastamento pode ser interrompido a pedido ou no interesse da administração; abandono ou não conclusão gera ressarcimento, salvo caso fortuito ou força maior com aproveitamento comprovado."
+   }
+  ]
+ },
+ {
+  "id": "rh01-13",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "Segundo o Guia de Elaboração do PDP, publicado pela SGP e pela Enap para a administração pública federal, o levantamento das necessidades de desenvolvimento segue a seguinte lógica:",
+  "options": [
+   "a unidade de gestão de pessoas define sozinha as necessidades e apenas as comunica às equipes.",
+   "a própria equipe identifica as necessidades, a chefia as valida e a unidade de gestão de pessoas as analisa e prioriza, não se admitindo necessidade meramente individual.",
+   "cada servidor registra livremente seus desejos de capacitação, que são aprovados automaticamente.",
+   "a autoridade máxima identifica as necessidades e a chefia se limita a executar os cursos escolhidos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O Guia do PDP prevê: identificação das necessidades pela própria equipe (necessidade meramente individual não é admitida), validação pela chefia (que justifica as não validadas), análise e priorização pela unidade de gestão de pessoas e, por fim, aprovação pela autoridade máxima. A e D centralizam a identificação, contra a lógica participativa do guia. C admite desejo individual sem validação. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Guia do PDP: quem identifica, valida e prioriza",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Guia de Elaboração do PDP — SGP/ME e Enap (gov.br/servidor)",
+    "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/desempenho-e-desenvolvimento-de-pessoas/arquivo-pndp/paginas/GuiaparaelaboraoPDP2023v2.pdf",
+    "regra": "Etapas: 1 identificação das necessidades pela própria equipe (necessidade meramente individual não é admitida); 2 validação pela chefia; 3 análise e priorização pela UGP; 5 aprovação pela autoridade máxima."
+   }
+  ]
+ },
+ {
+  "id": "rh01-14",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "O Guia de Elaboração do PDP (SGP/Enap), voltado à administração pública federal, apresenta grupos de soluções para atender às necessidades de desenvolvimento, que vão além do curso tradicional. São exemplos dessas soluções, EXCETO:",
+  "options": [
+   "matrícula obrigatória em curso formal presencial como única resposta admitida para qualquer necessidade.",
+   "acesso a especialistas, como coaching e mentoring.",
+   "gestão do conhecimento, como manuais e registro de boas práticas.",
+   "redes e colaboração, como comunidades de prática."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O Guia do PDP lista, entre os grupos de solução, a gestão do talento, o suporte ao desempenho, a gestão do conhecimento (manuais, boas práticas), o acesso a especialistas (coaching, mentoring), as redes e colaboração (comunidades) e a aprendizagem estruturada; logo, nem toda necessidade se resolve com curso. A é a exceção: tratar o curso formal presencial como única resposta contraria o guia. B, C e D são grupos previstos. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Soluções de desenvolvimento além do curso",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Guia de Elaboração do PDP — SGP/ME e Enap (gov.br/servidor)",
+    "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/desempenho-e-desenvolvimento-de-pessoas/arquivo-pndp/paginas/GuiaparaelaboraoPDP2023v2.pdf",
+    "regra": "Grupos de solução: gestão do talento; suporte ao desempenho; gestão do conhecimento (manuais, boas práticas); acesso a especialistas (coaching, mentoring); redes e colaboração (comunidades); aprendizagem estruturada; educação formal."
+   }
+  ]
+ },
+ {
+  "id": "rh01-15",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "Segundo a literatura sobre avaliação de treinamento, o modelo de Kirkpatrick organiza a avaliação das ações de capacitação em quatro níveis, que se sucedem na seguinte ordem:",
+  "options": [
+   "aprendizagem, reação, resultados e comportamento.",
+   "reação, comportamento, aprendizagem e resultados.",
+   "resultados, comportamento, aprendizagem e reação.",
+   "reação, aprendizagem, comportamento e resultados."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Segundo a literatura (modelo de Kirkpatrick), os quatro níveis são: 1 reação (satisfação do participante), 2 aprendizagem (o que foi assimilado), 3 comportamento (transferência para o trabalho) e 4 resultados (efeito na organização). A, B e C trocam a ordem: o comportamento no cargo só pode ser avaliado depois da aprendizagem, e os resultados vêm por último. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Avaliação de treinamento: níveis de Kirkpatrick",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório Enap — Tavares, Educação corporativa e serviço público: a ENAP em perspectiva (monografia, 2003) — conceito da literatura",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2227/1/Educa%c3%a7%c3%a3o%20corporativa%20e%20servi%c3%a7o%20p%c3%bablico_a%20Enap%20em%20perspectiva.pdf",
+    "regra": "Segundo a literatura, os quatro níveis de Kirkpatrick são reação, aprendizagem, comportamento (transferência para o trabalho) e resultados."
+   }
+  ]
+ },
+ {
+  "id": "rh01-16",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "A unidade de gestão de pessoas de uma Câmara Municipal aplicou, ao final de um curso de redação oficial, um questionário de satisfação aos participantes. Três meses depois, enviou outro questionário às chefias, para verificar se os servidores passaram a aplicar no trabalho o que aprenderam. Segundo a literatura (modelo de Kirkpatrick), essa segunda avaliação corresponde ao nível de",
+  "options": [
+   "reação.",
+   "aprendizagem.",
+   "comportamento, ou transferência para o trabalho.",
+   "levantamento de necessidades de treinamento."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo a literatura, verificar se o servidor aplica no cargo o que aprendeu é avaliar o comportamento (transferência), 3º nível de Kirkpatrick; por isso é feito algum tempo depois e com informação da chefia. A é o questionário de satisfação aplicado ao fim do curso (o primeiro). B mede o que foi assimilado, em geral por teste ao fim da ação. D é etapa anterior à ação (diagnóstico), não avaliação dela. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Avaliação de treinamento: caso prático",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório Enap — Tavares, Educação corporativa e serviço público: a ENAP em perspectiva (monografia, 2003) — conceito da literatura",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2227/1/Educa%c3%a7%c3%a3o%20corporativa%20e%20servi%c3%a7o%20p%c3%bablico_a%20Enap%20em%20perspectiva.pdf",
+    "regra": "Segundo a literatura, o nível de comportamento de Kirkpatrick avalia a transferência do aprendido para o trabalho; a reação é medida ao fim do evento, e a avaliação de impacto, cerca de três meses depois, com questionário à chefia."
+   }
+  ]
+ },
+ {
+  "id": "rh01-17",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_4",
+  "tipo": "abcd",
+  "text": "Sobre a avaliação das ações de desenvolvimento, segundo a IN SGP-ENAP/SEDGG/ME nº 21/2021 e as orientações da PNDP para a administração pública federal, analise as afirmativas a seguir.\nI. A unidade de gestão de pessoas registra a avaliação e verifica se a ação supriu a necessidade de desenvolvimento.\nII. O relatório anual de execução do PDP deve conter a análise da efetividade das ações realizadas.\nIII. Cabe exclusivamente ao servidor capacitado avaliar a ação, sem participação da chefia.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I e II estão certas: pela IN 21/2021, a unidade de gestão de pessoas registra a avaliação e verifica se a ação supriu a necessidade, e o relatório anual traz a análise da efetividade. III está errada: a chefia acompanha a eficácia e a efetividade da ação e aprova o relatório quando não há certificado (FAQ PNDP). B, C e D incluem III. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Avaliação das ações de desenvolvimento (IN 21/2021)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "IN SGP-ENAP/SEDGG/ME nº 21/2021, compilada (gov.br/servidor)",
+    "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/pndp/pndp-1/INsCompiladas20241.pdf",
+    "regra": "A unidade de gestão de pessoas registra a avaliação e verifica se a ação supriu a necessidade; o relatório anual de execução traz a análise da efetividade; a chefia acompanha a eficácia e a efetividade."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "gov.br/servidor — FAQ PNDP Gestor",
+    "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/pndp/gestor-1/FAQPNDPGestorAtt18.04.23.pdf",
+    "regra": "A chefia acompanha a eficácia e a efetividade da ação e aprova o relatório quando não há certificado."
+   }
+  ]
+ },
+ {
+  "id": "rh01-18",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_1",
+  "tipo": "abcd",
+  "text": "Sobre a universidade corporativa, segundo a literatura de educação corporativa, analise as afirmativas a seguir.\nI. É entendida mais como um processo de aprendizagem do que como um espaço físico.\nII. Utiliza múltiplos formatos de aprendizagem, presenciais e virtuais.\nIII. Envolve os líderes internos como facilitadores da aprendizagem.\nIV. Exige campus próprio e quadro formado exclusivamente por instrutores externos.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "II e IV, apenas.",
+   "I, II e III, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo a literatura (princípios de Jeanne Meister), a universidade corporativa é mais processo do que lugar (I), usa múltiplos formatos de aprendizagem (II) e envolve os líderes como facilitadores (III). IV está errada duas vezes: não exige espaço físico próprio e não depende só de instrutores externos. A omite III; B e D incluem IV. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Universidade corporativa",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório Enap — Tavares, Educação corporativa e serviço público: a ENAP em perspectiva (monografia, 2003) — conceito da literatura",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2227/1/Educa%c3%a7%c3%a3o%20corporativa%20e%20servi%c3%a7o%20p%c3%bablico_a%20Enap%20em%20perspectiva.pdf",
+    "regra": "Segundo a literatura, a universidade corporativa é mais processo do que espaço físico, usa múltiplos formatos (presenciais e virtuais) e envolve líderes internos como facilitadores."
+   }
+  ]
+ },
+ {
+  "id": "rh01-19",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_1",
+  "tipo": "abcd",
+  "text": "Segundo a literatura de educação corporativa, enquanto o treinamento e desenvolvimento (T&D) tradicional costuma medir seu desempenho pelo número de horas de treinamento ministradas, a educação corporativa",
+  "options": [
+   "dispensa avaliação, porque a aprendizagem contínua não pode ser medida.",
+   "mede-se exclusivamente pela satisfação dos participantes ao final de cada evento.",
+   "restringe a avaliação ao número de certificados emitidos por instrutores externos.",
+   "avalia-se pelos resultados alcançados e pela contribuição para a estratégia da organização."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Segundo a literatura, no T&D tradicional a avaliação se faz por horas de treinamento; na educação corporativa, pelos resultados e pela contribuição para a estratégia (um dos princípios de Meister é a avaliação por resultados). A nega a avaliação. B limita-a à reação. C troca resultado por contagem de certificados e ainda restringe os facilitadores aos externos, quando a educação corporativa envolve líderes internos. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Educação corporativa x T&D tradicional: avaliação",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório Enap — Tavares, Educação corporativa e serviço público: a ENAP em perspectiva (monografia, 2003) — conceito da literatura",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2227/1/Educa%c3%a7%c3%a3o%20corporativa%20e%20servi%c3%a7o%20p%c3%bablico_a%20Enap%20em%20perspectiva.pdf",
+    "regra": "Segundo a literatura, o T&D tradicional é avaliado por horas de treinamento; a educação corporativa, por resultados e contribuição para a estratégia."
+   }
+  ]
+ },
+ {
+  "id": "rh01-20",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_1",
+  "tipo": "abcd",
+  "text": "Uma Câmara Municipal lançou um programa de educação corporativa, mas poucos servidores se inscreveram nos cursos. Tomando como referência a lógica de levantamento de necessidades do Guia de Elaboração do PDP (SGP/Enap, administração federal), a medida mais adequada é",
+  "options": [
+   "tornar a participação obrigatória e punir quem não concluir os cursos.",
+   "levantar, com as equipes e as chefias, as necessidades de desenvolvimento ligadas ao trabalho e ajustar a oferta a elas.",
+   "manter a oferta como está e aguardar a adesão espontânea dos servidores.",
+   "trocar toda a oferta por cursos exclusivamente técnicos escolhidos pela unidade de RH, sem consulta."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O Guia do PDP parte da identificação das necessidades pela própria equipe, com validação pela chefia e priorização pela unidade de gestão de pessoas, para que a oferta responda a lacunas reais de desempenho. B aplica essa lógica. A impõe e pune sem diagnosticar a causa. C é omissa. D decide sem consulta e restringe a oferta ao conteúdo técnico. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Educação corporativa com baixa adesão",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Guia de Elaboração do PDP — SGP/ME e Enap (gov.br/servidor)",
+    "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/desempenho-e-desenvolvimento-de-pessoas/arquivo-pndp/paginas/GuiaparaelaboraoPDP2023v2.pdf",
+    "regra": "Necessidades identificadas pela própria equipe, validadas pela chefia e analisadas e priorizadas pela UGP; a necessidade é um problema de desempenho de origem instrucional."
+   }
+  ]
+ },
+ {
+  "id": "rh01-21",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_1",
+  "tipo": "abcd",
+  "text": "Sobre as escolas de governo, segundo o Decreto nº 9.991/2019, aplicável à administração pública federal, analise as afirmativas a seguir.\nI. São escolas de governo as instituições previstas em lei ou decreto e as reconhecidas por ato ministerial.\nII. Salvo disposição legal em contrário, os cursos exigidos para estágio probatório, progressão ou promoção são planejados pelas escolas de governo.\nIII. Qualquer instituição privada que ofereça cursos a servidores é, automaticamente, escola de governo.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 1º-B do Decreto 9.991/2019: são escolas de governo as previstas em lei ou decreto e as reconhecidas por ato ministerial (I certa). Art. 1º-A: salvo lei em contrário, os cursos que são requisito para estágio probatório, remoção, progressão ou promoção são planejados pelas escolas de governo (II certa). III está errada: não há reconhecimento automático. A omite II; B e D incluem III. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Escolas de governo (Decreto 9.991/2019)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Câmara dos Deputados, norma atualizada)",
+    "url": "https://www2.camara.leg.br/legin/fed/decret/2019/decreto-9991-28-agosto-2019-789036-normaatualizada-pe.html",
+    "regra": "Art. 1º-A: cursos requisito para estágio probatório, remoção, progressão ou promoção são planejados pelas escolas de governo, salvo lei em contrário; art. 1º-B: escolas de governo são as previstas em lei ou decreto e as reconhecidas por ato ministerial."
+   }
+  ]
+ },
+ {
+  "id": "rh01-22",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_1",
+  "tipo": "abcd",
+  "text": "Segundo o Decreto nº 9.991/2019, que institui a Política Nacional de Desenvolvimento de Pessoas (PNDP) da administração pública federal direta, autárquica e fundacional, assinale a afirmativa INCORRETA sobre a Escola Nacional de Administração Pública (Enap) e as escolas de governo.",
+  "options": [
+   "A Enap substitui as escolas de governo, que ficam impedidas de oferecer ações de desenvolvimento.",
+   "Cabe à Enap articular a rede de escolas de governo.",
+   "As escolas de governo ofertam ações de desenvolvimento em caráter complementar à oferta da Enap.",
+   "Os órgãos continuam podendo contratar ações de desenvolvimento diretamente de terceiros."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Gabarito A (a incorreta): a Enap não substitui as escolas de governo; pelo art. 14, elas atuam em articulação com a Enap e ofertam ações em caráter complementar. B está certa (art. 13: articular a rede de escolas de governo). C está certa (art. 14). D está certa (art. 14, parágrafo único: a contratação direta de terceiros continua permitida). Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Enap e escolas de governo",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Câmara dos Deputados, norma atualizada)",
+    "url": "https://www2.camara.leg.br/legin/fed/decret/2019/decreto-9991-28-agosto-2019-789036-normaatualizada-pe.html",
+    "regra": "Art. 13: a Enap articula a rede de escolas de governo; art. 14: as escolas de governo ofertam ações em caráter complementar à Enap, e os órgãos podem contratar diretamente de terceiros."
+   }
+  ]
+ },
+ {
+  "id": "rh01-23",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_1",
+  "tipo": "abcd",
+  "text": "A IN SGP-ENAP/SEDGG/ME nº 21/2021, que orienta o desenvolvimento de pessoas na administração pública federal, traz em seu Anexo I um rol referencial de competências transversais. É uma dessas competências:",
+  "options": [
+   "gestão de crises.",
+   "trabalho em equipe.",
+   "domínio da legislação tributária municipal.",
+   "visão de futuro."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O Anexo I da IN 21/2021 relaciona como transversais: resolução de problemas com base em dados, foco nos resultados para os cidadãos, mentalidade digital, comunicação, trabalho em equipe, ética e integridade pública, visão sistêmica e diversidade e inclusão. A e D são competências de LIDERANÇA (Anexo II: gestão de crises no eixo Resultado; visão de futuro no eixo Estratégia). C é conhecimento técnico específico, não competência transversal. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Competências transversais (IN 21/2021)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "IN SGP-ENAP/SEDGG/ME nº 21/2021, compilada (gov.br/servidor)",
+    "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/pndp/pndp-1/INsCompiladas20241.pdf",
+    "regra": "Anexo I (competências transversais): resolução de problemas com base em dados; foco nos resultados para os cidadãos; mentalidade digital; comunicação; trabalho em equipe; ética e integridade pública; visão sistêmica; diversidade e inclusão. Anexo II (liderança) inclui gestão de crises e visão de futuro."
+   }
+  ]
+ },
+ {
+  "id": "rh01-24",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_424",
+  "subtopicoRef": "ssub_top_424_1",
+  "tipo": "abcd",
+  "text": "Segundo a literatura sobre educação corporativa no serviço público, a finalidade do desenvolvimento de servidores difere da finalidade do treinamento nas empresas privadas porque, no setor público, ele",
+  "options": [
+   "busca a maximização do lucro e a superação dos concorrentes.",
+   "dispensa o alinhamento aos objetivos institucionais.",
+   "restringe-se ao treinamento de ingresso no cargo.",
+   "volta-se à melhoria da gestão pública e à geração de valor social."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Segundo a literatura, a empresa treina para competir; o setor público desenvolve servidores para melhorar a gestão e gerar valor social. A descreve a lógica de mercado. B contraria o alinhamento aos objetivos institucionais, base do PDP (art. 3º do Decreto 9.991/2019). C restringe a capacitação ao ingresso, quando ela acompanha toda a vida funcional. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Capacitação no setor público: finalidade",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório Enap — Tavares, Educação corporativa e serviço público: a ENAP em perspectiva (monografia, 2003) — conceito da literatura",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2227/1/Educa%c3%a7%c3%a3o%20corporativa%20e%20servi%c3%a7o%20p%c3%bablico_a%20Enap%20em%20perspectiva.pdf",
+    "regra": "Segundo a literatura, a empresa treina para competir; o setor público desenvolve servidores para melhorar a gestão e gerar valor social."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Art. 3º: o PDP parte das necessidades relacionadas aos objetivos institucionais e acompanha a evolução do servidor na vida funcional."
+   }
+  ]
+ }
+]

@@ -1,0 +1,770 @@
+[
+ {
+  "id": "rlm01-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Na digitalização do arquivo de uma Câmara Municipal, 3 scanners idênticos, funcionando juntos, digitalizam 72 folhas a cada 8 minutos. Se forem usados 5 scanners iguais a esses, no mesmo ritmo, quantas folhas serão digitalizadas por minuto?",
+  "options": [
+   "9 folhas.",
+   "15 folhas.",
+   "24 folhas.",
+   "120 folhas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Os 3 scanners fazem 72 ÷ 8 = 9 folhas por minuto, isto é, 3 folhas por minuto cada um. Folhas por minuto e número de scanners são diretamente proporcionais: 5 scanners → 5 × 3 = 15 folhas por minuto. A (9) é a produção por minuto dos 3 scanners, e não dos 5. C (24) é o que um scanner faz em 8 minutos. D (120) é o que 5 scanners fazem em 8 minutos, mas o enunciado pede a produção por minuto. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "72/8/3*5"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Três bombas iguais esvaziam um reservatório de 18.000 litros em 4 horas. Quantas bombas iguais a essas são necessárias para esvaziar 24.000 litros em 2 horas?",
+  "options": [
+   "2 bombas.",
+   "4 bombas.",
+   "6 bombas.",
+   "8 bombas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Regra de três composta. Bombas e volume são diretamente proporcionais (mais litros, mais bombas). Bombas e tempo são inversamente proporcionais (menos tempo, mais bombas). x = 3 × (24.000/18.000) × (4/2) = 3 × 4/3 × 2 = 8. A (2) trata o tempo como direto (3 × 4/3 × 2/4). B (4) ignora a redução do tempo (3 × 4/3). C (6) ignora o aumento do volume (3 × 4/2). Modelo: Prefeitura de Vermelho Novo/MG · Fiscal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136761/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-fiscal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três composta",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Fiscal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136761/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-fiscal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3*(24000/18000)*(4/2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Na gráfica de uma Câmara Municipal, 4 servidores, trabalhando 6 horas por dia, encadernam 96 apostilas por dia. A Câmara contratou mais 2 servidores, de mesma produtividade, e a jornada de todos passou a ser de 8 horas diárias. Nessas novas condições, quantos dias serão necessários para encadernar 1.440 apostilas?",
+  "options": [
+   "7,5 dias.",
+   "11,25 dias.",
+   "15 dias.",
+   "22,5 dias."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Regra de três composta. Taxa: 96 apostilas ÷ (4 servidores × 6 h) = 4 apostilas por servidor-hora. \"Contratou mais 2\" significa equipe de 6 servidores; com 8 h/dia, a produção diária passa a 6 × 8 × 4 = 192 apostilas. Dias = 1.440 ÷ 192 = 7,5. B (11,25) esquece os contratados e usa 4 servidores com 8 h (1.440 ÷ 128). C (15) ignora as mudanças (1.440 ÷ 96). D (22,5) usa só os 2 contratados em vez da equipe de 6 (1.440 ÷ 64). Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três composta",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1440/(96/(4*6)*6*8)"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "A impressora do setor de protocolo de uma Câmara Municipal imprime 300 páginas em 36 minutos, em ritmo constante. Mantido esse ritmo, quantas páginas ela imprimirá em 48 minutos?",
+  "options": [
+   "225 páginas.",
+   "312 páginas.",
+   "400 páginas.",
+   "450 páginas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Páginas e tempo são diretamente proporcionais (mais tempo, mais páginas): 300/36 = x/48, logo x = 300 × 48 / 36 = 400. A (225) inverte a razão (300 × 36 / 48), como se fosse proporção inversa. B (312) soma os 12 minutos a mais como se fossem 12 páginas a mais. D (450) usa a razão 1,5, mas 48/36 = 4/3, e não 3/2. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "300*48/36"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Na fiscalização de posturas de um município, 6 fiscais vistoriam 180 imóveis em 5 dias. Deseja-se saber em quantos dias 4 fiscais, com a mesma produtividade, vistoriarão 240 imóveis. Sobre essa situação, analise as afirmativas a seguir.\nI. Trata-se de regra de três composta, pois envolve três grandezas.\nII. O número de fiscais e o número de dias são grandezas diretamente proporcionais.\nIII. Mantido o número de fiscais, o número de imóveis e o número de dias são grandezas diretamente proporcionais.\nIV. Serão necessários 10 dias.\nQuantas das afirmativas estão corretas?",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Contagem: I (1) + II (0) + III (1) + IV (1) = 3. I correta: fiscais, imóveis e dias são três grandezas. II incorreta: menos fiscais exigem mais dias, logo a relação é inversa. III correta: mais imóveis, mais dias. IV correta: x = 5 × (240/180) × (6/4) = 5 × 4/3 × 3/2 = 10 dias. Quem marca 4 aceita a II; quem trata fiscais como direta chega a 5 × 4/3 × 4/6 ≈ 4,4 dias e rejeita a IV, ficando com 2. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três composta",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+1+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "No setor de atendimento ao cidadão de uma Câmara Municipal, 12 atendentes, trabalhando 6 horas por dia, realizam 900 atendimentos por semana. Para realizar 1.500 atendimentos por semana, com a jornada ampliada para 8 horas por dia e a mesma produtividade, quantos atendentes a Câmara precisará contratar além dos que já trabalham?",
+  "options": [
+   "3 atendentes.",
+   "8 atendentes.",
+   "15 atendentes.",
+   "20 atendentes."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Regra de três composta. Atendentes e atendimentos: diretamente proporcionais. Atendentes e horas por dia: inversamente proporcionais (jornada maior, menos gente). Total necessário = 12 × (1.500/900) × (6/8) = 12 × 5/3 × 3/4 = 15 atendentes. Como já há 12, a Câmara precisa contratar 15 − 12 = 3. B (8) ignora a ampliação da jornada (20 − 12). C (15) é o total de atendentes, e não quantos contratar. D (20) é o total sem considerar a jornada de 8 h. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três composta",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12*(1500/900)*(6/8)-12"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Uma equipe de 10 servidores, de mesma produtividade, conclui o recadastramento dos imóveis de um bairro em 12 dias. Mantida a produtividade de cada servidor, assinale a afirmativa INCORRETA.",
+  "options": [
+   "30 dias seriam necessários para 4 servidores concluírem o mesmo trabalho.",
+   "20 dias seriam necessários para 6 servidores concluírem o mesmo trabalho.",
+   "24 dias seriam necessários para 5 servidores concluírem o mesmo trabalho.",
+   "10 dias seriam necessários para 15 servidores concluírem o mesmo trabalho."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Servidores e dias são inversamente proporcionais: o produto servidores × dias é constante e vale 10 × 12 = 120. A (4 × 30 = 120), B (6 × 20 = 120) e C (5 × 24 = 120) estão corretas. D está incorreta: 10 dias é o prazo de 10 × 12 / 12 = 12 servidores, e não de 15. Com 15 servidores, seriam necessários 120/15 = 8 dias. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "10*12/12"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Quatro servidores, trabalhando juntos, pintam 120 metros de grade do pátio de uma Câmara Municipal em 6 horas. Mantido o mesmo ritmo de trabalho, quanto tempo 5 servidores levarão para pintar 200 metros dessa grade?",
+  "options": [
+   "4,8 horas.",
+   "8 horas.",
+   "10 horas.",
+   "12,5 horas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Regra de três composta com uma grandeza inversa. Tempo e comprimento: diretamente proporcionais. Tempo e servidores: inversamente proporcionais (mais servidores, menos tempo). x = 6 × (200/120) × (4/5) = 8 horas. Pela taxa: 120 ÷ (4 × 6) = 5 m por servidor-hora; 200 ÷ (5 × 5) = 8. A (4,8) ignora o aumento do comprimento (6 × 4/5). C (10) ignora a mudança no número de servidores (6 × 200/120). D (12,5) trata servidores como grandeza direta (6 × 200/120 × 5/4). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três composta",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "200/(120/(4*6)*5)"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Um ônibus que transporta servidores percorre 360 km entre duas cidades, com velocidade média constante. Se a velocidade média fosse 30 km/h maior, a viagem duraria 1 hora a menos. Quanto tempo dura a viagem na velocidade original?",
+  "options": [
+   "4 horas.",
+   "5 horas.",
+   "6 horas.",
+   "12 horas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Com a distância fixa, velocidade e tempo são inversamente proporcionais (v × t = 360). Sendo t o tempo original: 360/(t − 1) − 360/t = 30, o que dá t(t − 1) = 12, logo t = 4 h. Conferindo: 360/4 = 90 km/h; a 120 km/h, a viagem dura 3 h, ou seja, 1 h a menos. B (5) dá 72 km/h; a 102 km/h a viagem duraria cerca de 3,5 h, e não 4 h. C (6) dá 60 km/h; a 90 km/h a viagem duraria 4 h, isto é, 2 h a menos. D (12) é o valor do produto t(t − 1), e não o tempo. É o mesmo raciocínio da Q11 da Câmara de Cotia/SP 2024 (450 km, +40 km/h, 3 h a menos; gabarito pós-recursos: E, 7,5 h). Modelo: Câmara Municipal de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(1+(1+4*12)**0.5)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Para fazer o inventário dos bens de um almoxarifado, o servidor A, sozinho, gasta 6 horas, e o servidor B, sozinho, gasta 12 horas. Se os dois trabalharem juntos, cada um no seu ritmo, o inventário ficará pronto em",
+  "options": [
+   "3 horas.",
+   "4 horas.",
+   "9 horas.",
+   "18 horas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Tempo e rapidez são inversamente proporcionais; por isso se somam as frações do serviço feitas por hora, e não os tempos. A faz 1/6 do inventário por hora e B faz 1/12. Juntos fazem 1/6 + 1/12 = 3/12 = 1/4 por hora, logo terminam em 4 horas. A (3) é a metade do tempo de A, como se B fosse tão rápido quanto A. C (9) é a média dos tempos. D (18) é a soma dos tempos; trabalhando juntos, o tempo não pode ser maior que o do mais rápido. É o mesmo raciocínio da Q15 da Câmara de Cotia/SP 2024 (cozinhas de 4 h e 6 h; gabarito pós-recursos: B, 2 h 24 min). Modelo: Câmara Municipal de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1/(1/6+1/12)"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Na procuradoria de uma Câmara Municipal, 5 analistas emitem pareceres em 240 processos em 8 dias. Com a mesma produtividade, em quantos dias 4 analistas emitirão pareceres em 360 processos?",
+  "options": [
+   "9,6 dias.",
+   "10 dias.",
+   "12 dias.",
+   "15 dias."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Regra de três composta. Dias e processos: diretamente proporcionais. Dias e analistas: inversamente proporcionais (menos analistas, mais dias). x = 8 × (360/240) × (5/4) = 8 × 3/2 × 5/4 = 15 dias. A (9,6) trata analistas como grandeza direta (8 × 3/2 × 4/5). B (10) considera só a redução de analistas e esquece o aumento de processos (8 × 5/4). C (12) considera só os processos e esquece a redução de analistas (8 × 3/2). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três composta",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "8*(360/240)*(5/4)"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Na sede de uma Câmara Municipal, 4 torneiras idênticas, abertas ao mesmo tempo, enchem uma cisterna em 30 minutos. Com 6 torneiras iguais a essas, abertas juntas, a mesma cisterna ficará cheia em",
+  "options": [
+   "12 minutos.",
+   "15 minutos.",
+   "20 minutos.",
+   "45 minutos."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Número de torneiras e tempo são inversamente proporcionais (mais torneiras, menos tempo): 4 × 30 = 6 × x, logo x = 120/6 = 20 minutos. A (12) divide 120 pela soma 4 + 6 = 10 torneiras, mas as 6 torneiras substituem as 4, não se somam a elas. B (15) corta o tempo pela metade, como se o número de torneiras tivesse dobrado. D (45) trata as grandezas como diretas (30 × 6/4). Modelo: Prefeitura de Vermelho Novo/MG · Fiscal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136761/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-fiscal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Fiscal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136761/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-fiscal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4*30/6"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Seis copiadoras iguais, funcionando 8 horas por dia durante 10 dias, fazem 24.000 cópias. Duas dessas copiadoras quebraram. Para que as copiadoras restantes façam 30.000 cópias em 15 dias, quantas horas por dia elas deverão funcionar?",
+  "options": [
+   "10 horas.",
+   "15 horas.",
+   "20 horas.",
+   "22,5 horas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Regra de três composta com 4 grandezas. \"Duas quebraram\" significa que restam 4 copiadoras. Horas por dia e cópias: diretamente proporcionais. Horas por dia e copiadoras: inversamente proporcionais. Horas por dia e dias: inversamente proporcionais. x = 8 × (30.000/24.000) × (6/4) × (10/15) = 8 × 5/4 × 3/2 × 2/3 = 10. B (15) esquece a mudança no número de dias (8 × 5/4 × 3/2). C (20) usa as 2 copiadoras quebradas como se fossem as restantes (8 × 5/4 × 6/2 × 2/3). D (22,5) trata os dias como grandeza direta (8 × 5/4 × 3/2 × 3/2). Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três composta",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "8*(30000/24000)*(6/4)*(10/15)"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Três servidores, trabalhando 4 horas por dia durante 5 dias, digitalizam 600 documentos. Quantos documentos 6 servidores, com a mesma produtividade, digitalizarão trabalhando 8 horas por dia durante 10 dias?",
+  "options": [
+   "1.200 documentos.",
+   "2.400 documentos.",
+   "3.600 documentos.",
+   "4.800 documentos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Regra de três composta com 4 grandezas, todas diretamente proporcionais à produção (mais servidores, mais horas e mais dias geram mais documentos). x = 600 × (6/3) × (8/4) × (10/5) = 600 × 2 × 2 × 2 = 4.800. A (1.200) aplica só uma das três razões. B (2.400) aplica só duas. C (3.600) soma as razões (600 × (2 + 2 + 2)) em vez de multiplicá-las. Modelo: Prefeitura de Divinópolis/MG · Agente de Administração · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/120461/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-agente-de-administracao-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três composta",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Agente de Administração",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/120461/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-agente-de-administracao-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "600*(6/3)*(8/4)*(10/5)"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Um veículo oficial de uma Câmara Municipal consumiu 45 litros de combustível para percorrer 540 km. Mantido o mesmo consumo médio, quantos litros serão necessários para percorrer 720 km?",
+  "options": [
+   "33,75 litros.",
+   "60 litros.",
+   "63 litros.",
+   "72 litros."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Combustível e distância são diretamente proporcionais: 45/540 = x/720, logo x = 45 × 720 / 540 = 60 litros (o veículo faz 540/45 = 12 km por litro; 720/12 = 60). A (33,75) inverte a razão (45 × 540 / 720). C (63) soma aos 45 litros os 180 km a mais divididos por 10 km/L, rendimento errado. D (72) divide 720 por 10 km/L, quando o rendimento é de 12 km/L. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "45*720/540"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Dois assistentes, trabalhando juntos e no mesmo ritmo, organizam 180 certificados em 2 horas e 15 minutos. Mantido o ritmo de cada um, quanto tempo um único assistente levará para organizar 216 certificados?",
+  "options": [
+   "81 minutos (1 h 21 min).",
+   "270 minutos (4 h 30 min).",
+   "324 minutos (5 h 24 min).",
+   "340 minutos (5 h 40 min)."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Regra de três composta com uma grandeza inversa. 2 h 15 min = 135 min. Tempo e certificados: diretamente proporcionais. Tempo e assistentes: inversamente proporcionais (menos assistentes, mais tempo). x = 135 × (2/1) × (216/180) = 324 minutos = 5 h 24 min (5,4 h, pois 0,4 h = 24 min). A (81) trata assistentes como grandeza direta (135 × 1/2 × 216/180). B (270) esquece o aumento de certificados (135 × 2). D (340) faz a conta certa (5,4 h), mas converte errado: lê 5,4 h como 5 h 40 min. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três composta",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "135*2*216/180"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Para o coffee break de uma sessão solene, uma Câmara Municipal encomendou salgados a R$ 80,00 o cento, mais uma taxa fixa de entrega de R$ 12,00. Se o valor total pago foi de R$ 252,00, quantos salgados foram encomendados?",
+  "options": [
+   "240 salgados.",
+   "300 salgados.",
+   "315 salgados.",
+   "330 salgados."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Só o valor dos salgados é proporcional à quantidade; a taxa fixa sai antes: 252 − 12 = 240 reais. Regra de três direta: 80 reais → 100 salgados; 240 reais → x; x = 240 × 100 / 80 = 300. A (240) confunde o valor em reais com a quantidade. C (315) não desconta a taxa (252 × 100 / 80). D (330) soma a taxa em vez de subtraí-la (264 × 100 / 80). Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(252-12)/80*100"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Num mutirão de recadastramento, 3 atendentes fizeram 120 atendimentos em 5 horas de trabalho. A meta é realizar 9.600 atendimentos com 4 atendentes, de mesma produtividade, trabalhando 8 horas por dia. Quantos dias serão necessários?",
+  "options": [
+   "37,5 dias.",
+   "50 dias.",
+   "80 dias.",
+   "300 dias."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Regra de três composta com 4 grandezas. Taxa unitária: 120 ÷ (3 × 5) = 8 atendimentos por atendente-hora. Por dia: 4 atendentes × 8 h × 8 = 256 atendimentos. Dias = 9.600 ÷ 256 = 37,5. B (50) mantém 3 atendentes em vez de 4 (9.600 ÷ 192). C (80) divide 9.600 por 120, como se cada dia rendesse o mesmo que as 5 horas iniciais com 3 atendentes. D (300) esquece a jornada de 8 h por dia: 9.600 ÷ (8 × 4) dá horas de trabalho da equipe, e não dias. Modelo: Prefeitura de Divinópolis/MG · Agente de Administração · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/120461/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-agente-de-administracao-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três composta",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Agente de Administração",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/120461/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-agente-de-administracao-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "9600/(120/(3*5)*4*8)"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Na digitalização do arquivo de uma Câmara Municipal, 10 servidores, trabalhando 6 horas por dia, digitalizaram 8.000 páginas em 20 dias. Nos 15 dias seguintes, a equipe passou a ter 12 servidores, com jornada de 8 horas diárias, mantida a produtividade de cada um. Quantas páginas foram digitalizadas no período todo, de 35 dias?",
+  "options": [
+   "9.600 páginas.",
+   "15.200 páginas.",
+   "16.000 páginas.",
+   "17.600 páginas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Regra de três composta em duas fases. 2ª fase: páginas são diretamente proporcionais a servidores, horas por dia e dias: 8.000 × (12/10) × (8/6) × (15/20) = 9.600. O enunciado pede o período todo: 8.000 + 9.600 = 17.600. A (9.600) é só a 2ª fase. B (15.200) esquece a mudança da jornada na 2ª fase (8.000 + 7.200). C (16.000) esquece o aumento da equipe na 2ª fase (8.000 + 8.000). Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três composta",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "8000+8000*(12*8*15)/(10*6*20)"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Seis servidores, trabalhando no mesmo ritmo, concluem a digitalização do acervo histórico de uma Câmara Municipal em 9 dias. Se apenas 4 servidores, com a mesma produtividade, fizerem esse trabalho, ele será concluído em",
+  "options": [
+   "6 dias.",
+   "11 dias.",
+   "13,5 dias.",
+   "18 dias."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Servidores e dias são inversamente proporcionais (menos servidores, mais dias): 6 × 9 = 4 × x, logo x = 54/4 = 13,5 dias. A (6) trata as grandezas como diretas (9 × 4/6). B (11) soma 1 dia para cada servidor a menos (9 + 2), o que não é proporção. D (18) divide 54 por 3, como se a equipe tivesse caído pela metade. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6*9/4"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Uma impressora imprime 45 páginas por minuto, em ritmo constante. Considere impressoras iguais a essa e analise as afirmativas a seguir.\nI. Em 20 minutos, uma impressora imprime 900 páginas.\nII. Em 10 minutos, duas impressoras imprimem juntas 1.800 páginas.\nIII. Três impressoras, juntas, levam 60 minutos para imprimir 2.700 páginas.\nIV. Para imprimir 2.700 páginas em 30 minutos, o número mínimo de impressoras é 3.\nQuantas das afirmativas estão corretas?",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Contagem: I (1) + II (0) + III (0) + IV (0) = 1. I correta: 45 × 20 = 900. II incorreta: 2 × 45 × 10 = 900 páginas, e não 1.800. III incorreta: três impressoras fazem 135 páginas por minuto, e 2.700 ÷ 135 = 20 minutos (60 minutos seria o tempo de uma só; impressoras e tempo são inversamente proporcionais). IV incorreta: 2.700 ÷ 30 = 90 páginas por minuto, e 90 ÷ 45 = 2 impressoras bastam. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+0+0"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "O motorista de uma Câmara Municipal faz um trajeto em 2 horas e 30 minutos, à velocidade média de 72 km/h. Se fizer o mesmo trajeto à velocidade média de 90 km/h, o tempo de viagem, em minutos, será de",
+  "options": [
+   "110,4 minutos.",
+   "112,5 minutos.",
+   "120 minutos.",
+   "187,5 minutos."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Com a distância fixa, velocidade e tempo são inversamente proporcionais. 2 h 30 min = 150 min. 150 × 72 = 90 × x, logo x = 120 minutos (2 horas; o trajeto tem 2,5 × 72 = 180 km, e 180/90 = 2 h). A (110,4) lê 2 h 30 min como 2,3 h = 138 min (138 × 72/90). B (112,5) reduz o tempo em 25% porque a velocidade subiu 25%, mas a redução correta é de 20% (o tempo fica multiplicado por 72/90 = 0,8). D (187,5) trata as grandezas como diretas (150 × 90/72). Modelo: Câmara Municipal de Cotia/SP · Analista de Redes · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123196/instituto-consulplan-2024-camara-de-cotia-sp-analista-de-redes-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Analista de Redes",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123196/instituto-consulplan-2024-camara-de-cotia-sp-analista-de-redes-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "150*72/90"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Um veículo faz um percurso em 3 horas, à velocidade média de 80 km/h. Mantida a distância percorrida, assinale a afirmativa INCORRETA.",
+  "options": [
+   "4 horas seria o tempo gasto à velocidade média de 60 km/h.",
+   "2 horas seria o tempo gasto à velocidade média de 120 km/h.",
+   "6 horas seria o tempo gasto à velocidade média de 40 km/h.",
+   "5 horas seria o tempo gasto à velocidade média de 50 km/h."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Com a distância fixa (3 × 80 = 240 km), velocidade e tempo são inversamente proporcionais: v × t = 240. A (60 × 4), B (120 × 2) e C (40 × 6) dão 240 e estão corretas. D está incorreta: 5 horas corresponde a 240/48, isto é, a 48 km/h; a 50 km/h o tempo seria 240/50 = 4,8 h (4 h 48 min). Modelo: Câmara Municipal de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "240/48"
+   }
+  ]
+ },
+ {
+  "id": "rlm01-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Uma equipe de 9 servidores, trabalhando 6 horas por dia, conclui o inventário patrimonial de uma Câmara Municipal em 8 dias. Mantida a produtividade de cada servidor, analise as afirmativas a seguir.\nI. Com 12 servidores, trabalhando 6 horas por dia, o inventário seria concluído em 6 dias.\nII. Com os mesmos 9 servidores, trabalhando 8 horas por dia, o inventário seria concluído em 6 dias.\nIII. Com 6 servidores, trabalhando 6 horas por dia, o inventário seria concluído em 10 dias.\nIV. Com 12 servidores, trabalhando 8 horas por dia, o inventário seria concluído em 5 dias.\nQuantas das afirmativas estão corretas?",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Contagem: I (1) + II (1) + III (0) + IV (0) = 2. O total de trabalho é 9 × 6 × 8 = 432 servidor-horas, e dias são inversamente proporcionais a servidores e a horas por dia. I correta: 432 ÷ (12 × 6) = 6. II correta: 432 ÷ (9 × 8) = 6. III incorreta: 432 ÷ (6 × 6) = 12 dias, e não 10. IV incorreta: 432 ÷ (12 × 8) = 4,5 dias, e não 5. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três composta",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+0+0"
+   }
+  ]
+ }
+]

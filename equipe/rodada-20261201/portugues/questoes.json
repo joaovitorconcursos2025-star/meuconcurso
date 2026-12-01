@@ -1,0 +1,950 @@
+[
+ {
+  "id": "portugues01-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Leia o trecho de um relatório: \"A Mesa Diretora apontou a obediência à legislação municipal como a principal meta do ano.\" O emprego do acento grave nesse trecho se justifica porque",
+  "options": [
+   "a palavra \"legislação\" é feminina, e isso basta para que o acento grave seja empregado.",
+   "o verbo \"apontou\" exige a preposição \"a\", que se funde com o artigo de \"legislação\".",
+   "o substantivo \"obediência\" exige a preposição \"a\", que se funde com o artigo feminino que acompanha \"legislação\".",
+   "\"à legislação municipal\" é uma locução adverbial de modo, que sempre recebe o acento grave."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Há crase quando um termo regente pede a preposição \"a\" e o termo seguinte, feminino, admite o artigo \"a\" (teste: \"obediência ao regulamento\"). Aqui o regente é o substantivo \"obediência\" (regência nominal: obediência a algo). A erra: ser palavra feminina não basta; sem termo regente não há preposição (\"A legislação mudou\"). B erra o regente: \"apontar\" é transitivo direto (apontou a obediência); quem pede \"a\" é o nome \"obediência\". D erra a classificação: \"à legislação municipal\" é complemento nominal, não locução adverbial. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase: regência nominal",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Usa-se o acento grave quando a palavra anterior exige a preposição \"a\" e a palavra seguinte é feminina e aceita o artigo \"a\"; um teste é trocar o termo feminino por um masculino: se aparecer \"ao\", há crase."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte I, p. 3",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Teste do masculino: se, diante de palavra masculina, aparece \"ao\", diante da feminina correspondente usa-se \"à\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Academia Brasileira de Letras, Formulário Ortográfico, XII (Acentuação gráfica), regra 16.ª",
+    "url": "https://www.academia.org.br/nossa-lingua/formulario-ortografico",
+    "regra": "O acento grave marca a contração da preposição \"a\" com o artigo feminino \"a(s)\" e com os demonstrativos \"aquele(s), aquela(s), aquilo\" (à, às, àquele)."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Na frase \"Durante a sessão, o vereador referiu-se à proposta orçamentária enviada pelo Executivo\", o acento grave decorre",
+  "options": [
+   "da regência do verbo \"referir-se\", que pede a preposição \"a\", somada ao artigo \"a\" que determina \"proposta\".",
+   "da regência nominal do substantivo \"sessão\", que exige a preposição \"a\" no complemento.",
+   "do gênero feminino de \"proposta\", independentemente da existência de um termo regente.",
+   "da presença do pronome \"se\", que torna obrigatório o acento grave na palavra seguinte."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Quem se refere, refere-se a algo (regência verbal); \"proposta\" admite artigo (teste: \"referiu-se ao projeto\"). Preposição + artigo = \"à\". B erra: \"sessão\" está em outro termo da oração (\"durante a sessão\") e não rege \"proposta\". C erra: o gênero sozinho não gera crase; é preciso a preposição exigida pelo regente. D erra: o pronome \"se\" faz parte do verbo pronominal; quem exige a preposição é o verbo, não o pronome. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase: regência verbal",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Há crase quando o termo regente exige a preposição \"a\" e a palavra feminina seguinte admite o artigo \"a\"; trocando por masculino aparece \"ao\" (referiu-se ao projeto / referiu-se à proposta)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Academia Brasileira de Letras, Formulário Ortográfico, XII (Acentuação gráfica), regra 16.ª",
+    "url": "https://www.academia.org.br/nossa-lingua/formulario-ortografico",
+    "regra": "O acento grave marca a contração da preposição \"a\" com o artigo feminino \"a(s)\" e com os demonstrativos \"aquele(s), aquela(s), aquilo\" (à, às, àquele)."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Uma campanha da Câmara Municipal tem o título \"Adesão à vacinação: um compromisso de todos\". Quanto ao acento grave empregado no título, é correto afirmar que ele é",
+  "options": [
+   "facultativo, porque o termo regente \"adesão\" é um substantivo, e não um verbo.",
+   "obrigatório, por exigência da regência do verbo \"aderir\", que aparece no título.",
+   "facultativo, como ocorre antes de pronome possessivo feminino.",
+   "obrigatório, porque o substantivo \"adesão\" rege a preposição \"a\" e \"vacinação\", palavra feminina, admite o artigo \"a\"."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Quem adere, adere a algo; o substantivo \"adesão\" mantém essa regência (adesão a). \"Vacinação\" é feminina e aceita artigo (teste: \"adesão ao programa\"). Logo, a crase é obrigatória. A erra: a regência nominal também obriga a crase; o regente não precisa ser verbo. B erra: não há verbo \"aderir\" no título; o regente é o substantivo \"adesão\". C erra: não há possessivo; o caso facultativo do possessivo (\"à sua / a sua\") não se aplica. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase obrigatória: regência nominal",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Crase obrigatória: palavra regente (nome ou verbo) que exige \"a\" diante de palavra feminina que aceita artigo. É facultativa antes de pronome possessivo feminino e de nome próprio feminino de pessoa."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte I, p. 3, e Parte III, pp. 10–11",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Obrigatória quando há preposição + artigo (teste do \"ao\" diante de masculino); facultativa só nos casos listados: possessivo feminino, depois de \"até\", nome próprio feminino."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Leia o trecho de um aviso, reproduzido com os desvios originais [sic]: \"À partir de março, a Câmara prestará assistência a população idosa que procurar o protocolo.\" Os dois desvios em relação à norma-padrão presentes no trecho são",
+  "options": [
+   "erro de concordância em \"prestará\" e erro de ortografia em \"assistência\".",
+   "acento grave indevido antes do verbo \"partir\" e ausência do acento grave antes de \"população\".",
+   "ausência do acento grave antes de \"março\" e acento grave indevido em \"À partir\".",
+   "regência do verbo \"procurar\", que exigiria \"ao protocolo\", e ausência do acento grave antes de \"população\"."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Não há crase antes de verbo (\"a partir de\"), e há crase em \"assistência à população\": o substantivo \"assistência\" pede \"a\" e \"população\" aceita artigo (assistência ao público). A erra: \"prestará\" concorda com \"a Câmara\" e \"assistência\" está bem grafada. C erra quanto a \"março\": palavra masculina não recebe crase. D erra: \"procurar\" é transitivo direto (procurar o protocolo), não pede preposição. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase: desvios em trecho",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Não se usa crase antes de verbo. Usa-se quando o termo anterior exige a preposição \"a\" e o termo feminino seguinte aceita o artigo \"a\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte II, p. 7",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Não ocorre crase antes de palavra masculina nem antes de verbo."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que o acento grave foi empregado de forma INCORRETA.",
+  "options": [
+   "Após o alarme, o secretário deixou o plenário às pressas.",
+   "Depois de longo debate, a comissão chegou à conclusão de que o projeto era viável.",
+   "Os documentos do processo ficaram à disposição dos vereadores.",
+   "O contrato prevê o pagamento à prazo, em dez parcelas mensais."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. \"Prazo\" é palavra masculina e não admite o artigo \"a\"; o correto é \"a prazo\" (como \"a pé\"), só com a preposição. A está correta: \"às pressas\" é locução adverbial feminina. B está correta: quem chega, chega a algo, e \"conclusão\" aceita artigo (chegou ao resultado). C está correta: \"à disposição de\" é locução formada com palavra feminina. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase proibida antes de masculino",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte II, p. 7",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Não ocorre crase antes de palavra masculina: \"a prazo\", \"a pé\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte I, pp. 4–5",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Locuções formadas com palavra feminina levam acento grave: \"às pressas\", \"à frente de\", \"à margem de\", \"à medida que\"."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Assinale a frase que apresenta desvio da norma-padrão no emprego do acento grave.",
+  "options": [
+   "O parecer do relator foi encaminhado à Procuradoria Jurídica da Casa.",
+   "Poucos servidores compareceram àquela audiência pública.",
+   "Concluída a leitura, os técnicos passaram à analisar as emendas apresentadas.",
+   "A votação do orçamento terminou à meia-noite."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Antes de verbo não há artigo, logo não há crase: \"passaram a analisar\". A está correta: encaminha-se algo a alguém, e \"Procuradoria\" aceita artigo (encaminhado ao setor). B está correta: comparecer pede \"a\", que se funde com o \"a\" inicial de \"aquela\" (àquela). D está correta: indicação de hora determinada (\"à meia-noite\", como \"ao meio-dia\"). Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase proibida antes de verbo",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Não se usa crase antes de verbo. Usa-se com \"aquele/aquela/aquilo\" quando há preposição \"a\" e na indicação de horas."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte II, p. 7",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Não ocorre crase antes de verbo."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-07",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Considere as frases a seguir.\nI. \"Depois da reunião, entreguei o relatório à ela.\"\nII. \"O ofício foi dirigido a Vossa Excelência pelo presidente da comissão.\"\nQuanto ao emprego do acento grave, é correto afirmar que",
+  "options": [
+   "I apresenta desvio, pois não se usa acento grave antes de pronome pessoal; II está de acordo com a norma-padrão.",
+   "as duas estão corretas, pois \"ela\" e \"Vossa Excelência\" são expressões femininas.",
+   "I está correta, e II apresenta desvio, pois falta acento grave antes de \"Vossa Excelência\".",
+   "as duas apresentam desvio: em I sobra o acento; em II, falta."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pronomes pessoais (\"ela\") e de tratamento (\"Vossa Excelência\") não admitem artigo; por isso só há a preposição: \"entreguei o relatório a ela\" e \"dirigido a Vossa Excelência\". B erra: o gênero feminino não basta; falta o artigo. C inverte: I tem o desvio e II está correta. D erra quanto a II, que não pede acento. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase antes de pronome pessoal e de tratamento",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Não se usa crase antes de pronome pessoal nem de pronome de tratamento (\"a Vossa Excelência\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte II, p. 7",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Não ocorre crase antes de pronome pessoal e de pronome de tratamento."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-08",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "A frase \"O servidor compareceu às reuniões da comissão\" foi reescrita de diferentes maneiras. Assinale a reescrita que está de acordo com a norma-padrão quanto ao acento grave.",
+  "options": [
+   "O servidor compareceu à reuniões da comissão.",
+   "O servidor compareceu a reuniões da comissão.",
+   "O servidor compareceu a reunião de ontem da comissão.",
+   "O servidor compareceu à reuniões de ontem da comissão."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Diante de substantivo plural sem artigo, o \"a\" singular é só preposição e não leva acento (\"compareceu a reuniões\"; com masculino: \"compareceu a encontros\"). A e D erram: o \"à\" singular indicaria artigo singular, que não concorda com o plural \"reuniões\"; com artigo, o certo seria \"às reuniões\". C erra: \"a reunião de ontem\" é determinada e aceita artigo (compareceu ao encontro de ontem), então o correto seria \"à reunião\". Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase: \"a\" singular diante de plural",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Só há crase se, além da preposição \"a\", houver o artigo \"a(s)\"; o teste é trocar por masculino (\"ao/aos\"). Diante de plural sem artigo fica só a preposição \"a\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Academia Brasileira de Letras, Formulário Ortográfico, XII (Acentuação gráfica), regra 16.ª",
+    "url": "https://www.academia.org.br/nossa-lingua/formulario-ortografico",
+    "regra": "O acento grave marca a contração da preposição \"a\" com o artigo feminino \"a(s)\" e com os demonstrativos \"aquele(s), aquela(s), aquilo\" (à, às, àquele)."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-09",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho: \"___ própria diretora reconheceu que o setor, reduzido ___ uma única sala, não respondia ___ demanda; ainda assim, a equipe manteve o apego ___ rotina de atendimento.\"",
+  "options": [
+   "À – a – à – à",
+   "A – à – à – à",
+   "A – a – a – à",
+   "A – a – à – à"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. 1ª lacuna: só artigo, pois não há termo regente antes de \"própria diretora\" (início do período) — \"A\". 2ª: antes do artigo indefinido \"uma\" não há crase — \"reduzido a uma\". 3ª: \"responder\" pede \"a\" e \"demanda\" aceita artigo (respondia ao pedido) — \"à\". 4ª: o substantivo \"apego\" pede \"a\" (apego ao trabalho) — \"à\". A erra a 1ª (acento sem preposição). B erra a 2ª (crase antes de \"uma\"). C erra a 3ª (falta a crase exigida por \"responder\"). Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase: preenchimento de lacunas",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Há crase quando o termo anterior exige \"a\" e o termo feminino seguinte aceita o artigo; não há crase diante de palavras que não admitem o artigo definido, como os indefinidos."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Academia Brasileira de Letras, Formulário Ortográfico, XII (Acentuação gráfica), regra 16.ª",
+    "url": "https://www.academia.org.br/nossa-lingua/formulario-ortografico",
+    "regra": "O acento grave marca a contração da preposição \"a\" com o artigo feminino \"a(s)\" e com os demonstrativos \"aquele(s), aquela(s), aquilo\" (à, às, àquele)."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-10",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Analise as frases quanto ao emprego do sinal indicativo de crase.\nI. O benefício será concedido a qualquer servidora que o requerer.\nII. A candidata à quem me referi foi aprovada no concurso.\nIII. O aviso deve ser entregue a toda servidora lotada no setor.\nIV. Essa é a vereadora a cuja assessoria o processo foi enviado.\nEstão de acordo com a norma-padrão apenas as frases",
+  "options": [
+   "I e II.",
+   "II e IV.",
+   "I, III e IV.",
+   "I e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Pronomes indefinidos (\"qualquer\", \"toda\") e os relativos \"quem\" e \"cuja\" não admitem artigo; antes deles fica só a preposição: \"a qualquer\", \"a toda\", \"a cuja\" (I, III e IV corretas) e \"a quem\" (II errada, por ter o acento). A e B incluem II, que tem crase indevida antes de \"quem\". D deixa de fora IV, que está correta. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase antes de indefinidos e relativos",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Não há crase antes de palavras indefinidas (\"a qualquer\", \"a toda\") nem antes de \"que\", \"quem\" e \"cuja\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte II, p. 7",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Não ocorre crase antes dos relativos \"que\", \"quem\" e \"cuja\"."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-11",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Leia os trechos.\nI. \"A sede provisória da Câmara ficava à beira da rodovia.\"\nII. \"Os manifestantes permaneceram à frente do prédio até o fim da sessão.\"\nIII. \"Os servidores do setor aderiram à greve na segunda-feira.\"\nSobre o acento grave nesses trechos, é correto afirmar que",
+  "options": [
+   "em I e II é facultativo, por se tratar de locuções, e em III é obrigatório.",
+   "em I e II decorre de locução prepositiva formada com palavra feminina; em III, da regência do verbo \"aderir\".",
+   "nos três trechos decorre da regência dos verbos \"ficar\", \"permanecer\" e \"aderir\".",
+   "em III é facultativo, pois \"greve\" poderia vir sem artigo, e em I e II é obrigatório."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. \"À beira de\" e \"à frente de\" são locuções prepositivas com núcleo feminino, que levam acento grave obrigatoriamente. Em III, quem adere, adere a algo, e \"greve\" aceita artigo (aderiram ao movimento): crase por regência. A erra: locução feminina tem crase obrigatória, não facultativa. C erra: \"ficar\" e \"permanecer\" não exigem a preposição \"a\"; o acento vem da locução. D erra: \"aderir à greve\" é crase obrigatória (preposição + artigo), não facultativa. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase em locução prepositiva",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte I, pp. 4–5",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Há crase nas locuções formadas com palavra feminina, como \"à frente de\", \"à margem de\", \"às pressas\", \"à toa\", \"à medida que\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Usa-se crase em locuções femininas e quando o termo regente exige \"a\" diante de palavra feminina que aceita artigo."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-12",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Em \"Por causa do prazo, os vereadores votaram o projeto às pressas\", o acento grave foi empregado por se tratar de",
+  "options": [
+   "exigência da regência do verbo \"votar\", que pede a preposição \"a\".",
+   "contração da preposição \"a\" com pronome demonstrativo.",
+   "caso facultativo, pois a locução também poderia ser escrita sem o acento.",
+   "locução adverbial formada por substantivo feminino plural."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. \"Às pressas\" é locução adverbial de modo com núcleo feminino; locuções desse tipo recebem o acento grave. A erra: \"votar\" é transitivo direto (votaram o projeto), e \"às pressas\" não é complemento do verbo. B erra: não há demonstrativo (\"aquele\", \"aquela\", \"aquilo\"). C erra: o acento nessas locuções não é facultativo. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase em locução adverbial",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte I, pp. 4–5",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Locuções formadas com palavra feminina recebem acento grave: \"às pressas\", \"à toa\", \"à frente de\", \"à medida que\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Usa-se crase nas locuções adverbiais, prepositivas e conjuntivas femininas."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-13",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas: \"___ medida que as emendas chegavam, a comissão as encaminhava ___ Procuradoria, que as devolvia ___ pressas.\"",
+  "options": [
+   "À – à – às",
+   "A – à – às",
+   "À – a – as",
+   "A – a – às"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. 1ª: \"à medida que\" é locução conjuntiva feminina (crase). 2ª: encaminha-se algo a alguém, e \"Procuradoria\" aceita artigo (encaminhava ao setor) — \"à\". 3ª: \"às pressas\" é locução adverbial feminina. B tira o acento da locução \"à medida que\". C erra a 2ª e a 3ª. D erra a 1ª e a 2ª. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase em locução conjuntiva",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte I, pp. 4–5",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Há crase nas locuções femininas: \"à medida que\", \"à proporção que\", \"às pressas\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Há crase quando o termo regente exige \"a\" diante de palavra feminina que aceita artigo, e nas locuções femininas."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-14",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas das frases.\nI. A audiência pública começará ___ dez horas.\nII. A sessão foi adiada devido ___ chuva forte.\nIII. Os fiscais foram ___ cavalo até o sítio vistoriado.",
+  "options": [
+   "as – à – à",
+   "às – a – à",
+   "às – à – a",
+   "as – a – a"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I: horas determinadas levam crase (\"às dez horas\", como \"ao meio-dia\"). II: \"devido a\" pede preposição, e \"chuva\" aceita artigo (devido ao temporal) — \"à\". III: \"cavalo\" é masculino; antes de masculino não há crase (\"a cavalo\", como \"a pé\"). A erra I e III. B erra II e III. D erra I e II. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase: horas e palavra masculina",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Usa-se crase na indicação de horas (\"às 3h\"). Não se usa antes de palavra masculina."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte II, pp. 7 e 9",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Não há crase antes de masculino (\"a pé\"); nas horas usa-se \"das 8h30 às 12h\"."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-15",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que o aviso de horário de atendimento está redigido de acordo com a norma-padrão quanto ao acento grave.",
+  "options": [
+   "O protocolo funciona de segunda à sexta-feira, das 8h às 17h.",
+   "O protocolo funciona de segunda a sexta-feira, das 8h às 17h.",
+   "O protocolo funciona de segunda a sexta-feira, das 8h a 17h.",
+   "O protocolo funciona de segunda a sexta-feira, de 8h às 17h."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Nas expressões de intervalo, a segunda parte acompanha a primeira: \"de\" (sem artigo) pede \"a\" (sem artigo) — \"de segunda a sexta\"; \"das\" (preposição + artigo) pede \"às\" — \"das 8h às 17h\". A põe crase em \"à sexta-feira\" depois de \"de\" sem artigo. C quebra o paralelismo: \"das 8h\" exige \"às 17h\". D quebra o paralelismo ao contrário: \"de 8h\" combina com \"a 17h\". Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase: \"das... às\" e \"de... a\"",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte II, p. 9",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Na indicação de intervalo de horas com artigo, usa-se \"das ... às\" (\"das 8h30 às 12h\"); a segunda parte segue a primeira: sem artigo em \"de\", fica só a preposição \"a\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Usa-se crase na indicação de horas determinadas (\"às 3h\")."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-16",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que apresenta emprego INCORRETO do acento grave.",
+  "options": [
+   "A votação do projeto terminou à uma hora da madrugada.",
+   "O expediente interno vai das 7h às 13h.",
+   "A reunião da comissão foi marcada para as 15h.",
+   "Para pedir informações, o visitante dirigiu-se à uma servidora do protocolo."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Antes do artigo indefinido \"uma\" não há crase: \"dirigiu-se a uma servidora\" (com masculino: \"a um servidor\"). A está correta: \"uma\" ali indica hora determinada (\"à uma hora\", como \"às duas horas\"). B está correta: \"das ... às\" no intervalo de horas. C está correta: depois da preposição \"para\" fica só o artigo (\"para as 15h\"), sem crase. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase: hora x artigo indefinido",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Usa-se crase na indicação de horas; não se usa antes de palavras que não admitem o artigo definido, como o indefinido \"uma\" (\"a uma\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte II, p. 9",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Horas: \"das 8h30 às 12h\"."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-17",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas: \"Depois do expediente, o assessor voltou ___ casa. No dia seguinte, foi ___ casa do prefeito e, à tarde, retornou ___ Câmara.\"",
+  "options": [
+   "a – à – à",
+   "à – à – à",
+   "a – a – à",
+   "à – a – a"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. \"Casa\" no sentido de lar, sem determinação, não leva artigo: \"voltou a casa\". Determinada (\"casa do prefeito\"), aceita artigo: \"foi à casa do prefeito\". \"Câmara\" aceita artigo (retornou ao plenário): \"à Câmara\". B põe crase na \"casa\" sem determinação. C tira a crase da casa determinada. D erra as três lacunas. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase com a palavra \"casa\"",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte IV, p. 12",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "A palavra \"casa\", no sentido de lar e sem determinação, não recebe crase; determinada, recebe (\"à casa do prefeito\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Academia Brasileira de Letras, Formulário Ortográfico, XII (Acentuação gráfica), regra 16.ª",
+    "url": "https://www.academia.org.br/nossa-lingua/formulario-ortografico",
+    "regra": "O acento grave marca a contração da preposição \"a\" com o artigo feminino \"a(s)\" e com os demonstrativos \"aquele(s), aquela(s), aquilo\" (à, às, àquele)."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-18",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Quanto ao emprego do acento grave com a palavra \"terra\", assinale a alternativa INCORRETA.",
+  "options": [
+   "Depois de vinte anos fora, o ex-vereador retornou à terra onde nasceu.",
+   "A cápsula voltou à Terra depois de seis meses em órbita.",
+   "Após a tempestade, os pescadores voltaram à terra e descarregaram o barco.",
+   "Assim que o navio atracou, os passageiros desceram a terra."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. \"Terra\" em oposição a bordo/mar, sem determinação, não leva artigo: \"voltaram a terra\". A está correta: \"terra\" determinada (\"onde nasceu\") aceita artigo. B está correta: \"Terra\" como planeta leva artigo (\"à Terra\"). D está correta: \"terra\" oposta a bordo, sem acento. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase com a palavra \"terra\"",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte IV, p. 11",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "A palavra \"terra\", em oposição a bordo e sem determinação, não recebe crase; recebe quando determinada ou quando designa o planeta."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-19",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Num aviso afixado na plataforma, lê-se: \"Mantenha-se à distância de dois metros da faixa amarela.\" Sobre o acento grave, é correto afirmar que",
+  "options": [
+   "é indevido, porque a palavra \"distância\" nunca admite o artigo \"a\".",
+   "é adequado, porque a distância está determinada (\"de dois metros\"), o que admite o artigo feminino.",
+   "é facultativo, como ocorre antes de pronome possessivo feminino.",
+   "é indevido, porque antecede o numeral \"dois\", que repele o artigo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Quando a distância vem determinada (\"de dois metros\"), a palavra aceita artigo e a crase se impõe: \"à distância de dois metros\". A erra: \"distância\" admite artigo, sobretudo quando determinada. C erra: não há possessivo; esse caso facultativo não se aplica. D erra: o acento está antes de \"distância\", não do numeral. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase com a palavra \"distância\"",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte IV, p. 13",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "A palavra \"distância\" recebe o acento grave quando a distância é determinada; o Guia recomenda o acento na redação oficial."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-20",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Na frase \"O documentário leva o espectador à Cristalina dos antigos garimpeiros de cristal\", o acento grave se justifica porque",
+  "options": [
+   "o nome da cidade vem determinado por um modificador, o que permite o artigo, e o verbo \"levar\" pede a preposição \"a\".",
+   "todo nome de cidade feminino recebe acento grave depois de verbo de movimento.",
+   "o acento é facultativo, como antes de nome próprio feminino de pessoa.",
+   "\"Cristalina\" é palavra feminina, o que basta para o emprego do acento."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Nome de cidade como Cristalina ou Goiânia não leva artigo (\"leva o espectador a Cristalina\"), mas passa a aceitá-lo quando vem determinado (\"a Cristalina dos garimpeiros\"); somado à preposição de \"levar a\", resulta \"à\". B erra: sem modificador, não há crase (\"vou a Cristalina\"). C erra: o caso não é facultativo; com o modificador o acento é exigido. D erra: o gênero sozinho não gera crase. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase antes de nome de cidade",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte I, p. 3",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Nome de cidade como \"Goiânia\" só recebe crase quando acompanhado de modificador que o determina."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-21",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Considere a frase \"A comitiva chegou a Goiânia na segunda-feira\". Se ela for reescrita como \"A comitiva chegou ___ Goiânia de hoje, muito diferente da antiga\", a lacuna deverá ser preenchida com",
+  "options": [
+   "\"a\", porque nome de cidade nunca admite artigo, com ou sem modificador.",
+   "\"à\", porque toda palavra feminina recebe crase depois de verbo de movimento.",
+   "\"a\" ou \"à\", indiferentemente, pois se trata de caso facultativo.",
+   "\"à\", porque o nome da cidade, agora determinado por \"de hoje\", admite artigo, que se funde com a preposição exigida por \"chegar\"."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Quem chega, chega a algum lugar; \"Goiânia\" sozinha não leva artigo (por isso a frase original tem \"a\"), mas determinada por \"de hoje\" passa a aceitá-lo: \"chegou à Goiânia de hoje\". A erra: com modificador o nome da cidade admite artigo. B erra: na própria frase original \"Goiânia\" é feminina, vem depois de verbo de movimento e não tem crase. C erra: não é caso facultativo; com a determinação, o acento é exigido. Modelo: Prefeitura de Miracema/RJ · Cuidador Social · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/103164/instituto-consulplan-2024-prefeitura-de-miracema-rj-cuidador-social-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase antes de nome de cidade",
+  "modelo": {
+   "orgao": "Prefeitura de Miracema/RJ",
+   "cargo": "Cuidador Social",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/103164/instituto-consulplan-2024-prefeitura-de-miracema-rj-cuidador-social-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte I, p. 3",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Nome de cidade como \"Goiânia\" só recebe crase quando acompanhado de modificador que o determina."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-22",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que o acento grave pode ser retirado sem prejuízo da correção gramatical.",
+  "options": [
+   "Com o alarme, os servidores deixaram o prédio às pressas.",
+   "O segurança acompanhou o visitante até à porta do plenário.",
+   "O relator referiu-se àquele parecer da comissão.",
+   "A sessão extraordinária começa às 9h."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Depois da preposição \"até\", o artigo é opcional, e a crase também: \"até a porta\" ou \"até à porta\". A tem locução adverbial feminina (\"às pressas\"), crase obrigatória. C tem \"referir-se a\" + \"aquele\" (\"àquele\"), crase obrigatória. D indica hora determinada (\"às 9h\"), crase obrigatória. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase facultativa depois de \"até\"",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte III, pp. 10–11",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Crase facultativa: antes de pronome possessivo feminino, depois da preposição \"até\" e antes de nome próprio feminino de pessoa."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte I, pp. 3–5",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Crase obrigatória com \"aquele/aquela/aquilo\" regidos por \"a\" e nas locuções femininas (\"às pressas\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Usa-se crase na indicação de horas (\"às 3h\")."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-23",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Na frase \"O vereador fez referência àquele projeto\", substituindo-se \"aquele projeto\" por \"esta proposta\", o trecho correto, de acordo com a norma-padrão, será",
+  "options": [
+   "\"à esta proposta\", porque \"proposta\" é palavra feminina.",
+   "\"à esta proposta\", pois todo pronome demonstrativo admite o acento grave.",
+   "\"a esta proposta\", pois o demonstrativo \"esta\" não admite artigo, e resta apenas a preposição.",
+   "\"a esta proposta\", pois nenhum pronome demonstrativo admite o acento grave."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Em \"àquele\", o acento marca a fusão da preposição \"a\" (fazer referência a) com o \"a\" inicial de \"aquele\". Já \"esta\" não admite artigo nem começa por \"a\": \"referência a esta proposta\" (como \"a este projeto\"). A erra: ser feminina não basta. B erra: \"este/esta\" e \"esse/essa\" não recebem crase. D chega à forma certa por motivo errado: \"aquele\", \"aquela\" e \"aquilo\" admitem o acento, como mostra a própria frase original. Modelo: Prefeitura de Miracema/RJ · Cuidador Social · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/103164/instituto-consulplan-2024-prefeitura-de-miracema-rj-cuidador-social-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase com pronome demonstrativo",
+  "modelo": {
+   "orgao": "Prefeitura de Miracema/RJ",
+   "cargo": "Cuidador Social",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/103164/instituto-consulplan-2024-prefeitura-de-miracema-rj-cuidador-social-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Academia Brasileira de Letras, Formulário Ortográfico, XII (Acentuação gráfica), regra 16.ª",
+    "url": "https://www.academia.org.br/nossa-lingua/formulario-ortografico",
+    "regra": "O acento grave marca a contração da preposição \"a\" com o artigo \"a\" e com os demonstrativos \"aquele(s), aquela(s), aquilo\" (àquele, àquela, àquilo)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte I, pp. 3–4",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Há crase com \"aquele, aquela, aquilo\" quando o termo regente exige a preposição \"a\"."
+   }
+  ]
+ },
+ {
+  "id": "portugues01-24",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Analise as frases quanto ao emprego do acento grave.\nI. Não dê atenção àquilo que se comenta nos corredores.\nII. Prefiro este modelo de ofício àquele que foi apresentado ontem.\nIII. O relator mencionou àquela emenda no parecer final.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e III.",
+   "II e III, apenas.",
+   "I e III, apenas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I: dar atenção a + \"aquilo\" = \"àquilo\" (correta). II: preferir uma coisa a outra + \"aquele\" = \"àquele\" (correta). III: \"mencionar\" é transitivo direto (mencionou a emenda / mencionou o artigo), não há preposição; o certo é \"mencionou aquela emenda\" (errada). B e D incluem III. C exclui I, que está correta. Modelo: Prefeitura de Miracema/RJ · Cuidador Social · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/103164/instituto-consulplan-2024-prefeitura-de-miracema-rj-cuidador-social-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase com aquele, aquela e aquilo",
+  "modelo": {
+   "orgao": "Prefeitura de Miracema/RJ",
+   "cargo": "Cuidador Social",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/103164/instituto-consulplan-2024-prefeitura-de-miracema-rj-cuidador-social-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Academia Brasileira de Letras, Formulário Ortográfico, XII (Acentuação gráfica), regra 16.ª",
+    "url": "https://www.academia.org.br/nossa-lingua/formulario-ortografico",
+    "regra": "O acento grave marca a contração da preposição \"a\" com os demonstrativos \"aquele(s), aquela(s), aquilo\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Governo de Goiás, Secretaria da Casa Civil, Guia para o uso do acento grave, Parte I, pp. 3–4",
+    "url": "https://goias.gov.br/casacivil/wp-content/uploads/sites/47/2020/04/GUIAPARAOUSODOACENTOGRAVE-11a-1-1.pdf",
+    "regra": "Há crase com \"aquele, aquela, aquilo\" somente quando o termo regente exige a preposição \"a\"."
+   }
+  ]
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "id": "informatica01-01",
+  "text": "Marta, servidora do setor de protocolo de uma Câmara Municipal, usa o Microsoft Edge no Windows 11. O suporte pediu que ela testasse o acesso a um sistema em uma janela InPrivate, para que o histórico e os cookies da sessão de teste não fiquem salvos no computador. Considerando os atalhos padrão do Edge, Marta deve pressionar",
+  "options": [
+   "Ctrl + Shift + P.",
+   "Ctrl + Shift + N.",
+   "Ctrl + Shift + K.",
+   "Ctrl + N."
+  ]
+ },
+ {
+  "id": "informatica01-02",
+  "text": "Um assessor parlamentar acostumado ao Google Chrome passou a usar o Mozilla Firefox no computador do gabinete. Querendo abrir uma janela privativa, ele pressionou Ctrl + Shift + N, como fazia no Chrome. Considerando os atalhos padrão do Firefox para Windows, o resultado desse comando é",
+  "options": [
+   "abrir uma nova janela privativa, como no Chrome.",
+   "abrir uma nova janela comum, sem modo privativo.",
+   "abrir o painel Histórico na lateral da janela.",
+   "reabrir a última janela que havia sido fechada."
+  ]
+ },
+ {
+  "id": "informatica01-03",
+  "text": "Sobre os atalhos de teclado do Google Chrome no Windows, julgue as afirmativas a seguir e marque V para as verdadeiras e F para as falsas.\n( ) Ctrl + N abre uma nova guia na janela atual.\n( ) Ctrl + Shift + W fecha a janela atual.\n( ) Ctrl + W fecha a janela atual com todas as suas guias.\nA sequência está correta em",
+  "options": [
+   "V, V, F.",
+   "F, F, V.",
+   "F, V, F.",
+   "V, F, F."
+  ]
+ },
+ {
+  "id": "informatica01-04",
+  "text": "Durante a conferência de um edital publicado no portal da Câmara, Paulo fechou por engano, no Microsoft Edge, a guia em que trabalhava. Para reabrir a última guia fechada e passar a ela, com os atalhos padrão do Edge, Paulo deve pressionar",
+  "options": [
+   "Ctrl + Shift + T.",
+   "Ctrl + Shift + N.",
+   "Ctrl + Shift + D.",
+   "Ctrl + Shift + K."
+  ]
+ },
+ {
+  "id": "informatica01-05",
+  "text": "Joana, do setor de Recursos Humanos, baixou pelo Google Chrome (Windows 11) o arquivo PDF de uma portaria e agora quer abrir a página de downloads para localizar o arquivo. O atalho padrão do Chrome que abre a página de downloads em uma nova guia é",
+  "options": [
+   "Ctrl + D.",
+   "Ctrl + H.",
+   "Ctrl + Shift + J.",
+   "Ctrl + J."
+  ]
+ },
+ {
+  "id": "informatica01-06",
+  "text": "Considerando os atalhos de teclado padrão do Mozilla Firefox no Windows, todas as associações a seguir estão corretas, EXCETO:",
+  "options": [
+   "Ctrl + H abre o painel Histórico.",
+   "Ctrl + J abre o painel Histórico na lateral da janela.",
+   "Ctrl + Shift + H abre a janela Biblioteca, na parte do Histórico.",
+   "Ctrl + Shift + Del abre a opção de apagar o histórico recente."
+  ]
+ },
+ {
+  "id": "informatica01-07",
+  "text": "No Microsoft Edge para Windows, considerando os atalhos de teclado padrão divulgados pelo fabricante, está corretamente descrito o atalho:",
+  "options": [
+   "Ctrl + Shift + Y abre as Coleções.",
+   "Ctrl + Shift + Y abre a lista de Downloads.",
+   "Ctrl + H abre os Favoritos.",
+   "Ctrl + Shift + O abre o Histórico."
+  ]
+ },
+ {
+  "id": "informatica01-08",
+  "text": "Um servidor da Secretaria Legislativa usa o Google Chrome e quer que a barra de favoritos, onde guardou os links do Diário Oficial e do portal da transparência, passe a ser exibida logo abaixo da barra de endereço. Pelos atalhos padrão do Chrome, ele deve usar",
+  "options": [
+   "Ctrl + D.",
+   "Ctrl + Shift + O.",
+   "Ctrl + Shift + B.",
+   "Ctrl + Shift + Delete."
+  ]
+ },
+ {
+  "id": "informatica01-09",
+  "text": "Sobre os atalhos de teclado padrão do Mozilla Firefox no Windows relacionados aos favoritos, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Ctrl + D adiciona a página atual aos favoritos.",
+   "Ctrl + Shift + D adiciona todas as abas abertas aos favoritos.",
+   "Ctrl + Shift + O mostra os favoritos na janela Biblioteca.",
+   "Ctrl + B exibe ou oculta a barra de favoritos."
+  ]
+ },
+ {
+  "id": "informatica01-10",
+  "text": "Luíza, analista de uma Câmara Municipal, está com cinco guias abertas no Microsoft Edge, cada uma com uma lei usada em um parecer. Ela quer salvar, de uma só vez, todas as guias abertas como favoritos em uma nova pasta. Pelos atalhos padrão do Edge, o comando adequado é",
+  "options": [
+   "Ctrl + D.",
+   "Ctrl + Shift + D.",
+   "Ctrl + Shift + B.",
+   "Ctrl + Shift + O."
+  ]
+ },
+ {
+  "id": "informatica01-11",
+  "text": "O portal de uma Câmara foi atualizado, mas no computador de Renato, que usa o Google Chrome 64 bits no Windows 11, a página continua aparecendo com a versão antiga. O suporte suspeita do conteúdo armazenado em cache e pede que ele atualize a página ignorando esse conteúdo. Pelos atalhos padrão do Chrome, Renato deve pressionar",
+  "options": [
+   "Shift + F5.",
+   "F5.",
+   "Ctrl + R.",
+   "F6."
+  ]
+ },
+ {
+  "id": "informatica01-12",
+  "text": "No Mozilla Firefox para Windows, um usuário quer recarregar a página atual ignorando o cache, porque a tabela de diárias publicada no site ainda aparece desatualizada. Pelos atalhos padrão do Firefox, uma combinação que executa essa ação é",
+  "options": [
+   "F5.",
+   "Alt + Home.",
+   "Ctrl + F5.",
+   "Ctrl + R."
+  ]
+ },
+ {
+  "id": "informatica01-13",
+  "text": "Sobre o modo de navegação anônima do Google Chrome, segundo a Ajuda oficial do navegador, analise as afirmativas a seguir.\nI. No modo anônimo, os cookies de terceiros são bloqueados por padrão.\nII. A sessão anônima só termina quando todas as janelas anônimas abertas são fechadas.\nIII. Os favoritos salvos durante a sessão anônima são descartados quando o usuário sai desse modo.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas."
+  ]
+ },
+ {
+  "id": "informatica01-14",
+  "text": "Segundo o suporte oficial da Microsoft sobre a navegação InPrivate no Microsoft Edge, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Ao fechar as janelas InPrivate, o histórico de navegação da sessão não fica salvo no computador.",
+   "Os cookies e os arquivos temporários de internet da sessão InPrivate não ficam salvos no computador.",
+   "Os favoritos salvos durante a sessão InPrivate continuam disponíveis depois que ela termina.",
+   "Os arquivos baixados durante a sessão InPrivate são apagados automaticamente quando ela termina."
+  ]
+ },
+ {
+  "id": "informatica01-15",
+  "text": "Em um computador de atendimento ao público, usado por vários servidores, o Google Chrome guardou histórico e cookies das últimas semanas. A chefia pede que esses dados sejam excluídos, mas que as senhas salvas sejam mantidas. Considerando os recursos do Chrome, a providência adequada é",
+  "options": [
+   "abrir uma janela anônima com Ctrl + Shift + N, o que apaga os dados já gravados nas janelas comuns.",
+   "pressionar Ctrl + H, o que apaga, de imediato, todo o histórico e os cookies.",
+   "pressionar Ctrl + Shift + T, que restaura o navegador ao estado original.",
+   "pressionar Ctrl + Shift + Delete e, nas opções de excluir dados de navegação, marcar apenas os tipos de dados desejados."
+  ]
+ },
+ {
+  "id": "informatica01-16",
+  "text": "Sobre a limpeza de dados de navegação no Microsoft Edge, segundo o suporte oficial da Microsoft, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Ao limpar o histórico de downloads, os arquivos baixados são excluídos da pasta em que foram salvos.",
+   "O usuário escolhe um intervalo de tempo e os tipos de dados que deseja limpar.",
+   "Entre os tipos de dados que podem ser limpos estão cookies, arquivos e imagens em cache e senhas.",
+   "Com a sincronização ativada, os itens sincronizados são limpos em todos os dispositivos sincronizados."
+  ]
+ },
+ {
+  "id": "informatica01-17",
+  "text": "Ao revisar um formulário on-line no Mozilla Firefox, um servidor quer consultar a janela de informações da página que está aberta. Pelos atalhos padrão do Firefox para Windows, ele deve pressionar",
+  "options": [
+   "Ctrl + U.",
+   "Ctrl + P.",
+   "Ctrl + I.",
+   "Ctrl + Shift + K."
+  ]
+ },
+ {
+  "id": "informatica01-18",
+  "text": "Ao clicar em um link recebido por e-mail, um servidor que usa o Microsoft Edge viu um aviso de que o site havia sido bloqueado por constar entre os sites de phishing denunciados. O recurso do Edge responsável por esse aviso, que compara os sites visitados com uma lista dinâmica de sites de phishing e de software malicioso, é o",
+  "options": [
+   "bloqueador de pop-ups.",
+   "recurso Coleções.",
+   "Microsoft Defender SmartScreen.",
+   "Leitura Avançada."
+  ]
+ },
+ {
+  "id": "informatica01-19",
+  "text": "Sobre a navegação por abas no Mozilla Firefox para Windows, considerando os atalhos padrão, analise as afirmativas a seguir.\nI. Ctrl + Tab leva à aba seguinte, à direita da aba atual.\nII. Ctrl + 9 leva à última aba.\nIII. Ctrl + Shift + T reabre a última janela fechada.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ },
+ {
+  "id": "informatica01-20",
+  "text": "Sobre os recursos de proteção do Microsoft Edge, segundo o suporte oficial da Microsoft, analise as afirmativas a seguir.\nI. O bloqueio de pop-ups vem ativado por padrão.\nII. O SmartScreen verifica os downloads e avisa quando o arquivo não está em uma lista de downloads conhecidos e populares.\nIII. Em uma rede de trabalho, o SmartScreen só pode ser ligado ou desligado pelo próprio usuário, sem possibilidade de o administrador travar a configuração.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ },
+ {
+  "id": "informatica01-21",
+  "text": "Considerando os atalhos de teclado padrão do Google Chrome, do Microsoft Edge e do Mozilla Firefox no Windows, assinale a afirmativa correta.",
+  "options": [
+   "No Firefox, Ctrl + Shift + N abre uma nova janela privativa.",
+   "No Edge, Ctrl + Shift + P abre uma nova janela InPrivate.",
+   "No Chrome e no Edge, Ctrl + Shift + N abre, respectivamente, uma janela anônima e uma janela InPrivate; no Firefox, a janela privativa é aberta com Ctrl + Shift + P.",
+   "No Chrome, Ctrl + Shift + N reabre a última janela fechada."
+  ]
+ },
+ {
+  "id": "informatica01-22",
+  "text": "O sistema de folha de pagamento da Câmara está lento no Google Chrome, e o técnico quer abrir o Gerenciador de tarefas do próprio Chrome para ver quais guias e extensões estão consumindo mais recursos. O atalho padrão do Chrome para isso é",
+  "options": [
+   "Ctrl + Shift + Esc.",
+   "Ctrl + Shift + J.",
+   "Alt + F4.",
+   "Shift + Esc."
+  ]
+ },
+ {
+  "id": "informatica01-23",
+  "text": "Complete a frase com os termos adequados.\nNo Google Chrome, no Microsoft Edge e no Mozilla Firefox, várias páginas podem ficar abertas ao mesmo tempo em uma única janela, cada uma em sua própria ________; para passar à seguinte, à direita, usa-se o atalho ________.",
+  "options": [
+   "guia (aba) — Ctrl + Tab",
+   "janela — Ctrl + Tab",
+   "guia (aba) — Ctrl + 9",
+   "cache — Ctrl + N"
+  ]
+ },
+ {
+  "id": "informatica01-24",
+  "text": "Para revisar com mais conforto um texto longo publicado no site da Câmara, um servidor quer abrir a página no modo Leitura Avançada (Immersive Reader) do Microsoft Edge, que exibe o conteúdo sem distrações. Pelos atalhos padrão do Edge, ele deve pressionar",
+  "options": [
+   "F11.",
+   "F9.",
+   "Ctrl + Shift + U.",
+   "Ctrl + Shift + Y."
+  ]
+ }
+]

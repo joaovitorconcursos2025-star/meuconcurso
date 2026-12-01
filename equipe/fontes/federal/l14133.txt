@@ -1,0 +1,131 @@
+LEI Nº 14.133, DE 1º DE ABRIL DE 2021 (Lei de Licitações e Contratos Administrativos) — texto compilado (vigente)
+Fonte: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm
+Data de captura: 01/12/2026
+Dispositivos gravados: arts. 5º, 11, 17, 28, 29, 30, 31, 33, 72, 74, 75 (PARCIAL), 89, 95, 105 e 125 (só redação vigente; riscados omitidos; notas no fim da linha).
+ATENÇÃO, art. 75 PARCIAL: gravados só o caput, os incisos I, II, III (alíneas a e b) e VIII e os §§ 1º (incisos I e II), 2º, 3º, 4º, 6º e 7º.
+NÃO gravados do art. 75: incisos IV (alíneas a a m), V, VI, VII e IX a XVIII, e o § 5º. No Planalto o caput tem 18 incisos e 7 parágrafos.
+Por isso, no art. 75, "ausentes" só prova ausência nos dispositivos gravados; distrator que use texto dos incisos omitidos precisa de conferência manual.
+Valores: os incisos I e II e o § 7º do art. 75 e o § 2º do art. 95 trazem o valor do TEXTO da lei; o Planalto remete aos decretos de atualização
+(Decretos nº 12.343/2024 e nº 12.807/2025, art. 182 da Lei). Questão cobra só o valor do texto. O art. 75, XVI, foi alterado pela Lei nº 15.471/2026 (não gravado).
+Método: o WebFetch não transcreve a página (limite de citação de ~125 caracteres). Cada artigo foi redigido e conferido contra o Planalto em duas leituras:
+(1) comparação dispositivo a dispositivo com o rascunho, com lista de divergências e contagem de incisos, alíneas e parágrafos;
+(2) citações literais curtas (início e/ou final de cada dispositivo, ~70 a 100 caracteres) pedidas sem fornecer o rascunho; parágrafos com divergência
+foram citados por inteiro em trechos consecutivos. Correções aplicadas: art. 17, § 3º ("conformidade da proposta"; "comprovar sua aderência");
+art. 31, § 4º ("superada a fase recursal"); art. 74, § 3º ("permita inferir"); art. 105, parágrafo único (incluído pela Lei 14.770/2023);
+aspas tipográficas na alínea “a” do art. 29. A divergência aparente da 2ª leitura no art. 5º foi resolvida com terceira citação integral (texto confirmado).
+Incisos com hífen "-" e parágrafos com "§ 1º", como no Planalto. O Planalto avisa que o texto não substitui o publicado no DOU.
+
+Art. 5º Na aplicação desta Lei, serão observados os princípios da legalidade, da impessoalidade, da moralidade, da publicidade, da eficiência, do interesse público, da probidade administrativa, da igualdade, do planejamento, da transparência, da eficácia, da segregação de funções, da motivação, da vinculação ao edital, do julgamento objetivo, da segurança jurídica, da razoabilidade, da competitividade, da proporcionalidade, da celeridade, da economicidade e do desenvolvimento nacional sustentável, assim como as disposições do Decreto-Lei nº 4.657, de 4 de setembro de 1942 (Lei de Introdução às Normas do Direito Brasileiro).
+Art. 11. O processo licitatório tem por objetivos:
+I - assegurar a seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a Administração Pública, inclusive no que se refere ao ciclo de vida do objeto;
+II - assegurar tratamento isonômico entre os licitantes, bem como a justa competição;
+III - evitar contratações com sobrepreço ou com preços manifestamente inexequíveis e superfaturamento na execução dos contratos;
+IV - incentivar a inovação e o desenvolvimento nacional sustentável.
+Parágrafo único. A alta administração do órgão ou entidade é responsável pela governança das contratações e deve implementar processos e estruturas, inclusive de gestão de riscos e controles internos, para avaliar, direcionar e monitorar os processos licitatórios e os respectivos contratos, com o intuito de alcançar os objetivos estabelecidos no caput deste artigo, promover um ambiente íntegro e confiável, assegurar o alinhamento das contratações ao planejamento estratégico e às leis orçamentárias e promover eficiência, efetividade e eficácia em suas contratações.
+Art. 17. O processo de licitação observará as seguintes fases, em sequência:
+I - preparatória;
+II - de divulgação do edital de licitação;
+III - de apresentação de propostas e lances, quando for o caso;
+IV - de julgamento;
+V - de habilitação;
+VI - recursal;
+VII - de homologação.
+§ 1º A fase referida no inciso V do caput deste artigo poderá, mediante ato motivado com explicitação dos benefícios decorrentes, anteceder as fases referidas nos incisos III e IV do caput deste artigo, desde que expressamente previsto no edital de licitação.
+§ 2º As licitações serão realizadas preferencialmente sob a forma eletrônica, admitida a utilização da forma presencial, desde que motivada, devendo a sessão pública ser registrada em ata e gravada em áudio e vídeo.
+§ 3º Desde que previsto no edital, na fase a que se refere o inciso IV do caput deste artigo, o órgão ou entidade licitante poderá, em relação ao licitante provisoriamente vencedor, realizar análise e avaliação da conformidade da proposta, mediante homologação de amostras, exame de conformidade e prova de conceito, entre outros testes de interesse da Administração, de modo a comprovar sua aderência às especificações definidas no termo de referência ou no projeto básico.
+§ 4º Nos procedimentos realizados por meio eletrônico, a Administração poderá determinar, como condição de validade e eficácia, que os licitantes pratiquem seus atos em formato eletrônico.
+§ 5º Na hipótese excepcional de licitação sob a forma presencial a que refere o § 2º deste artigo, a sessão pública de apresentação de propostas deverá ser gravada em áudio e vídeo, e a gravação será juntada aos autos do processo licitatório depois de seu encerramento.
+§ 6º A Administração poderá exigir certificação por organização independente acreditada pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro) como condição para aceitação de:
+I - estudos, anteprojetos, projetos básicos e projetos executivos;
+II - conclusão de fases ou de objetos de contratos;
+III - material e corpo técnico apresentados por empresa para fins de habilitação.
+Art. 28. São modalidades de licitação:
+I - pregão;
+II - concorrência;
+III - concurso;
+IV - leilão;
+V - diálogo competitivo.
+§ 1º Além das modalidades referidas no caput deste artigo, a Administração pode servir-se dos procedimentos auxiliares previstos no art. 78 desta Lei.
+§ 2º É vedada a criação de outras modalidades de licitação ou, ainda, a combinação daquelas referidas no caput deste artigo.
+Art. 29. A concorrência e o pregão seguem o rito procedimental comum a que se refere o art. 17 desta Lei, adotando-se o pregão sempre que o objeto possuir padrões de desempenho e qualidade que possam ser objetivamente definidos pelo edital, por meio de especificações usuais de mercado.
+Parágrafo único. O pregão não se aplica às contratações de serviços técnicos especializados de natureza predominantemente intelectual e de obras e serviços de engenharia, exceto os serviços de engenharia de que trata a alínea “a” do inciso XXI do caput do art. 6º desta Lei.
+Art. 30. O concurso observará as regras e condições previstas em edital, que indicará:
+I - a qualificação exigida dos participantes;
+II - as diretrizes e formas de apresentação do trabalho;
+III - as condições de realização e o prêmio ou remuneração a ser concedida ao vencedor.
+Parágrafo único. Nos concursos destinados à elaboração de projeto, o vencedor deverá ceder à Administração Pública, nos termos do art. 93 desta Lei, todos os direitos patrimoniais relativos ao projeto e autorizar sua execução conforme juízo de conveniência e oportunidade das autoridades competentes.
+Art. 31. O leilão poderá ser cometido a leiloeiro oficial ou a servidor designado pela autoridade competente da Administração, e regulamento deverá dispor sobre seus procedimentos operacionais.
+§ 1º Se optar pela realização de leilão por intermédio de leiloeiro oficial, a Administração deverá selecioná-lo mediante credenciamento ou licitação na modalidade pregão e adotar o critério de julgamento de maior desconto para as comissões a serem cobradas, utilizados como parâmetro máximo os percentuais definidos na lei que regula a referida profissão e observados os valores dos bens a serem leiloados.
+§ 2º O leilão será precedido da divulgação do edital em sítio eletrônico oficial, que conterá:
+I - a descrição do bem, com suas características, e, no caso de imóvel, sua situação e suas divisas, com remissão à matrícula e aos registros;
+II - o valor pelo qual o bem foi avaliado, o preço mínimo pelo qual poderá ser alienado, as condições de pagamento e, se for o caso, a comissão do leiloeiro designado;
+III - a indicação do lugar onde estiverem os móveis, os veículos e os semoventes;
+IV - o sítio da internet e o período em que ocorrerá o leilão, salvo se excepcionalmente for realizado sob a forma presencial por comprovada inviabilidade técnica ou desvantagem para a Administração, hipótese em que serão indicados o local, o dia e a hora de sua realização;
+V - a especificação de eventuais ônus, gravames ou pendências existentes sobre os bens a serem leiloados.
+§ 3º Além da divulgação no sítio eletrônico oficial, o edital do leilão será afixado em local de ampla circulação de pessoas na sede da Administração e poderá, ainda, ser divulgado por outros meios necessários para ampliar a publicidade e a competitividade da licitação.
+§ 4º O leilão não exigirá registro cadastral prévio, não terá fase de habilitação e deverá ser homologado assim que concluída a fase de lances, superada a fase recursal e efetivado o pagamento pelo licitante vencedor, na forma definida no edital.
+Art. 33. O julgamento das propostas será realizado de acordo com os seguintes critérios:
+I - menor preço;
+II - maior desconto;
+III - melhor técnica ou conteúdo artístico;
+IV - técnica e preço;
+V - maior lance, no caso de leilão;
+VI - maior retorno econômico.
+Art. 72. O processo de contratação direta, que compreende os casos de inexigibilidade e de dispensa de licitação, deverá ser instruído com os seguintes documentos:
+I - documento de formalização de demanda e, se for o caso, estudo técnico preliminar, análise de riscos, termo de referência, projeto básico ou projeto executivo;
+II - estimativa de despesa, que deverá ser calculada na forma estabelecida no art. 23 desta Lei;
+III - parecer jurídico e pareceres técnicos, se for o caso, que demonstrem o atendimento dos requisitos exigidos;
+IV - demonstração da compatibilidade da previsão de recursos orçamentários com o compromisso a ser assumido;
+V - comprovação de que o contratado preenche os requisitos de habilitação e qualificação mínima necessária;
+VI - razão da escolha do contratado;
+VII - justificativa de preço;
+VIII - autorização da autoridade competente.
+Parágrafo único. O ato que autoriza a contratação direta ou o extrato decorrente do contrato deverá ser divulgado e mantido à disposição do público em sítio eletrônico oficial.
+Art. 74. É inexigível a licitação quando inviável a competição, em especial nos casos de:
+I - aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos;
+II - contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública;
+III - contratação dos seguintes serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização, vedada a inexigibilidade para serviços de publicidade e divulgação:
+a) estudos técnicos, planejamentos, projetos básicos ou projetos executivos;
+b) pareceres, perícias e avaliações em geral;
+c) assessorias ou consultorias técnicas e auditorias financeiras ou tributárias;
+d) fiscalização, supervisão ou gerenciamento de obras ou serviços;
+e) patrocínio ou defesa de causas judiciais ou administrativas;
+f) treinamento e aperfeiçoamento de pessoal;
+g) restauração de obras de arte e de bens de valor histórico;
+h) controles de qualidade e tecnológico, análises, testes e ensaios de campo e laboratoriais, instrumentação e monitoramento de parâmetros específicos de obras e do meio ambiente e demais serviços de engenharia que se enquadrem no disposto neste inciso;
+IV - objetos que devam ou possam ser contratados por meio de credenciamento;
+V - aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha.
+§ 1º Para fins do disposto no inciso I do caput deste artigo, a Administração deverá demonstrar a inviabilidade de competição mediante atestado de exclusividade, contrato de exclusividade, declaração do fabricante ou outro documento idôneo capaz de comprovar que o objeto é fornecido ou prestado por produtor, empresa ou representante comercial exclusivos, vedada a preferência por marca específica.
+§ 2º Para fins do disposto no inciso II do caput deste artigo, considera-se empresário exclusivo a pessoa física ou jurídica que possua contrato, declaração, carta ou outro documento que ateste a exclusividade permanente e contínua de representação, no País ou em Estado específico, do profissional do setor artístico, afastada a possibilidade de contratação direta por inexigibilidade por meio de empresário com representação restrita a evento ou local específico.
+§ 3º Para fins do disposto no inciso III do caput deste artigo, considera-se de notória especialização o profissional ou a empresa cujo conceito no campo de sua especialidade, decorrente de desempenho anterior, estudos, experiência, publicações, organização, aparelhamento, equipe técnica ou outros requisitos relacionados com suas atividades, permita inferir que o seu trabalho é essencial e reconhecidamente adequado à plena satisfação do objeto do contrato.
+§ 4º Nas contratações com fundamento no inciso III do caput deste artigo, é vedada a subcontratação de empresas ou a atuação de profissionais distintos daqueles que tenham justificado a inexigibilidade.
+§ 5º Nas contratações com fundamento no inciso V do caput deste artigo, devem ser observados os seguintes requisitos:
+I - avaliação prévia do bem, do seu estado de conservação, dos custos de adaptações, quando imprescindíveis às necessidades de utilização, e do prazo de amortização dos investimentos;
+II - certificação da inexistência de imóveis públicos vagos e disponíveis que atendam ao objeto;
+III - justificativas que demonstrem a singularidade do imóvel a ser comprado ou locado pela Administração e que evidenciem vantagem para ela.
+Art. 75. É dispensável a licitação:
+I - para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores; (Vide Decreto nº 12.343, de 2024) (Vide Decreto nº 12.807, de 2025)
+II - para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras; (Vide Decreto nº 12.343, de 2024) (Vide Decreto nº 12.807, de 2025)
+III - para contratação que mantenha todas as condições definidas em edital de licitação realizada há menos de 1 (um) ano, quando se verificar que naquela licitação:
+a) não surgiram licitantes interessados ou não foram apresentadas propostas válidas;
+b) as propostas apresentadas consignaram preços manifestamente superiores aos praticados no mercado ou incompatíveis com os fixados pelos órgãos oficiais competentes;
+VIII - nos casos de emergência ou de calamidade pública, quando caracterizada urgência de atendimento de situação que possa ocasionar prejuízo ou comprometer a continuidade dos serviços públicos ou a segurança de pessoas, obras, serviços, equipamentos e outros bens, públicos ou particulares, e somente para aquisição dos bens necessários ao atendimento da situação emergencial ou calamitosa e para as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 1 (um) ano, contado da data de ocorrência da emergência ou da calamidade, vedadas a prorrogação dos respectivos contratos e a recontratação de empresa já contratada com base no disposto neste inciso; (Vide ADI 6890)
+§ 1º Para fins de aferição dos valores que atendam aos limites referidos nos incisos I e II do caput deste artigo, deverão ser observados:
+I - o somatório do que for despendido no exercício financeiro pela respectiva unidade gestora;
+II - o somatório da despesa realizada com objetos de mesma natureza, entendidos como tais aqueles relativos a contratações no mesmo ramo de atividade.
+§ 2º Os valores referidos nos incisos I e II do caput deste artigo serão duplicados para compras, obras e serviços contratados por consórcio público ou por autarquia ou fundação qualificadas como agências executivas na forma da lei.
+§ 3º As contratações de que tratam os incisos I e II do caput deste artigo serão preferencialmente precedidas de divulgação de aviso em sítio eletrônico oficial, pelo prazo mínimo de 3 (três) dias úteis, com a especificação do objeto pretendido e com a manifestação de interesse da Administração em obter propostas adicionais de eventuais interessados, devendo ser selecionada a proposta mais vantajosa.
+§ 4º As contratações de que tratam os incisos I e II do caput deste artigo serão preferencialmente pagas por meio de cartão de pagamento, cujo extrato deverá ser divulgado e mantido à disposição do público no Portal Nacional de Contratações Públicas (PNCP).
+§ 6º Para os fins do inciso VIII do caput deste artigo, considera-se emergencial a contratação por dispensa com objetivo de manter a continuidade do serviço público, e deverão ser observados os valores praticados pelo mercado na forma do art. 23 desta Lei e adotadas as providências necessárias para a conclusão do processo licitatório, sem prejuízo de apuração de responsabilidade dos agentes públicos que deram causa à situação emergencial.
+§ 7º Não se aplica o disposto no § 1º deste artigo às contratações de até R$ 8.000,00 (oito mil reais) de serviços de manutenção de veículos automotores de propriedade do órgão ou entidade contratante, incluído o fornecimento de peças. (Vide Decreto nº 12.343, de 2024) (Vide Decreto nº 12.807, de 2025)
+Art. 89. Os contratos de que trata esta Lei regular-se-ão pelas suas cláusulas e pelos preceitos de direito público, e a eles serão aplicados, supletivamente, os princípios da teoria geral dos contratos e as disposições de direito privado.
+§ 1º Todo contrato deverá mencionar os nomes das partes e os de seus representantes, a finalidade, o ato que autorizou sua lavratura, o número do processo da licitação ou da contratação direta e a sujeição dos contratantes às normas desta Lei e às cláusulas contratuais.
+§ 2º Os contratos deverão estabelecer com clareza e precisão as condições para sua execução, expressas em cláusulas que definam os direitos, as obrigações e as responsabilidades das partes, em conformidade com os termos do edital de licitação e os da proposta vencedora ou com os termos do ato que autorizou a contratação direta e os da respectiva proposta.
+Art. 95. O instrumento de contrato é obrigatório, salvo nas seguintes hipóteses, em que a Administração poderá substituí-lo por outro instrumento hábil, como carta-contrato, nota de empenho de despesa, autorização de compra ou ordem de execução de serviço:
+I - dispensa de licitação em razão de valor;
+II - compras com entrega imediata e integral dos bens adquiridos e dos quais não resultem obrigações futuras, inclusive quanto a assistência técnica, independentemente de seu valor.
+§ 1º Às hipóteses de substituição do instrumento de contrato, aplica-se, no que couber, o disposto no art. 92 desta Lei.
+§ 2º É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras ou o de prestação de serviços de pronto pagamento, assim entendidos aqueles de valor não superior a R$ 10.000,00 (dez mil reais). (Vide Decreto nº 12.343, de 2024) (Vide Decreto nº 12.807, de 2025)
+Art. 105. A duração dos contratos regidos por esta Lei será a prevista em edital, e deverão ser observadas, no momento da contratação e a cada exercício financeiro, a disponibilidade de créditos orçamentários, bem como a previsão no plano plurianual, quando ultrapassar 1 (um) exercício financeiro.
+Parágrafo único. Não serão objeto de cancelamento automático os restos a pagar vinculados a contratos de duração plurianual, senão depois de encerrada a vigência destes, nem os vinculados a contratos rescindidos, nos casos dos §§ 8º e 9º do art. 90 desta Lei. (Incluído pela Lei nº 14.770, de 2023)
+Art. 125. Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial atualizado do contrato que se fizerem nas obras, nos serviços ou nas compras, e, no caso de reforma de edifício ou de equipamento, o limite para os acréscimos será de 50% (cinquenta por cento).
