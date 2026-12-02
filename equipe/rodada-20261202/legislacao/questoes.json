@@ -1,0 +1,1259 @@
+[
+ {
+  "id": "legislacao02-01",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Segundo o Regimento Interno da Câmara Municipal de Cristalina (Resolução nº 226/2026), a Câmara Municipal exerce diversas funções. Sobre a forma de exercício dessas funções, assinale a afirmativa correta.",
+  "options": [
+   "A função integrativa é exercida por meio de indicações ao Prefeito, sugerindo medidas de interesse público.",
+   "A função julgadora é exercida pela apreciação do parecer prévio do Tribunal de Contas sobre as contas do Município e pelo julgamento do Prefeito e dos Vereadores por infrações político-administrativas.",
+   "A função institucional é exercida por meio de emendas à Lei Orgânica, leis complementares, leis ordinárias, resoluções e decretos legislativos.",
+   "A função de fiscalização financeira é exercida pela Câmara Municipal de forma autônoma, dispensado o auxílio do Tribunal de Contas dos Municípios."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 1º, § 5º, diz: 'A função julgadora é exercida através da apreciação do parecer prévio do Tribunal de Contas sobre as contas do Município e pelo julgamento do Prefeito e dos Vereadores por infrações político-administrativas'. A erra: indicações ao Prefeito são a função de assessoramento (§ 7º); a integrativa é a participação na solução de problemas da comunidade (§ 6º). C erra: emendas à LO, leis e resoluções descrevem a função legislativa (§ 2º); a institucional é a posse, a extinção de mandatos e a convocação de suplentes (§ 1º). D erra: a fiscalização financeira é exercida 'sempre mediante o auxílio do Tribunal de Contas dos Municípios' (§ 3º). Teste: associe cada função ao seu instrumento (indicação = assessoramento; leis = legislativa; contas e cassação = julgadora). Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 1º",
+    "trecho": "A função julgadora é exercida através da apreciação do parecer prévio do Tribunal de Contas sobre as contas do Município e pelo julgamento do Prefeito e dos Vereadores por infrações político-administrativas"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 1º",
+    "trecho": "A função de assessoramento é exercida por meio de indicações ao Prefeito"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 1º",
+    "trecho": "sempre mediante o auxílio do Tribunal de Contas dos Municípios"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 1º",
+    "termo": "dispensado"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-02",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Sobre o recinto de reuniões plenárias e a sede da Câmara Municipal de Cristalina, assinale a afirmativa INCORRETA, segundo o Regimento Interno.",
+  "options": [
+   "No recinto de reuniões plenárias não poderão ser afixados símbolos, quadros, faixas, cartazes ou fotografias que impliquem propaganda político-partidária, ideológica ou religiosa.",
+   "O recinto de reuniões plenárias somente poderá ser utilizado para fins diversos de sua finalidade por deliberação da edilidade e quando o interesse público o exigir.",
+   "A vedação de símbolos no recinto de reuniões plenárias alcança também a colocação de brasão ou bandeira do País, do Estado ou do Município, admitido apenas o crucifixo.",
+   "Nos dias de reunião, de luto oficial ou de comemorações cívicas, devem estar hasteadas, à frente do edifício e no Plenário, as bandeiras do Brasil, do Estado de Goiás e do Município de Cristalina."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A alternativa C é a incorreta: o art. 2º, § 2º, diz que a vedação do § 1º 'não se aplica à colocação de brasão ou bandeira do País, do Estado ou do Município, bem como à colocação de crucifixo' — brasão e bandeiras são permitidos, não só o crucifixo. A reproduz o § 1º do art. 2º. B reproduz o § 3º ('Somente por deliberação da edilidade e quando o interesse público o exigir'). D reproduz o art. 218. Teste: a proibição é de propaganda; símbolos oficiais (brasão, bandeiras) e crucifixo ficam fora dela. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 2º",
+    "trecho": "O disposto no parágrafo anterior não se aplica à colocação de brasão ou bandeira do País, do Estado ou do Município, bem como à colocação de crucifixo"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 2º",
+    "trecho": "Somente por deliberação da edilidade e quando o interesse público o exigir"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 218",
+    "trecho": "deverão estar hasteadas à frente do edifício e no Plenário da Câmara Municipal as bandeiras do Brasil, do Estado de Goiás e do Município de Cristalina"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-03",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Acerca da legislatura e das sessões legislativas, analise as afirmativas a seguir, conforme o Regimento Interno da Câmara Municipal de Cristalina.\nI. A legislatura inicia-se em 1º de janeiro do ano subsequente às eleições municipais e tem duração de quatro anos.\nII. A sessão legislativa ordinária anual vai de 2 de fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro.\nIII. A sessão legislativa ordinária poderá ser interrompida em julho, ainda que não aprovada a Lei de Diretrizes Orçamentárias, por decisão do Presidente da Câmara.\nIV. No período de sessão legislativa extraordinária, a convocação extraordinária da Câmara poderá ser feita pelo Prefeito, quando este a julgar necessária.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "II, III e IV, apenas.",
+   "I, III e IV, apenas.",
+   "I, II e IV, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I está correta (art. 3º, caput: legislatura 'iniciando-se em 1º de janeiro do ano subsequente às eleições municipais, por quatro anos'). II está correta (art. 3º, § 2º). IV está correta (art. 3º, § 5º, I: 'pelo Prefeito, quando este a julgar necessária'). III está errada: 'A sessão legislativa ordinária não será interrompida sem a aprovação da Lei de Diretrizes Orçamentárias' (§ 3º) — não há exceção por decisão do Presidente. Por isso A (omite IV), B e C (incluem III) erram. Modelo: Câmara Municipal de Caratinga/MG · Oficial de Redação Legislativa · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Caratinga/MG",
+   "cargo": "Oficial de Redação Legislativa",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 3º",
+    "trecho": "iniciando-se em 1º de janeiro do ano subsequente às eleições municipais, por quatro anos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 3º",
+    "trecho": "é aquele compreendido de 2 (dois) de fevereiro a 30 (trinta) de junho, e de 1º (primeiro) de agosto a 15 (quinze) de dezembro"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 3º",
+    "trecho": "A sessão legislativa ordinária não será interrompida sem a aprovação da Lei de Diretrizes Orçamentárias"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 3º",
+    "trecho": "I – pelo Prefeito, quando este a julgar necessária"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-04",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Em abril, o Vereador que ocupava o cargo de Segundo-Secretário da Mesa Diretora da Câmara Municipal de Cristalina renunciou ao cargo na Mesa, permanecendo no exercício do mandato. Segundo o Regimento Interno, o cargo vago será preenchido",
+  "options": [
+   "por eleição suplementar, na primeira reunião ordinária seguinte, observado o disposto no art. 10 do Regimento Interno.",
+   "por nomeação do Presidente da Câmara, que escolherá um Vereador do mesmo partido do renunciante.",
+   "por eleição em reunião extraordinária convocada especialmente para esse fim, no prazo de 48 (quarenta e oito) horas.",
+   "somente na eleição de renovação da Mesa, permanecendo vago o cargo até o fim do biênio."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 14: 'Para o preenchimento do cargo vago na Mesa Diretora haverá eleições suplementares na primeira reunião ordinária seguinte, para o cargo de Segundo-Secretário ou aos demais na qual se verificar a vaga, observando o disposto no art. 10'. B erra: não há nomeação pelo Presidente; o cargo é preenchido por eleição. C erra o momento: a eleição é na primeira reunião ORDINÁRIA seguinte, não em extraordinária em 48 horas. D erra: o cargo não fica vago até o fim do biênio. Teste: vaga na Mesa = eleição suplementar na próxima ordinária. Modelo: Câmara Municipal de Caratinga/MG · Oficial de Redação Legislativa · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Caratinga/MG",
+   "cargo": "Oficial de Redação Legislativa",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 14",
+    "trecho": "haverá eleições suplementares na primeira reunião ordinária seguinte, para o cargo de Segundo-Secretário ou aos demais na qual se verificar a vaga"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 14",
+    "termo": "nomeação"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 14",
+    "termo": "extraordinária"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 14",
+    "termo": "48 (quarenta e oito)"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-05",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Sobre a composição das Comissões da Câmara Municipal de Cristalina, segundo o Regimento Interno, assinale a afirmativa correta.",
+  "options": [
+   "Cada Comissão Permanente compõe-se de um Presidente, um Vice-Presidente e um Relator, cargos designados pelo Presidente da Câmara Municipal.",
+   "As Comissões Parlamentares de Inquérito e as Comissões Processantes poderão ser aclamadas sempre que houver consenso verificado em deliberação plenária.",
+   "As Comissões Especiais, de Ética e de Petições poderão ser aclamadas, em caso de consenso verificado em deliberação plenária; não havendo consenso, segue-se o procedimento de composição das Comissões Permanentes.",
+   "Cada Comissão Permanente compõe-se de um Presidente, um Secretário, um Relator e um Suplente, cargos definidos pelo Plenário em reunião posterior à eleição dos membros."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 33: 'As Comissões Especiais, de Ética e de Petições poderão ser aclamadas, em caso de consenso verificado em deliberação plenária, ou, caso contrário, obedecer-se-á ao mesmo procedimento de composição das Comissões Permanentes'. A erra os cargos (não há Vice-Presidente; são Presidente, Secretário, Relator e Suplente — art. 31) e o modo de defini-los. B erra: a composição de CPI e de Comissão Processante segue disposições específicas do Regimento, da LO e da legislação pertinente (art. 34), e não a aclamação do art. 33. D acerta os cargos, mas erra quem os define e quando: são 'entre eles definidos, na mesma reunião na qual forem eleitos' (art. 31). Teste: aclamação só para Especiais, Ética e Petições. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 33",
+    "trecho": "As Comissões Especiais, de Ética e de Petições poderão ser aclamadas, em caso de consenso verificado em deliberação plenária"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 31",
+    "trecho": "composta por um Presidente, um Secretário, um Relator e um Suplente, cujos cargos serão entre eles definidos, na mesma reunião na qual forem eleitos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 34",
+    "trecho": "O procedimento de composição das Comissões Parlamentares de Inquérito e das Comissões Processantes obedecerá às disposições específicas"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 31",
+    "termo": "Vice-Presidente"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 31",
+    "termo": "Plenário"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-06",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Na Câmara Municipal de Cristalina ocorreram três situações: (1) há suspeita de infração ética praticada por um Vereador; (2) o Plenário acatou denúncia baseada na possível prática de infração político-administrativa pelo Prefeito; (3) um cidadão identificado representou, em formulário próprio, quanto a atos do Chefe do Poder Executivo, e a petição foi acolhida. Segundo o Regimento Interno, essas situações ensejam a constituição, respectivamente, de",
+  "options": [
+   "Comissão de Ética, Comissão Processante e Comissão de Petições.",
+   "Comissão Processante, Comissão de Ética e Comissão Parlamentar de Inquérito.",
+   "Comissão de Ética, Comissão Parlamentar de Inquérito e Comissão de Petições.",
+   "Comissão Parlamentar de Inquérito, Comissão Processante e Comissão Especial."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. (1) Art. 57: 'As Comissões de Ética serão constituídas para apurar possíveis infrações éticas dos Vereadores'. (2) Art. 54: 'A Câmara Municipal constituirá Comissão Processante no caso de acatamento pelo Plenário de denúncia baseada na possível prática de infração político-administrativa pelo Prefeito, Vice-Prefeito ou Vereadores'. (3) Art. 55: a Comissão de Petições é constituída 'se algum cidadão representar quanto a atos do Chefe do Poder Executivo' e, acolhida a petição, 'nesta reunião será constituída a Comissão'. B inverte (1) e (2) e põe CPI em (3). C troca a Processante pela CPI. D erra as três. Teste: ética → Ética; infração político-administrativa acatada → Processante; representação de cidadão → Petições. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 57",
+    "trecho": "As Comissões de Ética serão constituídas para apurar possíveis infrações éticas dos Vereadores"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 54",
+    "trecho": "A Câmara Municipal constituirá Comissão Processante no caso de acatamento pelo Plenário de denúncia baseada na possível prática de infração político-administrativa pelo Prefeito, Vice-Prefeito ou Vereadores"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 55",
+    "trecho": "A Comissão de Petições somente será constituída se algum cidadão representar quanto a atos do Chefe do Poder Executivo"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-07",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Segundo o Regimento Interno da Câmara Municipal de Cristalina (Resolução nº 226/2026), compete à Procuradoria Especial da Mulher, EXCETO:",
+  "options": [
+   "zelar pela participação mais efetiva das Vereadoras nos órgãos e nas atividades da Câmara.",
+   "fiscalizar e acompanhar a execução de programas de governo federal, estadual e municipal que visem à promoção da igualdade de gênero.",
+   "atender mulheres vítimas de violência, promovendo atendimento multidisciplinar, inclusive às amparadas por medidas protetivas relacionadas à Lei Maria da Penha.",
+   "processar e julgar o Vereador acusado de violência contra a mulher, aplicando-lhe diretamente as sanções éticas previstas no Regimento."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 66 não dá à Procuradoria Especial da Mulher poder de processar, julgar ou aplicar sanções a Vereador; infrações éticas são apuradas pela Comissão de Ética (art. 57). A reproduz o inciso I, B o inciso III e C o inciso VI do art. 66. Teste: a Procuradoria zela, fiscaliza, coopera, pesquisa, atende e divulga — não julga. Modelo: Câmara Municipal de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 66",
+    "trecho": "zelar pela participação mais efetiva das Vereadoras nos órgãos e nas atividades da Câmara"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 66",
+    "trecho": "fiscalizar e acompanhar a execução de programas de governo federal, estadual e municipal que visem à promoção da igualdade de gênero"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 66",
+    "trecho": "atender mulheres vítimas de violência, promovendo atendimento multidisciplinar"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 66",
+    "termo": "julgar"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 66",
+    "termo": "sanções"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-08",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "O Vereador Rui, da Câmara Municipal de Cristalina, protocolou na Secretaria documento escrito e assinado por ele, renunciando ao mandato. Segundo o Regimento Interno, nesse caso,",
+  "options": [
+   "a renúncia só produzirá efeitos depois de aprovada pelo Plenário, por maioria absoluta dos membros da Câmara.",
+   "extingue-se o mandato, e assim será declarado pelo Presidente da Câmara Municipal.",
+   "a Mesa Diretora instaurará processo de perda do mandato, assegurada ampla defesa, com decisão por 2/3 dos membros.",
+   "a renúncia depende de homologação pela Justiça Eleitoral, à qual a Câmara deverá remeter o documento."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 72: 'Extingue-se o mandato do Vereador, e assim será declarado pelo presidente da Câmara Municipal, quando ocorrer falecimento ou renúncia por escrito'. A renúncia escrita não depende de votação do Plenário (A), não gera processo de perda com quórum de 2/3 (C — perda e extinção são institutos diferentes) e não depende de homologação eleitoral (D). Teste: falecimento ou renúncia escrita = extinção DECLARADA pelo Presidente, sem votação. Modelo: Câmara Municipal de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 72",
+    "trecho": "Extingue-se o mandato do Vereador, e assim será declarado pelo presidente da Câmara Municipal, quando ocorrer falecimento ou renúncia por escrito"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 72",
+    "termo": "maioria absoluta"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 72",
+    "termo": "2/3"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 72",
+    "termo": "Justiça Eleitoral"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-09",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Acerca da aplicação das sanções por infrações éticas dos Vereadores, segundo o Regimento Interno da Câmara Municipal de Cristalina, analise as afirmativas.\nI. As sanções serão aplicadas segundo a gravidade da infração cometida.\nII. A reincidência remete, automaticamente, à aplicação da pena subsequente.\nIII. Por constituírem matéria interna da Câmara, as infrações éticas não podem ser denunciadas ao Ministério Público, ainda que graves.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I e II estão corretas (art. 75: 'As sanções serão aplicadas segundo a gravidade da infração cometida, e a reincidência remete, automaticamente, à aplicação da pena subsequente'). III está errada: o art. 76 prevê que as infrações 'poderão ser, quando a sua natureza e gravidade assim o exigirem, denunciadas ao Ministério Público'. B, C e D incluem III. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 75",
+    "trecho": "As sanções serão aplicadas segundo a gravidade da infração cometida, e a reincidência remete, automaticamente, à aplicação da pena subsequente"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 76",
+    "trecho": "poderão ser, quando a sua natureza e gravidade assim o exigirem, denunciadas ao Ministério Público"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-10",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Sobre cassação de mandato e Comissão Processante, segundo o Regimento Interno da Câmara Municipal de Cristalina, analise as afirmativas a seguir.\nI. A Comissão Processante será constituída no caso de acatamento, pelo Plenário, de denúncia baseada na possível prática de infração político-administrativa pelo Prefeito, Vice-Prefeito ou Vereadores.\nII. Na cassação do mandato de Vereador, observam-se a Constituição Federal, o Decreto-Lei nº 201/67, a Lei Orgânica do Município e o Regimento Interno, aplicando-se subsidiariamente o Código de Processo Civil e o Código de Processo Penal.\nIII. Os crimes de responsabilidade e as infrações político-administrativas são os definidos na Constituição Federal e na legislação federal pertinente.\nIV. Na cassação do mandato do Prefeito, aplicam-se apenas a Lei Orgânica e o Regimento Interno, vedada a aplicação subsidiária do Código de Processo Penal.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I, II e III, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I está correta (art. 54). II está correta (art. 83: observa-se a CF, o DL 201/67, a LO e o RI, 'aplicando-se, subsidiariamente, o Código de Processo Civil e o Código de Processo Penal'). III está correta (art. 207, caput). IV está errada: o parágrafo único do art. 207 manda observar, na cassação do Prefeito, a CF, o DL 201/67, a LO e o RI, aplicando-se subsidiariamente o CPC e o CPP. A omite III; B e C incluem IV. Modelo: Câmara Municipal de Caratinga/MG · Oficial de Redação Legislativa · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Caratinga/MG",
+   "cargo": "Oficial de Redação Legislativa",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 54",
+    "trecho": "Comissão Processante no caso de acatamento pelo Plenário de denúncia baseada na possível prática de infração político-administrativa pelo Prefeito, Vice-Prefeito ou Vereadores"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 83",
+    "trecho": "aplicando-se, subsidiariamente, o Código de Processo Civil e o Código de Processo Penal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 207",
+    "trecho": "Os crimes de responsabilidade e as infrações político-administrativas são os definidos na Constituição Federal e na Legislação Federal pertinente"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 207",
+    "trecho": "A Câmara Municipal poderá cassar o mandato do Prefeito, observando o disposto na Constituição Federal, no Decreto Lei nº 201/67"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-11",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Em setembro, no curso da sessão legislativa, o Prefeito de Cristalina decidiu substituir o Vereador que o representava como seu Líder na Câmara Municipal. Segundo o Regimento Interno, o Prefeito",
+  "options": [
+   "somente poderá fazê-lo na primeira reunião ordinária da legislatura seguinte.",
+   "poderá fazê-lo em qualquer época, mediante Ofício ou por e-mail.",
+   "dependerá de aprovação do Plenário, por maioria absoluta, para que o novo Líder possa falar em seu nome.",
+   "não poderá fazê-lo, pois a escolha do Líder do Prefeito cabe às representações partidárias com assento na Câmara."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 90: 'Mediante Ofício ou por e-mail, e em qualquer época, o Prefeito poderá indicar ou substituir o seu Líder na Câmara, que o representará perante o Plenário'. A erra: não há momento fixo para o Líder do Prefeito (o momento fixo de indicação é o dos líderes partidários). C erra: não há votação em Plenário. D confunde com os líderes partidários, escolhidos pelas representações partidárias (art. 86, caput); o Líder do Prefeito é indicado pelo próprio Prefeito (art. 86, parágrafo único). Teste: Líder do Prefeito = escolha do Prefeito, a qualquer tempo, por ofício ou e-mail. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 90",
+    "trecho": "Mediante Ofício ou por e-mail, e em qualquer época, o Prefeito poderá indicar ou substituir o seu Líder na Câmara"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 86",
+    "trecho": "O líder do Prefeito, indicado via Ofício ao Presidente da Câmara por este"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 90",
+    "termo": "primeira reunião"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 90",
+    "termo": "maioria absoluta"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-12",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Acerca das proposições, assinale a afirmativa INCORRETA, segundo o Regimento Interno da Câmara Municipal de Cristalina.",
+  "options": [
+   "Proposição é toda matéria levada a Plenário para apreciação e deliberação, ou decisão pelo Presidente da Câmara Municipal, qualquer que seja o seu objeto.",
+   "Consideram-se autores da proposição, para efeitos regimentais, todos os seus signatários.",
+   "O signatário pode retirar sua assinatura da proposição até o encerramento da discussão, ainda que ela já tenha sido apresentada em Plenário.",
+   "Todas as proposições deverão conter ementa indicativa do assunto a que se referem."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. C é a incorreta: 'Ao signatário da proposição só é lícito dela retirar sua assinatura antes da sua apresentação em Plenário' (art. 96, parágrafo único). A reproduz o art. 93; B, o art. 96, caput; D, o art. 97. Teste: retirada de assinatura tem limite — a apresentação em Plenário. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 96",
+    "trecho": "Ao signatário da proposição só é lícito dela retirar sua assinatura antes da sua apresentação em Plenário"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 93",
+    "trecho": "Proposição é toda matéria levada a Plenário para apreciação e deliberação, ou decisão pelo Presidente da Câmara Municipal, qualquer que seja o seu objeto"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 97",
+    "trecho": "Todas as proposições deverão conter ementa indicativa do assunto a que se referem"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 96",
+    "termo": "encerramento da discussão"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-13",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "A Vereadora Clara apresentou indicação sugerindo ao Prefeito de Cristalina a instalação de um posto de saúde em um distrito. A indicação foi lida e aprovada em Plenário. Segundo o Regimento Interno da Câmara Municipal de Cristalina, a partir daí,",
+  "options": [
+   "a própria Vereadora deverá entregá-la pessoalmente ao Prefeito, sem participação da Secretaria da Câmara.",
+   "a indicação será remetida à Comissão de Constituição, Legislação, Justiça e Redação Final, a quem cabe rever sua redação antes do envio.",
+   "a indicação será encaminhada tal como aprovada, vedada qualquer correção de sua redação após a aprovação.",
+   "a redação será revista e, quando for o caso, corrigida pela assessoria de gabinete da Vereadora, e a indicação será encaminhada a quem de direito, através da Secretaria da Câmara Municipal."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 126: 'As indicações, após lidas e aprovadas em Plenário, serão encaminhadas a quem de direito, através da Secretaria da Câmara Municipal'. Art. 180: a redação das indicações aprovadas 'será revista e, quando for o caso, corrigida pela assessoria de gabinete do Vereador, previamente ao seu encaminhamento pelo Presidente'. A erra: o encaminhamento é pela Secretaria, não pela Vereadora. B erra quem revê a redação (é a assessoria de gabinete, não a CCJ). C erra: a correção é prevista antes do envio. Teste: aprovada a indicação → revisão pelo gabinete → envio pela Secretaria. Modelo: Câmara Municipal de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 126",
+    "trecho": "As indicações, após lidas e aprovadas em Plenário, serão encaminhadas a quem de direito, através da Secretaria da Câmara Municipal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 180",
+    "trecho": "será revista e, quando for o caso, corrigida pela assessoria de gabinete do Vereador, previamente ao seu encaminhamento pelo Presidente da Câmara Municipal"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 180",
+    "termo": "Comissão de Constituição"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-14",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Sobre o desenvolvimento das reuniões ordinárias da Câmara Municipal de Cristalina, segundo o Regimento Interno, assinale a afirmativa correta.",
+  "options": [
+   "Aprovada a ata, o Presidente determinará ao Secretário a leitura da matéria do Expediente.",
+   "A Ordem do Dia só pode ter início após o esgotamento do tempo regimental do Expediente, ainda que não haja matéria a ser lida.",
+   "Na Ordem do Dia, a leitura da matéria destinada à discussão e votação é feita pelo Presidente da Câmara.",
+   "Os pareceres das Comissões Permanentes poderão ser incluídos na Ordem do Dia a critério do Presidente, não sendo obrigatória a sua inclusão."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 147: 'Aprovada a ata, o Presidente da Câmara Municipal determinará ao Secretário a leitura da matéria do Expediente'. B erra: 'Findo o Expediente ou, ainda, por falta de matéria, dar-se-á início à Ordem do Dia' (art. 149). C erra quem lê: 'O Secretário fará a leitura da matéria que se destinar à discussão e votação' (art. 151, parágrafo único). D erra: os pareceres 'serão obrigatoriamente incluídos na Ordem do Dia' (art. 125). Teste: quem lê é sempre o Secretário; sem matéria no Expediente, passa-se logo à Ordem do Dia. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 147",
+    "trecho": "Aprovada a ata, o Presidente da Câmara Municipal determinará ao Secretário a leitura da matéria do Expediente"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 149",
+    "trecho": "Findo o Expediente ou, ainda, por falta de matéria, dar-se-á início à Ordem do Dia"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 151",
+    "trecho": "O Secretário fará a leitura da matéria que se destinar à discussão e votação"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 125",
+    "trecho": "Os pareceres das Comissões Permanentes serão obrigatoriamente incluídos na Ordem do Dia"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-15",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Sobre as reuniões da Câmara Municipal de Cristalina realizadas por videoconferência ou outro recurso tecnológico de comunicação a distância, analise as afirmativas a seguir, conforme o Regimento Interno.\nI. Podem ocorrer quando assim exigir situação de emergência, calamidade pública ou motivo de força maior reconhecido pela Mesa Diretora, ou quando tal formato for deliberado pelo Plenário.\nII. É vedada a participação híbrida, devendo todos os Vereadores participar a distância.\nIII. Compete ao Presidente da Câmara regulamentar, por ato próprio, as disposições necessárias à boa ordem desses trabalhos.\nIV. O sistema utilizado deve garantir a identificação de cada Vereador, a transmissão simultânea de imagem e voz, a publicidade dos trabalhos e a integridade das votações.\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "I, III e IV, apenas.",
+   "II e IV, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I (§ 5º), III (§ 7º) e IV (§ 6º) do art. 136 estão corretas. II está errada: o § 6º diz 'facultada a participação híbrida quando parte dos membros estiver presencialmente na sede da Câmara Municipal'. A omite IV; C e D incluem II. Modelo: Câmara Municipal de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "trecho": "quando assim exigir situação de emergência, calamidade pública, motivo de força maior devidamente reconhecido pela Mesa Diretora, ou quando tal formato for deliberado pelo Plenário"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "trecho": "facultada a participação híbrida quando parte dos membros estiver presencialmente na sede da Câmara Municipal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "trecho": "Compete ao Presidente da Câmara Municipal regulamentar, por ato próprio"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "trecho": "deverá garantir a identificação de cada Vereador, a transmissão simultânea de imagem e voz, a publicidade dos trabalhos e a integridade das votações"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "termo": "vedada a participação"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-16",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Um temporal danificou o telhado do recinto destinado ao funcionamento da Câmara Municipal de Cristalina, impedindo a sua utilização na data marcada para a reunião ordinária. Segundo o Regimento Interno,",
+  "options": [
+   "a reunião poderá ser realizada em outro local por ato exclusivo do Presidente da Câmara, dispensada qualquer deliberação.",
+   "as reuniões ficarão suspensas até a conclusão dos reparos, pois as realizadas fora do recinto próprio são nulas em qualquer hipótese.",
+   "as reuniões poderão ser realizadas em outro local, por decisão do Plenário.",
+   "a reunião será obrigatoriamente realizada por videoconferência, vedada a realização presencial em outro local."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 138: 'Comprovada a impossibilidade de acesso àquele recinto ou qualquer outra causa que impeça a sua utilização, bem como ocorrendo motivo relevante ou de força maior, as reuniões poderão ser realizadas em outro local, por decisão do Plenário'. A erra quem decide (é o Plenário, não o Presidente sozinho). B erra: o art. 137 ressalva as exceções previstas no Regimento, e o art. 138 é uma delas. D erra: o Regimento não impõe a videoconferência nem proíbe outro local. Teste: mudança de local da reunião = decisão do Plenário. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 138",
+    "trecho": "as reuniões poderão ser realizadas em outro local, por decisão do Plenário"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 137",
+    "trecho": "observadas as exceções previstas na Lei Orgânica do Município e neste Regimento Interno"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 138",
+    "termo": "exclusivo"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 138",
+    "termo": "videoconferência"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-17",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "No dia de uma reunião ordinária da Câmara Municipal de Cristalina, verificou-se, antes do seu início, que nenhum dos membros da Mesa Diretora estava presente. Segundo o Regimento Interno, ultrapassados",
+  "options": [
+   "30 (trinta) minutos do horário de início, assumirá a Presidência o Vereador mais idoso presente, que convidará qualquer dos demais Vereadores para as funções de Secretário ad hoc.",
+   "20 (vinte) minutos do horário de início, assumirá a Presidência o Vereador mais votado presente, que designará o Secretário ad hoc.",
+   "30 (trinta) minutos do horário de início, assumirá a Presidência o líder do partido de maior bancada, e a função de Secretário caberá ao Vereador mais jovem.",
+   "15 (quinze) minutos do horário de início, a reunião será automaticamente cancelada, por falta de membro da Mesa."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 140, parágrafo único: 'Verificada, antes do início de determinada reunião, a ausência da totalidade dos membros da Mesa Diretora, e ultrapassados 30 (trinta) minutos do seu horário de início, assumirá a Presidência o Vereador mais idoso presente, que convidará quaisquer dos demais Vereadores para as funções de Secretário ad hoc'. B erra o tempo (20 min) e o critério (mais votado). C acerta o tempo, mas erra quem assume. D inventa cancelamento automático. Teste: Mesa toda ausente → 30 minutos → o mais idoso preside. Modelo: Câmara Municipal de Caratinga/MG · Oficial de Redação Legislativa · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Caratinga/MG",
+   "cargo": "Oficial de Redação Legislativa",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 140",
+    "trecho": "ultrapassados 30 (trinta) minutos do seu horário de início, assumirá a Presidência o Vereador mais idoso presente, que convidará quaisquer dos demais Vereadores para as funções de Secretário"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 140",
+    "termo": "20 (vinte)"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 140",
+    "termo": "mais votado"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 140",
+    "termo": "15 (quinze)"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 140",
+    "termo": "líder"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 140",
+    "termo": "cancelada"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-18",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Segundo o Regimento Interno da Câmara Municipal de Cristalina, fora do primeiro ano do mandato do Prefeito, o Projeto de Lei de Diretrizes Orçamentárias será encaminhado ao Poder Legislativo até o dia ______ do exercício financeiro e devolvido para sanção até o dia ______ do exercício financeiro. As lacunas são preenchidas, respectivamente, por",
+  "options": [
+   "31 de agosto; 15 de dezembro.",
+   "15 de abril; 17 de julho.",
+   "30 de abril; 30 de junho.",
+   "15 de abril; 30 de junho."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 186, § 1º: 'O Projeto de Lei de Diretrizes Orçamentárias será encaminhado ao Poder Legislativo até o dia 15 (quinze) de abril do exercício financeiro e devolvido para sanção até o dia 30 (trinta) de junho do exercício financeiro'. A traz datas típicas do orçamento anual, não da LDO. B troca a devolução (17 de julho não está no RI). C troca o envio (30 de abril). Lembre também que a sessão legislativa não é interrompida sem a aprovação da LDO (§ 3º) — por isso a devolução vem antes do recesso de julho. No 1º ano do mandato, o envio segue a data do PPA (§ 2º). Modelo: Câmara Municipal de Caratinga/MG · Oficial de Redação Legislativa · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Caratinga/MG",
+   "cargo": "Oficial de Redação Legislativa",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 186",
+    "trecho": "será encaminhado ao Poder Legislativo até o dia 15 (quinze) de abril do exercício financeiro e devolvido para sanção até o dia 30 (trinta) de junho do exercício financeiro"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 186",
+    "termo": "31 de agosto"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 186",
+    "termo": "17 de julho"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 186",
+    "termo": "30 de abril"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 186",
+    "termo": "15 de dezembro"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-19",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "A Câmara Municipal de Cristalina recebeu do Tribunal de Contas o processo das contas anuais do Prefeito, com o respectivo parecer prévio. Segundo o Regimento Interno, é correto afirmar que",
+  "options": [
+   "a Mesa Diretora somente poderá encaminhar o processo à Comissão competente depois da leitura do parecer prévio em Plenário.",
+   "se a Comissão de Orçamento, Finanças e Tributação não exarar parecer no prazo, o Presidente da Câmara designará relator especial, com prazo de 15 (quinze) dias.",
+   "a Mesa Diretora enviará o processo, no prazo máximo de 7 (sete) dias, à Comissão Permanente de Orçamento, Finanças e Tributação e comunicará ao Gestor para apresentar alegações em 30 (trinta) dias.",
+   "a Comissão de Orçamento, Finanças e Tributação terá prazo improrrogável de 30 (trinta) dias, contados do recebimento do processo, para emitir parecer."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 201, caput: a Mesa, 'independentemente da leitura dos mesmos em Plenário', determina a publicação e, 'no prazo máximo de 7 (sete) dias', envia o processo à Comissão Permanente de Orçamento, Finanças e Tributação e comunica ao Gestor para apresentar alegações 'em 30 (trinta) dias'. A erra: a leitura em Plenário é dispensada. B erra o prazo do relator especial: 13 (treze) dias (§ 2º). D erra duas vezes: o prazo da Comissão conta 'a partir da juntada das alegações do Gestor' e é 'prorrogável, a critério do seu Presidente, por igual período' (§ 1º). Teste dos números: 7 – 30 – 30(+30) – 13 – 2. Modelo: Câmara Municipal de Caratinga/MG · Oficial de Redação Legislativa · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Caratinga/MG",
+   "cargo": "Oficial de Redação Legislativa",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 201",
+    "trecho": "no prazo máximo de 7 (sete) dias, enviá-los-á à Comissão Permanente de Orçamento, Finanças e Tributação"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 201",
+    "trecho": "para apresentar suas alegações sobre o referido Parecer Prévio do Tribunal, em 30 (trinta) dias"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 201",
+    "trecho": "que terá o prazo de 13 (treze) dias"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 201",
+    "trecho": "independentemente da leitura dos mesmos em Plenário"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 201",
+    "termo": "15 (quinze)"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 201",
+    "termo": "improrrogável"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-20",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Sobre a fiscalização financeira e orçamentária, segundo o Regimento Interno da Câmara Municipal de Cristalina, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O controle externo da fiscalização financeira e orçamentária será exercido pela Câmara Municipal, com auxílio do Tribunal de Contas.",
+   "A Comissão de Orçamento, Finanças e Tributação poderá solicitar esclarecimentos ao Prefeito, mas não ao Presidente da Câmara Municipal, cujas contas são examinadas apenas pelo Tribunal de Contas.",
+   "A Mesa Diretora enviará suas contas anuais, referentes ao exercício anterior, para consolidação junto às do Executivo, sem prejuízo das prestações de contas em separado exigidas pela Lei de Responsabilidade Fiscal.",
+   "A Comissão de Orçamento, Finanças e Tributação poderá vistoriar obras e serviços e examinar processos, documentos e papéis nas repartições da Prefeitura e da Câmara Municipal."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. B é a incorreta: o art. 203 permite à Comissão de Orçamento, Finanças e Tributação 'solicitar esclarecimentos ao Prefeito e ao Presidente da Câmara Municipal, para aclarar partes obscuras'. A reproduz o art. 199; C, o art. 200; D, o art. 203. Teste: a Comissão fiscaliza as duas casas — Prefeitura e Câmara. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 203",
+    "trecho": "solicitar esclarecimentos ao Prefeito e ao Presidente da Câmara Municipal, para aclarar partes obscuras"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 199",
+    "trecho": "O controle externo da fiscalização financeira e orçamentária será exercido pela Câmara Municipal, com auxílio do Tribunal de Contas"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 200",
+    "trecho": "enviará suas contas anuais, referentes ao exercício anterior, para consolidação junto às do Executivo"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-21",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Sobre os princípios que asseguram a legitimidade na elaboração de norma legal, previstos no Regimento Interno da Câmara Municipal de Cristalina, analise as afirmativas a seguir.\nI. É nula qualquer decisão que contrarie norma regimental.\nII. O acordo de lideranças prevalece sobre norma regimental sempre que aprovado pela maioria absoluta dos membros da Casa.\nIII. Os casos omissos são decididos de acordo com a analogia e os princípios gerais de Direito.\nIV. A transgressão de qualquer desses princípios poderá ser denunciada mediante questão de ordem.\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "II e IV, apenas.",
+   "I, II e III, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I (art. 208, IV), III (art. 208, VI) e IV (art. 209) estão corretas. II está errada: o art. 208, III, afirma a 'impossibilidade de prevalência sobre norma regimental de acordo de lideranças ou decisão de Plenário, exceto quando tomada por unanimidade, mediante voto nominal, resguardado o quórum mínimo de 2/3 (dois terços) dos votos dos membros da Casa' — não basta maioria absoluta. A omite IV; B e C incluem II. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 208",
+    "trecho": "nulidade de qualquer decisão que contrarie norma regimental"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 208",
+    "trecho": "exceto quando tomada por unanimidade, mediante voto nominal, resguardado o quórum mínimo de 2/3 (dois terços) dos votos dos membros da Casa"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 208",
+    "trecho": "decisão dos casos omissos de acordo com a analogia e os princípios gerais de Direito"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 209",
+    "trecho": "A transgressão de qualquer desses princípios poderá ser denunciada mediante questão de ordem"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 208",
+    "termo": "maioria absoluta"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-22",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Acerca dos precedentes regimentais, segundo o Regimento Interno da Câmara Municipal de Cristalina, analise as afirmativas.\nI. As interpretações do Regimento feitas pelo Presidente da Câmara sobre assunto controverso constituirão precedentes, desde que por ele declaradas como tal, por iniciativa própria ou a requerimento de qualquer Vereador.\nII. Ao final de cada sessão legislativa, a Mesa Diretora fará a consolidação das modificações feitas no Regimento e dos precedentes regimentais, publicando-se em separata.\nIII. Os casos não previstos no Regimento serão resolvidos soberanamente pelo Presidente da Câmara, e essa decisão não constitui precedente.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta (art. 211, caput). II está correta (art. 211, § 2º). III está errada duas vezes: 'Os casos não previstos neste Regimento Interno serão resolvidos soberanamente pelo Plenário, e as soluções constituirão precedentes regimentais' (art. 212). B, C e D incluem III. Teste: interpretação de assunto controverso = Presidente (se declarar precedente); caso não previsto = Plenário (sempre vira precedente). Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 211",
+    "trecho": "constituirão precedentes, desde que por ele declaradas como tal, por iniciativa própria ou a requerimento de qualquer Vereador"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 211",
+    "trecho": "Ao final de cada sessão legislativa, a Mesa Diretora fará a consolidação de todas as modificações feitas neste Regimento Interno, bem como dos precedentes regimentais, publicando-se em separata"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 212",
+    "trecho": "Os casos não previstos neste Regimento Interno serão resolvidos soberanamente pelo Plenário, e as soluções constituirão precedentes regimentais"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-23",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "O Vereador Lucas, no exercício do mandato, precisa analisar os documentos de um processo legislativo guardado na Secretaria da Câmara Municipal de Cristalina e pretende levá-los ao seu gabinete. Segundo o Regimento Interno,",
+  "options": [
+   "o exame da documentação independe de requerimento, e a retirada pode ser feita livremente pelo prazo de 30 (trinta) dias.",
+   "a retirada da documentação depende de deliberação do Plenário, por maioria simples.",
+   "a retirada depende de despacho do Presidente da Câmara e, se autorizada, será feita mediante registro em livro próprio, pelo prazo máximo de 15 (quinze) dias.",
+   "o exame só poderá ocorrer fora do horário de expediente da Secretaria, para não prejudicar os trabalhos administrativos."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 220, § 1º: 'A retirada da documentação prevista neste artigo dependerá de despacho do Presidente da Câmara Municipal e, caso autorizada, deverá ser feita mediante registro lançado em livro próprio e pelo prazo máximo de 15 (quinze) dias'. A erra: o exame exige 'requerimento escrito dirigido ao Presidente' (caput) e o prazo é de 15 dias. B erra quem decide (Presidente, não Plenário). D inverte o caput: o exame é 'dentro do horário de expediente da Secretaria'. Teste: requerimento escrito → despacho do Presidente → livro → até 15 dias. Modelo: Câmara Municipal de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 220",
+    "trecho": "dependerá de despacho do Presidente da Câmara Municipal e, caso autorizada, deverá ser feita mediante registro lançado em livro próprio e pelo prazo máximo de 15 (quinze) dias"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 220",
+    "trecho": "dentro do horário de expediente da Secretaria da Câmara Municipal, mediante requerimento escrito dirigido ao Presidente da Câmara"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 220",
+    "termo": "30 (trinta)"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 220",
+    "termo": "maioria simples"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 220",
+    "termo": "fora do horário"
+   }
+  ]
+ },
+ {
+  "id": "legislacao02-24",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_417",
+  "tipo": "abcd",
+  "text": "Segundo o Regimento Interno da Câmara Municipal de Cristalina (Resolução nº 226/2026), é facultada a cessão do Plenário da Câmara Municipal nos casos a seguir, EXCETO:",
+  "options": [
+   "aos Partidos Políticos, quando de suas convenções ou atividades afins.",
+   "para eventos que exijam procedimentos técnico-científicos, desde que haja interesse público.",
+   "para a realização de congressos, cursos e seminários, cujo interesse público se configure.",
+   "às entidades, associações e sindicatos, desde que oficialmente reconhecidos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 222, § 1º, diz: 'Fica vedada a cessão da Câmara Municipal para eventos que exijam procedimentos técnico-científicos, incompatíveis com as dependências do Legislativo' — a vedação não tem exceção por interesse público. A, C e D reproduzem os incisos I, III e IV do art. 222. Teste: o interesse público só aparece no inciso III (congressos, cursos e seminários). Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regimento Interno da Câmara de Cristalina",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 222",
+    "trecho": "Fica vedada a cessão da Câmara Municipal para eventos que exijam procedimentos técnico-científicos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 222",
+    "trecho": "I – aos Partidos Políticos, quando de suas convenções ou atividades afins"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 222",
+    "trecho": "IV – às entidades, associações e sindicatos, desde que oficialmente reconhecidos"
+   }
+  ]
+ }
+]

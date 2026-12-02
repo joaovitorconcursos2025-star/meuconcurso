@@ -1,0 +1,842 @@
+[
+ {
+  "id": "portugues02-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Em “O prefeito encaminhou, na manhã de ontem, o projeto de lei à Câmara.”, as vírgulas isolam",
+  "options": [
+   "um adjunto adverbial de tempo intercalado entre o verbo e seus complementos.",
+   "um aposto explicativo que se refere ao substantivo “prefeito”.",
+   "uma oração subordinada adverbial temporal intercalada.",
+   "um vocativo deslocado para o meio da oração."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. “na manhã de ontem” indica QUANDO (adjunto adverbial de tempo) e foi deslocado para o meio da oração, entre o verbo “encaminhou” e os complementos; termo adverbial intercalado vai entre vírgulas. Teste: devolva-o ao fim (“encaminhou o projeto à Câmara na manhã de ontem”) — a frase continua íntegra. B erra: aposto explica um substantivo; aqui não há referência a “prefeito”. C erra: não há verbo no trecho, logo não é oração. D erra: vocativo é chamamento a um interlocutor. Modelo: Câmara Municipal de Pouso Alegre/MG · Procurador · 2023 — https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vírgula: adjunto adverbial intercalado",
+  "modelo": {
+   "orgao": "Câmara Municipal de Pouso Alegre/MG",
+   "cargo": "Procurador",
+   "ano": "2023",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "Isola-se por vírgulas o adjunto adverbial deslocado/intercalado na oração, sobretudo quando se interpõe entre o verbo e seus complementos."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "No período “Os documentos, se forem entregues até sexta-feira, serão analisados pela comissão.”, as vírgulas isolam",
+  "options": [
+   "um adjunto adverbial de tempo intercalado.",
+   "uma oração subordinada adverbial condicional intercalada.",
+   "uma oração subordinada adjetiva explicativa.",
+   "uma oração coordenada sindética explicativa."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O trecho tem verbo (“forem entregues”), então é ORAÇÃO, e é introduzido por “se”, que expressa condição: oração subordinada adverbial condicional, intercalada entre o sujeito “Os documentos” e o verbo “serão analisados”; a oração adverbial intercalada isola-se por vírgulas. Teste: troque “se” por “caso” (“caso sejam entregues”) — o sentido de condição se mantém. A erra: adjunto adverbial não tem verbo. C erra: adjetiva começa por pronome relativo (“que”, “o qual”), não por “se”. D erra: coordenada explicativa (“pois”, “porque”) não fica intercalada no meio de outra oração nem expressa condição. Modelo: Câmara de Itajubá/MG · Contador Público · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109989/instituto-consulplan-2024-camara-de-itajuba-mg-contador-publico-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vírgula: oração adverbial condicional intercalada",
+  "modelo": {
+   "orgao": "Câmara de Itajubá/MG",
+   "cargo": "Contador Público",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109989/instituto-consulplan-2024-camara-de-itajuba-mg-contador-publico-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "Isola-se por vírgulas a oração subordinada adverbial intercalada; o conectivo “se” com valor de condição introduz oração adverbial condicional."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Em “Encerrada a votação, o presidente proclamou o resultado.”, a vírgula separa",
+  "options": [
+   "um adjunto adverbial de modo anteposto ao verbo.",
+   "o sujeito “Encerrada a votação” do seu predicado.",
+   "um aposto anteposto ao substantivo “presidente”.",
+   "uma oração subordinada reduzida de particípio anteposta à oração principal."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. “Encerrada a votação” tem verbo no particípio (“encerrada”), sem conectivo: é oração reduzida de particípio, de valor adverbial (tempo: “Quando a votação foi encerrada”), anteposta à principal; oração adverbial anteposta separa-se por vírgula. Teste: desenvolva a reduzida — “Depois que a votação foi encerrada, o presidente…”. A erra: há verbo, então é oração, não simples adjunto. B erra: o sujeito de “proclamou” é “o presidente”; além disso, vírgula entre sujeito e verbo seria erro. C erra: aposto explica um substantivo; o trecho indica a circunstância de tempo da ação. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vírgula: oração reduzida de particípio anteposta",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "A oração subordinada adverbial (inclusive a reduzida de particípio ou gerúndio) anteposta à principal separa-se desta por vírgula."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Em “A proposta recebeu parecer favorável, mas não foi incluída na pauta.”, a vírgula antes de “mas”",
+  "options": [
+   "separa uma oração subordinada adverbial concessiva.",
+   "isola um aposto que explica o termo “parecer favorável”.",
+   "separa uma oração coordenada sindética adversativa.",
+   "é obrigatória porque as duas orações têm sujeitos diferentes."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. “mas” é conjunção coordenativa adversativa (ideia de oposição); a oração que ela introduz é coordenada sindética adversativa, e as coordenadas adversativas separam-se por vírgula. Teste: troque “mas” por “porém” ou “contudo” — o sentido de oposição se mantém. A erra: concessiva é subordinada, introduzida por “embora”, “ainda que”. B erra: há verbo (“foi incluída”), logo é oração, não aposto. D erra o motivo: as duas orações têm o MESMO sujeito (“a proposta”); a vírgula se deve à adversativa, não a sujeitos diferentes. Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vírgula: coordenada adversativa",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "As orações coordenadas sindéticas adversativas (mas, porém, contudo, todavia, entretanto) separam-se por vírgula."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Em “Os servidores devem chegar cedo amanhã, pois a sessão começará às oito horas.”, a vírgula antes de “pois” separa",
+  "options": [
+   "uma oração coordenada sindética conclusiva.",
+   "uma oração coordenada sindética explicativa.",
+   "uma oração subordinada adjetiva explicativa.",
+   "um adjunto adverbial de tempo deslocado."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A oração com “pois”, aqui antes do verbo, justifica o que se disse antes (por que devem chegar cedo): é coordenada sindética explicativa, separada por vírgula. Teste: pergunte “por quê?” à primeira oração — a segunda responde, explicando-a. A erra: “pois” só é conclusivo quando vem DEPOIS do verbo, entre vírgulas (“A sessão começará cedo; devem, pois, chegar cedo”). C erra: adjetiva explicativa começa por pronome relativo (“que”, “a qual”) e se refere a um substantivo. D erra: há verbo (“começará”), logo é oração. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vírgula: coordenada explicativa",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "As orações coordenadas sindéticas explicativas (pois anteposto ao verbo, porque, que) separam-se por vírgula; “pois” posposto ao verbo tem valor conclusivo."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "No período “O candidato estudou, e revisou, e treinou, e foi aprovado.”, as vírgulas antes de cada “e”",
+  "options": [
+   "marcam a repetição enfática da conjunção “e” (polissíndeto) entre orações coordenadas.",
+   "constituem erro, pois a norma-padrão proíbe vírgula antes da conjunção “e”.",
+   "separam orações subordinadas que exercem a mesma função sintática.",
+   "indicam a omissão de um verbo já expresso anteriormente."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Quando a conjunção “e” se repete com ênfase (polissíndeto), a norma admite a vírgula antes de cada “e”; as orações (cada uma com seu verbo) são coordenadas sindéticas aditivas. B erra: a vírgula antes de “e” é aceita em casos como o polissíndeto e orações com sujeitos diferentes; não há proibição absoluta. C erra: orações ligadas por “e” são coordenadas, não subordinadas. D erra: nenhum verbo foi omitido; cada oração tem o seu (estudou, revisou, treinou, foi aprovado). Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vírgula antes de “e”: polissíndeto",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "Admite-se vírgula antes da conjunção “e” quando ela se repete enfaticamente (polissíndeto) e quando une orações de sujeitos diferentes."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-07",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Em um ofício da Câmara, lê-se a data “Cristalina, 2 de dezembro de 2026.”. A vírgula após “Cristalina”",
+  "options": [
+   "isola um aposto explicativo do nome do município.",
+   "isola um vocativo dirigido ao município.",
+   "separa, conforme o uso em datas, o nome do lugar da data.",
+   "separa o sujeito “Cristalina” do seu predicado."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Na indicação de datas, a vírgula separa o nome do lugar da data (“Cristalina, 2 de dezembro de 2026”); é emprego convencional, registrado na gramática. A erra: “2 de dezembro de 2026” não explica nem identifica o município; indica o momento. B erra: não há chamamento a um interlocutor. D erra: a data não é oração; não há sujeito nem predicado — e, ainda que houvesse, vírgula entre sujeito e verbo seria erro. Modelo: Câmara de Itajubá/MG · Contador Público · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109989/instituto-consulplan-2024-camara-de-itajuba-mg-contador-publico-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vírgula em datas",
+  "modelo": {
+   "orgao": "Câmara de Itajubá/MG",
+   "cargo": "Contador Público",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109989/instituto-consulplan-2024-camara-de-itajuba-mg-contador-publico-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "Nas datas, emprega-se vírgula para separar o nome do lugar (“Cristalina, 2 de dezembro de 2026”)."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-08",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Em “A sessão foi suspensa, ou seja, os trabalhos só serão retomados amanhã.”, as vírgulas que isolam “ou seja” justificam-se porque a expressão",
+  "options": [
+   "é uma conjunção adversativa deslocada para o meio da oração.",
+   "funciona como vocativo dirigido aos leitores.",
+   "é um adjunto adverbial de lugar anteposto ao verbo.",
+   "tem valor explicativo e introduz um esclarecimento do que foi dito."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Expressões explicativas ou retificativas — “isto é”, “ou seja”, “a saber”, “por exemplo”, “aliás” — isolam-se por vírgulas. Teste: troque por “isto é” — o sentido de esclarecimento permanece. A erra: “ou seja” não indica oposição. B erra: não há chamamento de interlocutor. C erra: “ou seja” não indica lugar e não é adjunto adverbial. Modelo: Câmara Municipal de Pouso Alegre/MG · Procurador · 2023 — https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vírgula: expressão explicativa “ou seja”",
+  "modelo": {
+   "orgao": "Câmara Municipal de Pouso Alegre/MG",
+   "cargo": "Procurador",
+   "ano": "2023",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "Isolam-se por vírgulas as expressões explicativas ou corretivas, como isto é, ou seja, a saber, por exemplo, aliás."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-09",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Leia: “Na última segunda-feira, a Comissão de Finanças, órgão técnico da Câmara, analisou o orçamento, discutiu as emendas e, como o prazo era curto, adiou a votação.” Assinale a afirmativa INCORRETA.",
+  "options": [
+   "A vírgula após “segunda-feira” separa um adjunto adverbial anteposto.",
+   "As vírgulas que isolam “órgão técnico da Câmara” marcam um aposto explicativo.",
+   "As vírgulas que isolam “como o prazo era curto” marcam uma oração subordinada adverbial intercalada.",
+   "A vírgula após “orçamento” isola um aposto que explica o substantivo “orçamento”."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A afirmativa INCORRETA é a D: “discutiu as emendas” tem verbo; é ORAÇÃO coordenada assindética (sem conectivo) à anterior (“analisou o orçamento”), não aposto. Teste: tem verbo? então é oração. A está correta: “Na última segunda-feira” é adjunto adverbial de tempo anteposto. B está correta: “órgão técnico da Câmara” explica quem é “a Comissão de Finanças” (aposto). C está correta: “como o prazo era curto” é oração adverbial (causal) intercalada entre “e” e “adiou”. Modelo: Câmara Municipal de Caratinga/MG · Controlador Interno · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/107842/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-controlador-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vírgula: justificativas em período longo (INCORRETA)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Caratinga/MG",
+   "cargo": "Controlador Interno",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/107842/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-controlador-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "Separam-se por vírgula: o adjunto adverbial anteposto, o aposto explicativo, a oração adverbial intercalada e as orações coordenadas assindéticas."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-10",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Considere o período: “Embora o plenário estivesse lotado, o presidente, Dr. Lima, manteve, com serenidade, a ordem dos trabalhos.”\nI. A vírgula após “lotado” separa uma oração subordinada adverbial concessiva anteposta à principal.\nII. As vírgulas que isolam “Dr. Lima” marcam um vocativo.\nIII. As vírgulas que isolam “com serenidade” marcam um adjunto adverbial de modo intercalado.\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, apenas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta: “Embora…” é oração concessiva anteposta, separada por vírgula. III está correta: “com serenidade” indica o modo e está intercalado entre o verbo e o objeto. II está errada: “Dr. Lima” identifica “o presidente”, é aposto; vocativo seria chamamento (“Dr. Lima, mantenha a ordem”). Teste do vocativo: a frase se dirige à pessoa? Aqui não. Por isso B e C (que incluem II) e D (que omite III) erram. Modelo: Câmara Municipal de Pouso Alegre/MG · Analista de Licitação · 2023 — https://arquivos.qconcursos.com/prova/arquivo_prova/97963/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-analista-de-licitacao-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vírgula: assertivas sobre período com concessiva",
+  "modelo": {
+   "orgao": "Câmara Municipal de Pouso Alegre/MG",
+   "cargo": "Analista de Licitação",
+   "ano": "2023",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/97963/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-analista-de-licitacao-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "Separam-se por vírgula a oração adverbial anteposta, o aposto explicativo e o adjunto adverbial intercalado; o vocativo é o termo de chamamento do interlocutor."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-11",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Assinale a frase que apresenta ERRO de pontuação, de acordo com a norma-padrão.",
+  "options": [
+   "Ontem à noite, a Câmara aprovou o orçamento do próximo ano.",
+   "O relatório, concluído na véspera, foi lido em plenário.",
+   "O secretário comunicou, aos servidores a mudança de horário.",
+   "Os vereadores votaram; a população, porém, não acompanhou a sessão."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Não se separa o verbo de seus complementos por vírgula. Em C, a vírgula isolada separa “comunicou” do objeto indireto “aos servidores” (e do objeto direto “a mudança de horário”): erro. Teste: leia só “sujeito + verbo + complementos” — se a vírgula cai no meio desse bloco sem um termo intercalado entre duas vírgulas, está errada. A está correta: adjunto adverbial anteposto. B está correta: termo explicativo intercalado entre duas vírgulas. D está correta: ponto e vírgula entre orações e “porém” deslocado entre vírgulas. Modelo: Câmara Municipal de Pouso Alegre/MG · Procurador · 2023 — https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vírgula proibida: entre verbo e complemento",
+  "modelo": {
+   "orgao": "Câmara Municipal de Pouso Alegre/MG",
+   "cargo": "Procurador",
+   "ano": "2023",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "Não se separa por vírgula o verbo de seus complementos (objeto direto e indireto), salvo quando há termo intercalado isolado por duas vírgulas."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-12",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa corretamente pontuada, segundo a norma-padrão.",
+  "options": [
+   "Quem não registrar o ponto, terá a falta anotada na ficha funcional.",
+   "Quem não registrar o ponto terá a falta anotada na ficha funcional.",
+   "Os servidores que não registrarem o ponto, terão a falta anotada.",
+   "É necessário, que todos os servidores registrem o ponto."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Não se separa o sujeito do verbo, nem quando o sujeito é longo ou é uma oração. Em B, “Quem não registrar o ponto” é o sujeito de “terá”, sem vírgula: correto. Teste: troque o sujeito por “Ele” — “Ele terá a falta anotada” — ninguém poria vírgula. A erra: vírgula entre o sujeito oracional e “terá”. C erra: vírgula entre o sujeito “Os servidores que não registrarem o ponto” (com oração restritiva) e o verbo “terão”. D erra: “que todos… registrem o ponto” é oração subjetiva (sujeito de “É necessário”) e não se separa da principal por vírgula. Modelo: Câmara Municipal de Pouso Alegre/MG · Procurador · 2023 — https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vírgula proibida: sujeito oracional",
+  "modelo": {
+   "orgao": "Câmara Municipal de Pouso Alegre/MG",
+   "cargo": "Procurador",
+   "ano": "2023",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "Não se separa por vírgula o sujeito do predicado, ainda que o sujeito seja extenso ou oracional; a oração subordinada substantiva subjetiva também não se separa da principal."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-13",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Uma das frases abaixo separa indevidamente um nome de seu complemento por vírgula. Assinale a frase com ERRO de pontuação.",
+  "options": [
+   "A Câmara reconheceu a necessidade, de reformar o plenário.",
+   "A reforma do plenário, prevista há anos, foi enfim aprovada.",
+   "Por falta de verba, a reforma foi adiada no ano passado.",
+   "A reforma, contudo, ficou para o próximo exercício."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Não se separa um nome do seu complemento nominal. Em A, “de reformar o plenário” completa o sentido de “necessidade” (necessidade de quê?): a vírgula entre eles é erro. Teste: se o termo responde “de quê?” ao nome anterior, ele é complemento e fica colado. B está correta: termo explicativo intercalado entre duas vírgulas. C está correta: adjunto adverbial de causa anteposto. D está correta: conjunção adversativa deslocada entre vírgulas. Modelo: Câmara Municipal de Pouso Alegre/MG · Procurador · 2023 — https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vírgula proibida: nome e complemento nominal",
+  "modelo": {
+   "orgao": "Câmara Municipal de Pouso Alegre/MG",
+   "cargo": "Procurador",
+   "ano": "2023",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "Não se separa por vírgula o nome (substantivo, adjetivo, advérbio) de seu complemento nominal."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-14",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Analise as frases quanto à pontuação.\nI. Os candidatos aprovados no concurso, serão convocados em janeiro.\nII. O edital prevê, duas etapas de avaliação.\nIII. Durante o recesso, os prazos ficam suspensos.\nIV. Os candidatos, aprovados no concurso serão convocados em janeiro.\nEstá(ão) de acordo com a norma-padrão apenas",
+  "options": [
+   "I e III.",
+   "II e IV.",
+   "III e IV.",
+   "III."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Só III está correta: adjunto adverbial anteposto (“Durante o recesso”) separado por vírgula. I erra: vírgula entre o sujeito (“Os candidatos aprovados no concurso”) e o verbo “serão convocados”. II erra: vírgula entre o verbo “prevê” e o objeto direto “duas etapas”. IV erra: termo intercalado exige DUAS vírgulas; com uma só, a vírgula fica, na prática, separando sujeito e verbo (ou se isola “aprovados no concurso” dos dois lados, ou não se usa vírgula). Teste: abra e feche — termo intercalado tem vírgula antes e depois. Por isso A, B e C erram. Modelo: Câmara Municipal de Pouso Alegre/MG · Analista de Licitação · 2023 — https://arquivos.qconcursos.com/prova/arquivo_prova/97963/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-analista-de-licitacao-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vírgula proibida: análise de frases",
+  "modelo": {
+   "orgao": "Câmara Municipal de Pouso Alegre/MG",
+   "cargo": "Analista de Licitação",
+   "ano": "2023",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/97963/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-analista-de-licitacao-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "Não se separa por vírgula o sujeito do verbo nem o verbo do complemento; o termo intercalado isola-se por duas vírgulas (uma antes e outra depois)."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-15",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Considere o período: “Durante a reunião de ontem o diretor de pessoal apresentou aos vereadores o novo plano de cargos.” Assinale a reescrita que mantém a correção gramatical quanto à pontuação.",
+  "options": [
+   "Durante a reunião de ontem o diretor de pessoal, apresentou aos vereadores o novo plano de cargos.",
+   "O diretor de pessoal apresentou aos vereadores, durante a reunião de ontem, o novo plano de cargos.",
+   "O diretor de pessoal apresentou, aos vereadores o novo plano de cargos durante a reunião de ontem.",
+   "Durante, a reunião de ontem, o diretor de pessoal apresentou aos vereadores o novo plano de cargos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Em B, o adjunto adverbial de tempo (“durante a reunião de ontem”) foi deslocado para o meio da oração e isolado por duas vírgulas: correto. A erra: vírgula entre o sujeito (“o diretor de pessoal”) e o verbo. C erra: vírgula única entre o verbo “apresentou” e seus complementos. D erra: a vírgula após “Durante” separa a preposição do termo que ela introduz. Teste: termo deslocado = vírgula antes e depois; nunca vírgula sozinha entre sujeito, verbo e complemento. Modelo: Câmara Municipal de Pouso Alegre/MG · Procurador · 2023 — https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Reescrita: deslocamento do adjunto adverbial",
+  "modelo": {
+   "orgao": "Câmara Municipal de Pouso Alegre/MG",
+   "cargo": "Procurador",
+   "ano": "2023",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "O adjunto adverbial deslocado para o meio da oração isola-se por vírgulas; não se separa sujeito de verbo, verbo de complemento, nem preposição do termo que ela rege."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-16",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Considere as frases:\nI. Não, aprove o requerimento.\nII. Não aprove o requerimento.\nÉ correto afirmar que",
+  "options": [
+   "as duas frases têm o mesmo sentido, pois a vírgula após “Não” é facultativa.",
+   "em I, “Não” é vocativo dirigido ao interlocutor.",
+   "em I, o “Não” responde negativamente a algo dito antes e a ordem é aprovar; em II, a ordem é não aprovar.",
+   "II contém erro de pontuação, pois falta vírgula após “Não”."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Em I, a vírgula separa o advérbio de negação usado como resposta (“Não” = “não é isso”) e, em seguida, vem a ordem afirmativa: aprovar. Em II, sem vírgula, “não” nega o verbo: a ordem é NÃO aprovar. Teste: leia I como “Não. Aprove.” A erra: a vírgula muda o sentido, não é facultativa aqui. B erra: vocativo é chamamento de alguém; “Não” é advérbio. D erra: II está correta; a negação junto do verbo dispensa vírgula. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sentido: “Não,” × “Não”",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "A vírgula separa o advérbio de afirmação ou negação usado como resposta (“Não, …”, “Sim, …”); sua presença ou ausência pode alterar o sentido do enunciado."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-17",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Considere as frases:\nI. O secretário, afirmou o diretor, cometeu um erro.\nII. O secretário afirmou: o diretor cometeu um erro.\nQuanto ao sentido, é correto afirmar que",
+  "options": [
+   "em ambas, quem cometeu o erro foi o diretor.",
+   "em I, quem faz a afirmação é o secretário.",
+   "em I, o diretor atribui o erro ao secretário; em II, o secretário atribui o erro ao diretor.",
+   "em ambas, quem cometeu o erro foi o secretário."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Em I, “afirmou o diretor” é oração intercalada (de citação), isolada por vírgulas: o diretor é quem fala, e o sujeito de “cometeu” é “O secretário”. Em II, “O secretário” é o sujeito de “afirmou”, e os dois-pontos introduzem o que ele disse: o diretor cometeu o erro. Teste: retire o trecho entre vírgulas de I — sobra “O secretário cometeu um erro”. A e D erram por igualar frases de sentidos opostos. B erra: em I quem afirma é o diretor. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sentido: oração intercalada de citação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "Isolam-se por vírgulas as orações intercaladas (como as de citação: “disse ele”, “afirmou o diretor”); os dois-pontos introduzem a fala ou citação; a mudança na pontuação altera quem diz o quê."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-18",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Considere as frases:\nI. Paulo, o diretor chegou.\nII. Paulo, o diretor, chegou.\nÉ correto afirmar que",
+  "options": [
+   "em I, “Paulo” é vocativo e alguém informa a Paulo que o diretor chegou; em II, “o diretor” é aposto de “Paulo”, que é quem chegou.",
+   "as duas frases informam que Paulo chegou.",
+   "em I, “o diretor” é aposto de “Paulo”.",
+   "em II, “Paulo” é vocativo e o diretor é quem chegou."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Em I, há uma vírgula só: “Paulo” é vocativo (chamamento) e “o diretor” é o sujeito de “chegou”. Em II, “o diretor” está entre duas vírgulas: é aposto que explica quem é Paulo, e o sujeito de “chegou” é “Paulo”. Teste: retire o trecho entre vírgulas de II — “Paulo chegou”. B erra: em I quem chegou foi o diretor. C erra: em I, “o diretor” não está isolado por duas vírgulas; é sujeito. D erra: em II, “Paulo” é sujeito com aposto, não vocativo. Modelo: Prefeitura de Miracema/RJ · Médico Clínico Geral · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/103136/instituto-consulplan-2024-prefeitura-de-miracema-rj-medico-clinico-geral-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sentido: vocativo × aposto",
+  "modelo": {
+   "orgao": "Prefeitura de Miracema/RJ",
+   "cargo": "Médico Clínico Geral",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/103136/instituto-consulplan-2024-prefeitura-de-miracema-rj-medico-clinico-geral-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "O vocativo separa-se por vírgula; o aposto explicativo isola-se por vírgulas (antes e depois); o número e a posição das vírgulas determinam a função de cada termo."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-19",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Em “O edital exige: diploma de nível superior, reconhecido pelo MEC; registro no conselho profissional, quando houver; e certidões negativas, emitidas há menos de 30 dias.”, os pontos e vírgulas foram empregados para",
+  "options": [
+   "indicar pausa mais longa que a do ponto final.",
+   "separar orações subordinadas adverbiais.",
+   "substituir dois-pontos, que poderiam ser usados no lugar de cada um deles.",
+   "separar itens de uma enumeração que já contêm vírgulas internas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O ponto e vírgula separa os itens de uma enumeração quando eles já trazem vírgulas internas (“diploma…, reconhecido…”), evitando confusão entre os níveis de separação; é o mesmo uso dos incisos de leis. A erra: o ponto e vírgula marca pausa intermediária, menor que a do ponto. B erra: os itens são termos nominais (sem verbo principal), não orações adverbiais. C erra: dois-pontos introduzem enumeração ou explicação; não servem para separar itens entre si. Modelo: Câmara de Itajubá/MG · Contador Público · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109989/instituto-consulplan-2024-camara-de-itajuba-mg-contador-publico-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Ponto e vírgula: enumeração com vírgulas internas",
+  "modelo": {
+   "orgao": "Câmara de Itajubá/MG",
+   "cargo": "Contador Público",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109989/instituto-consulplan-2024-camara-de-itajuba-mg-contador-publico-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "O ponto e vírgula separa itens de enumeração que já contêm vírgulas, bem como orações coordenadas extensas; marca pausa maior que a vírgula e menor que o ponto."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbetes de pontuação",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao",
+    "regra": "O ponto e vírgula separa itens de enumeração que já contêm vírgulas, bem como orações coordenadas extensas; marca pausa maior que a vírgula e menor que o ponto."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-20",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Em “O presidente deu uma única ordem: ninguém sai antes do fim da votação.”, os dois-pontos introduzem",
+  "options": [
+   "uma enumeração de termos de mesma função sintática.",
+   "um esclarecimento do que foi anunciado em “uma única ordem”.",
+   "um vocativo dirigido aos vereadores.",
+   "uma oração subordinada adjetiva restritiva."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Os dois-pontos anunciam um esclarecimento, uma explicação ou um desenvolvimento do que veio antes: a oração seguinte diz QUAL era “a única ordem”. Teste: dá para inserir “a saber” ou “isto é” no lugar dos dois-pontos. A erra: há um só conteúdo, não uma série de termos. C erra: não há chamamento a interlocutor. D erra: oração adjetiva começa por pronome relativo e não se introduz por dois-pontos. Modelo: Câmara de Itajubá/MG · Contador Público · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109989/instituto-consulplan-2024-camara-de-itajuba-mg-contador-publico-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Dois-pontos: esclarecimento",
+  "modelo": {
+   "orgao": "Câmara de Itajubá/MG",
+   "cargo": "Contador Público",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109989/instituto-consulplan-2024-camara-de-itajuba-mg-contador-publico-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "Os dois-pontos anunciam citação, enumeração ou esclarecimento/explicação do que se disse antes."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbetes de pontuação",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao",
+    "regra": "Os dois-pontos anunciam citação, enumeração ou esclarecimento/explicação do que se disse antes."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-21",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Em “A servidora — que trabalhava na Câmara havia vinte anos — despediu-se dos colegas.”, os travessões",
+  "options": [
+   "indicam a mudança de interlocutor em um diálogo.",
+   "constituem erro, pois o travessão só pode iniciar a fala de personagens.",
+   "isolam uma oração restritiva, que limita o sentido de “servidora”.",
+   "isolam uma oração explicativa intercalada e poderiam ser substituídos por vírgulas sem erro gramatical."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O travessão duplo isola termos ou orações intercaladas, dando-lhes destaque; equivale, nesse uso, às vírgulas (ou aos parênteses). A oração “que trabalhava na Câmara havia vinte anos” é adjetiva explicativa (acrescenta informação sobre a servidora já identificada). A erra: não há diálogo. B erra: o travessão também serve para isolar intercalações. C erra: a restritiva não se isola por sinais de pontuação; aqui a oração explica, não restringe. Modelo: Câmara de Itajubá/MG · Contador Público · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109989/instituto-consulplan-2024-camara-de-itajuba-mg-contador-publico-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Travessão duplo: intercalação",
+  "modelo": {
+   "orgao": "Câmara de Itajubá/MG",
+   "cargo": "Contador Público",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109989/instituto-consulplan-2024-camara-de-itajuba-mg-contador-publico-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "O travessão duplo isola palavras ou orações intercaladas que se quer destacar, podendo ser substituído por vírgulas ou parênteses; também marca a mudança de interlocutor no diálogo."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbetes de pontuação",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao",
+    "regra": "O travessão duplo isola palavras ou orações intercaladas que se quer destacar, podendo ser substituído por vírgulas ou parênteses; também marca a mudança de interlocutor no diálogo."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-22",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Em “O parecer conclui que a proposta ‘atende aos requisitos constitucionais e regimentais’, sem ressalvas.”, as aspas simples foram empregadas para",
+  "options": [
+   "indicar que o trecho foi transcrito literalmente do parecer.",
+   "marcar ironia do autor em relação ao parecer.",
+   "destacar um estrangeirismo.",
+   "assinalar uma expressão popular ou gíria."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Um dos usos principais das aspas é marcar a citação literal, isto é, a transcrição exata das palavras de outro texto ou pessoa — aqui, do parecer. Teste: o trecho entre aspas poderia ser copiado, palavra por palavra, do documento citado. B erra: nada no contexto indica sentido contrário ao literal. C erra: não há palavra estrangeira. D erra: a linguagem é técnica e formal, não popular. Modelo: Câmara Municipal de Pouso Alegre/MG · Procurador · 2023 — https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Aspas: transcrição literal",
+  "modelo": {
+   "orgao": "Câmara Municipal de Pouso Alegre/MG",
+   "cargo": "Procurador",
+   "ano": "2023",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "As aspas marcam citações textuais (transcrição literal); também podem assinalar estrangeirismos, gírias, ironia ou destaque, conforme o contexto."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbetes de pontuação",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao",
+    "regra": "As aspas marcam citações textuais (transcrição literal); também podem assinalar estrangeirismos, gírias, ironia ou destaque, conforme o contexto."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-23",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Em “A proposta foi lida em plenário; não houve, contudo, tempo para a votação.”, as vírgulas que isolam “contudo” justificam-se porque",
+  "options": [
+   "marcam um adjunto adverbial de tempo intercalado.",
+   "a conjunção adversativa foi deslocada para o meio da oração.",
+   "são facultativas e poderiam ser retiradas sem prejuízo da correção.",
+   "separam uma oração subordinada concessiva."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. “contudo” é conjunção coordenativa adversativa; quando não inicia a oração e aparece intercalada (deslocada), deve ser isolada por vírgulas. Teste: devolva-a ao início — “contudo, não houve tempo” — o sentido de oposição é o mesmo. A erra: “contudo” indica oposição, não tempo. C erra: a conjunção deslocada exige as vírgulas. D erra: “contudo” é coordenativa, não introduz oração subordinada. Modelo: Câmara Municipal de Pouso Alegre/MG · Procurador · 2023 — https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Conjunção deslocada: “contudo”",
+  "modelo": {
+   "orgao": "Câmara Municipal de Pouso Alegre/MG",
+   "cargo": "Procurador",
+   "ano": "2023",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "As conjunções coordenativas deslocadas (porém, contudo, todavia, entretanto, portanto, pois posposto) isolam-se por vírgulas."
+   }
+  ]
+ },
+ {
+  "id": "portugues02-24",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_373",
+  "tipo": "abcd",
+  "text": "Considere: “O prazo foi prorrogado. Mas nem todos os documentos chegaram.” Assinale a reescrita em que “Mas” foi substituído por “porém” com pontuação correta.",
+  "options": [
+   "O prazo foi prorrogado; nem todos, porém os documentos chegaram.",
+   "O prazo foi prorrogado; nem todos os documentos porém, chegaram.",
+   "O prazo foi prorrogado; nem todos os documentos, porém, chegaram.",
+   "O prazo foi prorrogado, nem, porém, todos os documentos chegaram."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Deslocado para o meio da oração, “porém” fica entre DUAS vírgulas; em C, ele está entre o sujeito (“nem todos os documentos”) e o verbo, isolado dos dois lados, e o ponto e vírgula separa as orações. A erra: só uma vírgula, e ainda divide o sujeito “nem todos os documentos”. B erra: falta a vírgula antes de “porém”, e a única vírgula separa sujeito e verbo. D erra: “porém” foi encaixado entre “nem” e “todos”, partindo a expressão “nem todos os documentos”. Teste: conjunção deslocada = vírgula antes e depois, num ponto de pausa natural. Modelo: Câmara Municipal de Pouso Alegre/MG · Procurador · 2023 — https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Conjunção deslocada: reescrita com “porém”",
+  "modelo": {
+   "orgao": "Câmara Municipal de Pouso Alegre/MG",
+   "cargo": "Procurador",
+   "ano": "2023",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/97957/instituto-consulplan-2023-camara-municipal-de-pouso-alegre-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa (Nova Fronteira, ISBN 9788520939390), capítulo \"Pontuação\" — registro da obra no catálogo da Biblioteca do STJ",
+    "url": "https://consorciobdjur.stj.jus.br/vufind/Record/1236/Details",
+    "regra": "A conjunção adversativa “porém”, quando deslocada para o interior da oração, isola-se por vírgulas; não se interrompe um termo (como “nem todos os documentos”) nem se deixa vírgula única entre sujeito e verbo."
+   }
+  ]
+ }
+]

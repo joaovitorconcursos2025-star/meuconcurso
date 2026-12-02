@@ -5,6 +5,16 @@ Dispositivos gravados: arts. 18, 19, 22, 23, 24, 25, 29, 29-A, 30, 34, 35 e 36 (
 Método: o WebFetch não transcreve a página (limite de citação), e o download direto do Planalto/Senado/Câmara foi recusado pelo proxy. Cada artigo foi
 redigido e conferido dispositivo a dispositivo contra o Planalto em duas leituras independentes (comparação palavra a palavra + checagens pontuais).
 NÃO gravados: art. 31 (§ 1º alterado pela EC nº 139, de 2026; redação nova não conferida) e os demais artigos pedidos (20, 21, 26-28, 32, 33, 37-41, 169).
+--- Acréscimo de 02/12/2026: arts. 6º, 7º, 8º, 9º, 10 e 11 (Direitos Sociais) ---
+Fonte pedida: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm (página compilada bloqueada nesta sessão; download direto recusado pelo proxy).
+Leituras usadas (dispositivo a dispositivo, comparação palavra a palavra): (1) Câmara dos Deputados, texto atualizado até a EC 141/2026:
+https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/ConstituicaoTextoAtualizado_EC%20141.pdf ; (2) STF, CF atualizada até a EC 132/2023:
+https://www.stf.jus.br/arquivo/cms/legislacaoconstituicao/anexo/cf.pdf ; (3) Senado (legis.senado.leg.br, dm=3400623) para grafia; (4) Planalto, texto da EC 141/2026:
+https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm (conferência do inciso XIII e dos §§ 1º a 3º do art. 7º).
+Grafia do Planalto mantida (cinqüenta, assembléia). Data de captura: 02/12/2026.
+ATENÇÃO (EC 141, de 16/10/2026): o inciso XV do art. 7º muda 2 meses após a publicação (vigência em 16/12/2026, antes da prova de 20/12/2026) para:
+"XV - repouso semanal remunerado de 2 (dois) dias, um dos quais preferencialmente aos domingos;". Abaixo está a redação vigente em 02/12/2026.
+O art. 6º da EC 141 escalona a jornada semanal: 42 horas dois meses após a publicação e 40 horas um ano depois desse prazo.
 
 Art. 18. A organização político-administrativa da República Federativa do Brasil compreende a União, os Estados, o Distrito Federal e os Municípios, todos autônomos, nos termos desta Constituição.
 § 1º Brasília é a Capital Federal.
@@ -182,3 +192,58 @@ III - de provimento, pelo Supremo Tribunal Federal, de representação do Procur
 § 2º Se não estiver funcionando o Congresso Nacional ou a Assembléia Legislativa, far-se-á convocação extraordinária, no mesmo prazo de vinte e quatro horas.
 § 3º Nos casos do art. 34, VI e VII, ou do art. 35, IV, dispensada a apreciação pelo Congresso Nacional ou pela Assembléia Legislativa, o decreto limitar-se-á a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da normalidade.
 § 4º Cessados os motivos da intervenção, as autoridades afastadas de seus cargos a estes voltarão, salvo impedimento legal.
+Art. 6º São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Constituição. (Redação dada pela Emenda Constitucional nº 90, de 2015)
+Parágrafo único. Todo brasileiro em situação de vulnerabilidade social terá direito a uma renda básica familiar, garantida pelo poder público em programa permanente de transferência de renda, cujas normas e requisitos de acesso serão determinados em lei, observada a legislação fiscal e orçamentária. (Incluído pela Emenda Constitucional nº 114, de 2021)
+Art. 7º São direitos dos trabalhadores urbanos e rurais, além de outros que visem à melhoria de sua condição social:
+I - relação de emprego protegida contra despedida arbitrária ou sem justa causa, nos termos de lei complementar, que preverá indenização compensatória, dentre outros direitos;
+II - seguro-desemprego, em caso de desemprego involuntário;
+III - fundo de garantia do tempo de serviço;
+IV - salário mínimo, fixado em lei, nacionalmente unificado, capaz de atender a suas necessidades vitais básicas e às de sua família com moradia, alimentação, educação, saúde, lazer, vestuário, higiene, transporte e previdência social, com reajustes periódicos que lhe preservem o poder aquisitivo, sendo vedada sua vinculação para qualquer fim;
+V - piso salarial proporcional à extensão e à complexidade do trabalho;
+VI - irredutibilidade do salário, salvo o disposto em convenção ou acordo coletivo;
+VII - garantia de salário, nunca inferior ao mínimo, para os que percebem remuneração variável;
+VIII - décimo terceiro salário com base na remuneração integral ou no valor da aposentadoria;
+IX - remuneração do trabalho noturno superior à do diurno;
+X - proteção do salário na forma da lei, constituindo crime sua retenção dolosa;
+XI - participação nos lucros, ou resultados, desvinculada da remuneração, e, excepcionalmente, participação na gestão da empresa, conforme definido em lei;
+XII - salário-família pago em razão do dependente do trabalhador de baixa renda nos termos da lei; (Redação dada pela Emenda Constitucional nº 20, de 1998)
+XIII - duração do trabalho normal não superior a 8 (oito) horas diárias e 40 (quarenta) horas semanais, facultada a compensação de horários e a redução da jornada, mediante acordo ou convenção coletiva de trabalho; (Redação dada pela Emenda Constitucional nº 141, de 2026) (Vide art. 6º da Emenda Constitucional nº 141, de 2026)
+XIV - jornada de seis horas para o trabalho realizado em turnos ininterruptos de revezamento, salvo negociação coletiva;
+XV - repouso semanal remunerado, preferencialmente aos domingos; (Vide Emenda Constitucional nº 141, de 2026)
+XVI - remuneração do serviço extraordinário superior, no mínimo, em cinqüenta por cento à do normal;
+XVII - gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que o salário normal;
+XVIII - licença à gestante, sem prejuízo do emprego e do salário, com a duração de cento e vinte dias;
+XIX - licença-paternidade, nos termos fixados em lei;
+XX - proteção do mercado de trabalho da mulher, mediante incentivos específicos, nos termos da lei;
+XXI - aviso prévio proporcional ao tempo de serviço, sendo no mínimo de trinta dias, nos termos da lei;
+XXII - redução dos riscos inerentes ao trabalho, por meio de normas de saúde, higiene e segurança;
+XXIII - adicional de remuneração para as atividades penosas, insalubres ou perigosas, na forma da lei;
+XXIV - aposentadoria;
+XXV - assistência gratuita aos filhos e dependentes desde o nascimento até 5 (cinco) anos de idade em creches e pré-escolas; (Redação dada pela Emenda Constitucional nº 53, de 2006)
+XXVI - reconhecimento das convenções e acordos coletivos de trabalho;
+XXVII - proteção em face da automação, na forma da lei;
+XXVIII - seguro contra acidentes de trabalho, a cargo do empregador, sem excluir a indenização a que este está obrigado, quando incorrer em dolo ou culpa;
+XXIX - ação, quanto aos créditos resultantes das relações de trabalho, com prazo prescricional de cinco anos para os trabalhadores urbanos e rurais, até o limite de dois anos após a extinção do contrato de trabalho; (Redação dada pela Emenda Constitucional nº 28, de 25/05/2000)
+XXX - proibição de diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo, idade, cor ou estado civil;
+XXXI - proibição de qualquer discriminação no tocante a salário e critérios de admissão do trabalhador portador de deficiência;
+XXXII - proibição de distinção entre trabalho manual, técnico e intelectual ou entre os profissionais respectivos;
+XXXIII - proibição de trabalho noturno, perigoso ou insalubre a menores de dezoito e de qualquer trabalho a menores de dezesseis anos, salvo na condição de aprendiz, a partir de quatorze anos; (Redação dada pela Emenda Constitucional nº 20, de 1998)
+XXXIV - igualdade de direitos entre o trabalhador com vínculo empregatício permanente e o trabalhador avulso.
+§ 1º São assegurados à categoria dos trabalhadores domésticos os direitos previstos nos incisos IV, VI, VII, VIII, X, XIII, XV, XVI, XVII, XVIII, XIX, XXI, XXII, XXIV, XXVI, XXX, XXXI e XXXIII e, atendidas as condições estabelecidas em lei e observada a simplificação do cumprimento das obrigações tributárias, principais e acessórias, decorrentes da relação de trabalho e suas peculiaridades, os previstos nos incisos I, II, III, IX, XII, XXV e XXVIII, bem como a sua integração à previdência social. (Parágrafo único com redação dada pela Emenda Constitucional nº 72, de 2013, e transformado em § 1º pela Emenda Constitucional nº 141, de 2026)
+§ 2º Excepcionalmente, convenção ou acordo coletivo de trabalho poderão, inclusive para os trabalhadores sujeitos a regimes diferenciados de trabalho estabelecidos em lei ou norma regulamentadora, estabelecer regime compensatório que assegure, na média, 2 (dois) dias de repouso semanal remunerado dentro do mês-calendário, garantido o gozo de pelo menos 1 (um) dos dias dentro do período máximo de 1 (uma) semana de trabalho. (Parágrafo acrescido pela Emenda Constitucional nº 141, de 2026)
+§ 3º Lei poderá dispor sobre hipóteses e condições em que a duração do trabalho e os dias de repouso semanal remunerado poderão observar regimes diferenciados, respeitados os limites previstos nos incisos XIII, XIV e XV do caput deste artigo. (Parágrafo acrescido pela Emenda Constitucional nº 141, de 2026)
+Art. 8º É livre a associação profissional ou sindical, observado o seguinte:
+I - a lei não poderá exigir autorização do Estado para a fundação de sindicato, ressalvado o registro no órgão competente, vedadas ao Poder Público a interferência e a intervenção na organização sindical;
+II - é vedada a criação de mais de uma organização sindical, em qualquer grau, representativa de categoria profissional ou econômica, na mesma base territorial, que será definida pelos trabalhadores ou empregadores interessados, não podendo ser inferior à área de um Município;
+III - ao sindicato cabe a defesa dos direitos e interesses coletivos ou individuais da categoria, inclusive em questões judiciais ou administrativas;
+IV - a assembléia geral fixará a contribuição que, em se tratando de categoria profissional, será descontada em folha, para custeio do sistema confederativo da representação sindical respectiva, independentemente da contribuição prevista em lei;
+V - ninguém será obrigado a filiar-se ou a manter-se filiado a sindicato;
+VI - é obrigatória a participação dos sindicatos nas negociações coletivas de trabalho;
+VII - o aposentado filiado tem direito a votar e ser votado nas organizações sindicais;
+VIII - é vedada a dispensa do empregado sindicalizado a partir do registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até um ano após o final do mandato, salvo se cometer falta grave nos termos da lei.
+Parágrafo único. As disposições deste artigo aplicam-se à organização de sindicatos rurais e de colônias de pescadores, atendidas as condições que a lei estabelecer.
+Art. 9º É assegurado o direito de greve, competindo aos trabalhadores decidir sobre a oportunidade de exercê-lo e sobre os interesses que devam por meio dele defender.
+§ 1º A lei definirá os serviços ou atividades essenciais e disporá sobre o atendimento das necessidades inadiáveis da comunidade.
+§ 2º Os abusos cometidos sujeitam os responsáveis às penas da lei.
+Art. 10. É assegurada a participação dos trabalhadores e empregadores nos colegiados dos órgãos públicos em que seus interesses profissionais ou previdenciários sejam objeto de discussão e deliberação.
+Art. 11. Nas empresas de mais de duzentos empregados, é assegurada a eleição de um representante destes com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores.

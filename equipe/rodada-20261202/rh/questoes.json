@@ -1,0 +1,1221 @@
+[
+ {
+  "id": "rh02-01",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "tipo": "abcd",
+  "text": "De acordo com a Lei Complementar nº 101/2000 (LRF), nas referências aos Municípios estão compreendidos",
+  "options": [
+   "apenas o Poder Executivo e a sua administração direta, pois a Câmara Municipal se submete somente ao seu regimento interno.",
+   "o Poder Executivo e o Poder Legislativo, neste abrangidos os Tribunais de Contas, bem como as respectivas administrações diretas, fundos, autarquias, fundações e empresas estatais dependentes.",
+   "o Poder Executivo e o Poder Legislativo, excluídos as autarquias e as fundações, que têm personalidade jurídica própria.",
+   "o Poder Executivo, o Poder Legislativo e todas as empresas controladas pelo Município, dependentes ou não do Tesouro municipal."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 1º, § 3º, I, da LRF diz que, nas referências aos entes, estão compreendidos 'o Poder Executivo, o Poder Legislativo, neste abrangidos os Tribunais de Contas, o Poder Judiciário e o Ministério Público' e 'as respectivas administrações diretas, fundos, autarquias, fundações e empresas estatais dependentes'. A erra porque a Câmara (Poder Legislativo) está expressamente abrangida. C erra ao excluir autarquias e fundações, que a lei inclui. D erra porque só entram as empresas estatais DEPENDENTES, não todas as controladas. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · abrangência (art. 1º)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 1º",
+    "trecho": "o Poder Executivo, o Poder Legislativo, neste abrangidos os Tribunais de Contas"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 1º",
+    "trecho": "as respectivas administrações diretas, fundos, autarquias, fundações e empresas estatais dependentes"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 1º",
+    "termo": "empresas controladas"
+   },
+   {
+    "lei": "lc101",
+    "artigo": "Art. 1º",
+    "termo": "regimento"
+   }
+  ]
+ },
+ {
+  "id": "rh02-02",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "tipo": "abcd",
+  "text": "Sobre as disposições preliminares da Lei Complementar nº 101/2000 (LRF), analise as afirmativas a seguir.\nI. A responsabilidade na gestão fiscal pressupõe a ação planejada e transparente, em que se previnem riscos e corrigem desvios capazes de afetar o equilíbrio das contas públicas.\nII. As disposições da LRF obrigam a União e os Estados; os Municípios as observam de forma facultativa, conforme dispuser a sua lei orgânica.\nIII. Nas referências da LRF a Tribunais de Contas, estão incluídos, quando houver, o Tribunal de Contas dos Municípios e o Tribunal de Contas do Município.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I está correta: é a redação do art. 1º, § 1º ('A responsabilidade na gestão fiscal pressupõe a ação planejada e transparente, em que se previnem riscos e corrigem desvios capazes de afetar o equilíbrio das contas públicas...'). III está correta: o art. 1º, § 3º, III, inclui 'Tribunal de Contas da União, Tribunal de Contas do Estado e, quando houver, Tribunal de Contas dos Municípios e Tribunal de Contas do Município'. II está errada: o § 2º diz que a lei obriga 'a União, os Estados, o Distrito Federal e os Municípios', sem nada de facultativo. Por isso A (omite III), B e D (incluem II) erram. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · disposições preliminares (art. 1º)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 1º",
+    "trecho": "A responsabilidade na gestão fiscal pressupõe a ação planejada e transparente"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 1º",
+    "trecho": "obrigam a União, os Estados, o Distrito Federal e os Municípios"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 1º",
+    "trecho": "quando houver, Tribunal de Contas dos Municípios e Tribunal de Contas do Município"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 1º",
+    "termo": "facultativ"
+   },
+   {
+    "lei": "lc101",
+    "artigo": "Art. 1º",
+    "termo": "lei orgânica"
+   }
+  ]
+ },
+ {
+  "id": "rh02-03",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "tipo": "abcd",
+  "text": "O Município X detém a maioria do capital social com direito a voto da empresa Y. No último exercício, o único repasse do Município à empresa foi destinado ao aumento da sua participação acionária; as despesas com pessoal e de custeio da empresa foram pagas com receitas próprias. Segundo as definições da LRF, a empresa Y",
+  "options": [
+   "é empresa controlada, mas não se enquadra como empresa estatal dependente, porque os recursos provenientes de aumento de participação acionária não caracterizam a dependência.",
+   "é empresa estatal dependente, pois qualquer recurso financeiro repassado pelo ente controlador caracteriza a dependência.",
+   "não é empresa controlada, pois só o é a sociedade cujo capital pertença integralmente ao ente da Federação.",
+   "é empresa estatal dependente, porque basta que o ente detenha a maioria do capital votante."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 2º, II, define empresa controlada como 'sociedade cuja maioria do capital social com direito a voto pertença, direta ou indiretamente, a ente da Federação' (é o caso de Y). O inciso III define empresa estatal dependente como a controlada que receba do ente recursos para pessoal, custeio em geral ou capital, 'excluídos, no último caso, aqueles provenientes de aumento de participação acionária'. Como o único repasse foi de aumento de participação acionária, Y não é dependente. B erra porque ignora essa exclusão. C erra porque a lei exige só a maioria do capital votante, não a totalidade. D confunde empresa controlada com estatal dependente: a maioria do capital só caracteriza a controlada. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · conceitos (art. 2º)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 2º",
+    "trecho": "sociedade cuja maioria do capital social com direito a voto pertença, direta ou indiretamente, a ente da Federação"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 2º",
+    "trecho": "excluídos, no último caso, aqueles provenientes de aumento de participação acionária"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 2º",
+    "termo": "integralmente"
+   }
+  ]
+ },
+ {
+  "id": "rh02-04",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "Em um Município sem Tribunal de Contas do Município, as receitas correntes arrecadadas no período de apuração somaram R$ 100.000.000,00. Nesse total estão R$ 4.000.000,00 de contribuição dos servidores para o custeio do seu sistema de previdência e R$ 1.000.000,00 de receitas da compensação financeira citada no § 9º do art. 201 da Constituição. Considerando que não há outras deduções, o limite máximo da despesa total com pessoal da Câmara Municipal, segundo a LRF, é de",
+  "options": [
+   "R$ 6.000.000,00.",
+   "R$ 5.415.000,00.",
+   "R$ 5.760.000,00.",
+   "R$ 5.700.000,00."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. No Município, a receita corrente líquida (art. 2º, IV) é o somatório das receitas correntes deduzidas 'a contribuição dos servidores para o custeio do seu sistema de previdência e assistência social e as receitas provenientes da compensação financeira' do art. 201, § 9º (alínea c): 100.000.000 − 4.000.000 − 1.000.000 = R$ 95.000.000,00. O Legislativo municipal pode gastar até 6% da RCL (art. 20, III, a): 95.000.000 × 0,06 = R$ 5.700.000,00. A erra porque aplica os 6% sem as deduções (100 milhões). B dá o limite prudencial (95% de 5,7 milhões), que não é o limite máximo. C deduz só a contribuição dos servidores (96 milhões × 6%) e esquece a compensação financeira. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · RCL e limite do Legislativo (cálculo)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(100000000-4000000-1000000)*0.06"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 2º",
+    "trecho": "a contribuição dos servidores para o custeio do seu sistema de previdência e assistência social"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 20",
+    "trecho": "6% (seis por cento) para o Legislativo, incluído o Tribunal de Contas do Município, quando houver"
+   }
+  ]
+ },
+ {
+  "id": "rh02-05",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "Na apuração da receita corrente líquida de um Município, a LRF determina que, do somatório das receitas correntes, sejam deduzidas",
+  "options": [
+   "as parcelas que o Município entrega ao Estado por determinação constitucional.",
+   "as receitas de transferências correntes recebidas da União e do Estado.",
+   "a contribuição dos servidores para o custeio do seu sistema de previdência e assistência social e as receitas provenientes da compensação financeira citada no § 9º do art. 201 da Constituição.",
+   "as receitas de serviços e as receitas patrimoniais."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 2º, IV, c, manda deduzir, 'na União, nos Estados e nos Municípios, a contribuição dos servidores para o custeio do seu sistema de previdência e assistência social e as receitas provenientes da compensação financeira citada no § 9º do art. 201 da Constituição'. A adapta a alínea b, que vale para os Estados ('as parcelas entregues aos Municípios por determinação constitucional'), não para os Municípios. B e D citam receitas que o caput do inciso IV manda SOMAR (transferências correntes, receitas de serviços e patrimoniais), não deduzir. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · receita corrente líquida (art. 2º)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 2º",
+    "trecho": "na União, nos Estados e nos Municípios, a contribuição dos servidores para o custeio do seu sistema de previdência e assistência social"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 2º",
+    "trecho": "nos Estados, as parcelas entregues aos Municípios por determinação constitucional"
+   }
+  ]
+ },
+ {
+  "id": "rh02-06",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "Segundo a LRF, integram o somatório que dá origem à receita corrente líquida as receitas a seguir, EXCETO:",
+  "options": [
+   "receitas tributárias.",
+   "transferências correntes.",
+   "receitas patrimoniais e de serviços.",
+   "receitas de operações de crédito."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 2º, IV, define a receita corrente líquida como o 'somatório das receitas tributárias, de contribuições, patrimoniais, industriais, agropecuárias, de serviços, transferências correntes e outras receitas também correntes', com as deduções das alíneas. Receitas tributárias (A), transferências correntes (B) e receitas patrimoniais e de serviços (C) estão na lista. A receita de operações de crédito é receita de capital, não corrente, e não aparece no somatório; por isso D é a exceção. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · receita corrente líquida (art. 2º)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 2º",
+    "trecho": "somatório das receitas tributárias, de contribuições, patrimoniais, industriais, agropecuárias, de serviços, transferências correntes e outras receitas também correntes"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 2º",
+    "termo": "operações de crédito"
+   }
+  ]
+ },
+ {
+  "id": "rh02-07",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "Sobre os conceitos do art. 2º da LRF, analise as afirmativas a seguir.\nI. Serão computados no cálculo da receita corrente líquida os valores pagos e recebidos em decorrência da Lei Complementar nº 87/1996 e do fundo previsto pelo art. 60 do ADCT.\nII. Não serão considerados na receita corrente líquida do Distrito Federal e dos Estados do Amapá e de Roraima os recursos recebidos da União para atendimento das despesas de que trata o inciso V do § 1º do art. 19.\nIII. A receita corrente líquida será apurada somando-se as receitas arrecadadas no mês em referência e nos doze anteriores, computadas as duplicidades.\nIV. Ente da Federação é a União, cada Estado, o Distrito Federal e cada Município.\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas.",
+   "III e IV, apenas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I reproduz o art. 2º, § 1º ('Serão computados no cálculo da receita corrente líquida os valores pagos e recebidos em decorrência da Lei Complementar nº 87...'). II reproduz o § 2º. IV reproduz o inciso I ('ente da Federação: a União, cada Estado, o Distrito Federal e cada Município'). III está errada duas vezes: o § 3º manda somar o mês em referência 'e nos onze anteriores' (não doze) e 'excluídas as duplicidades' (não computadas). Por isso A, C e D, que incluem III, erram. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · receita corrente líquida (art. 2º)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 2º",
+    "trecho": "Serão computados no cálculo da receita corrente líquida os valores pagos e recebidos em decorrência da Lei Complementar nº 87"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 2º",
+    "trecho": "Não serão considerados na receita corrente líquida do Distrito Federal e dos Estados do Amapá e de Roraima"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 2º",
+    "trecho": "somando-se as receitas arrecadadas no mês em referência e nos onze anteriores, excluídas as duplicidades"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 2º",
+    "trecho": "ente da Federação: a União, cada Estado, o Distrito Federal e cada Município"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 2º",
+    "termo": "doze"
+   },
+   {
+    "lei": "lc101",
+    "artigo": "Art. 2º",
+    "termo": "computadas as duplicidades"
+   }
+  ]
+ },
+ {
+  "id": "rh02-08",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "A Câmara Municipal pretende criar, a partir de 2027, um programa permanente de capacitação dos seus servidores, o que acarretará aumento da despesa. Segundo a LRF, a criação dessa ação governamental deverá ser acompanhada de estimativa do impacto orçamentário-financeiro",
+  "options": [
+   "no exercício em que deva entrar em vigor e nos dois subsequentes.",
+   "apenas no exercício em que deva entrar em vigor.",
+   "no exercício em que deva entrar em vigor e nos três subsequentes.",
+   "durante todo o período de vigência do plano plurianual."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 16, I, exige 'estimativa do impacto orçamentário-financeiro no exercício em que deva entrar em vigor e nos dois subseqüentes'. B fica só com o primeiro exercício. C troca dois por três exercícios. D troca o horizonte pelo do plano plurianual, que a lei não usa aqui. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · geração da despesa (art. 16)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 16",
+    "trecho": "estimativa do impacto orçamentário-financeiro no exercício em que deva entrar em vigor e nos dois subseqüentes"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 16",
+    "termo": "três"
+   },
+   {
+    "lei": "lc101",
+    "artigo": "Art. 16",
+    "termo": "vigência do plano"
+   }
+  ]
+ },
+ {
+  "id": "rh02-09",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "Segundo a LRF, a criação, expansão ou aperfeiçoamento de ação governamental que acarrete aumento da despesa será acompanhado de declaração do ordenador da despesa de que o aumento tem",
+  "options": [
+   "adequação orçamentária e financeira com a lei de diretrizes orçamentárias e compatibilidade com a lei orçamentária anual e com o plano plurianual.",
+   "adequação orçamentária e financeira com o plano plurianual e compatibilidade com a lei orçamentária anual.",
+   "adequação orçamentária e financeira com a lei orçamentária anual e compatibilidade com o plano plurianual e com a lei de diretrizes orçamentárias.",
+   "compatibilidade apenas com a lei orçamentária anual, dispensada a análise do plano plurianual e da lei de diretrizes orçamentárias."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 16, II, exige 'declaração do ordenador da despesa de que o aumento tem adequação orçamentária e financeira com a lei orçamentária anual e compatibilidade com o plano plurianual e com a lei de diretrizes orçamentárias'. A pegadinha é a troca de instrumento: A põe a adequação na LDO e a compatibilidade na LOA; B põe a adequação no PPA. D dispensa PPA e LDO, que a lei exige. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · geração da despesa (art. 16)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 16",
+    "trecho": "adequação orçamentária e financeira com a lei orçamentária anual e compatibilidade com o plano plurianual e com a lei de diretrizes orçamentárias"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 16",
+    "termo": "dispensada"
+   }
+  ]
+ },
+ {
+  "id": "rh02-10",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "Sobre a geração de despesa disciplinada no art. 16 da LRF, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Considera-se adequada com a lei orçamentária anual a despesa objeto de dotação específica e suficiente, ou que esteja abrangida por crédito genérico, de forma que, somadas todas as despesas da mesma espécie, não sejam ultrapassados os limites estabelecidos para o exercício.",
+   "Ressalva-se das exigências do artigo a despesa considerada irrelevante, nos termos em que dispuser a lei orçamentária anual.",
+   "A estimativa do impacto orçamentário-financeiro será acompanhada das premissas e metodologia de cálculo utilizadas.",
+   "As exigências do caput constituem condição prévia para empenho e licitação de serviços, fornecimento de bens ou execução de obras."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. B é a incorreta: o § 3º ressalva 'a despesa considerada irrelevante, nos termos em que dispuser a lei de diretrizes orçamentárias', e não a lei orçamentária anual (troca de instrumento). A reproduz o § 1º, I. C reproduz o § 2º ('será acompanhada das premissas e metodologia de cálculo utilizadas'). D reproduz o § 4º, I. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · geração da despesa (art. 16)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 16",
+    "trecho": "Ressalva-se do disposto neste artigo a despesa considerada irrelevante, nos termos em que dispuser a lei de diretrizes orçamentárias"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 16",
+    "trecho": "adequada com a lei orçamentária anual, a despesa objeto de dotação específica e suficiente"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 16",
+    "trecho": "empenho e licitação de serviços, fornecimento de bens ou execução de obras"
+   }
+  ]
+ },
+ {
+  "id": "rh02-11",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "Para a LRF, considera-se obrigatória de caráter continuado a despesa",
+  "options": [
+   "de capital derivada de lei que fixe para o ente a obrigação legal de sua execução por um período superior a dois exercícios.",
+   "corrente derivada de lei, medida provisória ou ato administrativo normativo que fixem para o ente a obrigação legal de sua execução por um período superior a um exercício.",
+   "corrente ou de capital prevista no plano plurianual, por período igual ou superior a quatro exercícios.",
+   "corrente derivada de lei, medida provisória ou ato administrativo normativo que fixem para o ente a obrigação legal de sua execução por um período superior a dois exercícios."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 17, caput: 'Considera-se obrigatória de caráter continuado a despesa corrente derivada de lei, medida provisória ou ato administrativo normativo que fixem para o ente a obrigação legal de sua execução por um período superior a dois exercícios.' A troca despesa corrente por despesa de capital. B troca dois exercícios por um. C inventa a origem no plano plurianual e o prazo de quatro exercícios. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · despesa obrigatória de caráter continuado (art. 17)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 17",
+    "trecho": "Considera-se obrigatória de caráter continuado a despesa corrente derivada de lei, medida provisória ou ato administrativo normativo"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 17",
+    "termo": "despesa de capital"
+   },
+   {
+    "lei": "lc101",
+    "artigo": "Art. 17",
+    "termo": "superior a um exercício"
+   },
+   {
+    "lei": "lc101",
+    "artigo": "Art. 17",
+    "termo": "quatro exercícios"
+   }
+  ]
+ },
+ {
+  "id": "rh02-12",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "Para compensar os efeitos financeiros de uma despesa obrigatória de caráter continuado, a LRF considera aumento permanente de receita o proveniente de, EXCETO:",
+  "options": [
+   "alienação de bens imóveis do patrimônio municipal.",
+   "elevação de alíquotas.",
+   "ampliação da base de cálculo.",
+   "majoração ou criação de tributo ou contribuição."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 17, § 3º: 'considera-se aumento permanente de receita o proveniente da elevação de alíquotas, ampliação da base de cálculo, majoração ou criação de tributo ou contribuição'. B, C e D estão na lista. A alienação de bens (A) gera receita eventual, de capital, e não consta do § 3º; por isso é a exceção. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · despesa obrigatória de caráter continuado (art. 17)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 17",
+    "trecho": "o proveniente da elevação de alíquotas, ampliação da base de cálculo, majoração ou criação de tributo ou contribuição"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 17",
+    "termo": "alienação"
+   }
+  ]
+ },
+ {
+  "id": "rh02-13",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "A Mesa Diretora da Câmara Municipal encaminhou projeto de lei que fixa a revisão geral anual da remuneração dos servidores da Casa, prevista no art. 37, X, da Constituição. Quanto à exigência do art. 17, § 1º, da LRF, de instruir o ato com a estimativa de impacto do art. 16, I, e de demonstrar a origem dos recursos para seu custeio, é correto afirmar que ela",
+  "options": [
+   "se aplica integralmente, como a qualquer ato que crie ou aumente despesa obrigatória de caráter continuado.",
+   "não se aplica, pois a LRF a afasta expressamente do reajustamento de remuneração de pessoal de que trata o art. 37, X, da Constituição.",
+   "só é afastada se a despesa total com pessoal da Câmara estiver abaixo de 90% do seu limite.",
+   "só é afastada quando o reajuste decorrer de sentença judicial."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 17, § 6º: 'O disposto no § 1º não se aplica às despesas destinadas ao serviço da dívida nem ao reajustamento de remuneração de pessoal de que trata o inciso X do art. 37 da Constituição'. A ignora essa ressalva. C inventa a condição dos 90% (que é o limite de alerta do art. 59, § 1º, II, sem relação com o § 6º). D inventa a condição de sentença judicial, que não consta do art. 17. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · despesa obrigatória de caráter continuado (art. 17)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 17",
+    "trecho": "nem ao reajustamento de remuneração de pessoal de que trata o inciso X do art. 37 da Constituição"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 17",
+    "termo": "90%"
+   },
+   {
+    "lei": "lc101",
+    "artigo": "Art. 17",
+    "termo": "sentença"
+   }
+  ]
+ },
+ {
+  "id": "rh02-14",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "Sobre a despesa obrigatória de caráter continuado na LRF, analise as afirmativas a seguir.\nI. Considera-se aumento de despesa a prorrogação daquela criada por prazo determinado.\nII. A despesa não será executada antes da implementação das medidas de compensação, as quais integrarão o instrumento que a criar ou aumentar.\nIII. Os efeitos financeiros da despesa criada podem ser compensados, nos períodos seguintes, pela redução temporária de outra despesa.\nIV. A comprovação de que a despesa não afetará as metas de resultados fiscais, apresentada pelo proponente, conterá as premissas e metodologia de cálculo utilizadas.\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, III e IV, apenas.",
+   "I, II e IV, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I reproduz o art. 17, § 7º. II reproduz o § 5º ('não será executada antes da implementação das medidas referidas no § 2º, as quais integrarão o instrumento que a criar ou aumentar'). IV reproduz o § 4º. III está errada: o § 2º exige compensação 'pelo aumento permanente de receita ou pela redução permanente de despesa'; redução temporária não serve. A, B e C incluem III e erram. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · despesa obrigatória de caráter continuado (art. 17)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 17",
+    "trecho": "Considera-se aumento de despesa a prorrogação daquela criada por prazo determinado"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 17",
+    "trecho": "não será executada antes da implementação das medidas referidas no § 2º"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 17",
+    "trecho": "pelo aumento permanente de receita ou pela redução permanente de despesa"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 17",
+    "trecho": "apresentada pelo proponente, conterá as premissas e metodologia de cálculo utilizadas"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 17",
+    "termo": "redução temporária"
+   }
+  ]
+ },
+ {
+  "id": "rh02-15",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "tipo": "abcd",
+  "text": "Em maio do último ano de seu mandato, o titular de um Poder municipal firmou contrato de manutenção predial com parcelas que vencerão até março do exercício seguinte, sem que haja disponibilidade de caixa suficiente para pagá-las. Segundo a LRF, a conduta",
+  "options": [
+   "é permitida, pois a vedação da LRF alcança apenas os 180 dias anteriores ao final do mandato.",
+   "é permitida, pois a vedação alcança apenas o Chefe do Poder Executivo.",
+   "é vedada, pois ocorreu nos dois últimos quadrimestres do mandato e deixou parcelas para o exercício seguinte sem suficiente disponibilidade de caixa.",
+   "é permitida, pois a vedação alcança apenas o último quadrimestre do mandato."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 42 veda ao titular de Poder ou órgão do art. 20, 'nos últimos dois quadrimestres do seu mandato', contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele ou 'que tenha parcelas a serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa'. Maio está no penúltimo quadrimestre (maio a agosto), dentro do período vedado. A confunde com os 180 dias do art. 21 (regra de despesa com pessoal). B erra porque a vedação alcança todo titular de Poder ou órgão do art. 20, inclusive o Legislativo. D reduz o período a um quadrimestre. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · fim de mandato (art. 42)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 42",
+    "trecho": "nos últimos dois quadrimestres do seu mandato, contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 42",
+    "trecho": "parcelas a serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 42",
+    "termo": "180"
+   },
+   {
+    "lei": "lc101",
+    "artigo": "Art. 42",
+    "termo": "último quadrimestre"
+   },
+   {
+    "lei": "lc101",
+    "artigo": "Art. 42",
+    "termo": "Chefe do Poder Executivo"
+   }
+  ]
+ },
+ {
+  "id": "rh02-16",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "tipo": "abcd",
+  "text": "Sobre a vedação do art. 42 da LRF, aplicável ao final do mandato, analise as afirmativas a seguir.\nI. A vedação alcança os últimos dois quadrimestres do mandato do titular de Poder ou órgão referido no art. 20.\nII. Nesse período, é vedado contrair qualquer obrigação de despesa, ainda que ela possa ser cumprida integralmente dentro do mandato.\nIII. Na determinação da disponibilidade de caixa, serão considerados os encargos e despesas compromissadas a pagar até o final do exercício.\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "III, apenas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta (caput: 'É vedado ao titular de Poder ou órgão referido no art. 20, nos últimos dois quadrimestres do seu mandato...'). III reproduz o parágrafo único ('Na determinação da disponibilidade de caixa serão considerados os encargos e despesas compromissadas a pagar até o final do exercício'). II está errada: a vedação só atinge a obrigação 'que não possa ser cumprida integralmente dentro dele' ou que deixe parcelas para o exercício seguinte sem caixa suficiente; a obrigação que se cumpre dentro do mandato é permitida. B e C incluem II; D omite I. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · fim de mandato (art. 42)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 42",
+    "trecho": "É vedado ao titular de Poder ou órgão referido no art. 20, nos últimos dois quadrimestres do seu mandato"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 42",
+    "trecho": "serão considerados os encargos e despesas compromissadas a pagar até o final do exercício"
+   }
+  ]
+ },
+ {
+  "id": "rh02-17",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "tipo": "abcd",
+  "text": "Encerrado o quadrimestre, a Câmara Municipal deve emitir o seu Relatório de Gestão Fiscal. Segundo a LRF, esse relatório será assinado pelo",
+  "options": [
+   "Prefeito, a quem cabe emitir um único relatório consolidado de todos os Poderes do Município.",
+   "Presidente da Câmara, isoladamente, por ser o ordenador de despesas da Casa.",
+   "Presidente da Câmara e por um representante do Tribunal de Contas, que valida os dados.",
+   "Presidente e demais membros da Mesa Diretora ou órgão decisório equivalente, e também pelas autoridades responsáveis pela administração financeira e pelo controle interno."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 54 manda que o Relatório de Gestão Fiscal seja emitido ao final de cada quadrimestre pelos titulares dos Poderes e órgãos do art. 20 e, no Legislativo, assinado pelo 'Presidente e demais membros da Mesa Diretora ou órgão decisório equivalente' (inciso II). O parágrafo único acrescenta as 'autoridades responsáveis pela administração financeira e pelo controle interno'. A erra porque cada Poder emite o seu relatório. B erra porque a assinatura não é só do Presidente. C erra porque o Tribunal de Contas fiscaliza (art. 59), não assina o relatório. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · Relatório de Gestão Fiscal (art. 54)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 54",
+    "trecho": "Presidente e demais membros da Mesa Diretora ou órgão decisório equivalente"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 54",
+    "trecho": "assinado pelas autoridades responsáveis pela administração financeira e pelo controle interno"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 54",
+    "termo": "consolidado"
+   },
+   {
+    "lei": "lc101",
+    "artigo": "Art. 54",
+    "termo": "Tribunal de Contas"
+   }
+  ]
+ },
+ {
+  "id": "rh02-18",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "tipo": "abcd",
+  "text": "Sobre o Relatório de Gestão Fiscal (RGF) previsto na LRF, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O RGF é emitido ao final de cada quadrimestre pelos titulares dos Poderes e órgãos referidos no art. 20.",
+   "O RGF será publicado até sessenta dias após o encerramento do período a que corresponder.",
+   "O RGF conterá a indicação das medidas corretivas adotadas ou a adotar, se ultrapassado qualquer dos limites.",
+   "O descumprimento do prazo de publicação do RGF sujeita o ente à sanção prevista no § 2º do art. 51 da LRF."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. B é a incorreta: o art. 55, § 2º, manda publicar o relatório 'até trinta dias após o encerramento do período a que corresponder, com amplo acesso ao público, inclusive por meio eletrônico' (não sessenta). A reproduz o caput do art. 54. C reproduz o art. 55, II. D reproduz o art. 55, § 3º. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · Relatório de Gestão Fiscal (arts. 54 e 55)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 55",
+    "trecho": "O relatório será publicado até trinta dias após o encerramento do período a que corresponder"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 54",
+    "trecho": "Ao final de cada quadrimestre será emitido pelos titulares dos Poderes e órgãos referidos no art. 20"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 55",
+    "trecho": "indicação das medidas corretivas adotadas ou a adotar, se ultrapassado qualquer dos limites"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 55",
+    "trecho": "sujeita o ente à sanção prevista no § 2º do art. 51"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 55",
+    "termo": "sessenta"
+   }
+  ]
+ },
+ {
+  "id": "rh02-19",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "tipo": "abcd",
+  "text": "De acordo com a LRF, no comparativo com os limites legais, o Relatório de Gestão Fiscal emitido pelos titulares do Poder Legislativo municipal conterá apenas as informações relativas à(s)",
+  "options": [
+   "despesa total com pessoal, distinguindo a com inativos e pensionistas.",
+   "dívidas consolidada e mobiliária.",
+   "operações de crédito, inclusive por antecipação de receita.",
+   "concessão de garantias."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 55, § 1º: 'O relatório dos titulares dos órgãos mencionados nos incisos II, III e IV do art. 54 conterá apenas as informações relativas à alínea a do inciso I' (além dos documentos dos incisos II e III). A alínea a é a 'despesa total com pessoal, distinguindo a com inativos e pensionistas'. O inciso II do art. 54 é o do Legislativo. Dívidas (B), operações de crédito (C) e garantias (D) são as alíneas b, d e c, que ficam só no relatório do Chefe do Executivo. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · Relatório de Gestão Fiscal (art. 55)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 55",
+    "trecho": "conterá apenas as informações relativas à alínea a do inciso I"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 55",
+    "trecho": "despesa total com pessoal, distinguindo a com inativos e pensionistas"
+   }
+  ]
+ },
+ {
+  "id": "rh02-20",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "Segundo o art. 59 da LRF, os Tribunais de Contas alertarão os Poderes ou órgãos quando constatarem as situações a seguir, EXCETO:",
+  "options": [
+   "que os gastos com inativos e pensionistas se encontram acima do limite definido em lei.",
+   "fatos que comprometam os custos ou os resultados dos programas ou indícios de irregularidades na gestão orçamentária.",
+   "que a taxa de variação real acumulada do Produto Interno Bruto foi inferior a 1% nos quatro últimos trimestres.",
+   "que os montantes das dívidas consolidada e mobiliária, das operações de crédito e da concessão de garantia se encontram acima de 90% dos respectivos limites."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A, B e D reproduzem os incisos IV, V e III do art. 59, § 1º. C não é hipótese de alerta: o crescimento do PIB inferior a 1% em quatro trimestres é o 'baixo crescimento' do art. 66, § 1º, que duplica prazos, e não está entre as situações do art. 59. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · fiscalização e alertas (art. 59)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 59",
+    "trecho": "que os gastos com inativos e pensionistas se encontram acima do limite definido em lei"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 59",
+    "trecho": "fatos que comprometam os custos ou os resultados dos programas ou indícios de irregularidades na gestão orçamentária"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 66",
+    "trecho": "Entende-se por baixo crescimento a taxa de variação real acumulada do Produto Interno Bruto inferior a 1%"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 59",
+    "termo": "Produto Interno Bruto"
+   },
+   {
+    "lei": "lc101",
+    "artigo": "Art. 59",
+    "termo": "1%"
+   }
+  ]
+ },
+ {
+  "id": "rh02-21",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "Sobre a fiscalização da gestão fiscal prevista no art. 59 da LRF, analise as afirmativas a seguir.\nI. O Poder Legislativo, diretamente ou com o auxílio dos Tribunais de Contas, e o sistema de controle interno de cada Poder e do Ministério Público fiscalizarão o cumprimento da LRF.\nII. Compete ainda aos Tribunais de Contas verificar os cálculos dos limites da despesa total com pessoal de cada Poder e órgão.\nIII. As medidas adotadas para o retorno da despesa total com pessoal ao respectivo limite ficam fora da fiscalização, por serem matéria interna de cada Poder.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I reproduz o caput do art. 59. II reproduz o § 2º ('Compete ainda aos Tribunais de Contas verificar os cálculos dos limites da despesa total com pessoal de cada Poder e órgão referido no art. 20'). III está errada: o inciso III do caput põe ênfase justamente nas 'medidas adotadas para o retorno da despesa total com pessoal ao respectivo limite, nos termos dos arts. 22 e 23'. A omite II; C e D incluem III. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · fiscalização (art. 59)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 59",
+    "trecho": "O Poder Legislativo, diretamente ou com o auxílio dos Tribunais de Contas, e o sistema de controle interno"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 59",
+    "trecho": "Compete ainda aos Tribunais de Contas verificar os cálculos dos limites da despesa total com pessoal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 59",
+    "trecho": "medidas adotadas para o retorno da despesa total com pessoal ao respectivo limite, nos termos dos arts. 22 e 23"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 59",
+    "termo": "matéria interna"
+   }
+  ]
+ },
+ {
+  "id": "rh02-22",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "Após enchentes, a Assembleia Legislativa do Estado reconheceu estado de calamidade pública em um Município cuja despesa total com pessoal do Poder Executivo estava acima do limite e em período de recondução. Segundo o art. 65 da LRF, enquanto perdurar a situação,",
+  "options": [
+   "o prazo de recondução fica duplicado, passando a quatro quadrimestres.",
+   "nada muda, pois para o Município só produz efeito a calamidade reconhecida pela Câmara Municipal.",
+   "ficam afastadas as vedações do art. 22, o que permite a criação de cargos enquanto perdurar a situação.",
+   "ficam suspensas a contagem dos prazos e as disposições do art. 23, além de dispensados o atingimento dos resultados fiscais e a limitação de empenho."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 65 prevê que, na calamidade reconhecida 'pelas Assembléias Legislativas, na hipótese dos Estados e Municípios', enquanto perdurar a situação, 'serão suspensas a contagem dos prazos e as disposições estabelecidas nos arts. 23, 31 e 70' (I) e 'serão dispensados o atingimento dos resultados fiscais e a limitação de empenho' (II). A confunde com a duplicação de prazos do art. 66 (baixo crescimento do PIB). B erra quanto ao órgão: para o Município, quem reconhece é a Assembleia Legislativa. C erra porque o art. 65 suspende os arts. 23, 31 e 70, e não o art. 22. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · calamidade pública (art. 65)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 65",
+    "trecho": "ou pelas Assembléias Legislativas, na hipótese dos Estados e Municípios"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 65",
+    "trecho": "serão suspensas a contagem dos prazos e as disposições estabelecidas nos arts. 23 , 31 e 70"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 65",
+    "trecho": "serão dispensados o atingimento dos resultados fiscais e a limitação de empenho"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 65",
+    "termo": "Câmara Municipal"
+   },
+   {
+    "lei": "lc101",
+    "artigo": "Art. 65",
+    "termo": "art. 22"
+   },
+   {
+    "lei": "lc101",
+    "artigo": "Art. 65",
+    "termo": "duplicad"
+   }
+  ]
+ },
+ {
+  "id": "rh02-23",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "Havendo crescimento real baixo ou negativo do Produto Interno Bruto nacional, regional ou estadual por período igual ou superior a quatro trimestres, o prazo para eliminar o excedente da despesa total com pessoal previsto no art. 23 da LRF",
+  "options": [
+   "será duplicado, continuando a ser adotadas as medidas previstas no art. 22.",
+   "ficará suspenso enquanto perdurar a situação, dispensadas as medidas do art. 22.",
+   "poderá ser ampliado em até quatro quadrimestres, desde que o Senado Federal reconheça a situação.",
+   "será duplicado, ficando afastadas as vedações do art. 22 durante a ampliação."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 66, caput: 'Os prazos estabelecidos nos arts. 23, 31 e 70 serão duplicados no caso de crescimento real baixo ou negativo do Produto Interno Bruto (PIB)...'; e o § 3º: 'Na hipótese do caput, continuarão a ser adotadas as medidas previstas no art. 22'. B descreve a suspensão do art. 65 (calamidade), não o art. 66. C troca pela regra do § 4º, que vale só para o prazo do art. 31 (dívida), diante de mudanças nas políticas monetária e cambial reconhecidas pelo Senado. D acerta a duplicação mas erra ao afastar o art. 22, que continua valendo. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · baixo crescimento do PIB (art. 66)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 66",
+    "trecho": "Os prazos estabelecidos nos arts. 23, 31 e 70 serão duplicados"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 66",
+    "trecho": "continuarão a ser adotadas as medidas previstas no art. 22"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 66",
+    "termo": "suspens"
+   },
+   {
+    "lei": "lc101",
+    "artigo": "Art. 66",
+    "termo": "afastad"
+   }
+  ]
+ },
+ {
+  "id": "rh02-24",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_425",
+  "subtopicoRef": "ssub_top_425_1",
+  "tipo": "abcd",
+  "text": "Sobre a regra da LRF para o caso de baixo crescimento do Produto Interno Bruto (art. 66), analise as afirmativas a seguir.\nI. Entende-se por baixo crescimento a taxa de variação real acumulada do PIB inferior a 1% no período correspondente aos quatro últimos trimestres.\nII. A taxa de variação é a apurada pelo Banco Central do Brasil, com metodologia própria para cada esfera.\nIII. Os prazos duplicados são os estabelecidos nos arts. 23, 31 e 70 da LRF.\nIV. Havendo mudanças drásticas na condução das políticas monetária e cambial, reconhecidas pelo Senado Federal, o prazo referido no caput do art. 31 poderá ser ampliado em até quatro quadrimestres.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "II e IV, apenas.",
+   "I, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I reproduz o art. 66, § 1º. III reproduz o caput ('Os prazos estabelecidos nos arts. 23, 31 e 70 serão duplicados'). IV reproduz o § 4º. II está errada: pelo § 2º, a taxa é 'apurada pela Fundação Instituto Brasileiro de Geografia e Estatística ou outro órgão que vier a substituí-la, adotada a mesma metodologia' para os PIB nacional, estadual e regional. A, B e D incluem II. Modelo: Câmara de Cotia/SP · Contador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "LRF · baixo crescimento do PIB (art. 66)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Contador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123194/instituto-consulplan-2024-camara-de-cotia-sp-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 66",
+    "trecho": "inferior a 1% (um por cento), no período correspondente aos quatro últimos trimestres"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 66",
+    "trecho": "apurada pela Fundação Instituto Brasileiro de Geografia e Estatística"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lc101",
+    "artigo": "Art. 66",
+    "trecho": "o prazo referido no caput do art. 31 poderá ser ampliado em até quatro quadrimestres"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lc101",
+    "artigo": "Art. 66",
+    "termo": "Banco Central"
+   }
+  ]
+ }
+]
