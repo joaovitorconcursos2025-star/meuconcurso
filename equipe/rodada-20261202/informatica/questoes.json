@@ -1,0 +1,852 @@
+[
+ {
+  "id": "informatica02-01",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), as células B2, B3, B4 e B5 contêm, respectivamente, 300, 450, 720 e 980. Um servidor digitou em B7 a fórmula =MÉDIASE(B2:B5;\">1000\"). O conteúdo exibido em B7 será",
+  "options": [
+   "#DIV/0!",
+   "#N/D",
+   "612,5",
+   "0"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. MÉDIASE calcula a média só das células que atendem ao critério. Nenhum valor de B2:B5 é maior que 1000, e a página oficial da função diz que, se nenhuma célula do intervalo atender aos critérios, MÉDIASE retorna o erro #DIV/0! (não há o que dividir). 0 seria a suposição de que \"não achou = zero\"; #N/D é o erro típico do PROCV quando não encontra o valor; 612,5 é a média de todas as células, ignorando o critério. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: MÉDIASE",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Função MÉDIASE",
+    "url": "https://support.microsoft.com/pt-br/office/m%C3%A9diase-fun%C3%A7%C3%A3o-m%C3%A9diase-faec8e2e-0dec-4308-af69-f5576d8ac642",
+    "regra": "Se nenhuma célula do intervalo atender aos critérios, MÉDIASE retorna o valor de erro #DIV/0!."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-02",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), o intervalo A2:A6 contém os setores Saúde, Obras, Saúde, Educação e Saúde, e o intervalo B2:B6 contém, na mesma ordem, os valores 1200, 800, 450, 1000 e 350. O resultado da fórmula =SOMASE(A2:A6;\"Saúde\";B2:B6) é",
+  "options": [
+   "3.800",
+   "3",
+   "2.000",
+   "1.200"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Na sintaxe SOMASE(intervalo; critérios; [intervalo_soma]), o critério é testado em A2:A6 e somam-se as células correspondentes de B2:B6: 1200 + 450 + 350 = 2.000. 3.800 é a soma de todos os valores (ignora o critério); 1.200 para no primeiro \"Saúde\"; 3 é a quantidade de células \"Saúde\", que seria o resultado de CONT.SE, não de SOMASE. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: SOMASE",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1200+450+350"
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Função SOMASE",
+    "url": "https://support.microsoft.com/pt-br/excel/functions/sumif-function",
+    "regra": "SOMASE(intervalo; critérios; [intervalo_soma]) soma as células de intervalo_soma cujas correspondentes em intervalo atendem ao critério; critério de texto vai entre aspas."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-03",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), as células C2 a C6 contêm, respectivamente, 250, 400, 150, 600 e 300. O resultado da fórmula =SOMASE(C2:C6;\">300\") é",
+  "options": [
+   "1.700",
+   "2",
+   "1.300",
+   "1.000"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Quando intervalo_soma é omitido, a página oficial diz que o Excel soma as próprias células do intervalo em que o critério é aplicado. Atendem a \">300\" apenas 400 e 600: 1.000. O 300 não entra, porque o critério é \"maior que\", não \"maior ou igual\" (com ele seria 1.300). 1.700 é a soma de tudo; 2 é a quantidade de células que atendem (resultado de CONT.SE). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: SOMASE sem intervalo_soma",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "400+600"
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Função SOMASE",
+    "url": "https://support.microsoft.com/pt-br/excel/functions/sumif-function",
+    "regra": "Se intervalo_soma for omitido, SOMASE soma as células do próprio intervalo ao qual o critério é aplicado; o critério com operador (\">300\") vai entre aspas."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-04",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), as células D2 a D6 contêm, respectivamente: Deferido, DEFERIDO, Indeferido, deferido e uma célula vazia. O resultado da fórmula =CONT.SE(D2:D6;\"deferido\") é",
+  "options": [
+   "1",
+   "4",
+   "3",
+   "2"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. CONT.SE(intervalo; critério) conta as células que correspondem ao critério, e a página oficial informa que os critérios não diferenciam maiúsculas de minúsculas. Contam \"Deferido\", \"DEFERIDO\" e \"deferido\": 3. \"Indeferido\" não é igual a \"deferido\" (não há curinga *), e a célula vazia não conta. 1 supõe que maiúsculas importam; 2 e 4 erram a contagem (4 incluiria \"Indeferido\"). Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: CONT.SE",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+1"
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Função CONT.SE",
+    "url": "https://support.microsoft.com/pt-br/office/cont-se-fun%C3%A7%C3%A3o-cont-se-e0de10c6-f885-4e71-abb4-1f464816df34",
+    "regra": "CONT.SE conta as células que correspondem a um critério; o critério não diferencia maiúsculas de minúsculas."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-05",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "Sobre a função PROCV do Microsoft Excel (Microsoft 365, português-Brasil), cuja sintaxe é PROCV(valor_procurado; matriz_tabela; núm_índice_coluna; [intervalo_pesquisa]), analise as afirmativas.\nI. O valor procurado deve estar na primeira coluna do intervalo informado em matriz_tabela.\nII. Se intervalo_pesquisa for omitido, a função faz, por padrão, a correspondência exata.\nIII. Com intervalo_pesquisa igual a FALSO, a função procura o valor exato e, se não o encontrar, retorna #N/D.\nIV. núm_índice_coluna começa em 1 para a coluna mais à esquerda de matriz_tabela.\nEstá correto o que se afirma em",
+  "options": [
+   "I, III e IV, apenas.",
+   "I, II, III e IV.",
+   "I e III, apenas.",
+   "II e IV, apenas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A página oficial da função PROCV confirma I (o valor procurado tem de estar na primeira coluna da matriz), III (FALSO/0 = correspondência exata; se não acha, #N/D) e IV (a contagem das colunas começa em 1 na coluna mais à esquerda da matriz, não na coluna A da planilha). II é falsa: omitido, o padrão é VERDADEIRO, a correspondência aproximada. Por isso erram as alternativas que incluem II e a que omite IV. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: PROCV",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Função PROCV",
+    "url": "https://support.microsoft.com/pt-br/office/fun%C3%A7%C3%A3o-procv-0bbc8083-26fe-4963-8ab8-93a18ad188a1",
+    "regra": "Em PROCV, o valor procurado deve estar na primeira coluna da matriz; núm_índice_coluna começa em 1 na coluna mais à esquerda; FALSO = correspondência exata (#N/D se não encontrar); omitido, o padrão é VERDADEIRO (aproximada)."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-06",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), o intervalo A2:C5 contém códigos na coluna A (101, 102, 103 e 104), nomes de servidores na coluna B (Ana, Bruno, Carla e Diego) e ramais na coluna C (2210, 2235, 2250 e 2275), linha a linha nessa ordem. O resultado da fórmula =PROCV(103;A2:C5;3;FALSO) é",
+  "options": [
+   "#N/D",
+   "Carla",
+   "2250",
+   "2235"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. PROCV procura 103 na primeira coluna da matriz (A2:A5), acha-o na 3ª linha do intervalo e devolve o conteúdo da coluna 3 da matriz (coluna C), contando a partir de 1 na coluna mais à esquerda: 2250. \"Carla\" está na coluna 2 (índice trocado); 2235 é o ramal do código 102 (linha errada); #N/D só apareceria se 103 não existisse na primeira coluna, já que FALSO exige correspondência exata. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: PROCV",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Função PROCV",
+    "url": "https://support.microsoft.com/pt-br/office/fun%C3%A7%C3%A3o-procv-0bbc8083-26fe-4963-8ab8-93a18ad188a1",
+    "regra": "PROCV procura o valor na primeira coluna da matriz e retorna o valor da coluna indicada em núm_índice_coluna (1 = coluna mais à esquerda); FALSO = correspondência exata."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-07",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), a célula C3 contém a fórmula =A$1*$B3. Essa célula é copiada e colada na célula E5 (duas linhas abaixo e duas colunas à direita). A fórmula em E5 será",
+  "options": [
+   "=C$1*$D5",
+   "=C$1*$B5",
+   "=C$3*$B5",
+   "=A$1*$B5"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O $ trava apenas o que vem logo depois dele. Em A$1, a linha está travada e a coluna anda duas posições: C$1. Em $B3, a coluna está travada e a linha anda duas posições: $B5. É exatamente o padrão da tabela oficial (A$1 vira C$1 e $A1 vira $A3 ao copiar duas células para baixo e duas para a direita). \"=A$1*$B5\" não move a coluna de A; \"=C$3*$B5\" move a linha travada; \"=C$1*$D5\" move a coluna travada. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: referências relativas, absolutas e mistas",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Alternar entre referências relativas, absolutas e mistas",
+    "url": "https://support.microsoft.com/pt-br/office/alternar-entre-refer%C3%AAncias-relativas-absolutas-e-mistas-dfec08cd-ae65-4f56-839e-5f0d8d0baca9",
+    "regra": "Referência mista: A$1 trava a linha e $A1 trava a coluna; copiando duas células para baixo e duas para a direita, A$1 vira C$1 e $A1 vira $A3."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-08",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "Sobre atalhos de teclado do Microsoft Excel (Microsoft 365, configuração padrão), analise as afirmativas.\nI. Ctrl+; insere a data atual.\nII. Alt+Enter inicia uma nova linha na mesma célula.\nIII. F2 exclui o conteúdo da célula ativa.\nIV. Durante a edição de uma fórmula, F4 alterna entre os tipos de referência (absolutas, relativas e mistas).\nEstá correto o que se afirma em",
+  "options": [
+   "I, III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I e II, apenas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A página oficial de atalhos do Excel registra Ctrl+; \"Inserir a data atual\" (I), Alt+Enter \"Iniciar uma nova linha na mesma célula\" (II) e F4 percorrendo as combinações de referências absolutas e relativas (IV, confirmado também na página de referências mistas). III é falsa: F2 serve para \"Editar a célula ativa\", colocando o ponto de inserção no fim do conteúdo; não exclui nada. Por isso erram as alternativas com III e a que omite IV. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: atalhos de teclado",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Atalhos de teclado no Excel",
+    "url": "https://support.microsoft.com/pt-br/office/atalhos-de-teclado-no-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+    "regra": "Ctrl+; insere a data atual; Alt+Enter inicia nova linha na mesma célula; F2 edita a célula ativa; F4 em fórmula alterna referências absolutas e relativas."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Alternar entre referências relativas, absolutas e mistas",
+    "url": "https://support.microsoft.com/pt-br/office/alternar-entre-refer%C3%AAncias-relativas-absolutas-e-mistas-dfec08cd-ae65-4f56-839e-5f0d8d0baca9",
+    "regra": "Pressione F4 para alternar entre os tipos de referências."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-09",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), um servidor quer que cada célula de uma coluna de valores mostre, dentro dela, uma barra colorida cujo tamanho permita ver o valor daquela célula em relação às outras. Dentro do recurso Formatação Condicional, a opção adequada é",
+  "options": [
+   "Conjuntos de Ícones.",
+   "Valores Duplicados.",
+   "Escalas de Cor.",
+   "Barras de Dados."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A página oficial de formatação condicional define: \"Uma barra de dados ajuda você a ver o valor de uma célula com relação a outras células\". Escalas de Cor são guias visuais de cor para entender a distribuição e a variação dos dados, sem barra; Conjuntos de Ícones classificam os dados em três a cinco categorias com ícones; Valores Duplicados (em Realçar Regras das Células) só destaca repetições. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: formatação condicional",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Usar formatação condicional para realçar informações",
+    "url": "https://support.microsoft.com/pt-br/office/usar-formata%C3%A7%C3%A3o-condicional-para-real%C3%A7ar-informa%C3%A7%C3%B5es-fed60dfa-1d3f-4e13-9ecb-f1951ff89d7f",
+    "regra": "Barras de dados mostram o valor de uma célula em relação às outras; escalas de cores mostram distribuição e variação; conjuntos de ícones classificam em 3 a 5 categorias."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-10",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "Sobre a Formatação Condicional do Microsoft Excel (Microsoft 365, configuração padrão, português-Brasil), assinale a afirmativa INCORRETA.",
+  "options": [
+   "Conjuntos de Ícones servem para anotar e classificar dados em três a cinco categorias separadas por um valor limite.",
+   "O botão Formatação Condicional fica na guia Revisão, grupo Proteger.",
+   "Escalas de Cor ajudam a entender a distribuição e a variação dos dados.",
+   "Limpar Regras > Limpar Regras da Planilha Inteira remove a formatação condicional de toda a planilha."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Incorreta é a localização: a página oficial manda ir à guia Página Inicial, grupo Estilos, e clicar na seta ao lado de Formatação Condicional; a guia Revisão não é o caminho. As demais reproduzem a página oficial: Conjuntos de Ícones (três a cinco categorias separadas por valor limite), Limpar Regras da Planilha Inteira e Escalas de Cores (distribuição e variação dos dados). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: formatação condicional",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Usar formatação condicional para realçar informações",
+    "url": "https://support.microsoft.com/pt-br/office/usar-formata%C3%A7%C3%A3o-condicional-para-real%C3%A7ar-informa%C3%A7%C3%B5es-fed60dfa-1d3f-4e13-9ecb-f1951ff89d7f",
+    "regra": "Formatação Condicional fica em Página Inicial > grupo Estilos; Limpar Regras > Limpar Regras da Planilha Inteira; conjuntos de ícones: 3 a 5 categorias; escalas de cores: distribuição e variação."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-11",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), um servidor precisa registrar numa célula a data de hoje, sem digitá-la. O atalho de teclado que insere a data atual é",
+  "options": [
+   "Alt+=",
+   "Ctrl+;",
+   "Ctrl+Shift+:",
+   "Ctrl+1"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pela página oficial de atalhos do Excel, Ctrl+; insere a data atual. Ctrl+Shift+: insere a hora atual (vizinho perigoso); Alt+= insere a fórmula da soma (AutoSoma); Ctrl+1 abre a caixa de diálogo Formatar Células. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: atalhos de teclado",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Atalhos de teclado no Excel",
+    "url": "https://support.microsoft.com/pt-br/office/atalhos-de-teclado-no-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+    "regra": "Ctrl+; insere a data atual; Ctrl+Shift+: insere a hora atual; Alt+= insere a fórmula da soma; Ctrl+1 abre Formatar Células."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-12",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), um servidor selecionou o intervalo B2:B20, digitou a palavra Pendente na célula ativa e quer, com um único atalho, preencher todas as células selecionadas com essa mesma entrada. Ele deve pressionar",
+  "options": [
+   "Alt+Enter.",
+   "F2.",
+   "Ctrl+Page Down.",
+   "Ctrl+Enter."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A página oficial de atalhos do Excel descreve Ctrl+Enter como \"Preencher o intervalo de células selecionado com a entrada atual\". Alt+Enter só quebra a linha dentro da mesma célula; F2 edita a célula ativa; Ctrl+Page Down passa para a próxima planilha da pasta de trabalho. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: atalhos de teclado",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Atalhos de teclado no Excel",
+    "url": "https://support.microsoft.com/pt-br/office/atalhos-de-teclado-no-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+    "regra": "Ctrl+Enter preenche o intervalo selecionado com a entrada atual; Alt+Enter inicia nova linha na mesma célula; F2 edita a célula ativa; Ctrl+Page Down vai para a próxima planilha."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-13",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Word (Microsoft 365, configuração padrão, idioma português-Brasil), os atalhos de teclado a seguir correspondem corretamente à ação indicada, EXCETO:",
+  "options": [
+   "Ctrl+N — aplicar negrito.",
+   "Ctrl+I — aplicar itálico.",
+   "Ctrl+S — aplicar sublinhado.",
+   "Ctrl+J — centralizar o texto."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Na página oficial de atalhos do Word em português, Ctrl+J justifica o parágrafo; quem centraliza é Ctrl+E. Os demais estão certos: Ctrl+N negrito, Ctrl+I itálico e Ctrl+S sublinhado (na mesma página, salvar é Ctrl+B). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Word: atalhos de formatação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Atalhos de teclado do Word",
+    "url": "https://support.microsoft.com/pt-br/office/atalhos-de-teclado-do-word-95ef89dd-7142-4b50-afb2-f762f663ceb2",
+    "regra": "Ctrl+N negrito; Ctrl+I itálico; Ctrl+S sublinhado; Ctrl+E centralizar; Ctrl+J justificar o parágrafo."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-14",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Word (Microsoft 365, configuração padrão, idioma português-Brasil), uma servidora digitou a data no fim de um ofício e quer alinhá-la à margem direita usando o teclado. O atalho correto é",
+  "options": [
+   "Ctrl+J.",
+   "Ctrl+E.",
+   "Ctrl+R.",
+   "Ctrl+Q."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Pela página oficial de atalhos do Word, Ctrl+R alinha o texto à direita. Ctrl+Q alinha à esquerda, Ctrl+E centraliza e Ctrl+J justifica o parágrafo; nenhum deles leva a data para a margem direita. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Word: atalhos de alinhamento",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Atalhos de teclado do Word",
+    "url": "https://support.microsoft.com/pt-br/office/atalhos-de-teclado-do-word-95ef89dd-7142-4b50-afb2-f762f663ceb2",
+    "regra": "Ctrl+R alinha à direita; Ctrl+Q à esquerda; Ctrl+E centraliza; Ctrl+J justifica."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-15",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "Sobre atalhos de teclado do Microsoft Word (Microsoft 365, configuração padrão, português-Brasil), analise as afirmativas.\nI. Ctrl+Z desfaz a ação anterior.\nII. Ctrl+Y refaz a ação anterior, se possível.\nIII. Ctrl+O abre um documento já salvo.\nIV. Ctrl+P imprime o documento.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e IV, apenas.",
+   "I, III e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I e II, apenas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A página oficial de atalhos do Word registra Ctrl+Z \"Desfazer a ação anterior\", Ctrl+Y \"Refazer a ação anterior, se possível\" e Ctrl+P \"Imprimir o documento\". III é falsa: na página oficial, Ctrl+O é \"Criar um novo documento\", e não abrir um documento já salvo. Por isso erram as alternativas com III e a que omite IV. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Word: atalhos de teclado",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Atalhos de teclado do Word",
+    "url": "https://support.microsoft.com/pt-br/office/atalhos-de-teclado-do-word-95ef89dd-7142-4b50-afb2-f762f663ceb2",
+    "regra": "Ctrl+Z desfaz a ação anterior; Ctrl+Y refaz, se possível; Ctrl+O cria um novo documento; Ctrl+P imprime."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-16",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Word (Microsoft 365, configuração padrão, idioma português-Brasil), um servidor terminou o capítulo 1 de um relatório e quer que o capítulo 2 comece no alto da página seguinte, sem pressionar Enter várias vezes. O atalho que insere uma quebra de página é",
+  "options": [
+   "Ctrl+Enter.",
+   "Ctrl+Shift+E.",
+   "Ctrl+P.",
+   "Ctrl+Q."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pela página oficial de atalhos do Word, Ctrl+Enter insere uma quebra de página: o texto seguinte começa na próxima página, mesmo que o capítulo anterior aumente ou diminua (o que não acontece com Enters repetidos). Ctrl+P imprime, Ctrl+Q alinha à esquerda e Ctrl+Shift+E ativa ou desativa o controle de alterações. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Word: quebra de página",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Atalhos de teclado do Word",
+    "url": "https://support.microsoft.com/pt-br/office/atalhos-de-teclado-do-word-95ef89dd-7142-4b50-afb2-f762f663ceb2",
+    "regra": "Ctrl+Enter insere uma quebra de página; Ctrl+P imprime; Ctrl+Q alinha à esquerda; Ctrl+Shift+E ativa/desativa o controle de alterações."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-17",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Word (Microsoft 365, configuração padrão, idioma português-Brasil), a chefe do setor vai revisar uma minuta e quer que cada inclusão e exclusão que fizer fique registrada, para o autor aceitar ou rejeitar depois. O atalho que ativa ou desativa esse controle é",
+  "options": [
+   "Ctrl+Alt+M.",
+   "F7.",
+   "Ctrl+Shift+E.",
+   "Ctrl+Alt+C."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O recurso é o Controlar Alterações, e a página oficial de atalhos do Word associa Ctrl+Shift+E a \"Ativar ou desativar o controle de alterações\". Ctrl+Alt+M só insere um comentário (não registra as mudanças no texto); F7 abre o painel Editor para verificar ortografia e gramática; Ctrl+Alt+C copia a formatação do texto selecionado. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Word: controlar alterações",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Atalhos de teclado do Word",
+    "url": "https://support.microsoft.com/pt-br/office/atalhos-de-teclado-do-word-95ef89dd-7142-4b50-afb2-f762f663ceb2",
+    "regra": "Ctrl+Shift+E ativa ou desativa o controle de alterações; Ctrl+Alt+M insere comentário; F7 abre o painel Editor; Ctrl+Alt+C copia a formatação."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-18",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Word (Microsoft 365, configuração padrão, idioma português-Brasil), um trecho está em fonte de tamanho 12. O usuário seleciona o trecho e pressiona três vezes o atalho Ctrl+] (fecha colchete). O tamanho da fonte passa a ser",
+  "options": [
+   "13",
+   "15",
+   "9",
+   "18"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A página oficial de atalhos do Word diz que Ctrl+] aumenta \"em 1 ponto\" o tamanho da fonte. Três vezes: 12 + 3 = 15. 13 corresponde a uma única vez; 18 supõe aumento de 2 pontos por toque; 9 seria o efeito de Ctrl+[, que diminui 1 ponto por vez. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Word: atalhos de tamanho de fonte",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12+3"
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Atalhos de teclado do Word",
+    "url": "https://support.microsoft.com/pt-br/office/atalhos-de-teclado-do-word-95ef89dd-7142-4b50-afb2-f762f663ceb2",
+    "regra": "Ctrl+] aumenta em 1 ponto o tamanho da fonte; Ctrl+[ diminui em 1 ponto."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-19",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Word (Microsoft 365, configuração padrão, idioma português-Brasil), antes de enviar um ofício, um servidor quer abrir o painel que verifica a ortografia e a gramática do documento. A tecla de atalho para isso é",
+  "options": [
+   "F7.",
+   "Ctrl+P.",
+   "Ctrl+F.",
+   "Ctrl+Alt+M."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pela página oficial de atalhos do Word, F7 exibe o painel de tarefas Editor para verificar a ortografia e a gramática. Ctrl+F exibe o painel Navegação para pesquisar no documento; Ctrl+Alt+M insere comentário; Ctrl+P imprime. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Word: verificação de ortografia",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Atalhos de teclado do Word",
+    "url": "https://support.microsoft.com/pt-br/office/atalhos-de-teclado-do-word-95ef89dd-7142-4b50-afb2-f762f663ceb2",
+    "regra": "F7 exibe o painel Editor (ortografia e gramática); Ctrl+F exibe o painel Navegação; Ctrl+Alt+M insere comentário; Ctrl+P imprime."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-20",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft PowerPoint (Microsoft 365, configuração padrão, idioma português-Brasil), durante a reunião, o apresentador saiu da apresentação para corrigir o slide 12 e quer retomá-la exatamente a partir desse slide, que está selecionado. O atalho adequado é",
+  "options": [
+   "Ctrl+M.",
+   "F5.",
+   "Shift+F5.",
+   "Alt+F5."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A página oficial de atalhos para veicular apresentações diz: Shift+F5 inicia \"do slide atual\"; F5 inicia \"desde o começo\" (voltaria ao slide 1). Alt+F5 inicia no Modo de Exibição do Apresentador, e Ctrl+M adiciona um novo slide. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PowerPoint: iniciar apresentação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Usar atalhos de teclado para veicular apresentações do PowerPoint",
+    "url": "https://support.microsoft.com/pt-br/office/usar-atalhos-de-teclado-para-veicular-apresenta%C3%A7%C3%B5es-do-powerpoint-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+    "regra": "F5 inicia desde o começo; Shift+F5 inicia do slide atual; Alt+F5 inicia no Modo de Exibição do Apresentador."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Usar atalhos de teclado para criar apresentações do PowerPoint",
+    "url": "https://support.microsoft.com/pt-br/office/usar-atalhos-de-teclado-para-criar-apresenta%C3%A7%C3%B5es-do-powerpoint-ebb3d20e-dcd4-444f-a38e-bb5c5ed180f4",
+    "regra": "Ctrl+M adiciona um novo slide."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-21",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft PowerPoint (Microsoft 365, configuração padrão, idioma português-Brasil), durante a apresentação de slides, o orador quer deixar a tela temporariamente toda preta para chamar a atenção do público para a sua fala e depois voltar ao mesmo ponto. Ele deve pressionar",
+  "options": [
+   "Esc.",
+   "W (ou a tecla vírgula).",
+   "Home.",
+   "B (ou a tecla ponto)."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Pela página oficial de atalhos para veicular apresentações, B ou ponto (.) exibe um slide preto vazio e, pressionado de novo, volta à apresentação. W ou vírgula (,) exibe um slide BRANCO; Esc encerra a apresentação; Home retorna ao primeiro slide. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PowerPoint: atalhos durante a apresentação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Usar atalhos de teclado para veicular apresentações do PowerPoint",
+    "url": "https://support.microsoft.com/pt-br/office/usar-atalhos-de-teclado-para-veicular-apresenta%C3%A7%C3%B5es-do-powerpoint-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+    "regra": "B ou ponto exibe slide preto vazio; W ou vírgula exibe slide branco vazio; Esc encerra; Home volta ao primeiro slide."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-22",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft PowerPoint (Microsoft 365, configuração padrão, idioma português-Brasil), uma servidora vai projetar os slides no telão e quer iniciar a apresentação já no Modo de Exibição do Apresentador. O atalho que faz isso é",
+  "options": [
+   "Shift+F5.",
+   "Ctrl+Shift+D.",
+   "F5.",
+   "Alt+F5."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A página oficial de atalhos para veicular apresentações registra Alt+F5: \"Inicie a apresentação no Modo de Exibição do Apresentador\". Shift+F5 inicia do slide atual e F5 desde o começo, ambos no modo comum; Ctrl+Shift+D faz uma cópia do slide selecionado. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PowerPoint: Modo de Exibição do Apresentador",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Usar atalhos de teclado para veicular apresentações do PowerPoint",
+    "url": "https://support.microsoft.com/pt-br/office/usar-atalhos-de-teclado-para-veicular-apresenta%C3%A7%C3%B5es-do-powerpoint-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+    "regra": "Alt+F5 inicia no Modo de Exibição do Apresentador; F5 desde o começo; Shift+F5 do slide atual."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Usar atalhos de teclado para criar apresentações do PowerPoint",
+    "url": "https://support.microsoft.com/pt-br/office/usar-atalhos-de-teclado-para-criar-apresenta%C3%A7%C3%B5es-do-powerpoint-ebb3d20e-dcd4-444f-a38e-bb5c5ed180f4",
+    "regra": "Ctrl+Shift+D faz uma cópia do slide selecionado."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-23",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft PowerPoint (Microsoft 365, configuração padrão, idioma português-Brasil), um servidor quer criar uma cópia do slide selecionado para aproveitar o mesmo layout. O atalho que faz uma cópia do slide selecionado é",
+  "options": [
+   "Ctrl+M.",
+   "Ctrl+Shift+D.",
+   "Ctrl+D.",
+   "Ctrl+K."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pela página oficial de atalhos para criar apresentações, Ctrl+Shift+D faz \"uma cópia do slide selecionado\". A pegadinha é Ctrl+D, que duplica os OBJETOS selecionados, não o slide. Ctrl+M adiciona um novo slide, não uma cópia, e Ctrl+K insere um hiperlink. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PowerPoint: duplicar slide",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Usar atalhos de teclado para criar apresentações do PowerPoint",
+    "url": "https://support.microsoft.com/pt-br/office/usar-atalhos-de-teclado-para-criar-apresenta%C3%A7%C3%B5es-do-powerpoint-ebb3d20e-dcd4-444f-a38e-bb5c5ed180f4",
+    "regra": "Ctrl+Shift+D faz uma cópia do slide selecionado; Ctrl+D duplica os objetos selecionados; Ctrl+M adiciona novo slide; Ctrl+K insere hiperlink."
+   }
+  ]
+ },
+ {
+  "id": "informatica02-24",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft PowerPoint (Microsoft 365, configuração padrão, idioma português-Brasil), sobre os atalhos de teclado usados durante a apresentação de slides, assinale a afirmativa INCORRETA.",
+  "options": [
+   "End reinicia a apresentação, voltando ao primeiro slide.",
+   "Digitar o número de um slide e pressionar Enter leva a esse slide.",
+   "Home retorna ao primeiro slide.",
+   "Esc encerra a apresentação."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Incorreta: pela página oficial de atalhos para veicular apresentações, End vai para o ÚLTIMO slide; quem retorna ao primeiro é Home. As demais estão na página: Esc encerra a apresentação; Home retorna ao primeiro slide; número do slide + Enter vai para aquele slide. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PowerPoint: atalhos durante a apresentação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Usar atalhos de teclado para veicular apresentações do PowerPoint",
+    "url": "https://support.microsoft.com/pt-br/office/usar-atalhos-de-teclado-para-veicular-apresenta%C3%A7%C3%B5es-do-powerpoint-1524ffce-bd2a-45f4-9a7f-f18b992b93a0",
+    "regra": "End vai para o último slide; Home retorna ao primeiro; Esc encerra; número do slide + Enter vai para o slide."
+   }
+  ]
+ }
+]

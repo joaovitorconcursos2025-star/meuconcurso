@@ -1,0 +1,242 @@
+[
+ {
+  "id": "tp02-01",
+  "text": "Sobre a concordância com os pronomes de tratamento, segundo o Manual de Redação da Presidência da República, analise as frases a seguir.\nI. Vossa Senhoria designará seu substituto para a reunião.\nII. Vossa Excelência estais convidado para a sessão solene.\nIII. (dirigindo-se a uma Senadora) Vossa Excelência está atarefada com a votação.\nEstá(ão) de acordo com o Manual",
+  "options": [
+   "I, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ },
+ {
+  "id": "tp02-02",
+  "text": "Considerando as orientações do Manual de Redação da Presidência da República sobre vocativos e formas de tratamento, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O vocativo 'Excelentíssimo Senhor', seguido do cargo, é empregado nas comunicações dirigidas aos Chefes de Poder.",
+   "As demais autoridades, mesmo aquelas tratadas por Vossa Excelência, recebem o vocativo 'Senhor' ou 'Senhora' seguido do cargo respectivo.",
+   "Recomenda-se anteceder o cargo da autoridade com 'Digníssimo' (DD.) ou 'Ilustríssimo' (Ilmo.), para reforçar a deferência devida.",
+   "Na comunicação dirigida a particular, pode-se empregar o vocativo 'Senhor' ou 'Senhora' seguido do nome, ou 'Prezado Senhor'."
+  ]
+ },
+ {
+  "id": "tp02-03",
+  "text": "Um servidor da Câmara Municipal redige ofício dirigido ao Secretário Municipal de Saúde. De acordo com o Manual de Redação da Presidência da República, o vocativo adequado é:",
+  "options": [
+   "Senhor Secretário,",
+   "Excelentíssimo Senhor Secretário,",
+   "Ilustríssimo Senhor Secretário,",
+   "Digníssimo Senhor Secretário,"
+  ]
+ },
+ {
+  "id": "tp02-04",
+  "text": "O Diretor-Geral da Câmara Municipal redige ofício ao Presidente da Câmara, autoridade de hierarquia superior à sua. Segundo o Manual de Redação da Presidência da República, o fecho adequado é",
+  "options": [
+   "'Atenciosamente', porque a 3ª edição do Manual admite um único fecho para todas as comunicações.",
+   "'Cordialmente', por se tratar de comunicação dentro do mesmo órgão.",
+   "'Respeitosamente', mas somente se o destinatário fosse o Presidente da República.",
+   "'Respeitosamente', fecho destinado a autoridades de hierarquia superior à do remetente."
+  ]
+ },
+ {
+  "id": "tp02-05",
+  "text": "Ao imprimir um ofício, o servidor percebe que todo o texto coube na primeira página e que apenas o fecho e a identificação do signatário ficaram na segunda. Segundo o Manual de Redação da Presidência da República, ele deve",
+  "options": [
+   "manter a formatação, pois a assinatura deve sempre figurar em página própria.",
+   "evitar a assinatura em página isolada do expediente, transferindo para essa página ao menos a última frase anterior ao fecho.",
+   "suprimir o fecho, para que a assinatura caiba na primeira página.",
+   "suprimir o nome do signatário, mantendo apenas o cargo e a assinatura na segunda página."
+  ]
+ },
+ {
+  "id": "tp02-06",
+  "text": "O Manual de Redação da Presidência da República elenca os atributos da redação oficial. São atributos ali relacionados, EXCETO:",
+  "options": [
+   "coesão e coerência.",
+   "formalidade e padronização.",
+   "originalidade e expressividade estilística.",
+   "objetividade."
+  ]
+ },
+ {
+  "id": "tp02-07",
+  "text": "Segundo o Manual de Redação da Presidência da República, a impessoalidade que deve marcar a redação oficial decorre:\nI. da ausência de impressões individuais de quem comunica.\nII. da impessoalidade de quem recebe a comunicação.\nIII. do caráter impessoal do próprio assunto tratado.\nIV. da proibição do uso de pronomes de tratamento, que pessoalizam o destinatário.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ]
+ },
+ {
+  "id": "tp02-08",
+  "text": "Entre as orientações do Manual de Redação da Presidência da República para obter clareza e precisão, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Deve-se variar os termos por meio de sinônimos, com propósito estilístico, para evitar a repetição de palavras.",
+   "Devem-se apresentar as orações na ordem direta e evitar intercalações excessivas.",
+   "Deve-se explicitar o significado da sigla na primeira referência a ela.",
+   "Deve-se usar expressões de outro idioma apenas quando indispensáveis."
+  ]
+ },
+ {
+  "id": "tp02-09",
+  "text": "Ao revisar um ofício de três páginas, um servidor eliminou trechos com informações essenciais ao pedido, com o único objetivo de reduzir o documento a uma página. À luz do Manual de Redação da Presidência da República, a conduta",
+  "options": [
+   "atende à concisão, que consiste em reduzir o texto ao menor tamanho possível, ainda que com perda de conteúdo.",
+   "atende à objetividade, definida no Manual como a limitação do expediente a uma única página.",
+   "é indiferente, pois o Manual não trata da extensão do texto oficial.",
+   "contraria o Manual, pois a concisão transmite o máximo de informações com o mínimo de palavras, sem eliminar passagens substanciais só para reduzir o tamanho."
+  ]
+ },
+ {
+  "id": "tp02-10",
+  "text": "A Secretaria Legislativa da Câmara Municipal (SL/CMC) vai expedir comunicação oficial ao Executivo. Segundo o padrão ofício do Manual de Redação da Presidência da República, a identificação do expediente deve ser assim apresentada:",
+  "options": [
+   "OFÍCIO Nº 25/2026/SL/CMC, com o nome do documento em letras maiúsculas e alinhado à margem esquerda.",
+   "MEMORANDO Nº 25/2026/SL/CMC, por se tratar de comunicação entre Poderes, alinhado à margem esquerda.",
+   "Ofício nº 25/2026/SL/CMC, com o nome do documento em letras minúsculas e centralizado.",
+   "OFÍCIO Nº 25/2026/SL/CMC, alinhado à margem direita, na mesma linha do local e data."
+  ]
+ },
+ {
+  "id": "tp02-11",
+  "text": "Sobre as partes do documento no padrão ofício, conforme o Manual de Redação da Presidência da República, todas as afirmativas estão corretas, EXCETO:",
+  "options": [
+   "O cabeçalho traz o brasão da República, o nome do órgão principal e, quando necessário, os órgãos secundários, da maior para a menor hierarquia.",
+   "O local e a data ficam alinhados à margem direita da página, com ponto-final depois da data.",
+   "O cabeçalho deve identificar o servidor que redigiu o documento, para fins de responsabilização.",
+   "O texto se estrutura em introdução, desenvolvimento e conclusão."
+  ]
+ },
+ {
+  "id": "tp02-12",
+  "text": "Na formatação do padrão ofício, o Manual de Redação da Presidência da República estabelece as seguintes margens:",
+  "options": [
+   "lateral esquerda de 1,5 cm; lateral direita de, no mínimo, 3 cm; superior e inferior de 2 cm.",
+   "lateral esquerda de, no mínimo, 3 cm; lateral direita de 1,5 cm; superior e inferior de 2 cm.",
+   "lateral esquerda de 2,5 cm; lateral direita de 2,5 cm; superior e inferior de 3 cm.",
+   "lateral esquerda de, no mínimo, 3 cm; lateral direita de 2 cm; superior e inferior de 1,5 cm."
+  ]
+ },
+ {
+  "id": "tp02-13",
+  "text": "Sobre a formatação e a apresentação do padrão ofício, segundo o Manual de Redação da Presidência da República, analise as afirmativas a seguir.\nI. Usa-se a fonte Calibri ou Carlito, com corpo do texto em 12 pontos.\nII. As citações recuadas usam 11 pontos, e as notas de rodapé, 10 pontos.\nIII. O espaçamento entre linhas é de 1,5.\nIV. O papel é o A4 (29,7 cm x 21 cm).\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "II e IV, apenas.",
+   "I, III e IV, apenas.",
+   "I, II e IV, apenas."
+  ]
+ },
+ {
+  "id": "tp02-14",
+  "text": "No padrão ofício, segundo o Manual de Redação da Presidência da República, o campo destinado ao assunto deve trazer",
+  "options": [
+   "a palavra 'Assunto' sublinhada, seguida de ponto e vírgula, e o resumo em itálico.",
+   "uma frase completa, com verbo, explicando detalhadamente o pedido, para dispensar a leitura do texto.",
+   "a palavra 'Assunto' seguida de dois-pontos e o resumo do teor destacado em negrito, sem verbos e, de preferência, com quatro a cinco palavras.",
+   "o resumo do teor em letras maiúsculas, posicionado acima do cabeçalho."
+  ]
+ },
+ {
+  "id": "tp02-15",
+  "text": "Sobre o correio eletrônico como comunicação oficial, segundo o Manual de Redação da Presidência da República, analise as afirmativas a seguir.\nI. Para que a mensagem tenha valor documental, é preciso existir certificação digital que ateste a identidade do remetente.\nII. O assunto deve ser o mais claro e específico possível.\nIII. Por ser meio ágil, admite linguagem informal e fechos como 'Abraços'.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ },
+ {
+  "id": "tp02-16",
+  "text": "Um servidor responde, por correio eletrônico institucional, a uma solicitação de outro órgão público. De acordo com o Manual de Redação da Presidência da República, o fecho padrão a empregar nesse e-mail é",
+  "options": [
+   "Atenciosamente.",
+   "Att.",
+   "Abraços.",
+   "Saudações cordiais."
+  ]
+ },
+ {
+  "id": "tp02-17",
+  "text": "Segundo o Manual de Redação da Presidência da República, a exposição de motivos é o expediente",
+  "options": [
+   "dirigido pelo Presidente da República ao Congresso Nacional para encaminhar projetos de lei.",
+   "trocado entre unidades administrativas de um mesmo órgão para comunicações internas rápidas.",
+   "dirigido por qualquer cidadão à Administração para solicitar providências de seu interesse.",
+   "dirigido ao Presidente da República ou ao Vice-Presidente, para propor alguma medida, submeter projeto de ato normativo à sua consideração ou informá-lo de determinado assunto."
+  ]
+ },
+ {
+  "id": "tp02-18",
+  "text": "Uma proposta de ato normativo envolve, ao mesmo tempo, matérias de três Ministérios e será submetida ao Presidente da República. Segundo o Manual de Redação da Presidência da República, nesse caso a exposição de motivos",
+  "options": [
+   "será assinada apenas pelo Ministro mais antigo, com cópia aos demais.",
+   "é chamada de interministerial e é assinada por todos os Ministros envolvidos.",
+   "é substituída por mensagem do Ministro coordenador ao Congresso Nacional.",
+   "deve ser desmembrada em três exposições de motivos independentes, uma por Ministério."
+  ]
+ },
+ {
+  "id": "tp02-19",
+  "text": "Segundo o Regimento Interno da Câmara Municipal de Cristalina, requerimento é todo pedido",
+  "options": [
+   "escrito de Vereador ao Prefeito, sujeito a parecer prévio da Comissão de Constituição, Legislação, Justiça e Redação Final.",
+   "escrito de Vereador, vedado o pedido feito por Comissão, dirigido diretamente à autoridade competente.",
+   "verbal ou escrito de Vereador ou de Comissão feito ao Presidente da Câmara Municipal ou, por seu intermédio, a Poder, órgão ou autoridade competente, dispensada a audiência das Comissões Permanentes.",
+   "verbal de cidadão à Mesa Diretora, relativo a assunto de interesse pessoal."
+  ]
+ },
+ {
+  "id": "tp02-20",
+  "text": "Durante a reunião, um Vereador pede a verificação de quórum. Segundo o Regimento Interno da Câmara Municipal de Cristalina, esse requerimento é",
+  "options": [
+   "escrito e sujeito à deliberação do Plenário.",
+   "verbal e sujeito à deliberação do Plenário.",
+   "escrito e decidido pela Mesa Diretora, após parecer da Comissão competente.",
+   "verbal e decidido pelo Presidente da Câmara Municipal."
+  ]
+ },
+ {
+  "id": "tp02-21",
+  "text": "Quanto à forma e à decisão dos requerimentos previstos no Regimento Interno da Câmara Municipal de Cristalina, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O requerimento de prorrogação de reunião é verbal e sujeito à deliberação plenária.",
+   "O requerimento de convocação de Secretário Municipal para prestar esclarecimento em Plenário é escrito e sujeito à deliberação do Plenário.",
+   "O requerimento de tramitação de proposição em Regime de Urgência é verbal e decidido pelo Presidente da Câmara Municipal.",
+   "O requerimento de impugnação ou retificação de ata é verbal e decidido pelo Presidente da Câmara Municipal."
+  ]
+ },
+ {
+  "id": "tp02-22",
+  "text": "Segundo o Regimento Interno da Câmara Municipal de Cristalina, a indicação, proposição escrita pela qual o Vereador sugere medidas de interesse público aos Poderes ou órgãos competentes,",
+  "options": [
+   "é despachada diretamente pelo Presidente ao destinatário, sem leitura nem votação em Plenário.",
+   "é lida e votada em Plenário, sem audiência e sem parecer das Comissões Permanentes, e depois encaminhada ao destinatário.",
+   "segue à Comissão de Constituição, Legislação, Justiça e Redação Final, cujo parecer precede a votação em Plenário.",
+   "pode ser apresentada verbalmente e é encaminhada pelo próprio autor ao Prefeito."
+  ]
+ },
+ {
+  "id": "tp02-23",
+  "text": "Sobre a moção, segundo o Regimento Interno da Câmara Municipal de Cristalina, analise as afirmativas a seguir.\nI. É a propositura em que se manifesta a opinião da Câmara Municipal sobre determinado assunto, podendo ser de protesto, repúdio, apoio, congratulações ou louvor.\nII. Deve ser redigida com clareza e precisão e concluída, necessariamente, por um texto que será objeto de apreciação do Plenário.\nIII. Cada Vereador pode homenagear até 5 (cinco) pessoas por sessão legislativa.\nIV. O Vereador que não tiver atingido o seu limite pessoal de homenagens pode transferir as remanescentes a outro parlamentar.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e IV, apenas.",
+   "I e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ]
+ },
+ {
+  "id": "tp02-24",
+  "text": "Um Vereador deseja obter do Prefeito informações sobre a execução de um contrato de coleta de lixo. Quanto à forma e à deliberação desse requerimento, o Regimento Interno da Câmara Municipal de Cristalina determina que ele seja",
+  "options": [
+   "verbal e decidido pelo Presidente da Câmara Municipal.",
+   "verbal e sujeito à deliberação plenária.",
+   "convertido em indicação, lida e votada sem parecer das Comissões.",
+   "escrito e sujeito à deliberação do Plenário."
+  ]
+ }
+]

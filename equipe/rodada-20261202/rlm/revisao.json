@@ -1,0 +1,35 @@
+{
+ "aprovadas": [
+  "rlm02-01",
+  "rlm02-02",
+  "rlm02-03",
+  "rlm02-04",
+  "rlm02-05",
+  "rlm02-06",
+  "rlm02-08",
+  "rlm02-09",
+  "rlm02-11",
+  "rlm02-12",
+  "rlm02-13",
+  "rlm02-14",
+  "rlm02-15",
+  "rlm02-16",
+  "rlm02-18",
+  "rlm02-19",
+  "rlm02-20",
+  "rlm02-21",
+  "rlm02-22",
+  "rlm02-23"
+ ],
+ "vetadas": {
+  "rlm02-17": "Fora do item do edital: o núcleo é a fórmula do comprimento da circunferência (C = 2πr), que pertence a 'geometria plana' (item próprio do edital), não a 'Conjuntos numéricos'/ttop_389; a ordem não pediu geometria. Trocar por questão de aproximação racional de irracional sem fórmula geométrica (ex.: operação com π = 3,14 ou √2 = 1,4 dada como número) ou mover para o tópico de geometria plana.",
+  "rlm02-24": "Fora do item do edital: resolver x(x+3)=40 é 'equações de 2º grau', item próprio do edital, não 'Conjuntos numéricos'; a distribuição da ordem não inclui equações. Mover para o tópico de equações ou trocar por questão de intervalos/pertinência.",
+  "rlm02-10": "Repete ideia já existente no tópico ttop_389 (questão dos três ônibus que partem juntos às 6h a cada 10/15/20 min → 'voltarão a partir juntos às'): mesmo molde MMC + horário do dia. O critério de aceite proíbe repetir ideia existente. Trocar por MMC/MDC em outro contexto (ex.: MDC com três quantidades ou MMC com pergunta deslocada).",
+  "rlm02-07": "Barrada pelo Comandante: a explanation afirma algo falso sobre os distratores (somar numeradores e denominadores dá 3,6, não 6 nem 8)."
+ },
+ "ajustes_sugeridos": {
+  "rlm02-07": "Explanation afirma que 6 e 8 vêm de 'somar numeradores e denominadores', mas (2+1)/(3+2)=3/5 daria 3,6. Reescrever a justificativa dos distratores 6 e 8 (ex.: 6 = usar 0,666...≈ 1/2+1/2; 8 = 2/3→ 5/6 etc.) ou só dizer que são valores vizinhos.",
+  "rlm02-23": "Aprovada porque se resolve por divisão euclidiana em N ((45−8) ÷ 6 = 6 resto 1, domínio natural), mas está na fronteira de 'inequações de 1º grau'; na explanation, preferir a leitura 'quociente inteiro da divisão' a 'x ≤ 37/6'.",
+  "rlm02-09": "MMC de coincidência como a questão existente dos ônibus; aceitável por ser em dias e com distratores MDC/produto/soma, mas evitar mais uma do mesmo molde."
+ }
+}

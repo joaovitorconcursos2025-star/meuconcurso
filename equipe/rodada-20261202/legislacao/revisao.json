@@ -1,0 +1,34 @@
+{
+ "aprovadas": [
+  "legislacao02-01",
+  "legislacao02-02",
+  "legislacao02-03",
+  "legislacao02-04",
+  "legislacao02-05",
+  "legislacao02-06",
+  "legislacao02-07",
+  "legislacao02-08",
+  "legislacao02-09",
+  "legislacao02-10",
+  "legislacao02-11",
+  "legislacao02-12",
+  "legislacao02-13",
+  "legislacao02-14",
+  "legislacao02-15",
+  "legislacao02-16",
+  "legislacao02-17",
+  "legislacao02-18",
+  "legislacao02-19",
+  "legislacao02-20",
+  "legislacao02-21",
+  "legislacao02-22",
+  "legislacao02-23",
+  "legislacao02-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "legislacao02-06": "OBRIGATÓRIO antes de aplicar (explanation com afirmação falsa): 'D erra as três' está errado — D (CPI, Processante, Especial) acerta a situação (2), Comissão Processante. Trocar por 'D erra (1) e (3): infração ética vai à Comissão de Ética (art. 57) e a representação de cidadão acolhida, à Comissão de Petições (art. 55)'.",
+  "legislacao02-18": "OBRIGATÓRIO antes de aplicar (explanation imprecisa): 'A traz datas típicas do orçamento anual' é falso em parte — 31 de agosto é o envio do PPA (art. 185, § 1º) e 15 de dezembro é a devolução da LOA (art. 187, caput; envio da LOA é 1º de outubro). Trocar por 'A mistura o envio do PPA (31/8, art. 185, § 1º) com a devolução da LOA (15/12, art. 187)'. Opcional: citar o art. 186, § 3º (e não só '§ 3º' solto) na frase sobre a interrupção da sessão legislativa.",
+  "legislacao02-19": "Opcional: no 'Teste dos números', explicar que o '2' é a antecedência mínima de 2 dias da comunicação ao Gestor (art. 201, § 4º), hoje não mencionada na explanation."
+ }
+}

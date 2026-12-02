@@ -1,0 +1,942 @@
+[
+ {
+  "id": "tp02-01",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_1",
+  "tipo": "abcd",
+  "text": "Sobre a concordância com os pronomes de tratamento, segundo o Manual de Redação da Presidência da República, analise as frases a seguir.\nI. Vossa Senhoria designará seu substituto para a reunião.\nII. Vossa Excelência estais convidado para a sessão solene.\nIII. (dirigindo-se a uma Senadora) Vossa Excelência está atarefada com a votação.\nEstá(ão) de acordo com o Manual",
+  "options": [
+   "I, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O Manual (Pronomes de tratamento › concordância) ensina que, embora se refiram à segunda pessoa, os pronomes de tratamento levam o verbo e o possessivo para a terceira pessoa ('Vossa Senhoria designará seu substituto'), e o adjetivo concorda com o sexo da pessoa a quem se refere ('Vossa Excelência está atarefada', para uma interlocutora). I e III seguem a regra. II erra porque usa o verbo na segunda pessoa do plural ('estais'); o certo é 'está'. Por isso A omite III, e C e D incluem II. Modelo: Câmara de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Pronomes de tratamento · concordância",
+  "modelo": {
+   "orgao": "Câmara de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. II, Pronomes de tratamento (concordância)",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "Os pronomes de tratamento, embora se refiram à 2ª pessoa, levam verbo e possessivo para a 3ª pessoa (ex.: 'Vossa Senhoria designará seu substituto'); o adjetivo concorda com o sexo da pessoa a quem se refere (ex.: 'Vossa Excelência está atarefada', para mulher)."
+   }
+  ]
+ },
+ {
+  "id": "tp02-02",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_1",
+  "tipo": "abcd",
+  "text": "Considerando as orientações do Manual de Redação da Presidência da República sobre vocativos e formas de tratamento, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O vocativo 'Excelentíssimo Senhor', seguido do cargo, é empregado nas comunicações dirigidas aos Chefes de Poder.",
+   "As demais autoridades, mesmo aquelas tratadas por Vossa Excelência, recebem o vocativo 'Senhor' ou 'Senhora' seguido do cargo respectivo.",
+   "Recomenda-se anteceder o cargo da autoridade com 'Digníssimo' (DD.) ou 'Ilustríssimo' (Ilmo.), para reforçar a deferência devida.",
+   "Na comunicação dirigida a particular, pode-se empregar o vocativo 'Senhor' ou 'Senhora' seguido do nome, ou 'Prezado Senhor'."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. C é a incorreta: o Manual afirma que está abolido o uso de 'Digníssimo' (DD) e de 'Ilustríssimo' (Ilmo.) nas comunicações oficiais. A reproduz a regra do vocativo para Chefes de Poder. B reproduz a regra das demais autoridades ('Senhor' + cargo, mesmo quando tratadas por Vossa Excelência). D reproduz a orientação para particulares. Modelo: Câmara de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Pronomes de tratamento · vocativo",
+  "modelo": {
+   "orgao": "Câmara de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. II, Pronomes de tratamento (vocativo; formas abolidas)",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "Está abolido o uso de Digníssimo (DD) e de Ilustríssimo (Ilmo.). 'Excelentíssimo Senhor' + cargo é o vocativo dos Chefes de Poder; as demais autoridades, mesmo tratadas por Vossa Excelência, recebem 'Senhor'/'Senhora' + cargo; para particulares, 'Senhor'/'Senhora' + nome ou 'Prezado Senhor'."
+   }
+  ]
+ },
+ {
+  "id": "tp02-03",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_1",
+  "tipo": "abcd",
+  "text": "Um servidor da Câmara Municipal redige ofício dirigido ao Secretário Municipal de Saúde. De acordo com o Manual de Redação da Presidência da República, o vocativo adequado é:",
+  "options": [
+   "Senhor Secretário,",
+   "Excelentíssimo Senhor Secretário,",
+   "Ilustríssimo Senhor Secretário,",
+   "Digníssimo Senhor Secretário,"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pelo Manual (Pronomes de tratamento › vocativo), 'Excelentíssimo Senhor' é reservado aos Chefes de Poder; as demais autoridades recebem 'Senhor' ou 'Senhora' seguido do cargo, mesmo quando tratadas por Vossa Excelência. O Secretário Municipal não é Chefe de Poder, por isso B erra. C e D usam 'Ilustríssimo' e 'Digníssimo', formas que o Manual declara abolidas. Modelo: Câmara de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Pronomes de tratamento · vocativo",
+  "modelo": {
+   "orgao": "Câmara de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. II, Pronomes de tratamento (vocativo)",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "'Excelentíssimo Senhor' + cargo só para Chefes de Poder; demais autoridades: 'Senhor'/'Senhora' + cargo; abolidos 'Digníssimo' e 'Ilustríssimo'."
+   }
+  ]
+ },
+ {
+  "id": "tp02-04",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_1",
+  "tipo": "abcd",
+  "text": "O Diretor-Geral da Câmara Municipal redige ofício ao Presidente da Câmara, autoridade de hierarquia superior à sua. Segundo o Manual de Redação da Presidência da República, o fecho adequado é",
+  "options": [
+   "'Atenciosamente', porque a 3ª edição do Manual admite um único fecho para todas as comunicações.",
+   "'Cordialmente', por se tratar de comunicação dentro do mesmo órgão.",
+   "'Respeitosamente', mas somente se o destinatário fosse o Presidente da República.",
+   "'Respeitosamente', fecho destinado a autoridades de hierarquia superior à do remetente."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O Manual (Padrão ofício › Fechos para comunicações) prevê 'Respeitosamente' para autoridades de hierarquia superior à do remetente, inclusive o Presidente da República, e 'Atenciosamente' para autoridades de mesma hierarquia, de hierarquia inferior e demais casos. A erra porque o Manual mantém dois fechos. B propõe fecho que o Manual não prevê. C restringe indevidamente o 'Respeitosamente' ao Presidente da República, que é só um dos casos ('inclusive'). Modelo: Câmara de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Fechos",
+  "modelo": {
+   "orgao": "Câmara de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. II, Padrão ofício, Fechos para comunicações",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "'Respeitosamente': para autoridades de hierarquia superior à do remetente, inclusive o Presidente da República. 'Atenciosamente': para autoridades de mesma hierarquia, de hierarquia inferior e demais casos."
+   }
+  ]
+ },
+ {
+  "id": "tp02-05",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_1",
+  "tipo": "abcd",
+  "text": "Ao imprimir um ofício, o servidor percebe que todo o texto coube na primeira página e que apenas o fecho e a identificação do signatário ficaram na segunda. Segundo o Manual de Redação da Presidência da República, ele deve",
+  "options": [
+   "manter a formatação, pois a assinatura deve sempre figurar em página própria.",
+   "evitar a assinatura em página isolada do expediente, transferindo para essa página ao menos a última frase anterior ao fecho.",
+   "suprimir o fecho, para que a assinatura caiba na primeira página.",
+   "suprimir o nome do signatário, mantendo apenas o cargo e a assinatura na segunda página."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O Manual (Padrão ofício › Identificação do signatário) recomenda não deixar a assinatura em página isolada do expediente e transferir para essa página ao menos a última frase anterior ao fecho. A inverte a regra. C e D eliminam partes obrigatórias do documento: o fecho e o nome do signatário, que deve constar com o cargo. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Identificação do signatário",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. II, Padrão ofício, Identificação do signatário",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "Recomenda-se não deixar a assinatura em página isolada do expediente; transfere-se para essa página ao menos a última frase anterior ao fecho. A identificação traz o nome (maiúsculas, sem negrito) e o cargo da autoridade."
+   }
+  ]
+ },
+ {
+  "id": "tp02-06",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_1",
+  "tipo": "abcd",
+  "text": "O Manual de Redação da Presidência da República elenca os atributos da redação oficial. São atributos ali relacionados, EXCETO:",
+  "options": [
+   "coesão e coerência.",
+   "formalidade e padronização.",
+   "originalidade e expressividade estilística.",
+   "objetividade."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O Manual (Cap. I, Atributos da redação oficial) relaciona clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização, além do uso da norma padrão. A, B e D estão na lista. 'Originalidade e expressividade estilística' (C) não é atributo; ao contrário, o Manual condena recursos meramente estilísticos. Modelo: Câmara de Belo Horizonte/MG · Redator · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108312/instituto-consulplan-2024-camara-de-belo-horizonte-mg-redator-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Atributos da redação oficial",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Redator",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108312/instituto-consulplan-2024-camara-de-belo-horizonte-mg-redator-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. I, Atributos da redação oficial",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "Atributos: clareza e precisão; objetividade; concisão; coesão e coerência; impessoalidade; formalidade e padronização; uso da norma padrão."
+   }
+  ]
+ },
+ {
+  "id": "tp02-07",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_1",
+  "tipo": "abcd",
+  "text": "Segundo o Manual de Redação da Presidência da República, a impessoalidade que deve marcar a redação oficial decorre:\nI. da ausência de impressões individuais de quem comunica.\nII. da impessoalidade de quem recebe a comunicação.\nIII. do caráter impessoal do próprio assunto tratado.\nIV. da proibição do uso de pronomes de tratamento, que pessoalizam o destinatário.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O Manual (Cap. I, Impessoalidade) aponta três aspectos: a ausência de impressões individuais de quem comunica, a impessoalidade de quem recebe a comunicação e o caráter impessoal do próprio assunto tratado (I, II e III). IV está errada: o mesmo Manual disciplina o uso dos pronomes de tratamento, que não são proibidos pela impessoalidade. A omite III; C e D incluem IV. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Atributos · impessoalidade",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. I, Impessoalidade",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "A impessoalidade decorre da ausência de impressões individuais de quem comunica, da impessoalidade de quem recebe a comunicação e do caráter impessoal do próprio assunto tratado."
+   }
+  ]
+ },
+ {
+  "id": "tp02-08",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_1",
+  "tipo": "abcd",
+  "text": "Entre as orientações do Manual de Redação da Presidência da República para obter clareza e precisão, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Deve-se variar os termos por meio de sinônimos, com propósito estilístico, para evitar a repetição de palavras.",
+   "Devem-se apresentar as orações na ordem direta e evitar intercalações excessivas.",
+   "Deve-se explicitar o significado da sigla na primeira referência a ela.",
+   "Deve-se usar expressões de outro idioma apenas quando indispensáveis."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A é a incorreta: o Manual (Cap. I, Clareza e precisão) manda evitar o emprego de sinonímia com propósito meramente estilístico. B, C e D reproduzem orientações do Manual: ordem direta sem intercalações excessivas, explicitação da sigla na primeira referência e uso de estrangeirismos só quando indispensáveis. Modelo: Câmara de Belo Horizonte/MG · Redator · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108312/instituto-consulplan-2024-camara-de-belo-horizonte-mg-redator-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Atributos · clareza e precisão",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Redator",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108312/instituto-consulplan-2024-camara-de-belo-horizonte-mg-redator-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. I, Clareza e precisão",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "Evitar o emprego de sinonímia com propósito meramente estilístico; orações na ordem direta, sem intercalações excessivas; explicitar a sigla na primeira referência; outro idioma apenas quando indispensável; evitar o jargão burocrático."
+   }
+  ]
+ },
+ {
+  "id": "tp02-09",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_1",
+  "tipo": "abcd",
+  "text": "Ao revisar um ofício de três páginas, um servidor eliminou trechos com informações essenciais ao pedido, com o único objetivo de reduzir o documento a uma página. À luz do Manual de Redação da Presidência da República, a conduta",
+  "options": [
+   "atende à concisão, que consiste em reduzir o texto ao menor tamanho possível, ainda que com perda de conteúdo.",
+   "atende à objetividade, definida no Manual como a limitação do expediente a uma única página.",
+   "é indiferente, pois o Manual não trata da extensão do texto oficial.",
+   "contraria o Manual, pois a concisão transmite o máximo de informações com o mínimo de palavras, sem eliminar passagens substanciais só para reduzir o tamanho."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O Manual (Cap. I, Concisão) define que 'conciso é o texto que consegue transmitir o máximo de informações com o mínimo de palavras' e adverte que não se devem eliminar passagens substanciais do texto com o único objetivo de reduzi-lo em tamanho; o que se dispensa são as ideias secundárias que nada acrescentam. A distorce a concisão. B distorce a objetividade, que é ir diretamente ao assunto, sem voltas e sem redundâncias. C erra porque o Manual trata do tema. Modelo: Câmara de Belo Horizonte/MG · Redator · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108312/instituto-consulplan-2024-camara-de-belo-horizonte-mg-redator-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Atributos · concisão",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Redator",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108312/instituto-consulplan-2024-camara-de-belo-horizonte-mg-redator-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. I, Concisão e Objetividade",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "Conciso é o texto que transmite o máximo de informações com o mínimo de palavras; não se devem eliminar passagens substanciais com o único objetivo de reduzir o tamanho. Objetividade: ir diretamente ao assunto, sem voltas e sem redundâncias."
+   }
+  ]
+ },
+ {
+  "id": "tp02-10",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_2",
+  "tipo": "abcd",
+  "text": "A Secretaria Legislativa da Câmara Municipal (SL/CMC) vai expedir comunicação oficial ao Executivo. Segundo o padrão ofício do Manual de Redação da Presidência da República, a identificação do expediente deve ser assim apresentada:",
+  "options": [
+   "OFÍCIO Nº 25/2026/SL/CMC, com o nome do documento em letras maiúsculas e alinhado à margem esquerda.",
+   "MEMORANDO Nº 25/2026/SL/CMC, por se tratar de comunicação entre Poderes, alinhado à margem esquerda.",
+   "Ofício nº 25/2026/SL/CMC, com o nome do documento em letras minúsculas e centralizado.",
+   "OFÍCIO Nº 25/2026/SL/CMC, alinhado à margem direita, na mesma linha do local e data."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. No padrão ofício (Partes do documento › Identificação do expediente), o nome do documento vai em letras maiúsculas, com número, ano e siglas, alinhado à margem esquerda (ex.: 'OFÍCIO Nº 652/2018/SAA/SE/MT'). B erra porque a 3ª edição unificou aviso, memorando e ofício sob o nome 'ofício'. C erra nas minúsculas e no alinhamento centralizado. D erra no alinhamento: à direita ficam o local e a data, não a identificação. Modelo: Câmara de Belo Horizonte/MG · Redator · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108312/instituto-consulplan-2024-camara-de-belo-horizonte-mg-redator-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Padrão ofício · identificação do expediente",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Redator",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108312/instituto-consulplan-2024-camara-de-belo-horizonte-mg-redator-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. II, Padrão ofício, Partes do documento (identificação do expediente)",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "O nome do documento em letras maiúsculas, seguido de número, ano e siglas, alinhado à margem esquerda (ex.: OFÍCIO Nº 652/2018/SAA/SE/MT). Aviso, memorando e ofício foram unificados sob o nome ofício."
+   }
+  ]
+ },
+ {
+  "id": "tp02-11",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_2",
+  "tipo": "abcd",
+  "text": "Sobre as partes do documento no padrão ofício, conforme o Manual de Redação da Presidência da República, todas as afirmativas estão corretas, EXCETO:",
+  "options": [
+   "O cabeçalho traz o brasão da República, o nome do órgão principal e, quando necessário, os órgãos secundários, da maior para a menor hierarquia.",
+   "O local e a data ficam alinhados à margem direita da página, com ponto-final depois da data.",
+   "O cabeçalho deve identificar o servidor que redigiu o documento, para fins de responsabilização.",
+   "O texto se estrutura em introdução, desenvolvimento e conclusão."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. C é a exceção: o cabeçalho identifica o órgão expedidor (brasão, órgão principal e secundários), não a pessoa que redigiu; quem assina é identificado no fim, na identificação do signatário. A, B e D reproduzem o Manual (Padrão ofício › Partes do documento: cabeçalho; local e data; texto). Modelo: Câmara de Belo Horizonte/MG · Redator · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108312/instituto-consulplan-2024-camara-de-belo-horizonte-mg-redator-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Padrão ofício · partes do documento",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Redator",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108312/instituto-consulplan-2024-camara-de-belo-horizonte-mg-redator-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. II, Padrão ofício, Partes do documento",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "Cabeçalho: brasão, nome do órgão principal e secundários, da maior para a menor hierarquia. Local e data: alinhados à margem direita, com ponto-final depois da data. Texto: introdução, desenvolvimento e conclusão."
+   }
+  ]
+ },
+ {
+  "id": "tp02-12",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_2",
+  "tipo": "abcd",
+  "text": "Na formatação do padrão ofício, o Manual de Redação da Presidência da República estabelece as seguintes margens:",
+  "options": [
+   "lateral esquerda de 1,5 cm; lateral direita de, no mínimo, 3 cm; superior e inferior de 2 cm.",
+   "lateral esquerda de, no mínimo, 3 cm; lateral direita de 1,5 cm; superior e inferior de 2 cm.",
+   "lateral esquerda de 2,5 cm; lateral direita de 2,5 cm; superior e inferior de 3 cm.",
+   "lateral esquerda de, no mínimo, 3 cm; lateral direita de 2 cm; superior e inferior de 1,5 cm."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O Manual (Padrão ofício › Formatação e apresentação) fixa: margem lateral esquerda de, no mínimo, 3 cm; margem lateral direita de 1,5 cm; margens superior e inferior de 2 cm. A inverte as laterais. C usa medidas que não constam (2,5 cm é o recuo de parágrafo, não margem). D troca a margem direita com as superior e inferior. Modelo: Câmara de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Padrão ofício · formatação",
+  "modelo": {
+   "orgao": "Câmara de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. II, Padrão ofício, Formatação e apresentação",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "Margem lateral esquerda: no mínimo 3 cm; lateral direita: 1,5 cm; superior e inferior: 2 cm; recuo de parágrafo: 2,5 cm."
+   }
+  ]
+ },
+ {
+  "id": "tp02-13",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_2",
+  "tipo": "abcd",
+  "text": "Sobre a formatação e a apresentação do padrão ofício, segundo o Manual de Redação da Presidência da República, analise as afirmativas a seguir.\nI. Usa-se a fonte Calibri ou Carlito, com corpo do texto em 12 pontos.\nII. As citações recuadas usam 11 pontos, e as notas de rodapé, 10 pontos.\nIII. O espaçamento entre linhas é de 1,5.\nIV. O papel é o A4 (29,7 cm x 21 cm).\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "II e IV, apenas.",
+   "I, III e IV, apenas.",
+   "I, II e IV, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O Manual (Padrão ofício › Formatação e apresentação) prevê fonte Calibri ou Carlito; corpo do texto em 12 pontos; citações recuadas em 11 pontos; notas de rodapé em 10 pontos; espaçamento entre linhas simples; papel A4 (29,7 cm x 21 cm). I, II e IV estão corretas. III erra porque o espaçamento é simples, não 1,5. A e C incluem III; B omite I. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Padrão ofício · formatação",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. II, Padrão ofício, Formatação e apresentação",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "Fonte Calibri ou Carlito; corpo do texto 12 pontos; citações recuadas 11 pontos; notas de rodapé 10 pontos; espaçamento entre linhas simples; papel A4 (29,7 cm x 21 cm)."
+   }
+  ]
+ },
+ {
+  "id": "tp02-14",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_2",
+  "tipo": "abcd",
+  "text": "No padrão ofício, segundo o Manual de Redação da Presidência da República, o campo destinado ao assunto deve trazer",
+  "options": [
+   "a palavra 'Assunto' sublinhada, seguida de ponto e vírgula, e o resumo em itálico.",
+   "uma frase completa, com verbo, explicando detalhadamente o pedido, para dispensar a leitura do texto.",
+   "a palavra 'Assunto' seguida de dois-pontos e o resumo do teor destacado em negrito, sem verbos e, de preferência, com quatro a cinco palavras.",
+   "o resumo do teor em letras maiúsculas, posicionado acima do cabeçalho."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O Manual (Padrão ofício › Partes do documento › Assunto) orienta que a palavra 'Assunto' seja seguida de dois-pontos, que o texto do assunto seja destacado em negrito, que não se usem verbos e que se empreguem, sugestivamente, de quatro a cinco palavras. A inventa sublinhado, ponto e vírgula e itálico. B contraria a orientação de não usar verbos e de resumir. D inventa a posição acima do cabeçalho; o assunto vem depois do endereçamento. Modelo: Câmara de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Padrão ofício · assunto",
+  "modelo": {
+   "orgao": "Câmara de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. II, Padrão ofício, Partes do documento (assunto)",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "'Assunto' seguido de dois-pontos; texto do assunto em negrito; não usar verbos; sugere-se de quatro a cinco palavras."
+   }
+  ]
+ },
+ {
+  "id": "tp02-15",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_2",
+  "tipo": "abcd",
+  "text": "Sobre o correio eletrônico como comunicação oficial, segundo o Manual de Redação da Presidência da República, analise as afirmativas a seguir.\nI. Para que a mensagem tenha valor documental, é preciso existir certificação digital que ateste a identidade do remetente.\nII. O assunto deve ser o mais claro e específico possível.\nIII. Por ser meio ágil, admite linguagem informal e fechos como 'Abraços'.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O Manual (Cap. II, Correio eletrônico) exige, para o valor documental, certificação digital que ateste a identidade do remetente (I), pede assunto o mais claro e específico possível (II) e determina que a linguagem dos correios eletrônicos seja formal, sendo 'Atenciosamente' o fecho padrão. III, portanto, está errada. B omite II; C e D incluem III. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Correio eletrônico",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. II, Correio eletrônico",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "Valor documental: certificação digital que ateste a identidade do remetente (ICP-Brasil). O assunto deve ser o mais claro e específico possível. A linguagem deve ser formal; 'Atenciosamente' é o fecho padrão."
+   }
+  ]
+ },
+ {
+  "id": "tp02-16",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_2",
+  "tipo": "abcd",
+  "text": "Um servidor responde, por correio eletrônico institucional, a uma solicitação de outro órgão público. De acordo com o Manual de Redação da Presidência da República, o fecho padrão a empregar nesse e-mail é",
+  "options": [
+   "Atenciosamente.",
+   "Att.",
+   "Abraços.",
+   "Saudações cordiais."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O Manual (Cap. II, Correio eletrônico) afirma que 'Atenciosamente' é o fecho padrão em comunicações oficiais, também no e-mail, cuja linguagem deve ser formal. A abreviação 'Att.' (B) e fechos informais como 'Abraços' (C) e 'Saudações cordiais' (D) não são fechos oficiais. Modelo: Câmara de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Correio eletrônico · fecho",
+  "modelo": {
+   "orgao": "Câmara de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. II, Correio eletrônico",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "'Atenciosamente' é o fecho padrão em comunicações oficiais; a linguagem do e-mail deve ser formal."
+   }
+  ]
+ },
+ {
+  "id": "tp02-17",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_2",
+  "tipo": "abcd",
+  "text": "Segundo o Manual de Redação da Presidência da República, a exposição de motivos é o expediente",
+  "options": [
+   "dirigido pelo Presidente da República ao Congresso Nacional para encaminhar projetos de lei.",
+   "trocado entre unidades administrativas de um mesmo órgão para comunicações internas rápidas.",
+   "dirigido por qualquer cidadão à Administração para solicitar providências de seu interesse.",
+   "dirigido ao Presidente da República ou ao Vice-Presidente, para propor alguma medida, submeter projeto de ato normativo à sua consideração ou informá-lo de determinado assunto."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O Manual (Cap. II, Exposição de motivos) define a EM como o expediente dirigido ao Presidente da República ou ao Vice-Presidente para propor alguma medida, submeter projeto de ato normativo à sua consideração ou informá-lo de determinado assunto; em regra, é assinada por Ministro de Estado. A descreve a mensagem (comunicação entre Chefes de Poder). B descreve a antiga comunicação interna. C descreve o requerimento de particular. Modelo: Câmara de Belo Horizonte/MG · Redator · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108312/instituto-consulplan-2024-camara-de-belo-horizonte-mg-redator-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Exposição de motivos",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Redator",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108312/instituto-consulplan-2024-camara-de-belo-horizonte-mg-redator-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. II, Exposição de motivos",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "Expediente dirigido ao Presidente da República ou ao Vice-Presidente para propor alguma medida, submeter projeto de ato normativo à sua consideração ou informá-lo de determinado assunto; expedido por Ministro de Estado."
+   }
+  ]
+ },
+ {
+  "id": "tp02-18",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_2",
+  "tipo": "abcd",
+  "text": "Uma proposta de ato normativo envolve, ao mesmo tempo, matérias de três Ministérios e será submetida ao Presidente da República. Segundo o Manual de Redação da Presidência da República, nesse caso a exposição de motivos",
+  "options": [
+   "será assinada apenas pelo Ministro mais antigo, com cópia aos demais.",
+   "é chamada de interministerial e é assinada por todos os Ministros envolvidos.",
+   "é substituída por mensagem do Ministro coordenador ao Congresso Nacional.",
+   "deve ser desmembrada em três exposições de motivos independentes, uma por Ministério."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O Manual (Cap. II, Exposição de motivos) prevê que, quando o assunto envolve mais de um Ministério, a exposição de motivos é chamada de interministerial e é assinada por todos os Ministros envolvidos. A, C e D inventam soluções que o Manual não prevê; a mensagem, em C, é instrumento de comunicação entre Chefes de Poder. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Exposição de motivos · interministerial",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Presidência da República, 3ª ed. (2018), Cap. II, Exposição de motivos",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "regra": "Quando o assunto tratado envolve mais de um Ministério, a exposição de motivos é chamada de interministerial e assinada por todos os Ministros envolvidos."
+   }
+  ]
+ },
+ {
+  "id": "tp02-19",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_3",
+  "tipo": "abcd",
+  "text": "Segundo o Regimento Interno da Câmara Municipal de Cristalina, requerimento é todo pedido",
+  "options": [
+   "escrito de Vereador ao Prefeito, sujeito a parecer prévio da Comissão de Constituição, Legislação, Justiça e Redação Final.",
+   "escrito de Vereador, vedado o pedido feito por Comissão, dirigido diretamente à autoridade competente.",
+   "verbal ou escrito de Vereador ou de Comissão feito ao Presidente da Câmara Municipal ou, por seu intermédio, a Poder, órgão ou autoridade competente, dispensada a audiência das Comissões Permanentes.",
+   "verbal de cidadão à Mesa Diretora, relativo a assunto de interesse pessoal."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 105 do RI define requerimento como 'todo pedido verbal ou escrito de Vereador ou de Comissão feito ao Presidente da Câmara Municipal ou, por seu intermédio, a Poder, órgão ou autoridade competente', 'dispensada a audiência das Comissões Permanentes'. A erra porque exige parecer de Comissão e restringe à forma escrita. B exclui a Comissão e dispensa a intermediação do Presidente. D atribui o requerimento a cidadão, quando o autor é Vereador ou Comissão. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Expedientes parlamentares · requerimento",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 105",
+    "trecho": "Requerimento é todo pedido verbal ou escrito de Vereador ou de Comissão feito ao Presidente da Câmara Municipal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 105",
+    "trecho": "dispensada a audiência das Comissões Permanentes"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 105",
+    "termo": "cidadão"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 105",
+    "termo": "parecer prévio"
+   }
+  ]
+ },
+ {
+  "id": "tp02-20",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_3",
+  "tipo": "abcd",
+  "text": "Durante a reunião, um Vereador pede a verificação de quórum. Segundo o Regimento Interno da Câmara Municipal de Cristalina, esse requerimento é",
+  "options": [
+   "escrito e sujeito à deliberação do Plenário.",
+   "verbal e sujeito à deliberação do Plenário.",
+   "escrito e decidido pela Mesa Diretora, após parecer da Comissão competente.",
+   "verbal e decidido pelo Presidente da Câmara Municipal."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 106 do RI: 'Serão verbais e decididos pelo Presidente da Câmara Municipal os requerimentos que solicitem', entre outros, 'VII – Verificação de quórum'. A descreve os requerimentos do art. 108 (escritos, com deliberação do Plenário). B descreve os do art. 107 (verbais, com deliberação plenária), como a prorrogação de reunião. C inventa parecer de Comissão, que o art. 105 dispensa. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Expedientes parlamentares · requerimento",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 106",
+    "trecho": "Serão verbais e decididos pelo Presidente da Câmara Municipal os requerimentos que solicitem"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 106",
+    "trecho": "VII – Verificação de quórum"
+   }
+  ]
+ },
+ {
+  "id": "tp02-21",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_3",
+  "tipo": "abcd",
+  "text": "Quanto à forma e à decisão dos requerimentos previstos no Regimento Interno da Câmara Municipal de Cristalina, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O requerimento de prorrogação de reunião é verbal e sujeito à deliberação plenária.",
+   "O requerimento de convocação de Secretário Municipal para prestar esclarecimento em Plenário é escrito e sujeito à deliberação do Plenário.",
+   "O requerimento de tramitação de proposição em Regime de Urgência é verbal e decidido pelo Presidente da Câmara Municipal.",
+   "O requerimento de impugnação ou retificação de ata é verbal e decidido pelo Presidente da Câmara Municipal."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. C é a incorreta: a tramitação em Regime de Urgência está no art. 107, IV, entre os requerimentos 'igualmente verbais e sujeitos à deliberação plenária', e não entre os decididos pelo Presidente (art. 106). A está correta (art. 107, I). B está correta (art. 108, VIII). D está correta (art. 106, VIII). Modelo: Câmara de Belo Horizonte/MG · Redator · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108312/instituto-consulplan-2024-camara-de-belo-horizonte-mg-redator-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Expedientes parlamentares · requerimento",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Redator",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108312/instituto-consulplan-2024-camara-de-belo-horizonte-mg-redator-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 107",
+    "trecho": "IV – tramitação de proposição em Regime de Urgência"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 107",
+    "trecho": "Serão igualmente verbais e sujeitos à deliberação plenária os requerimentos que solicitem"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 108",
+    "trecho": "VIII – convocação de Secretário Municipal ou qualquer outra autoridade para prestar esclarecimento em Plenário"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 106",
+    "trecho": "VIII – impugnação ou retificação de ata"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 106",
+    "termo": "Urgência"
+   }
+  ]
+ },
+ {
+  "id": "tp02-22",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_3",
+  "tipo": "abcd",
+  "text": "Segundo o Regimento Interno da Câmara Municipal de Cristalina, a indicação, proposição escrita pela qual o Vereador sugere medidas de interesse público aos Poderes ou órgãos competentes,",
+  "options": [
+   "é despachada diretamente pelo Presidente ao destinatário, sem leitura nem votação em Plenário.",
+   "é lida e votada em Plenário, sem audiência e sem parecer das Comissões Permanentes, e depois encaminhada ao destinatário.",
+   "segue à Comissão de Constituição, Legislação, Justiça e Redação Final, cujo parecer precede a votação em Plenário.",
+   "pode ser apresentada verbalmente e é encaminhada pelo próprio autor ao Prefeito."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 109 do RI: 'Indicação é a proposição escrita através da qual o Vereador sugere medidas de interesse público aos Poderes ou órgãos competentes, que, após lidas e votadas em Plenário, sem audiência e sem parecer das Comissões Permanentes, são encaminhadas aos seus destinatários'. A dispensa a leitura e a votação, que o RI exige. C exige parecer de Comissão, que o RI dispensa. D admite a forma verbal, mas a indicação é escrita, e o encaminhamento ocorre depois da votação. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Expedientes parlamentares · indicação",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 109",
+    "trecho": "Indicação é a proposição escrita através da qual o Vereador sugere medidas de interesse público aos Poderes ou órgãos competentes"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 109",
+    "trecho": "após lidas e votadas em Plenário, sem audiência e sem parecer das Comissões Permanentes, são encaminhadas aos seus destinatários"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 109",
+    "termo": "verbal"
+   }
+  ]
+ },
+ {
+  "id": "tp02-23",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_3",
+  "tipo": "abcd",
+  "text": "Sobre a moção, segundo o Regimento Interno da Câmara Municipal de Cristalina, analise as afirmativas a seguir.\nI. É a propositura em que se manifesta a opinião da Câmara Municipal sobre determinado assunto, podendo ser de protesto, repúdio, apoio, congratulações ou louvor.\nII. Deve ser redigida com clareza e precisão e concluída, necessariamente, por um texto que será objeto de apreciação do Plenário.\nIII. Cada Vereador pode homenagear até 5 (cinco) pessoas por sessão legislativa.\nIV. O Vereador que não tiver atingido o seu limite pessoal de homenagens pode transferir as remanescentes a outro parlamentar.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e IV, apenas.",
+   "I e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I reproduz o caput e os incisos do art. 112. II reproduz o § 1º. IV reproduz a parte final do § 2º. III está errada: o § 2º limita cada Vereador a homenagear 'até 3 (três) pessoas por sessão legislativa'. B, C e D incluem III. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Expedientes parlamentares · moção",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 112",
+    "trecho": "Moção é a propositura em que é manifestada a opinião da Câmara Municipal sobre determinado assunto"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 112",
+    "trecho": "concluída, necessariamente, por um texto que será objeto de apreciação do Plenário"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 112",
+    "trecho": "homenagear até 3 (três) pessoas por sessão legislativa"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 112",
+    "trecho": "transferir as homenagens remanescentes a outro parlamentar"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 112",
+    "termo": "5 (cinco)"
+   }
+  ]
+ },
+ {
+  "id": "tp02-24",
+  "materiaRef": "mTP",
+  "topicoRef": "tp5",
+  "subtopicoRef": "tp5_3",
+  "tipo": "abcd",
+  "text": "Um Vereador deseja obter do Prefeito informações sobre a execução de um contrato de coleta de lixo. Quanto à forma e à deliberação desse requerimento, o Regimento Interno da Câmara Municipal de Cristalina determina que ele seja",
+  "options": [
+   "verbal e decidido pelo Presidente da Câmara Municipal.",
+   "verbal e sujeito à deliberação plenária.",
+   "convertido em indicação, lida e votada sem parecer das Comissões.",
+   "escrito e sujeito à deliberação do Plenário."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 108 do RI: 'Serão escritos e sujeitos à deliberação do Plenário os requerimentos que versem sobre', entre outros, 'VI – informações solicitadas ao Prefeito ou, por seu intermédio, aos Poderes, órgãos e autoridades competentes'. A descreve os requerimentos do art. 106 e B os do art. 107. C erra porque a indicação (art. 109) serve para sugerir medidas, não para pedir informações. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Expedientes parlamentares · requerimento",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 108",
+    "trecho": "Serão escritos e sujeitos à deliberação do Plenário os requerimentos que versem sobre"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 108",
+    "trecho": "VI – informações solicitadas ao Prefeito"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 108",
+    "termo": "verbais"
+   }
+  ]
+ }
+]

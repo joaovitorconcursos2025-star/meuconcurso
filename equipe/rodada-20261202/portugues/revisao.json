@@ -1,0 +1,35 @@
+{
+ "aprovadas": [
+  "portugues02-01",
+  "portugues02-02",
+  "portugues02-03",
+  "portugues02-04",
+  "portugues02-05",
+  "portugues02-06",
+  "portugues02-07",
+  "portugues02-08",
+  "portugues02-09",
+  "portugues02-10",
+  "portugues02-11",
+  "portugues02-12",
+  "portugues02-13",
+  "portugues02-14",
+  "portugues02-15",
+  "portugues02-16",
+  "portugues02-17",
+  "portugues02-18",
+  "portugues02-19",
+  "portugues02-20",
+  "portugues02-21",
+  "portugues02-22",
+  "portugues02-23",
+  "portugues02-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "portugues02-07": "Enunciado termina com '2026.”.' (ponto duplo); sugerir 'lê-se a data “Cristalina, 2 de dezembro de 2026”.'",
+  "portugues02-12": "Opcional: na explanation, registrar que a vírgula após sujeito oracional com 'quem' só se tolera em provérbios ('Quem tudo quer, tudo perde'), para o aluno não estranhar o uso literário; fora disso é erro (gabarito mantido).",
+  "portugues02-16": "Modelo Araraquara 2025 tem gabarito não confirmado no arquivo de banca: usar só como formato (explanation já não cita gabarito oficial — ok).",
+  "portugues02-17": "Idem 16 quanto ao modelo Araraquara 2025."
+ }
+}

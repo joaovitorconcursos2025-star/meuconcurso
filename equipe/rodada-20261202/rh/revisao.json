@@ -1,0 +1,34 @@
+{
+ "aprovadas": [
+  "rh02-01",
+  "rh02-02",
+  "rh02-03",
+  "rh02-04",
+  "rh02-05",
+  "rh02-06",
+  "rh02-07",
+  "rh02-08",
+  "rh02-09",
+  "rh02-10",
+  "rh02-11",
+  "rh02-12",
+  "rh02-13",
+  "rh02-14",
+  "rh02-15",
+  "rh02-16",
+  "rh02-17",
+  "rh02-18",
+  "rh02-19",
+  "rh02-20",
+  "rh02-21",
+  "rh02-22",
+  "rh02-23",
+  "rh02-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rh02-01": "Opcional: na explanation, dizer que Judiciário e MP não existem no Município, por isso B os omite sem erro.",
+  "_geral_subtopico": "Ordem pede subtopicoRef \"\" nas questões fora de pessoal (rh02-01,02,03,15,16,17,18,19); hoje a chave está AUSENTE. Conferir se aplicarPacote trata ausente como \"\"; se não, incluir \"subtopicoRef\": \"\".",
+  "_geral_lc101_txt": "Cabeçalho de equipe/fontes/federal/lc101.txt (linhas 4 e 9) desatualizado: diz que o art. 2º não foi gravado e que 59/65 não foram pedidos, mas o arquivo já traz arts. 1, 2, 16, 17, 42, 54, 55, 59, 65 e 66. Atualizar a lista de dispositivos gravados."
+ }
+}

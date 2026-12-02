@@ -1,0 +1,35 @@
+{
+ "aprovadas": [
+  "tp02-01",
+  "tp02-03",
+  "tp02-04",
+  "tp02-06",
+  "tp02-07",
+  "tp02-08",
+  "tp02-09",
+  "tp02-10",
+  "tp02-11",
+  "tp02-12",
+  "tp02-13",
+  "tp02-14",
+  "tp02-15",
+  "tp02-16",
+  "tp02-17",
+  "tp02-18",
+  "tp02-19",
+  "tp02-20",
+  "tp02-22",
+  "tp02-23",
+  "tp02-24"
+ ],
+ "vetadas": {
+  "tp02-02": "Distrator D (particular: 'Senhor/Senhora' + nome ou 'Prezado Senhor') não foi conferido no Manual 3ª ed. (PDF bloqueado; banca indica seções de memória). Se o Manual não traz 'Prezado Senhor', D também é incorreta e a questão fica com duas respostas. Trocar D por afirmação certamente do Manual (ex.: 'Vossa Excelência' para Prefeitos e Vereadores) ou conferir no PDF e citar a página.",
+  "tp02-05": "Repete ideia já existente em tp5 (questão do app sobre identificação do signatário, item III 'Não deverá haver assinatura, a não ser em página isolada'). Trocar por outro ponto do signatário/fecho não coberto (ex.: nome sem negrito e cargo; ausência de fecho em certos documentos) ou outro documento do item (despacho/portaria).",
+  "tp02-21": "Antinomia no RI: D reproduz o art. 106, VIII (impugnação/retificação de ata, verbal, decidida pelo Presidente), mas o art. 141, §§ 2º, 3º e 5º, manda o Plenário deliberar sobre retificação e impugnação de ata. D também pode ser marcada como INCORRETA, e aí ficam duas respostas. Trocar D por item sem conflito, ex.: 'declaração de voto e sua transcrição em ata' (art. 106, V) ou 'licença de Vereador para ausentar-se da reunião' (art. 106, IX). Não usar 'encerramento de discussão' (art. 106, VI × art. 165)."
+ },
+ "ajustes_sugeridos": {
+  "tp02-03": "Ideia próxima da questão existente de vocativos ('Senhor Deputado' adequado). Aceitável, mas diversificar se houver substituta.",
+  "_geral_manual": "O PDF do Manual 3ª ed. continua bloqueado (WebFetch sem permissão em 02/12). As regras de tp5_1/tp5_2 foram aprovadas porque o revisor as reconhece com segurança na 3ª ed., mas o campo 'regra' cita seções de memória e não tem página. Completar as páginas quando o PDF abrir.",
+  "_geral_modelo": "Nenhum modelo tem gabarito oficial conferido (tp-redacao-oficial.md); as explanations não citam 'gabarito oficial': OK."
+ }
+}

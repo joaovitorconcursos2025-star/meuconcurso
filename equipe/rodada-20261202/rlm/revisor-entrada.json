@@ -1,0 +1,242 @@
+[
+ {
+  "id": "rlm02-01",
+  "text": "Considerando os conjuntos numéricos usuais (naturais, inteiros, racionais, irracionais e reais), assinale a afirmativa INCORRETA.",
+  "options": [
+   "√2 é um número racional, pois pode ser aproximado pelo decimal 1,41.",
+   "−7 é um número inteiro.",
+   "Todo número natural é também um número inteiro.",
+   "0,75 é um número racional, pois 0,75 = 3/4."
+  ]
+ },
+ {
+  "id": "rlm02-02",
+  "text": "Em uma questão de geometria, o enunciado orienta: \"considere π = 3,14\". Sobre o número π e essa orientação, assinale a afirmativa correta.",
+  "options": [
+   "π é irracional; 3,14 é apenas uma aproximação racional usada para facilitar a conta.",
+   "π passa a ser inteiro quando arredondado para 3, logo pertence a Z.",
+   "π é racional, pois 3,14 = 314/100.",
+   "π é igual a 22/7 e, por isso, é racional."
+  ]
+ },
+ {
+  "id": "rlm02-03",
+  "text": "Sobre a representação decimal dos números reais, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O número 0,272727... é racional, pois pode ser escrito como 27/99.",
+   "Toda representação decimal infinita corresponde a um número irracional.",
+   "O número 1,0100100010001... (com a quantidade de zeros sempre aumentando) é irracional.",
+   "√9 é um número natural."
+  ]
+ },
+ {
+  "id": "rlm02-04",
+  "text": "Analise as afirmativas sobre os conjuntos numéricos.\nI. N ⊂ Z ⊂ Q ⊂ R.\nII. O conjunto dos números reais é a reunião do conjunto dos racionais com o conjunto dos irracionais.\nIII. O número −√16 não pertence ao conjunto dos inteiros.\nIV. Um número cuja representação decimal é infinita e não periódica é irracional.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "II, III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "I, III e IV, apenas."
+  ]
+ },
+ {
+  "id": "rlm02-05",
+  "text": "Um professor escreveu no quadro os números: −3; 0; 2/7; √5; 1,25; π; √49; 0,333... Quantos desses números são racionais?",
+  "options": [
+   "6",
+   "5",
+   "7",
+   "4"
+  ]
+ },
+ {
+  "id": "rlm02-06",
+  "text": "A dízima periódica composta 0,2777... é escrita na forma de fração irredutível a/b, com a e b naturais. O valor de a + b é",
+  "options": [
+   "14",
+   "124",
+   "23",
+   "13"
+  ]
+ },
+ {
+  "id": "rlm02-07",
+  "text": "Um servidor precisa calcular o valor exato da expressão (0,666... + 0,5) × 6. Transformando a dízima em fração, ele obtém",
+  "options": [
+   "8",
+   "7",
+   "6",
+   "6,6"
+  ]
+ },
+ {
+  "id": "rlm02-08",
+  "text": "Sabe-se que a fração 15/33 gera uma dízima periódica simples da forma 0,ababab..., em que a e b são algarismos. O valor de a + b é",
+  "options": [
+   "9",
+   "8",
+   "10",
+   "6"
+  ]
+ },
+ {
+  "id": "rlm02-09",
+  "text": "Na Câmara, dois agentes fazem plantão em escalas diferentes: um a cada 12 dias e outro a cada 18 dias. Hoje os dois estão de plantão juntos. Eles voltarão a coincidir no plantão daqui a, no mínimo,",
+  "options": [
+   "6 dias.",
+   "36 dias.",
+   "216 dias.",
+   "30 dias."
+  ]
+ },
+ {
+  "id": "rlm02-10",
+  "text": "Dois sinais sonoros de um prédio público tocam juntos às 8h. Um deles toca a cada 40 minutos e o outro a cada 60 minutos. Eles tocarão juntos novamente às",
+  "options": [
+   "10h.",
+   "9h.",
+   "12h.",
+   "8h40."
+  ]
+ },
+ {
+  "id": "rlm02-11",
+  "text": "Um setor tem 48 processos de licitação e 72 processos de pessoal. Eles serão separados em lotes com a mesma quantidade de processos, sem misturar os dois tipos no mesmo lote e com o maior número possível de processos por lote. Cada lote terá",
+  "options": [
+   "12 processos.",
+   "6 processos.",
+   "144 processos.",
+   "24 processos."
+  ]
+ },
+ {
+  "id": "rlm02-12",
+  "text": "Duas fitas, uma de 120 m e outra de 180 m, serão cortadas em pedaços de mesmo comprimento, o maior possível, sem sobra. O número total de pedaços obtidos será",
+  "options": [
+   "5",
+   "10",
+   "60",
+   "6"
+  ]
+ },
+ {
+  "id": "rlm02-13",
+  "text": "As cadeiras de um auditório podem ser organizadas em fileiras de 4, de 6 ou de 10 cadeiras, sem sobrar nenhuma. Sabendo que há mais de 100 e menos de 150 cadeiras, o total de cadeiras é",
+  "options": [
+   "240",
+   "120",
+   "60",
+   "100"
+  ]
+ },
+ {
+  "id": "rlm02-14",
+  "text": "Um servidor gastou 1/4 do salário com aluguel e 2/3 do restante com alimentação, sobrando R$ 600,00. O salário desse servidor é",
+  "options": [
+   "R$ 7.200,00",
+   "R$ 3.600,00",
+   "R$ 2.400,00",
+   "R$ 1.800,00"
+  ]
+ },
+ {
+  "id": "rlm02-15",
+  "text": "Os números 2/3; 0,65; 7/10 e 0,6 foram colocados em ordem crescente. O número que ocupa a terceira posição é",
+  "options": [
+   "0,6",
+   "7/10",
+   "0,65",
+   "2/3"
+  ]
+ },
+ {
+  "id": "rlm02-16",
+  "text": "O valor da expressão 2,5 × 0,4 + 1,2 ÷ 0,3 é",
+  "options": [
+   "4,4",
+   "0,5",
+   "5",
+   "1,4"
+  ]
+ },
+ {
+  "id": "rlm02-17",
+  "text": "Um canteiro circular tem 3 m de raio e será contornado por uma única volta de cerca. Considerando π = 3,14, o comprimento da cerca é",
+  "options": [
+   "28,26 m.",
+   "18,00 m.",
+   "9,42 m.",
+   "18,84 m."
+  ]
+ },
+ {
+  "id": "rlm02-18",
+  "text": "No número de quatro algarismos 47_2, o espaço deve ser preenchido por um algarismo para que o número seja divisível por 6. O menor algarismo possível é",
+  "options": [
+   "1",
+   "2",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "id": "rlm02-19",
+  "text": "A quantidade de números primos maiores que 20 e menores que 40 é",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "6"
+  ]
+ },
+ {
+  "id": "rlm02-20",
+  "text": "Um lote de 72 documentos deve ser dividido igualmente entre pastas, sem sobra, podendo-se usar de 1 até 72 pastas. O número de quantidades diferentes de pastas que tornam essa divisão possível é",
+  "options": [
+   "6",
+   "8",
+   "12",
+   "10"
+  ]
+ },
+ {
+  "id": "rlm02-21",
+  "text": "Considere os intervalos reais A = [−1, 6[ e B = ]2, 8]. A quantidade de números inteiros que pertencem a A ∩ B é",
+  "options": [
+   "10",
+   "5",
+   "4",
+   "3"
+  ]
+ },
+ {
+  "id": "rlm02-22",
+  "text": "Considere os intervalos reais A = [−2, 5] e B = [1, 9[. A diferença A − B é um intervalo cujo comprimento (amplitude) é",
+  "options": [
+   "7",
+   "3",
+   "11",
+   "4"
+  ]
+ },
+ {
+  "id": "rlm02-23",
+  "text": "Para encadernar cópias, uma gráfica cobra taxa fixa de R$ 8,00 mais R$ 6,00 por cópia encadernada. Com R$ 45,00, o maior número de cópias que um servidor consegue encadernar é",
+  "options": [
+   "8",
+   "7",
+   "5",
+   "6"
+  ]
+ },
+ {
+  "id": "rlm02-24",
+  "text": "Um terreno retangular tem 40 m² de área, e um de seus lados mede 3 m a mais que o outro. A medida do menor lado é",
+  "options": [
+   "8 m.",
+   "4 m.",
+   "10 m.",
+   "5 m."
+  ]
+ }
+]

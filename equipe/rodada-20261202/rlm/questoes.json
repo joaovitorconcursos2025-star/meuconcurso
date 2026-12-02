@@ -1,0 +1,784 @@
+[
+ {
+  "id": "rlm02-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Considerando os conjuntos numéricos usuais (naturais, inteiros, racionais, irracionais e reais), assinale a afirmativa INCORRETA.",
+  "options": [
+   "√2 é um número racional, pois pode ser aproximado pelo decimal 1,41.",
+   "−7 é um número inteiro.",
+   "Todo número natural é também um número inteiro.",
+   "0,75 é um número racional, pois 0,75 = 3/4."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A afirmativa incorreta é a que chama √2 de racional: o material da OBMEP mostra que √2 (diagonal do quadrado de lado 1) é irracional, isto é, tem representação decimal infinita e não periódica; 1,41 é só uma aproximação. Teste: aproximar um número não muda o conjunto a que ele pertence. As demais são verdadeiras: N ⊂ Z, então todo natural é inteiro; −7 é inteiro negativo; 0,75 = 3/4 é quociente de inteiros, logo racional. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Classificação dos números (N, Z, Q, I, R)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Portal da OBMEP (IMPA) — Material Teórico, Módulo Potenciação e Dízimas Periódicas: Números Irracionais e Reais (8º ano), Prof. Ulisses Lima Parente",
+    "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/1pr78rcfjebs.pdf",
+    "regra": "√2 é irracional; irracional é o número de representação decimal infinita e não periódica; vale N ⊂ Z ⊂ Q ⊂ R."
+   }
+  ]
+ },
+ {
+  "id": "rlm02-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Em uma questão de geometria, o enunciado orienta: \"considere π = 3,14\". Sobre o número π e essa orientação, assinale a afirmativa correta.",
+  "options": [
+   "π é irracional; 3,14 é apenas uma aproximação racional usada para facilitar a conta.",
+   "π passa a ser inteiro quando arredondado para 3, logo pertence a Z.",
+   "π é racional, pois 3,14 = 314/100.",
+   "π é igual a 22/7 e, por isso, é racional."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. π é irracional (o material da OBMEP registra que \"a irracionalidade de π\" é fato conhecido): sua expansão decimal é infinita e não periódica. Os valores 3,14, 22/7 e 3 são aproximações que a banca dá no enunciado só para a conta. Por isso erram \"π = 314/100\", \"π = 22/7\" e \"π inteiro por arredondamento\": arredondar não muda a natureza do número. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Classificação dos números (N, Z, Q, I, R)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Portal da OBMEP (IMPA) — Material Teórico, Módulo Potenciação e Dízimas Periódicas: Números Irracionais e Reais (8º ano), Prof. Ulisses Lima Parente",
+    "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/1pr78rcfjebs.pdf",
+    "regra": "π é irracional; números como 3,14 ou 22/7 são aproximações racionais de π."
+   }
+  ]
+ },
+ {
+  "id": "rlm02-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Sobre a representação decimal dos números reais, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O número 0,272727... é racional, pois pode ser escrito como 27/99.",
+   "Toda representação decimal infinita corresponde a um número irracional.",
+   "O número 1,0100100010001... (com a quantidade de zeros sempre aumentando) é irracional.",
+   "√9 é um número natural."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Incorreta é a que diz que todo decimal infinito é irracional: só o decimal infinito e NÃO periódico é irracional (definição do material da OBMEP); a dízima periódica vem de uma fração e é racional. Teste: o bloco que se repete? Então é racional. As demais são verdadeiras: 0,2727... = 27/99; 1,0100100010001... não tem período (os zeros aumentam), logo é irracional; √9 = 3 ∈ N. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Dízimas periódicas e números irracionais",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Portal da OBMEP (IMPA) — Material Teórico, Módulo Potenciação e Dízimas Periódicas: Números Irracionais e Reais (8º ano), Prof. Ulisses Lima Parente",
+    "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/1pr78rcfjebs.pdf",
+    "regra": "Irracional é o número de representação decimal infinita e não periódica; a divisão de inteiros dá decimal finito ou dízima periódica, de modo que a dízima periódica é racional."
+   }
+  ]
+ },
+ {
+  "id": "rlm02-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre os conjuntos numéricos.\nI. N ⊂ Z ⊂ Q ⊂ R.\nII. O conjunto dos números reais é a reunião do conjunto dos racionais com o conjunto dos irracionais.\nIII. O número −√16 não pertence ao conjunto dos inteiros.\nIV. Um número cuja representação decimal é infinita e não periódica é irracional.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "II, III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I, II e IV reproduzem o material da OBMEP (cadeia N ⊂ Z ⊂ Q ⊂ R; R é a reunião de Q com os irracionais; definição de irracional). III é falsa: −√16 = −4, que é inteiro. Teste: calcule a raiz antes de classificar. Por isso erram \"I e II\" (omite IV) e as que incluem III. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Relações entre os conjuntos numéricos",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Portal da OBMEP (IMPA) — Material Teórico, Módulo Potenciação e Dízimas Periódicas: Números Irracionais e Reais (8º ano), Prof. Ulisses Lima Parente",
+    "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/1pr78rcfjebs.pdf",
+    "regra": "N ⊂ Z ⊂ Q ⊂ R; R é a reunião dos racionais com os irracionais; irracional tem decimal infinito e não periódico; √16 = 4, logo −√16 = −4 ∈ Z."
+   }
+  ]
+ },
+ {
+  "id": "rlm02-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Um professor escreveu no quadro os números: −3; 0; 2/7; √5; 1,25; π; √49; 0,333... Quantos desses números são racionais?",
+  "options": [
+   "6",
+   "5",
+   "7",
+   "4"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. São racionais −3, 0, 2/7, 1,25 (= 5/4), √49 (= 7) e 0,333... (= 1/3): 6 números. Só √5 e π são irracionais (decimal infinito e não periódico). Conta: 8 números − 2 irracionais = 6. Quem marca 5 esqueceu a dízima periódica (que é racional); 4 exclui também o negativo ou o zero; 7 trata π como racional por causa da aproximação 3,14. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Classificação dos números (N, Z, Q, I, R)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "8-2"
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Portal da OBMEP (IMPA) — Material Teórico, Módulo Potenciação e Dízimas Periódicas: Números Irracionais e Reais (8º ano), Prof. Ulisses Lima Parente",
+    "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/1pr78rcfjebs.pdf",
+    "regra": "Irracional é o número de decimal infinito e não periódico (√5, π); inteiros, frações, decimais finitos e dízimas periódicas são racionais."
+   }
+  ]
+ },
+ {
+  "id": "rlm02-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "A dízima periódica composta 0,2777... é escrita na forma de fração irredutível a/b, com a e b naturais. O valor de a + b é",
+  "options": [
+   "14",
+   "124",
+   "23",
+   "13"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Dízima composta: (parte até o 1º período − parte não periódica)/90 = (27 − 2)/90 = 25/90 = 5/18. Logo a + b = 5 + 18 = 23. Distratores: 14 vem de tratar como simples (27/99 = 3/11); 13 vem de 27/90 = 3/10 (esquece de subtrair o 2); 124 vem de 25/99 (denominador errado e sem simplificar). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Dízima periódica → fração geratriz",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "5+18"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Um servidor precisa calcular o valor exato da expressão (0,666... + 0,5) × 6. Transformando a dízima em fração, ele obtém",
+  "options": [
+   "8",
+   "7",
+   "6",
+   "6,6"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. 0,666... = 6/9 = 2/3. Então (2/3 + 1/2) × 6 = (4/6 + 3/6) × 6 = 7. Distratores: 6,6 vem de truncar a dízima em 0,6 [(0,6 + 0,5) × 6]; 6 e 8 são erros de soma de frações (somar numeradores e denominadores, por exemplo). Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Operações com dízimas",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(2/3+1/2)*6"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Sabe-se que a fração 15/33 gera uma dízima periódica simples da forma 0,ababab..., em que a e b são algarismos. O valor de a + b é",
+  "options": [
+   "9",
+   "8",
+   "10",
+   "6"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. 15/33 = 5/11 = 0,454545..., pois 45/99 = 5/11. Logo a = 4, b = 5 e a + b = 9. Teste: dízima simples de período com 2 algarismos = período/99; 15/33 = 45/99. O 6 vem de ler o numerador 15 como período (1 + 5); 8 e 10 são somas de períodos errados. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Dízima periódica → fração geratriz",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4+5"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Na Câmara, dois agentes fazem plantão em escalas diferentes: um a cada 12 dias e outro a cada 18 dias. Hoje os dois estão de plantão juntos. Eles voltarão a coincidir no plantão daqui a, no mínimo,",
+  "options": [
+   "6 dias.",
+   "36 dias.",
+   "216 dias.",
+   "30 dias."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Coincidência periódica pede o MMC: 12 = 2²·3 e 18 = 2·3², então MMC = 2²·3² = 36 (ou 12·18/MDC = 216/6 = 36). Distratores: 6 é o MDC; 30 é a soma 12 + 18; 216 é o produto, que é múltiplo comum, mas não o menor. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "MMC em situação-problema",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12*18/6"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Dois sinais sonoros de um prédio público tocam juntos às 8h. Um deles toca a cada 40 minutos e o outro a cada 60 minutos. Eles tocarão juntos novamente às",
+  "options": [
+   "10h.",
+   "9h.",
+   "12h.",
+   "8h40."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. MMC(40, 60) = 120 minutos = 2 horas; 8h + 2h = 10h. Distratores: 8h40 é só o próximo toque do primeiro sinal; 9h é o próximo toque do segundo; 12h fica 240 min depois das 8h: 240 também é múltiplo comum de 40 e 60, mas não o menor. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "MMC em situação-problema",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "8+120/60"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Um setor tem 48 processos de licitação e 72 processos de pessoal. Eles serão separados em lotes com a mesma quantidade de processos, sem misturar os dois tipos no mesmo lote e com o maior número possível de processos por lote. Cada lote terá",
+  "options": [
+   "12 processos.",
+   "6 processos.",
+   "144 processos.",
+   "24 processos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. \"Maior quantidade igual que divide os dois\" é o MDC: 48 = 2⁴·3 e 72 = 2³·3², MDC = 2³·3 = 24. Distratores: 12 e 6 também dividem 48 e 72, mas não são os maiores; 144 é o MMC, maior que os próprios totais. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "MDC em situação-problema",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "48*72/144"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Duas fitas, uma de 120 m e outra de 180 m, serão cortadas em pedaços de mesmo comprimento, o maior possível, sem sobra. O número total de pedaços obtidos será",
+  "options": [
+   "5",
+   "10",
+   "60",
+   "6"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O comprimento de cada pedaço é o MDC(120, 180) = 60 m. Então são 120/60 + 180/60 = 2 + 3 = 5 pedaços. Pegadinha: a pergunta é o número de pedaços, não o tamanho (60 é o distrator). 10 é o total com pedaços de 30 m (4 + 6), que não é o maior comprimento possível; 6 é a quantidade de pedaços da fita de 180 m se cortada em pedaços de 30 m. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "MDC em situação-problema",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "120/60+180/60"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "As cadeiras de um auditório podem ser organizadas em fileiras de 4, de 6 ou de 10 cadeiras, sem sobrar nenhuma. Sabendo que há mais de 100 e menos de 150 cadeiras, o total de cadeiras é",
+  "options": [
+   "240",
+   "120",
+   "60",
+   "100"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O total é múltiplo comum de 4, 6 e 10: MMC = 2²·3·5 = 60. Os múltiplos de 60 são 60, 120, 180... e o único entre 100 e 150 é 120. Distratores: 60 é o MMC, mas não passa de 100; 100 não é múltiplo de 6; 240 passa de 150. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "MMC em situação-problema",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*60"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Um servidor gastou 1/4 do salário com aluguel e 2/3 do restante com alimentação, sobrando R$ 600,00. O salário desse servidor é",
+  "options": [
+   "R$ 7.200,00",
+   "R$ 3.600,00",
+   "R$ 2.400,00",
+   "R$ 1.800,00"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Depois do aluguel sobram 3/4; a alimentação leva 2/3 desses 3/4, e sobra 1/3 de 3/4 = 1/4 do salário. Se 1/4 vale R$ 600,00, o salário é R$ 2.400,00. Pegadinha: \"2/3 do restante\" não é 2/3 do salário. R$ 7.200,00 vem de somar 1/4 + 2/3 = 11/12 e achar que sobra 1/12; R$ 1.800,00 e R$ 3.600,00 vêm de usar frações erradas para a sobra (1/3 e 1/6 do salário). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Operações com frações",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "600/((1-1/4)*(1-2/3))"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Os números 2/3; 0,65; 7/10 e 0,6 foram colocados em ordem crescente. O número que ocupa a terceira posição é",
+  "options": [
+   "0,6",
+   "7/10",
+   "0,65",
+   "2/3"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Em decimal: 2/3 = 0,666...; 7/10 = 0,7. Ordem crescente: 0,6 < 0,65 < 0,666... < 0,7. A terceira posição é 2/3. Teste: converta tudo para decimal com a mesma quantidade de casas. 0,6 é o primeiro, 0,65 o segundo e 7/10 o último. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Ordenação de frações e decimais",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2/3"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "O valor da expressão 2,5 × 0,4 + 1,2 ÷ 0,3 é",
+  "options": [
+   "4,4",
+   "0,5",
+   "5",
+   "1,4"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Primeiro multiplicação e divisão: 2,5 × 0,4 = 1 e 1,2 ÷ 0,3 = 4 (multiplique ambos por 10: 12 ÷ 3). Depois a soma: 1 + 4 = 5. Distratores: 1,4 vem de achar 1,2 ÷ 0,3 = 0,4; 4,4 vem de achar 2,5 × 0,4 = 0,4; 0,5 é erro de vírgula. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Operações com decimais",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2.5*0.4+1.2/0.3"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Um canteiro circular tem 3 m de raio e será contornado por uma única volta de cerca. Considerando π = 3,14, o comprimento da cerca é",
+  "options": [
+   "28,26 m.",
+   "18,00 m.",
+   "9,42 m.",
+   "18,84 m."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Comprimento da circunferência: C = 2πr = 2 × 3,14 × 3 = 18,84 m. Distratores: 28,26 m é a área (πr²); 9,42 m é πr (esqueceu o 2); 18,00 m usa π = 3, desobedecendo à aproximação dada no enunciado. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Aproximação de irracionais (π)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*3.14*3"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "No número de quatro algarismos 47_2, o espaço deve ser preenchido por um algarismo para que o número seja divisível por 6. O menor algarismo possível é",
+  "options": [
+   "1",
+   "2",
+   "0",
+   "5"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Divisível por 6 = divisível por 2 e por 3. O número termina em 2 (par). Soma dos algarismos: 4 + 7 + x + 2 = 13 + x, que deve ser múltiplo de 3: x = 2, 5 ou 8. O menor é 2 (4722 = 6 × 787). 0 e 1 dão somas 13 e 14, não divisíveis por 3; 5 também serve, mas não é o menor. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Divisibilidade",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "15-13"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "A quantidade de números primos maiores que 20 e menores que 40 é",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "6"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Os primos entre 20 e 40 são 23, 29, 31 e 37: 4 números. 21 (3·7), 25 (5²), 27 (3³), 33 (3·11), 35 (5·7) e 39 (3·13) são compostos, e os pares maiores que 2 nunca são primos. Quem conta 5 ou 6 incluiu um ímpar composto, como 27 ou 33; quem conta 3 esqueceu um primo. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Números primos",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+1+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Um lote de 72 documentos deve ser dividido igualmente entre pastas, sem sobra, podendo-se usar de 1 até 72 pastas. O número de quantidades diferentes de pastas que tornam essa divisão possível é",
+  "options": [
+   "6",
+   "8",
+   "12",
+   "10"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Cada quantidade possível de pastas é um divisor de 72. Como 72 = 2³ · 3², o número de divisores é (3 + 1)(2 + 1) = 12: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36 e 72. Distratores: 6 multiplica os expoentes (3 × 2); 8 e 10 esquecem alguns divisores, em geral o 1 e o próprio 72. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Divisores de um número",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(3+1)*(2+1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Considere os intervalos reais A = [−1, 6[ e B = ]2, 8]. A quantidade de números inteiros que pertencem a A ∩ B é",
+  "options": [
+   "10",
+   "5",
+   "4",
+   "3"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A ∩ B = ]2, 6[: aberto nos dois extremos (2 não está em B; 6 não está em A). Inteiros: 3, 4 e 5, ou seja, 3. Distratores: 4 inclui o 6 (colchete trocado); 5 inclui 2 e 6; 10 conta os inteiros da união [−1, 8]. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Intervalos reais",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "5-3+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Considere os intervalos reais A = [−2, 5] e B = [1, 9[. A diferença A − B é um intervalo cujo comprimento (amplitude) é",
+  "options": [
+   "7",
+   "3",
+   "11",
+   "4"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A − B são os elementos de A que não estão em B: [−2, 1[. Comprimento: 1 − (−2) = 3. Distratores: 4 vem de 5 − 1 (A ∩ B); 7 é o comprimento de A; 11 é o comprimento da união [−2, 9[. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Intervalos reais",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1-(-2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Para encadernar cópias, uma gráfica cobra taxa fixa de R$ 8,00 mais R$ 6,00 por cópia encadernada. Com R$ 45,00, o maior número de cópias que um servidor consegue encadernar é",
+  "options": [
+   "8",
+   "7",
+   "5",
+   "6"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. 8 + 6x ≤ 45 → x ≤ 37/6 ≈ 6,17. Como o número de cópias é natural, o maior valor é 6 (custa 8 + 36 = R$ 44,00). Pegadinha de domínio: arredondar 6,17 para cima dá 7, que custaria R$ 50,00. 5 cabe, mas não é o maior; 8 esquece a taxa fixa (45 ÷ 6 = 7,5) e ainda arredonda para cima. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inequação com solução natural",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(45-8)//6"
+   }
+  ]
+ },
+ {
+  "id": "rlm02-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Um terreno retangular tem 40 m² de área, e um de seus lados mede 3 m a mais que o outro. A medida do menor lado é",
+  "options": [
+   "8 m.",
+   "4 m.",
+   "10 m.",
+   "5 m."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. x(x + 3) = 40 → x² + 3x − 40 = 0 → x = [−3 ± √(9 + 160)]/2 = (−3 ± 13)/2, ou seja, 5 ou −8. Medida de lado não pode ser negativa: descarta-se −8, e o menor lado é 5 m (o outro, 8 m). Distratores: 8 m é o lado maior; 4 m e 10 m formam 40 m², mas diferem em 6 m. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação com raiz negativa descartada",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(-3+(9+160)**0.5)/2"
+   }
+  ]
+ }
+]

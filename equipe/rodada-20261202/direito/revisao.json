@@ -1,0 +1,8 @@
+{
+ "aprovadas": ["direito02-01","direito02-02","direito02-03","direito02-04","direito02-05","direito02-06","direito02-07","direito02-08","direito02-09","direito02-10","direito02-11","direito02-12","direito02-13","direito02-14","direito02-15","direito02-16","direito02-17","direito02-18","direito02-19","direito02-20","direito02-21","direito02-22","direito02-23","direito02-24"],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "direito02-16": "Opcional: avisar na explanation que o atual § 1º era o 'parágrafo único' do art. 7º até a EC 141/2026 (mudou só a numeração; a lista de incisos dos domésticos é a mesma), porque apostilas antigas citam 'parágrafo único'. O gabarito não depende de XIII, de XV nem da transição.",
+  "direito02-17": "Opcional: a mesma nota do 02-16 sobre a renumeração (parágrafo único → § 1º pela EC 141/2026)."
+ }
+}

@@ -273,7 +273,7 @@
   ],
   "correct": 0,
   "veCorrect": 1,
-  "explanation": "Gabarito A. (1) Art. 57: 'As Comissões de Ética serão constituídas para apurar possíveis infrações éticas dos Vereadores'. (2) Art. 54: 'A Câmara Municipal constituirá Comissão Processante no caso de acatamento pelo Plenário de denúncia baseada na possível prática de infração político-administrativa pelo Prefeito, Vice-Prefeito ou Vereadores'. (3) Art. 55: a Comissão de Petições é constituída 'se algum cidadão representar quanto a atos do Chefe do Poder Executivo' e, acolhida a petição, 'nesta reunião será constituída a Comissão'. B inverte (1) e (2) e põe CPI em (3). C troca a Processante pela CPI. D erra as três. Teste: ética → Ética; infração político-administrativa acatada → Processante; representação de cidadão → Petições. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "explanation": "Gabarito A. (1) Art. 57: 'As Comissões de Ética serão constituídas para apurar possíveis infrações éticas dos Vereadores'. (2) Art. 54: 'A Câmara Municipal constituirá Comissão Processante no caso de acatamento pelo Plenário de denúncia baseada na possível prática de infração político-administrativa pelo Prefeito, Vice-Prefeito ou Vereadores'. (3) Art. 55: a Comissão de Petições é constituída 'se algum cidadão representar quanto a atos do Chefe do Poder Executivo' e, acolhida a petição, 'nesta reunião será constituída a Comissão'. B inverte (1) e (2) e põe CPI em (3). C troca a Processante pela CPI. D erra (1) e (3), que pedem Comissão de Ética e Comissão de Petições; só acerta a Comissão Processante em (2). Teste: ética → Ética; infração político-administrativa acatada → Processante; representação de cidadão → Petições. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
   "banca": "Inédita · gêmea de prova Consulplan",
   "ano": "2026",
   "nivel": "medio",
@@ -896,7 +896,7 @@
   ],
   "correct": 3,
   "veCorrect": 1,
-  "explanation": "Gabarito D. Art. 186, § 1º: 'O Projeto de Lei de Diretrizes Orçamentárias será encaminhado ao Poder Legislativo até o dia 15 (quinze) de abril do exercício financeiro e devolvido para sanção até o dia 30 (trinta) de junho do exercício financeiro'. A traz datas típicas do orçamento anual, não da LDO. B troca a devolução (17 de julho não está no RI). C troca o envio (30 de abril). Lembre também que a sessão legislativa não é interrompida sem a aprovação da LDO (§ 3º) — por isso a devolução vem antes do recesso de julho. No 1º ano do mandato, o envio segue a data do PPA (§ 2º). Modelo: Câmara Municipal de Caratinga/MG · Oficial de Redação Legislativa · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf",
+  "explanation": "Gabarito D. Art. 186, § 1º: 'O Projeto de Lei de Diretrizes Orçamentárias será encaminhado ao Poder Legislativo até o dia 15 (quinze) de abril do exercício financeiro e devolvido para sanção até o dia 30 (trinta) de junho do exercício financeiro'. A mistura datas de outras leis: 31 de agosto é o envio do Plano Plurianual (art. 185, § 1º) e 15 de dezembro é a devolução do Orçamento Anual (art. 187); nenhuma é da LDO. B troca a devolução (17 de julho não está no RI). C troca o envio (30 de abril). Lembre também que a sessão legislativa não é interrompida sem a aprovação da LDO (§ 3º) — por isso a devolução vem antes do recesso de julho. No 1º ano do mandato, o envio segue a data do PPA (§ 2º). Modelo: Câmara Municipal de Caratinga/MG · Oficial de Redação Legislativa · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf",
   "banca": "Inédita · gêmea de prova Consulplan",
   "ano": "2026",
   "nivel": "medio",
@@ -913,6 +913,18 @@
     "lei": "ri",
     "artigo": "Art. 186",
     "trecho": "será encaminhado ao Poder Legislativo até o dia 15 (quinze) de abril do exercício financeiro e devolvido para sanção até o dia 30 (trinta) de junho do exercício financeiro"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 185",
+    "trecho": "será encaminhado ao Poder Legislativo até o dia 31 (trinta e um) de agosto do exercício financeiro"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 187",
+    "trecho": "devolvido para sanção até o dia 15 (quinze) de dezembro do exercício financeiro"
    }
   ],
   "ausentes": [
@@ -952,7 +964,7 @@
   ],
   "correct": 2,
   "veCorrect": 1,
-  "explanation": "Gabarito C. Art. 201, caput: a Mesa, 'independentemente da leitura dos mesmos em Plenário', determina a publicação e, 'no prazo máximo de 7 (sete) dias', envia o processo à Comissão Permanente de Orçamento, Finanças e Tributação e comunica ao Gestor para apresentar alegações 'em 30 (trinta) dias'. A erra: a leitura em Plenário é dispensada. B erra o prazo do relator especial: 13 (treze) dias (§ 2º). D erra duas vezes: o prazo da Comissão conta 'a partir da juntada das alegações do Gestor' e é 'prorrogável, a critério do seu Presidente, por igual período' (§ 1º). Teste dos números: 7 – 30 – 30(+30) – 13 – 2. Modelo: Câmara Municipal de Caratinga/MG · Oficial de Redação Legislativa · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf",
+  "explanation": "Gabarito C. Art. 201, caput: a Mesa, 'independentemente da leitura dos mesmos em Plenário', determina a publicação e, 'no prazo máximo de 7 (sete) dias', envia o processo à Comissão Permanente de Orçamento, Finanças e Tributação e comunica ao Gestor para apresentar alegações 'em 30 (trinta) dias'. A erra: a leitura em Plenário é dispensada. B erra o prazo do relator especial: 13 (treze) dias (§ 2º). D erra duas vezes: o prazo da Comissão conta 'a partir da juntada das alegações do Gestor' e é 'prorrogável, a critério do seu Presidente, por igual período' (§ 1º). O '2' vem do § 4º: a reunião de votação será comunicada ao Gestor 'com antecedência mínima de 2 (dois) dias'. Teste dos números: 7 – 30 – 30(+30) – 13 – 2. Modelo: Câmara Municipal de Caratinga/MG · Oficial de Redação Legislativa · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/107843/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-oficial-de-redacao-legislativa-prova.pdf",
   "banca": "Inédita · gêmea de prova Consulplan",
   "ano": "2026",
   "nivel": "medio",
@@ -987,6 +999,12 @@
     "lei": "ri",
     "artigo": "Art. 201",
     "trecho": "independentemente da leitura dos mesmos em Plenário"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 201",
+    "trecho": "com antecedência mínima de 2 (dois) dias"
    }
   ],
   "ausentes": [

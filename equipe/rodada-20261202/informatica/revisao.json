@@ -1,0 +1,35 @@
+{
+ "aprovadas": [
+  "informatica02-01",
+  "informatica02-02",
+  "informatica02-03",
+  "informatica02-04",
+  "informatica02-05",
+  "informatica02-06",
+  "informatica02-07",
+  "informatica02-08",
+  "informatica02-09",
+  "informatica02-10",
+  "informatica02-11",
+  "informatica02-12",
+  "informatica02-16",
+  "informatica02-17",
+  "informatica02-18",
+  "informatica02-19",
+  "informatica02-20",
+  "informatica02-21",
+  "informatica02-22",
+  "informatica02-24"
+ ],
+ "vetadas": {
+  "informatica02-13": "Gabarito depende de atalhos de LETRA que mudam entre en-US e pt-BR (Ctrl+N/Ctrl+S/Ctrl+B: no layout EUA, Ctrl+N = novo documento, Ctrl+S = salvar, Ctrl+B = negrito) → duas leituras defensáveis; regra da rodada: vetar. Trocar por atalho de tecla de função ou igual nos dois idiomas.",
+  "informatica02-14": "Alinhar à direita é atalho de letra que muda com o idioma (Ctrl+R no en-US; no Word em pt-BR o usual é Ctrl+G, e Ctrl+Q/Ctrl+L também divergem); a própria página pt-BR é inconsistente (lista Ctrl+E e Ctrl+H para centralizar, Ctrl+Q para duas ações). Duas respostas/nenhuma defensável para o João. Substituir.",
+  "informatica02-15": "Afirmativas III (Ctrl+O) e II (Ctrl+Y) dependem do idioma: no en-US Ctrl+O ABRE documento e as quatro afirmativas seriam verdadeiras (não há alternativa 'I, II, III e IV'); no pt-BR Ctrl+O = novo e abrir = Ctrl+A. Gabarito dependente de atalho de letra localizado → veto.",
+  "informatica02-23": "Duas defensáveis: Ctrl+D com o slide selecionado no painel de miniaturas duplica o slide (comportamento do PowerPoint e atalho de Duplicar Slide), além de Ctrl+Shift+D citado na página pt-BR; a mesma página pt-BR ainda dá Ctrl+D como 'Fechar uma apresentação' (localização inconsistente). Revisor às cegas marcou C (conferidor: REPROVADA). Trocar por atalho não ambíguo (ex.: Ctrl+M novo slide)."
+ },
+ "ajustes_sugeridos": {
+  "informatica02-21": "Mantida porque 'ponto' resolve independentemente do idioma (página pt-BR confirma 'B ou Ponto (.)'); sugerir enunciar só 'tecla ponto (.)' para não depender da letra B.",
+  "informatica02-17": "Ctrl+Shift+E confirmado na página pt-BR e igual ao en-US; ok.",
+  "informatica02-19": "Distrator Ctrl+F: no Word pt-BR clássico localizar é Ctrl+L; explanation afirma 'Ctrl+F exibe o painel Navegação' (está na página pt-BR); não afeta o gabarito, mas evitar afirmar atalho de letra localizado."
+ }
+}

@@ -1,0 +1,242 @@
+[
+ {
+  "id": "informatica02-01",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), as células B2, B3, B4 e B5 contêm, respectivamente, 300, 450, 720 e 980. Um servidor digitou em B7 a fórmula =MÉDIASE(B2:B5;\">1000\"). O conteúdo exibido em B7 será",
+  "options": [
+   "#DIV/0!",
+   "#N/D",
+   "612,5",
+   "0"
+  ]
+ },
+ {
+  "id": "informatica02-02",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), o intervalo A2:A6 contém os setores Saúde, Obras, Saúde, Educação e Saúde, e o intervalo B2:B6 contém, na mesma ordem, os valores 1200, 800, 450, 1000 e 350. O resultado da fórmula =SOMASE(A2:A6;\"Saúde\";B2:B6) é",
+  "options": [
+   "3.800",
+   "3",
+   "2.000",
+   "1.200"
+  ]
+ },
+ {
+  "id": "informatica02-03",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), as células C2 a C6 contêm, respectivamente, 250, 400, 150, 600 e 300. O resultado da fórmula =SOMASE(C2:C6;\">300\") é",
+  "options": [
+   "1.700",
+   "2",
+   "1.300",
+   "1.000"
+  ]
+ },
+ {
+  "id": "informatica02-04",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), as células D2 a D6 contêm, respectivamente: Deferido, DEFERIDO, Indeferido, deferido e uma célula vazia. O resultado da fórmula =CONT.SE(D2:D6;\"deferido\") é",
+  "options": [
+   "1",
+   "4",
+   "3",
+   "2"
+  ]
+ },
+ {
+  "id": "informatica02-05",
+  "text": "Sobre a função PROCV do Microsoft Excel (Microsoft 365, português-Brasil), cuja sintaxe é PROCV(valor_procurado; matriz_tabela; núm_índice_coluna; [intervalo_pesquisa]), analise as afirmativas.\nI. O valor procurado deve estar na primeira coluna do intervalo informado em matriz_tabela.\nII. Se intervalo_pesquisa for omitido, a função faz, por padrão, a correspondência exata.\nIII. Com intervalo_pesquisa igual a FALSO, a função procura o valor exato e, se não o encontrar, retorna #N/D.\nIV. núm_índice_coluna começa em 1 para a coluna mais à esquerda de matriz_tabela.\nEstá correto o que se afirma em",
+  "options": [
+   "I, III e IV, apenas.",
+   "I, II, III e IV.",
+   "I e III, apenas.",
+   "II e IV, apenas."
+  ]
+ },
+ {
+  "id": "informatica02-06",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), o intervalo A2:C5 contém códigos na coluna A (101, 102, 103 e 104), nomes de servidores na coluna B (Ana, Bruno, Carla e Diego) e ramais na coluna C (2210, 2235, 2250 e 2275), linha a linha nessa ordem. O resultado da fórmula =PROCV(103;A2:C5;3;FALSO) é",
+  "options": [
+   "#N/D",
+   "Carla",
+   "2250",
+   "2235"
+  ]
+ },
+ {
+  "id": "informatica02-07",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), a célula C3 contém a fórmula =A$1*$B3. Essa célula é copiada e colada na célula E5 (duas linhas abaixo e duas colunas à direita). A fórmula em E5 será",
+  "options": [
+   "=C$1*$D5",
+   "=C$1*$B5",
+   "=C$3*$B5",
+   "=A$1*$B5"
+  ]
+ },
+ {
+  "id": "informatica02-08",
+  "text": "Sobre atalhos de teclado do Microsoft Excel (Microsoft 365, configuração padrão), analise as afirmativas.\nI. Ctrl+; insere a data atual.\nII. Alt+Enter inicia uma nova linha na mesma célula.\nIII. F2 exclui o conteúdo da célula ativa.\nIV. Durante a edição de uma fórmula, F4 alterna entre os tipos de referência (absolutas, relativas e mistas).\nEstá correto o que se afirma em",
+  "options": [
+   "I, III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I e II, apenas."
+  ]
+ },
+ {
+  "id": "informatica02-09",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), um servidor quer que cada célula de uma coluna de valores mostre, dentro dela, uma barra colorida cujo tamanho permita ver o valor daquela célula em relação às outras. Dentro do recurso Formatação Condicional, a opção adequada é",
+  "options": [
+   "Conjuntos de Ícones.",
+   "Valores Duplicados.",
+   "Escalas de Cor.",
+   "Barras de Dados."
+  ]
+ },
+ {
+  "id": "informatica02-10",
+  "text": "Sobre a Formatação Condicional do Microsoft Excel (Microsoft 365, configuração padrão, português-Brasil), assinale a afirmativa INCORRETA.",
+  "options": [
+   "Conjuntos de Ícones servem para anotar e classificar dados em três a cinco categorias separadas por um valor limite.",
+   "O botão Formatação Condicional fica na guia Revisão, grupo Proteger.",
+   "Escalas de Cor ajudam a entender a distribuição e a variação dos dados.",
+   "Limpar Regras > Limpar Regras da Planilha Inteira remove a formatação condicional de toda a planilha."
+  ]
+ },
+ {
+  "id": "informatica02-11",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), um servidor precisa registrar numa célula a data de hoje, sem digitá-la. O atalho de teclado que insere a data atual é",
+  "options": [
+   "Alt+=",
+   "Ctrl+;",
+   "Ctrl+Shift+:",
+   "Ctrl+1"
+  ]
+ },
+ {
+  "id": "informatica02-12",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), um servidor selecionou o intervalo B2:B20, digitou a palavra Pendente na célula ativa e quer, com um único atalho, preencher todas as células selecionadas com essa mesma entrada. Ele deve pressionar",
+  "options": [
+   "Alt+Enter.",
+   "F2.",
+   "Ctrl+Page Down.",
+   "Ctrl+Enter."
+  ]
+ },
+ {
+  "id": "informatica02-13",
+  "text": "No Microsoft Word (Microsoft 365, configuração padrão, idioma português-Brasil), os atalhos de teclado a seguir correspondem corretamente à ação indicada, EXCETO:",
+  "options": [
+   "Ctrl+N — aplicar negrito.",
+   "Ctrl+I — aplicar itálico.",
+   "Ctrl+S — aplicar sublinhado.",
+   "Ctrl+J — centralizar o texto."
+  ]
+ },
+ {
+  "id": "informatica02-14",
+  "text": "No Microsoft Word (Microsoft 365, configuração padrão, idioma português-Brasil), uma servidora digitou a data no fim de um ofício e quer alinhá-la à margem direita usando o teclado. O atalho correto é",
+  "options": [
+   "Ctrl+J.",
+   "Ctrl+E.",
+   "Ctrl+R.",
+   "Ctrl+Q."
+  ]
+ },
+ {
+  "id": "informatica02-15",
+  "text": "Sobre atalhos de teclado do Microsoft Word (Microsoft 365, configuração padrão, português-Brasil), analise as afirmativas.\nI. Ctrl+Z desfaz a ação anterior.\nII. Ctrl+Y refaz a ação anterior, se possível.\nIII. Ctrl+O abre um documento já salvo.\nIV. Ctrl+P imprime o documento.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e IV, apenas.",
+   "I, III e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I e II, apenas."
+  ]
+ },
+ {
+  "id": "informatica02-16",
+  "text": "No Microsoft Word (Microsoft 365, configuração padrão, idioma português-Brasil), um servidor terminou o capítulo 1 de um relatório e quer que o capítulo 2 comece no alto da página seguinte, sem pressionar Enter várias vezes. O atalho que insere uma quebra de página é",
+  "options": [
+   "Ctrl+Enter.",
+   "Ctrl+Shift+E.",
+   "Ctrl+P.",
+   "Ctrl+Q."
+  ]
+ },
+ {
+  "id": "informatica02-17",
+  "text": "No Microsoft Word (Microsoft 365, configuração padrão, idioma português-Brasil), a chefe do setor vai revisar uma minuta e quer que cada inclusão e exclusão que fizer fique registrada, para o autor aceitar ou rejeitar depois. O atalho que ativa ou desativa esse controle é",
+  "options": [
+   "Ctrl+Alt+M.",
+   "F7.",
+   "Ctrl+Shift+E.",
+   "Ctrl+Alt+C."
+  ]
+ },
+ {
+  "id": "informatica02-18",
+  "text": "No Microsoft Word (Microsoft 365, configuração padrão, idioma português-Brasil), um trecho está em fonte de tamanho 12. O usuário seleciona o trecho e pressiona três vezes o atalho Ctrl+] (fecha colchete). O tamanho da fonte passa a ser",
+  "options": [
+   "13",
+   "15",
+   "9",
+   "18"
+  ]
+ },
+ {
+  "id": "informatica02-19",
+  "text": "No Microsoft Word (Microsoft 365, configuração padrão, idioma português-Brasil), antes de enviar um ofício, um servidor quer abrir o painel que verifica a ortografia e a gramática do documento. A tecla de atalho para isso é",
+  "options": [
+   "F7.",
+   "Ctrl+P.",
+   "Ctrl+F.",
+   "Ctrl+Alt+M."
+  ]
+ },
+ {
+  "id": "informatica02-20",
+  "text": "No Microsoft PowerPoint (Microsoft 365, configuração padrão, idioma português-Brasil), durante a reunião, o apresentador saiu da apresentação para corrigir o slide 12 e quer retomá-la exatamente a partir desse slide, que está selecionado. O atalho adequado é",
+  "options": [
+   "Ctrl+M.",
+   "F5.",
+   "Shift+F5.",
+   "Alt+F5."
+  ]
+ },
+ {
+  "id": "informatica02-21",
+  "text": "No Microsoft PowerPoint (Microsoft 365, configuração padrão, idioma português-Brasil), durante a apresentação de slides, o orador quer deixar a tela temporariamente toda preta para chamar a atenção do público para a sua fala e depois voltar ao mesmo ponto. Ele deve pressionar",
+  "options": [
+   "Esc.",
+   "W (ou a tecla vírgula).",
+   "Home.",
+   "B (ou a tecla ponto)."
+  ]
+ },
+ {
+  "id": "informatica02-22",
+  "text": "No Microsoft PowerPoint (Microsoft 365, configuração padrão, idioma português-Brasil), uma servidora vai projetar os slides no telão e quer iniciar a apresentação já no Modo de Exibição do Apresentador. O atalho que faz isso é",
+  "options": [
+   "Shift+F5.",
+   "Ctrl+Shift+D.",
+   "F5.",
+   "Alt+F5."
+  ]
+ },
+ {
+  "id": "informatica02-23",
+  "text": "No Microsoft PowerPoint (Microsoft 365, configuração padrão, idioma português-Brasil), um servidor quer criar uma cópia do slide selecionado para aproveitar o mesmo layout. O atalho que faz uma cópia do slide selecionado é",
+  "options": [
+   "Ctrl+M.",
+   "Ctrl+Shift+D.",
+   "Ctrl+D.",
+   "Ctrl+K."
+  ]
+ },
+ {
+  "id": "informatica02-24",
+  "text": "No Microsoft PowerPoint (Microsoft 365, configuração padrão, idioma português-Brasil), sobre os atalhos de teclado usados durante a apresentação de slides, assinale a afirmativa INCORRETA.",
+  "options": [
+   "End reinicia a apresentação, voltando ao primeiro slide.",
+   "Digitar o número de um slide e pressionar Enter leva a esse slide.",
+   "Home retorna ao primeiro slide.",
+   "Esc encerra a apresentação."
+  ]
+ }
+]

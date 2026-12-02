@@ -1,0 +1,1054 @@
+[
+ {
+  "id": "direito02-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "De acordo com o parágrafo único do art. 6º da Constituição Federal, todo brasileiro em situação de vulnerabilidade social terá direito a",
+  "options": [
+   "um salário mínimo mensal de renda básica, garantido pela União, independentemente de regulamentação em lei.",
+   "uma renda básica familiar, garantida pelo poder público em programa permanente de transferência de renda, cujas normas e requisitos de acesso serão determinados em lei, observada a legislação fiscal e orçamentária.",
+   "uma renda básica individual, garantida pelo poder público em programa temporário, cujos requisitos serão fixados por decreto do Chefe do Executivo.",
+   "uma renda básica familiar, garantida exclusivamente pelos Municípios, sem necessidade de observar a legislação fiscal e orçamentária."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O parágrafo único do art. 6º (incluído pela EC 114/2021) fala em 'renda básica familiar, garantida pelo poder público em programa permanente de transferência de renda, cujas normas e requisitos de acesso serão determinados em lei, observada a legislação fiscal e orçamentária'. A erra ao dispensar a lei e ao fixar o valor em um salário mínimo. C erra três vezes: a renda é familiar, o programa é permanente e os requisitos vêm de lei, não de decreto. D erra ao restringir o dever aos Municípios e ao dispensar a legislação fiscal. Teste: familiar + permanente + lei + legislação fiscal. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 6º",
+    "trecho": "renda básica familiar, garantida pelo poder público em programa permanente de transferência de renda, cujas normas e requisitos de acesso serão determinados em lei, observada a legislação fiscal e orçamentária"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 6º",
+    "termo": "temporário"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 6º",
+    "termo": "decreto"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 6º",
+    "termo": "individual"
+   }
+  ]
+ },
+ {
+  "id": "direito02-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Sobre os direitos sociais previstos no art. 6º da Constituição Federal, analise as afirmativas.\nI. A alimentação e o transporte figuram expressamente entre os direitos sociais.\nII. Os direitos sociais do art. 6º são exercidos na forma de lei complementar, a ser editada pelo Congresso Nacional.\nIII. A proteção à maternidade e à infância e a assistência aos desamparados integram o rol de direitos sociais.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I e III estão corretas: o art. 6º lista 'a alimentação', 'o transporte', 'a proteção à maternidade e à infância' e 'a assistência aos desamparados'. II está errada: o caput termina com 'na forma desta Constituição', sem remeter a lei complementar. A omite III; B e D incluem II. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 6º",
+    "trecho": "São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 6º",
+    "trecho": "a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Constituição"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 6º",
+    "termo": "lei complementar"
+   }
+  ]
+ },
+ {
+  "id": "direito02-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Sobre o salário mínimo previsto no art. 7º, IV, da Constituição Federal, assinale a afirmativa INCORRETA.",
+  "options": [
+   "É fixado em lei e nacionalmente unificado.",
+   "Deve ter reajustes periódicos que lhe preservem o poder aquisitivo.",
+   "Deve ser capaz de atender às necessidades vitais básicas do trabalhador e de sua família com moradia, alimentação, educação, saúde, lazer, vestuário, higiene, transporte e previdência social.",
+   "Pode ser fixado por cada Estado em valor próprio e servir de referência para a correção de contratos, desde que previsto em lei estadual."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. D é a incorreta: o inciso IV diz que o salário mínimo é 'fixado em lei, nacionalmente unificado' e termina com 'sendo vedada sua vinculação para qualquer fim' — não há valor por Estado nem uso como indexador. A, B e C reproduzem o próprio inciso IV. Teste: nacional + lei + reajuste + vedada a vinculação. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "IV - salário mínimo, fixado em lei, nacionalmente unificado"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "com reajustes periódicos que lhe preservem o poder aquisitivo, sendo vedada sua vinculação para qualquer fim"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "termo": "lei estadual"
+   }
+  ]
+ },
+ {
+  "id": "direito02-04",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Entre os direitos dos trabalhadores listados a seguir, aquele cujo texto, no art. 7º da Constituição Federal, ressalva expressamente o disposto em convenção ou acordo coletivo é",
+  "options": [
+   "a irredutibilidade do salário.",
+   "o décimo terceiro salário.",
+   "a licença à gestante.",
+   "o aviso prévio proporcional ao tempo de serviço."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O inciso VI garante a 'irredutibilidade do salário, salvo o disposto em convenção ou acordo coletivo'. O 13º (VIII), a licença à gestante (XVIII) e o aviso prévio (XXI) não trazem essa ressalva: o 13º tem base na remuneração integral, a licença dura 120 dias 'sem prejuízo do emprego e do salário' e o aviso prévio é de no mínimo 30 dias, 'nos termos da lei'. Teste: procure no inciso a expressão 'salvo… convenção ou acordo'. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "VI - irredutibilidade do salário, salvo o disposto em convenção ou acordo coletivo"
+   }
+  ]
+ },
+ {
+  "id": "direito02-05",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Uma indústria de Cristalina funciona 24 horas por dia, com equipes que se alternam em turnos ininterruptos de revezamento. Segundo a Constituição Federal, para esse trabalho, é assegurada",
+  "options": [
+   "jornada de oito horas, vedada qualquer negociação coletiva sobre o tema.",
+   "jornada de seis horas, sem possibilidade de alteração por negociação coletiva.",
+   "jornada de seis horas, salvo negociação coletiva.",
+   "jornada de seis horas, que o empregador pode ampliar por ato unilateral, mediante pagamento de adicional."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 7º, XIV: 'jornada de seis horas para o trabalho realizado em turnos ininterruptos de revezamento, salvo negociação coletiva'. A erra o número. B nega a ressalva da negociação coletiva, que está no texto. D troca a negociação coletiva por ato unilateral do empregador. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "XIV - jornada de seis horas para o trabalho realizado em turnos ininterruptos de revezamento, salvo negociação coletiva"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "termo": "unilateral"
+   }
+  ]
+ },
+ {
+  "id": "direito02-06",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Nos termos do art. 7º, XVIII, da Constituição Federal, a licença à gestante é assegurada",
+  "options": [
+   "sem prejuízo do emprego e do salário, com a duração de cento e vinte dias.",
+   "sem prejuízo do emprego e do salário, com a duração de cento e oitenta dias.",
+   "com a duração de cento e vinte dias, garantido o emprego, mas sem direito ao salário no período.",
+   "sem prejuízo do emprego e do salário, com a duração de noventa dias, prorrogáveis por lei."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 7º, XVIII: 'licença à gestante, sem prejuízo do emprego e do salário, com a duração de cento e vinte dias'. B troca o número: o prazo maior não está na Constituição. C retira a garantia do salário. D erra o número. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "XVIII - licença à gestante, sem prejuízo do emprego e do salário, com a duração de cento e vinte dias"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "termo": "cento e oitenta"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "termo": "noventa"
+   }
+  ]
+ },
+ {
+  "id": "direito02-07",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Segundo a Constituição Federal, o aviso prévio é direito dos trabalhadores urbanos e rurais e será",
+  "options": [
+   "fixo, de trinta dias, independentemente do tempo de serviço.",
+   "proporcional ao tempo de serviço, limitado ao máximo de trinta dias.",
+   "proporcional ao tempo de serviço, sendo no mínimo de quinze dias, nos termos de convenção coletiva.",
+   "proporcional ao tempo de serviço, sendo no mínimo de trinta dias, nos termos da lei."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 7º, XXI: 'aviso prévio proporcional ao tempo de serviço, sendo no mínimo de trinta dias, nos termos da lei'. A tira a proporcionalidade. B transforma o mínimo em máximo. C erra o número e a fonte (é a lei, não a convenção). Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "XXI - aviso prévio proporcional ao tempo de serviço, sendo no mínimo de trinta dias, nos termos da lei"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "termo": "quinze"
+   }
+  ]
+ },
+ {
+  "id": "direito02-08",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Pedro, trabalhador rural, teve o contrato de trabalho extinto e pretende cobrar na Justiça créditos resultantes da relação de emprego. Segundo a Constituição Federal, a ação terá prazo prescricional de",
+  "options": [
+   "dois anos, até o limite de cinco anos após a extinção do contrato de trabalho.",
+   "cinco anos, até o limite de dois anos após a extinção do contrato de trabalho.",
+   "cinco anos, contados da extinção do contrato, sem outro limite.",
+   "dois anos, por se tratar de trabalhador rural, ao passo que o urbano tem cinco anos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 7º, XXIX: 'prazo prescricional de cinco anos para os trabalhadores urbanos e rurais, até o limite de dois anos após a extinção do contrato de trabalho'. A inverte os números. C omite o limite de dois anos. D cria distinção entre rural e urbano que a Constituição eliminou (o prazo é o mesmo para os dois). Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "com prazo prescricional de cinco anos para os trabalhadores urbanos e rurais, até o limite de dois anos após a extinção do contrato de trabalho"
+   }
+  ]
+ },
+ {
+  "id": "direito02-09",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Um empregado recebe R$ 20,00 por hora normal de trabalho. Considerando apenas o mínimo fixado pela Constituição Federal para a remuneração do serviço extraordinário, cada hora extra desse empregado deve ser paga por, no mínimo,",
+  "options": [
+   "R$ 30,00.",
+   "R$ 25,00.",
+   "R$ 26,67.",
+   "R$ 40,00."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 7º, XVI: 'remuneração do serviço extraordinário superior, no mínimo, em cinqüenta por cento à do normal'. Conta: 20 × 1,5 = 30. B aplica 25%. C aplica 1/3 (é o adicional de férias, inciso XVII). D aplica 100%, que é mais que o mínimo constitucional. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "XVI - remuneração do serviço extraordinário superior, no mínimo, em cinqüenta por cento à do normal"
+   },
+   {
+    "tipo": "conta",
+    "expr": "20*1.5"
+   }
+  ]
+ },
+ {
+  "id": "direito02-10",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Joana, de 17 anos, foi contratada por um supermercado e o gerente quer escalá-la para o turno da madrugada, das 23h às 5h. Segundo a Constituição Federal, essa escala",
+  "options": [
+   "é permitida, porque Joana já tem mais de dezesseis anos.",
+   "é permitida, desde que Joana esteja na condição de aprendiz.",
+   "é permitida, desde que haja autorização escrita dos pais ou responsáveis.",
+   "é proibida, porque a Constituição veda o trabalho noturno a menores de dezoito anos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 7º, XXXIII: 'proibição de trabalho noturno, perigoso ou insalubre a menores de dezoito e de qualquer trabalho a menores de dezesseis anos, salvo na condição de aprendiz, a partir de quatorze anos'. A confunde os dois limites: 16 anos libera o trabalho em geral, mas o noturno exige 18. B aplica ao trabalho noturno a ressalva do aprendiz, que só vale para o limite de 16 anos. C inventa uma autorização que a Constituição não prevê. Teste: noturno, perigoso ou insalubre = 18; qualquer trabalho = 16 (aprendiz a partir de 14). Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "proibição de trabalho noturno, perigoso ou insalubre a menores de dezoito"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "termo": "autorização"
+   }
+  ]
+ },
+ {
+  "id": "direito02-11",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Lucas é vendedor e recebe exclusivamente por comissões. Em um mês de vendas fracas, as comissões somaram valor inferior ao salário mínimo. Segundo a Constituição Federal, Lucas",
+  "options": [
+   "receberá apenas o valor das comissões, pois assumiu o risco da remuneração variável.",
+   "tem garantia de salário nunca inferior ao mínimo, por perceber remuneração variável.",
+   "só terá complemento até o salário mínimo se houver previsão em convenção coletiva.",
+   "terá garantida a metade do salário mínimo, completada no mês seguinte."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 7º, VII: 'garantia de salário, nunca inferior ao mínimo, para os que percebem remuneração variável'. A erra: o risco do negócio não afasta a garantia. C condiciona a garantia a convenção coletiva, o que o inciso não faz. D inventa um piso de metade. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "VII - garantia de salário, nunca inferior ao mínimo, para os que percebem remuneração variável"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "termo": "metade"
+   }
+  ]
+ },
+ {
+  "id": "direito02-12",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Sobre os direitos dos trabalhadores ligados à saúde e à segurança no trabalho, previstos no art. 7º da Constituição Federal, analise as afirmativas.\nI. O seguro contra acidentes de trabalho fica a cargo do empregador.\nII. Contratado o seguro contra acidentes de trabalho, o empregador fica dispensado de indenizar o empregado, ainda que tenha agido com dolo ou culpa.\nIII. É assegurado adicional de remuneração para as atividades penosas, insalubres ou perigosas, na forma da lei.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I está correta (XXVIII: 'seguro contra acidentes de trabalho, a cargo do empregador'). III está correta (XXIII). II está errada: o seguro é devido 'sem excluir a indenização a que este está obrigado, quando incorrer em dolo ou culpa' (XXVIII). A omite III; B e D incluem II. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "XXVIII - seguro contra acidentes de trabalho, a cargo do empregador, sem excluir a indenização a que este está obrigado, quando incorrer em dolo ou culpa"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "XXIII - adicional de remuneração para as atividades penosas, insalubres ou perigosas, na forma da lei"
+   }
+  ]
+ },
+ {
+  "id": "direito02-13",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Sobre as proibições de discriminação previstas no art. 7º da Constituição Federal, assinale a afirmativa INCORRETA.",
+  "options": [
+   "É proibida a diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo, idade, cor ou estado civil.",
+   "É proibida qualquer discriminação no tocante a salário e critérios de admissão do trabalhador portador de deficiência.",
+   "É assegurada a igualdade de direitos entre o trabalhador com vínculo empregatício permanente e o trabalhador avulso.",
+   "Admite-se distinção entre trabalho manual, técnico e intelectual, ou entre os profissionais respectivos, desde que prevista em convenção coletiva."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. D é a incorreta: o inciso XXXII prevê a 'proibição de distinção entre trabalho manual, técnico e intelectual ou entre os profissionais respectivos', sem ressalva de convenção. A reproduz o inciso XXX; B, o XXXI; C, o XXXIV. Pegadinha: regra certa no começo e exceção inventada no fim. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "XXXII - proibição de distinção entre trabalho manual, técnico e intelectual ou entre os profissionais respectivos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "XXX - proibição de diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo, idade, cor ou estado civil"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "XXXIV - igualdade de direitos entre o trabalhador com vínculo empregatício permanente e o trabalhador avulso"
+   }
+  ]
+ },
+ {
+  "id": "direito02-14",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Segundo o art. 7º, I, da Constituição Federal, a relação de emprego é protegida contra despedida arbitrária ou sem justa causa, nos termos de",
+  "options": [
+   "lei complementar, que preverá indenização compensatória, dentre outros direitos.",
+   "lei ordinária, que preverá exclusivamente a reintegração do empregado.",
+   "convenção ou acordo coletivo de trabalho, que fixará a indenização devida.",
+   "decreto do Poder Executivo, que regulamentará a multa sobre o fundo de garantia."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 7º, I: 'relação de emprego protegida contra despedida arbitrária ou sem justa causa, nos termos de lei complementar, que preverá indenização compensatória, dentre outros direitos'. B erra a espécie normativa e o conteúdo. C e D trocam a lei complementar por convenção coletiva e por decreto. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "I - relação de emprego protegida contra despedida arbitrária ou sem justa causa, nos termos de lei complementar, que preverá indenização compensatória, dentre outros direitos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "termo": "lei ordinária"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "termo": "decreto"
+   }
+  ]
+ },
+ {
+  "id": "direito02-15",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Considerando o caput e os primeiros incisos do art. 7º da Constituição Federal, assinale a afirmativa correta.",
+  "options": [
+   "Os direitos do art. 7º alcançam apenas os trabalhadores urbanos; os rurais têm regime próprio, fixado em lei.",
+   "O rol do art. 7º não é exaustivo, pois a Constituição assegura também outros direitos que visem à melhoria da condição social dos trabalhadores.",
+   "O seguro-desemprego é devido em qualquer hipótese de desemprego, inclusive no pedido de demissão.",
+   "O fundo de garantia do tempo de serviço depende de previsão em convenção coletiva para ser exigido."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O caput do art. 7º diz: 'São direitos dos trabalhadores urbanos e rurais, além de outros que visem à melhoria de sua condição social'. A erra porque o caput abrange urbanos e rurais. C erra: o inciso II garante o seguro-desemprego 'em caso de desemprego involuntário', o que exclui o pedido de demissão. D erra: o FGTS (inciso III) é direito constitucional, sem condição de convenção. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "São direitos dos trabalhadores urbanos e rurais, além de outros que visem à melhoria de sua condição social"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "II - seguro-desemprego, em caso de desemprego involuntário"
+   }
+  ]
+ },
+ {
+  "id": "direito02-16",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Rita é empregada doméstica e quer saber quais direitos do art. 7º a Constituição lhe garante diretamente, sem depender das condições estabelecidas em lei a que se refere o § 1º do mesmo artigo. Entre as opções abaixo, é um desses direitos",
+  "options": [
+   "o fundo de garantia do tempo de serviço.",
+   "o seguro-desemprego.",
+   "a licença à gestante.",
+   "a participação nos lucros ou resultados."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O § 1º do art. 7º assegura aos domésticos, de forma direta, os incisos 'IV, VI, VII, VIII, X, XIII, XV, XVI, XVII, XVIII, XIX, XXI, XXII, XXIV, XXVI, XXX, XXXI e XXXIII'; a licença à gestante é o inciso XVIII. O FGTS (III) e o seguro-desemprego (II) estão no segundo grupo, 'atendidas as condições estabelecidas em lei'. A participação nos lucros (XI) não está em nenhum dos grupos. Teste: há dois grupos — direto e condicionado à lei — e incisos que ficam de fora. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "São assegurados à categoria dos trabalhadores domésticos os direitos previstos nos incisos IV, VI, VII, VIII, X, XIII, XV, XVI, XVII, XVIII, XIX, XXI, XXII, XXIV, XXVI, XXX, XXXI e XXXIII"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "os previstos nos incisos I, II, III, IX, XII, XXV e XXVIII, bem como a sua integração à previdência social"
+   }
+  ]
+ },
+ {
+  "id": "direito02-17",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Sobre os direitos assegurados à categoria dos trabalhadores domésticos pelo § 1º do art. 7º da Constituição Federal, assinale a afirmativa INCORRETA.",
+  "options": [
+   "É assegurada a participação nos lucros ou resultados, desvinculada da remuneração.",
+   "É assegurado o aviso prévio proporcional ao tempo de serviço.",
+   "O fundo de garantia do tempo de serviço é assegurado, atendidas as condições estabelecidas em lei e observada a simplificação do cumprimento das obrigações tributárias decorrentes da relação de trabalho.",
+   "É assegurada a sua integração à previdência social."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A é a incorreta: a participação nos lucros (inciso XI) não está entre os incisos listados no § 1º. B está correta (XXI integra o primeiro grupo). C está correta (III integra o grupo condicionado à lei e à simplificação das obrigações tributárias). D reproduz o fim do § 1º ('bem como a sua integração à previdência social'). Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "atendidas as condições estabelecidas em lei e observada a simplificação do cumprimento das obrigações tributárias, principais e acessórias"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "os previstos nos incisos I, II, III, IX, XII, XXV e XXVIII, bem como a sua integração à previdência social"
+   }
+  ]
+ },
+ {
+  "id": "direito02-18",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Acerca da associação profissional ou sindical, conforme o art. 8º da Constituição Federal, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Ninguém será obrigado a filiar-se ou a manter-se filiado a sindicato.",
+   "É obrigatória a participação dos sindicatos nas negociações coletivas de trabalho.",
+   "Ao sindicato cabe a defesa dos direitos e interesses coletivos ou individuais da categoria, inclusive em questões judiciais ou administrativas.",
+   "A fundação de sindicato depende de autorização do Estado, cabendo ao Poder Público acompanhar e intervir na organização sindical sempre que necessário."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. D é a incorreta: o inciso I diz que 'a lei não poderá exigir autorização do Estado para a fundação de sindicato, ressalvado o registro no órgão competente, vedadas ao Poder Público a interferência e a intervenção na organização sindical'. A reproduz o inciso V; B, o VI; C, o III. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 8º",
+    "trecho": "I - a lei não poderá exigir autorização do Estado para a fundação de sindicato, ressalvado o registro no órgão competente, vedadas ao Poder Público a interferência e a intervenção na organização sindical"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 8º",
+    "trecho": "V - ninguém será obrigado a filiar-se ou a manter-se filiado a sindicato"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 8º",
+    "trecho": "VI - é obrigatória a participação dos sindicatos nas negociações coletivas de trabalho"
+   }
+  ]
+ },
+ {
+  "id": "direito02-19",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Carlos, empregado sindicalizado, registrou candidatura a cargo de direção sindical e foi eleito como suplente. Segundo a Constituição Federal, é vedada a sua dispensa",
+  "options": [
+   "somente se tivesse sido eleito titular, pois a garantia não alcança suplentes.",
+   "a partir da posse no cargo até seis meses após o final do mandato, salvo falta grave.",
+   "a partir do registro da candidatura e, por ter sido eleito, ainda que suplente, até um ano após o final do mandato, salvo se cometer falta grave nos termos da lei.",
+   "a partir do registro da candidatura até um ano após o final do mandato, ainda que cometa falta grave."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 8º, VIII: 'é vedada a dispensa do empregado sindicalizado a partir do registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até um ano após o final do mandato, salvo se cometer falta grave nos termos da lei'. A exclui o suplente, que o texto inclui. B erra o início (é o registro da candidatura, não a posse) e o prazo (um ano, não seis meses). D retira a ressalva da falta grave. Teste: registro → mandato → +1 ano; suplente incluído; falta grave afasta. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 8º",
+    "trecho": "VIII - é vedada a dispensa do empregado sindicalizado a partir do registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até um ano após o final do mandato, salvo se cometer falta grave nos termos da lei"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 8º",
+    "termo": "seis meses"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 8º",
+    "termo": "posse"
+   }
+  ]
+ },
+ {
+  "id": "direito02-20",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "José, aposentado, continua filiado ao sindicato de sua antiga categoria profissional e deseja concorrer a cargo na diretoria da entidade. Segundo a Constituição Federal, José",
+  "options": [
+   "pode apenas votar nas eleições sindicais, sendo-lhe vedado ser votado.",
+   "tem direito a votar e ser votado nas organizações sindicais.",
+   "não pode votar nem ser votado, por não integrar mais a categoria em atividade.",
+   "só poderá ser votado se retornar ao mercado de trabalho na mesma categoria."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 8º, VII: 'o aposentado filiado tem direito a votar e ser votado nas organizações sindicais'. A, C e D restringem um direito que o texto garante por inteiro ao aposentado filiado. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 8º",
+    "trecho": "VII - o aposentado filiado tem direito a votar e ser votado nas organizações sindicais"
+   }
+  ]
+ },
+ {
+  "id": "direito02-21",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Sobre a organização sindical, conforme o art. 8º da Constituição Federal, analise as afirmativas.\nI. A assembléia geral fixará a contribuição que, em se tratando de categoria profissional, será descontada em folha, para custeio do sistema confederativo da representação sindical respectiva, independentemente da contribuição prevista em lei.\nII. As disposições do art. 8º aplicam-se à organização de sindicatos rurais e de colônias de pescadores, atendidas as condições que a lei estabelecer.\nIII. A participação dos sindicatos nas negociações coletivas de trabalho é facultativa.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "I e II, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I reproduz o inciso IV do art. 8º. II reproduz o parágrafo único. III está errada: o inciso VI diz que 'é obrigatória a participação dos sindicatos nas negociações coletivas de trabalho'. A omite II; B e C incluem III. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 8º",
+    "trecho": "IV - a assembléia geral fixará a contribuição que, em se tratando de categoria profissional, será descontada em folha, para custeio do sistema confederativo"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 8º",
+    "trecho": "As disposições deste artigo aplicam-se à organização de sindicatos rurais e de colônias de pescadores, atendidas as condições que a lei estabelecer"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 8º",
+    "trecho": "é obrigatória a participação dos sindicatos nas negociações coletivas de trabalho"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 8º",
+    "termo": "facultativa"
+   }
+  ]
+ },
+ {
+  "id": "direito02-22",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Os empregados de uma empresa de transporte de Cristalina discutem a deflagração de uma greve. Segundo o art. 9º da Constituição Federal, é correto afirmar que",
+  "options": [
+   "compete aos trabalhadores decidir sobre a oportunidade de exercer o direito de greve e sobre os interesses que devam por meio dele defender, e os abusos cometidos sujeitam os responsáveis às penas da lei.",
+   "a greve depende de autorização judicial prévia, que definirá a oportunidade de seu exercício.",
+   "a greve é vedada em serviços ou atividades essenciais, que a lei definirá.",
+   "a oportunidade da greve é decidida pelo Poder Executivo, ouvidos os empregadores."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 9º: 'É assegurado o direito de greve, competindo aos trabalhadores decidir sobre a oportunidade de exercê-lo e sobre os interesses que devam por meio dele defender'; § 2º: 'Os abusos cometidos sujeitam os responsáveis às penas da lei'. B e D tiram dos trabalhadores a decisão. C erra: nos serviços essenciais a greve não é proibida; a lei os define e dispõe sobre 'o atendimento das necessidades inadiáveis da comunidade' (§ 1º). Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 9º",
+    "trecho": "competindo aos trabalhadores decidir sobre a oportunidade de exercê-lo e sobre os interesses que devam por meio dele defender"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 9º",
+    "trecho": "Os abusos cometidos sujeitam os responsáveis às penas da lei"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 9º",
+    "trecho": "A lei definirá os serviços ou atividades essenciais e disporá sobre o atendimento das necessidades inadiáveis da comunidade"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 9º",
+    "termo": "autorização judicial"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 9º",
+    "termo": "vedada"
+   }
+  ]
+ },
+ {
+  "id": "direito02-23",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Segundo o art. 10 da Constituição Federal, nos colegiados dos órgãos públicos em que seus interesses profissionais ou previdenciários sejam objeto de discussão e deliberação, é assegurada a participação",
+  "options": [
+   "apenas dos trabalhadores, por meio de seus sindicatos.",
+   "apenas dos empregadores, por meio de suas confederações.",
+   "dos trabalhadores e empregadores.",
+   "dos trabalhadores, somente com direito a voz e sem direito a voto."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 10: 'É assegurada a participação dos trabalhadores e empregadores nos colegiados dos órgãos públicos em que seus interesses profissionais ou previdenciários sejam objeto de discussão e deliberação'. A e B excluem um dos lados. D limita a participação, o que o texto não faz. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 10",
+    "trecho": "É assegurada a participação dos trabalhadores e empregadores nos colegiados dos órgãos públicos em que seus interesses profissionais ou previdenciários sejam objeto de discussão e deliberação"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 10",
+    "termo": "sindicatos"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 10",
+    "termo": "voz"
+   }
+  ]
+ },
+ {
+  "id": "direito02-24",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Uma empresa instalada em Cristalina tem 250 empregados. Segundo o art. 11 da Constituição Federal, nessa empresa",
+  "options": [
+   "é assegurada a eleição de dois representantes dos empregados, porque o número de empregados passa de cem.",
+   "é assegurada a eleição de um representante dos empregados, com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores.",
+   "o representante dos empregados será indicado pelo sindicato da categoria e terá estabilidade até um ano após o mandato.",
+   "não há representante assegurado pela Constituição, pois a exigência só vale para empresas com mais de quinhentos empregados."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 11: 'Nas empresas de mais de duzentos empregados, é assegurada a eleição de um representante destes com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores'. Como 250 passa de 200, cabe um representante eleito. A erra o número de representantes e o limite. C troca a eleição por indicação sindical e inventa estabilidade no art. 11. D erra o limite. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF/88: direitos sociais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 11",
+    "trecho": "Nas empresas de mais de duzentos empregados, é assegurada a eleição de um representante destes com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 11",
+    "termo": "cem"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 11",
+    "termo": "quinhentos"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 11",
+    "termo": "estabilidade"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 11",
+    "termo": "dois"
+   }
+  ]
+ }
+]
