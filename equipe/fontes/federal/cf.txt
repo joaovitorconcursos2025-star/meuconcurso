@@ -247,3 +247,82 @@ Art. 9º É assegurado o direito de greve, competindo aos trabalhadores decidir 
 § 2º Os abusos cometidos sujeitam os responsáveis às penas da lei.
 Art. 10. É assegurada a participação dos trabalhadores e empregadores nos colegiados dos órgãos públicos em que seus interesses profissionais ou previdenciários sejam objeto de discussão e deliberação.
 Art. 11. Nas empresas de mais de duzentos empregados, é assegurada a eleição de um representante destes com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores.
+
+--- Acréscimo de 03/12/2026: arts. 20, 21, 26, 27, 28, 32 e 33 (Organização do Estado) ---
+Fonte: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm . Primeira leitura no texto compilado do Planalto (https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm),
+segunda leitura em constituicao.htm. Nas duas, cada dispositivo foi comparado palavra por palavra e as divergências apontadas foram corrigidas (art. 21, XXIII, b e c, pela EC 118/2022, e inclusão do XXVI).
+As duas leituras conferem em todos os dispositivos. Grafia do Planalto mantida (cinqüenta, Assembléia, infra-estrutura). Data de captura: 03/12/2026.
+
+Art. 20. São bens da União:
+I - os que atualmente lhe pertencem e os que lhe vierem a ser atribuídos;
+II - as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental, definidas em lei;
+III - os lagos, rios e quaisquer correntes de água em terrenos de seu domínio, ou que banhem mais de um Estado, sirvam de limites com outros países, ou se estendam a território estrangeiro ou dele provenham, bem como os terrenos marginais e as praias fluviais;
+IV - as ilhas fluviais e lacustres nas zonas limítrofes com outros países; as praias marítimas; as ilhas oceânicas e as costeiras, excluídas, destas, as que contenham a sede de Municípios, exceto aquelas áreas afetadas ao serviço público e a unidade ambiental federal, e as referidas no art. 26, II; (Redação dada pela Emenda Constitucional nº 46, de 2005)
+V - os recursos naturais da plataforma continental e da zona econômica exclusiva;
+VI - o mar territorial;
+VII - os terrenos de marinha e seus acrescidos;
+VIII - os potenciais de energia hidráulica;
+IX - os recursos minerais, inclusive os do subsolo;
+X - as cavidades naturais subterrâneas e os sítios arqueológicos e pré-históricos;
+XI - as terras tradicionalmente ocupadas pelos índios.
+§ 1º É assegurada, nos termos da lei, à União, aos Estados, ao Distrito Federal e aos Municípios a participação no resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica e de outros recursos minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva, ou compensação financeira por essa exploração. (Redação dada pela Emenda Constitucional nº 102, de 2019)
+§ 2º A faixa de até cento e cinqüenta quilômetros de largura, ao longo das fronteiras terrestres, designada como faixa de fronteira, é considerada fundamental para defesa do território nacional, e sua ocupação e utilização serão reguladas em lei.
+Art. 21. Compete à União:
+I - manter relações com Estados estrangeiros e participar de organizações internacionais;
+II - declarar a guerra e celebrar a paz;
+III - assegurar a defesa nacional;
+IV - permitir, nos casos previstos em lei complementar, que forças estrangeiras transitem pelo território nacional ou nele permaneçam temporariamente;
+V - decretar o estado de sítio, o estado de defesa e a intervenção federal;
+VI - autorizar e fiscalizar a produção e o comércio de material bélico;
+VII - emitir moeda;
+VIII - administrar as reservas cambiais do País e fiscalizar as operações de natureza financeira, especialmente as de crédito, câmbio e capitalização, bem como as de seguros e de previdência privada;
+IX - elaborar e executar planos nacionais e regionais de ordenação do território e de desenvolvimento econômico e social;
+X - manter o serviço postal e o correio aéreo nacional;
+XI - explorar, diretamente ou mediante autorização, concessão ou permissão, os serviços de telecomunicações, nos termos da lei, que disporá sobre a organização dos serviços, a criação de um órgão regulador e outros aspectos institucionais; (Redação dada pela Emenda Constitucional nº 8, de 15/08/95)
+XII - explorar, diretamente ou mediante autorização, concessão ou permissão:
+a) os serviços de radiodifusão sonora, e de sons e imagens; (Redação dada pela Emenda Constitucional nº 8, de 15/08/95)
+b) os serviços e instalações de energia elétrica e o aproveitamento energético dos cursos de água, em articulação com os Estados onde se situam os potenciais hidroenergéticos;
+c) a navegação aérea, aeroespacial e a infra-estrutura aeroportuária;
+d) os serviços de transporte ferroviário e aquaviário entre portos brasileiros e fronteiras nacionais, ou que transponham os limites de Estado ou Território;
+e) os serviços de transporte rodoviário interestadual e internacional de passageiros;
+f) os portos marítimos, fluviais e lacustres;
+XIII - organizar e manter o Poder Judiciário, o Ministério Público do Distrito Federal e dos Territórios e a Defensoria Pública dos Territórios; (Redação dada pela Emenda Constitucional nº 69, de 2012)
+XIV - organizar e manter a polícia civil, a polícia penal, a polícia militar e o corpo de bombeiros militar do Distrito Federal, bem como prestar assistência financeira ao Distrito Federal para a execução de serviços públicos, por meio de fundo próprio; (Redação dada pela Emenda Constitucional nº 104, de 2019)
+XV - organizar e manter os serviços oficiais de estatística, geografia, geologia e cartografia de âmbito nacional;
+XVI - exercer a classificação, para efeito indicativo, de diversões públicas e de programas de rádio e televisão;
+XVII - conceder anistia;
+XVIII - planejar e promover a defesa permanente contra as calamidades públicas, especialmente as secas e as inundações;
+XIX - instituir sistema nacional de gerenciamento de recursos hídricos e definir critérios de outorga de direitos de seu uso;
+XX - instituir diretrizes para o desenvolvimento urbano, inclusive habitação, saneamento básico e transportes urbanos;
+XXI - estabelecer princípios e diretrizes para o sistema nacional de viação;
+XXII - executar os serviços de polícia marítima, aeroportuária e de fronteiras; (Redação dada pela Emenda Constitucional nº 19, de 1998)
+XXIII - explorar os serviços e instalações nucleares de qualquer natureza e exercer monopólio estatal sobre a pesquisa, a lavra, o enriquecimento e reprocessamento, a industrialização e o comércio de minérios nucleares e seus derivados, atendidos os seguintes princípios e condições:
+a) toda atividade nuclear em território nacional somente será admitida para fins pacíficos e mediante aprovação do Congresso Nacional;
+b) sob regime de permissão, são autorizadas a comercialização e a utilização de radioisótopos para pesquisa e uso agrícolas e industriais; (Redação dada pela Emenda Constitucional nº 118, de 2022)
+c) sob regime de permissão, são autorizadas a produção, a comercialização e a utilização de radioisótopos para pesquisa e uso médicos; (Redação dada pela Emenda Constitucional nº 118, de 2022)
+d) a responsabilidade civil por danos nucleares independe da existência de culpa; (Redação dada pela Emenda Constitucional nº 49, de 2006)
+XXIV - organizar, manter e executar a inspeção do trabalho;
+XXV - estabelecer as áreas e as condições para o exercício da atividade de garimpagem, em forma associativa.
+XXVI - organizar e fiscalizar a proteção e o tratamento de dados pessoais, nos termos da lei. (Incluído pela Emenda Constitucional nº 115, de 2022)
+Art. 26. Incluem-se entre os bens dos Estados:
+I - as águas superficiais ou subterrâneas, fluentes, emergentes e em depósito, ressalvadas, neste caso, na forma da lei, as decorrentes de obras da União;
+II - as áreas, nas ilhas oceânicas e costeiras, que estiverem no seu domínio, excluídas aquelas sob domínio da União, Municípios ou terceiros;
+III - as ilhas fluviais e lacustres não pertencentes à União;
+IV - as terras devolutas não compreendidas entre as da União.
+Art. 27. O número de Deputados à Assembléia Legislativa corresponderá ao triplo da representação do Estado na Câmara dos Deputados e, atingido o número de trinta e seis, será acrescido de tantos quantos forem os Deputados Federais acima de doze.
+§ 1º Será de quatro anos o mandato dos Deputados Estaduais, aplicando-se-lhes as regras desta Constituição sobre sistema eleitoral, inviolabilidade, imunidades, remuneração, perda de mandato, licença, impedimentos e incorporação às Forças Armadas.
+§ 2º O subsídio dos Deputados Estaduais será fixado por lei de iniciativa da Assembléia Legislativa, na razão de, no máximo, setenta e cinco por cento daquele estabelecido, em espécie, para os Deputados Federais, observado o que dispõem os arts. 39, § 4º, 57, § 7º, 150, II, 153, III, e 153, § 2º, I. (Redação dada pela Emenda Constitucional nº 19, de 1998)
+§ 3º Compete às Assembléias Legislativas dispor sobre seu regimento interno, polícia e serviços administrativos de sua secretaria, e prover os respectivos cargos.
+§ 4º A lei disporá sobre a iniciativa popular no processo legislativo estadual.
+Art. 28. A eleição do Governador e do Vice-Governador de Estado, para mandato de 4 (quatro) anos, realizar-se-á no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato de seus antecessores, e a posse ocorrerá em 6 de janeiro do ano subsequente, observado, quanto ao mais, o disposto no art. 77 desta Constituição. (Redação dada pela Emenda Constitucional nº 111, de 2021)
+§ 1º Perderá o mandato o Governador que assumir outro cargo ou função na administração pública direta ou indireta, ressalvada a posse em virtude de concurso público e observado o disposto no art. 38, I, IV e V. (Renumerado do parágrafo único, pela Emenda Constitucional nº 19, de 1998)
+§ 2º Os subsídios do Governador, do Vice-Governador e dos Secretários de Estado serão fixados por lei de iniciativa da Assembléia Legislativa, observado o que dispõem os arts. 37, XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I. (Incluído pela Emenda Constitucional nº 19, de 1998)
+Art. 32. O Distrito Federal, vedada sua divisão em Municípios, reger-se-á por lei orgânica, votada em dois turnos com interstício mínimo de dez dias, e aprovada por dois terços da Câmara Legislativa, que a promulgará, atendidos os princípios estabelecidos nesta Constituição.
+§ 1º Ao Distrito Federal são atribuídas as competências legislativas reservadas aos Estados e Municípios.
+§ 2º A eleição do Governador e do Vice-Governador, observadas as regras do art. 77, e dos Deputados Distritais coincidirá com a dos Governadores e Deputados Estaduais, para mandato de igual duração.
+§ 3º Aos Deputados Distritais e à Câmara Legislativa aplica-se o disposto no art. 27.
+§ 4º Lei federal disporá sobre a utilização, pelo Governo do Distrito Federal, da polícia civil, da polícia penal, da polícia militar e do corpo de bombeiros militar. (Redação dada pela Emenda Constitucional nº 104, de 2019)
+Art. 33. A lei disporá sobre a organização administrativa e judiciária dos Territórios.
+§ 1º Os Territórios poderão ser divididos em Municípios, aos quais se aplicará, no que couber, o disposto no Capítulo IV deste Título.
+§ 2º As contas do Governo do Território serão submetidas ao Congresso Nacional, com parecer prévio do Tribunal de Contas da União.
+§ 3º Nos Territórios Federais com mais de cem mil habitantes, além do Governador nomeado na forma desta Constituição, haverá órgãos judiciários de primeira e segunda instância, membros do Ministério Público e defensores públicos federais; a lei disporá sobre as eleições para a Câmara Territorial e sua competência deliberativa.

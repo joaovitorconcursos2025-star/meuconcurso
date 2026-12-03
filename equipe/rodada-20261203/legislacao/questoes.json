@@ -1,0 +1,1234 @@
+[
+ {
+  "id": "legislacao03-01",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "De acordo com o Estatuto dos Servidores Públicos do Município de Cristalina (Lei nº 1.207/1994), a investidura em cargo público",
+  "options": [
+   "depende de aprovação prévia em concurso público de provas, ou de provas e títulos, ressalvadas as nomeações para cargos em comissão, criados por lei e de livre nomeação e exoneração.",
+   "depende sempre de concurso público de provas e títulos, inclusive para os cargos em comissão.",
+   "dispensa concurso para cargos em comissão, que podem ser criados por decreto do Prefeito para quaisquer atribuições.",
+   "depende de concurso público apenas de títulos quando se tratar de cargo de nível superior."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 4º exige concurso 'de provas, ou de provas e títulos, ressalvadas as nomeações para cargos em comissão, criados por lei e de livre nomeação e exoneração'. O parágrafo único limita esses cargos a 'encargos de direção, chefia ou assessoramento'. B erra ao exigir concurso também para o cargo em comissão. C erra duas vezes: o cargo em comissão é criado por lei, não por decreto, e só serve para direção, chefia ou assessoramento. D inventa um concurso só de títulos. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 4º",
+    "trecho": "depende de aprovação prévia em concurso público de provas, ou de provas e títulos, ressalvadas as nomeações para cargos em comissão, criados por lei e de livre nomeação e exoneração"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 4º",
+    "trecho": "Somente poderão ser criados cargos de provimento em comissão para atender encargos de direção, chefia ou assessoramento"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 4º",
+    "termo": "decreto"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 4º",
+    "termo": "apenas de títulos"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-02",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "No concurso para um cargo efetivo do Município de Cristalina, Renato ficou em 1º lugar e Júlia em 3º. O Prefeito pretende nomear Júlia antes de Renato, por considerá-la mais experiente. Segundo a Lei nº 1.207/1994, essa intenção",
+  "options": [
+   "é válida, pois a nomeação em caráter efetivo é ato discricionário quanto à ordem dos aprovados.",
+   "é válida, desde que Júlia seja nomeada em comissão e depois efetivada.",
+   "não é válida, pois a nomeação em caráter efetivo obedecerá à ordem de classificação dos candidatos no concurso público.",
+   "não é válida, pois a nomeação de aprovados em concurso depende de autorização da Câmara Municipal."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A nomeação é feita em comissão quando a lei assim o determinar e 'em caráter efetivo, nos demais casos' (art. 10). O art. 11 manda que 'A nomeação em caráter efetivo obedecerá à ordem de classificação dos candidatos no concurso público'. A erra porque a ordem não é discricionária. B erra porque o cargo em comissão só existe 'em virtude de lei' e não serve para contornar a classificação. D inventa uma autorização da Câmara que a lei não exige. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 11",
+    "trecho": "A nomeação em caráter efetivo obedecerá à ordem de classificação dos candidatos no concurso público"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 10",
+    "trecho": "em caráter efetivo, nos demais casos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 11",
+    "termo": "Câmara"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 11",
+    "termo": "discricion"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-03",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Carla, titular de função gratificada na Prefeitura de Cristalina, ficou 12 dias em impedimento legal e foi substituída por Rui, designado para o caso. Nos termos da Lei nº 1.207/1994, Rui",
+  "options": [
+   "não fará jus a nenhuma retribuição, pois a substituição por período inferior a 30 dias é dever funcional.",
+   "fará jus ao valor da função gratificada pelo total dos dias de substituição.",
+   "fará jus à metade do valor da função gratificada, pelos dias de substituição.",
+   "só fará jus ao valor da função gratificada se o seu nome constar da relação anual de substitutos publicada em janeiro."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 37 prevê substituição do titular de cargo em comissão ou de função gratificada 'durante o seu impedimento legal'. Pelo art. 38, 'O substituto fará jus ao vencimento do cargo em comissão, ou do valor da função gratificada, pelo total dos dias de substituição'. A lei não fixa carência de 30 dias (A erra) nem paga só metade (C erra). A relação anual de janeiro é facultativa ('poderá ser organizada'). Na falta dela, 'a designação será feita em cada caso' (art. 37, § 2º), e o direito ao valor não depende de constar da lista (D erra). Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 38",
+    "trecho": "O substituto fará jus ao vencimento do cargo em comissão, ou do valor da função gratificada, pelo total dos dias de substituição"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 37",
+    "trecho": "Na falta dessa relação, a designação será feita em cada caso"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 38",
+    "termo": "metade"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 38",
+    "termo": "30 (trinta)"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 37",
+    "termo": "30 (trinta)"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-04",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Sobre a remoção, segundo a Lei nº 1.207/1994 (Estatuto dos Servidores de Cristalina), analise as afirmativas a seguir.\nI. Remoção é o deslocamento do servidor de uma para outra repartição.\nII. A remoção de ofício depende de requerimento do servidor e da concordância da chefia imediata.\nIII. A remoção por permuta será precedida de requerimento firmado pelos interessados.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta: é a definição do art. 39. III está correta: é o texto do art. 41. II está errada: pelo art. 39, parágrafo único, a remoção ocorre 'a pedido, atendida a conveniência do serviço' ou 'de ofício, no interesse da administração'. A de ofício não depende de requerimento do servidor. Por isso A (omite III), C (inclui II) e D (inclui II) erram. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 39",
+    "trecho": "Remoção é o deslocamento do servidor, de uma para outra repartição"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 39",
+    "trecho": "de ofício, no interesse da administração"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 41",
+    "trecho": "A remoção por permuta será precedida de requerimento firmado pelos interessados"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-05",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 1.207/1994, será tornada sem efeito a designação do servidor que não entrar no exercício da função gratificada no prazo de",
+  "options": [
+   "5 (cinco) dias, contados da data da posse.",
+   "10 (dez) dias, contados da publicação do decreto que instituiu a função.",
+   "30 (trinta) dias, contados da data da designação.",
+   "dois dias, a contar do ato de investidura."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 47: 'Será tornada sem efeito a designação do servidor que não entrar no exercício da função gratificada no prazo de dois dias a contar do ato de investidura'. A usa o prazo de 5 dias da regra geral de exercício em cargo (art. 13), que não vale para a função gratificada. B e C trocam o número de dias e o termo inicial. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 47",
+    "trecho": "não entrar no exercício da função gratificada no prazo de dois dias a contar do ato de investidura"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 47",
+    "termo": "cinco"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 47",
+    "termo": "10 (dez)"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 47",
+    "termo": "30 (trinta)"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-06",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Considerando os conceitos da Lei nº 1.207/1994 (Estatuto dos Servidores de Cristalina), assinale a afirmativa correta.",
+  "options": [
+   "Remuneração é o vencimento acrescido das vantagens pecuniárias, permanentes ou temporárias, estabelecidas em lei.",
+   "Vencimento é o valor básico do cargo acrescido das vantagens pecuniárias permanentes.",
+   "Remuneração é a retribuição correspondente exclusivamente ao valor básico fixado em lei.",
+   "Vencimento é a retribuição paga ao servidor aposentado, calculada sobre a média das remunerações."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 62 define: 'Remuneração é o vencimento acrescido das vantagens pecuniárias, permanentes ou temporárias, estabelecidas em lei'. O art. 61 diz que vencimento é 'a retribuição paga ao servidor pelo efetivo exercício do cargo, correspondente ao valor básico fixado em lei'. B soma vantagens ao vencimento, o que é a definição de remuneração. C dá à remuneração o conceito de vencimento. D confunde vencimento com provento. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 62",
+    "trecho": "Remuneração é o vencimento acrescido das vantagens pecuniárias, permanentes ou temporárias, estabelecidas em lei"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 61",
+    "trecho": "Vencimento é a retribuição paga ao servidor pelo efetivo exercício do cargo, correspondente ao valor básico fixado em lei"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 61",
+    "termo": "aposentado"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 61",
+    "termo": "vantagens"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-07",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "No Município de Cristalina, suponha que o menor padrão de vencimentos do quadro seja de R$ 1.600,00. Segundo a Lei nº 1.207/1994, a maior remuneração atribuída a cargo público poderá ser de, no máximo,",
+  "options": [
+   "R$ 8.000,00.",
+   "R$ 12.800,00.",
+   "R$ 16.000,00.",
+   "R$ 32.000,00."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 64: 'A maior remuneração atribuída a cargo público não será superior a dez vezes o valor do menor padrão de vencimentos'. Logo, 10 × R$ 1.600,00 = R$ 16.000,00. A usa cinco vezes, B usa oito vezes e D usa vinte vezes, multiplicadores que a lei não prevê. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 64",
+    "trecho": "A maior remuneração atribuída a cargo público não será superior a dez vezes o valor do menor padrão de vencimentos"
+   },
+   {
+    "tipo": "conta",
+    "expr": "1600*10"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 64",
+    "termo": "vinte"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 64",
+    "termo": "cinco vezes"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-08",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Sobre perdas e descontos na remuneração, segundo a Lei nº 1.207/1994 (Estatuto dos Servidores de Cristalina), assinale a afirmativa INCORRETA.",
+  "options": [
+   "O servidor perderá a remuneração dos dias que faltar ao serviço, bem como dos dias de repouso da respectiva semana, sem prejuízo da penalidade disciplinar cabível.",
+   "O servidor perderá a parcela da remuneração diária proporcional aos atrasos, ausências e saídas antecipadas iguais ou superiores a 30 (trinta) minutos.",
+   "Salvo por imposição legal ou mandado judicial, nenhum desconto incidirá sobre a remuneração ou provento.",
+   "Mediante autorização do servidor, poderá haver consignação em folha de pagamento, a favor de terceiros, até o limite de 50% (cinquenta por cento) da remuneração."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. D é a incorreta: o art. 67, parágrafo único (redação da Lei nº 2.773/2025), limita a consignação a favor de terceiros a '35% (trinta e cinco por cento) da remuneração', a critério da administração e com reposição de custos. A e B reproduzem os incisos I e II do art. 66. C é o caput do art. 67. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 67",
+    "trecho": "até o limite de 35% (trinta e cinco por cento) da remuneração"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 66",
+    "trecho": "iguais ou superiores a 30 (trinta) minutos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 67",
+    "trecho": "Salvo por imposição legal ou mandado judicial, nenhum desconto incidirá sobre a remuneração ou provento"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 67",
+    "termo": "50%"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 67",
+    "termo": "cinquenta"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-09",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Lúcio, servidor do Município de Cristalina, recebeu antecipadamente diárias para uma viagem a serviço. A viagem foi cancelada e ele não se afastou da sede. Conforme a Lei nº 1.207/1994, Lúcio",
+  "options": [
+   "fica obrigado a restituir integralmente as diárias no prazo de três dias, após o que poderá haver desconto em folha de pagamento, corrigido monetariamente.",
+   "deverá restituir apenas metade das diárias, pois o cancelamento não decorreu de sua vontade.",
+   "poderá manter as diárias, que serão compensadas na próxima viagem a serviço.",
+   "deverá restituir as diárias no prazo de 30 (trinta) dias, sem correção monetária."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 75: 'O servidor que receber diárias e não se afastar da sede, por qualquer motivo, fica obrigado a restituí-las integralmente, no prazo de três dias, após o que poderá haver o desconto em folha de pagamento, corrigido monetariamente'. A expressão 'por qualquer motivo' afasta B. A lei não prevê compensação em viagem futura (C). O prazo é de três dias, com correção (D erra). Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 75",
+    "trecho": "O servidor que receber diárias e não se afastar da sede, por qualquer motivo, fica obrigado a restituí-las integralmente, no prazo de três dias"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 75",
+    "termo": "metade"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 75",
+    "termo": "30 (trinta)"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 75",
+    "termo": "compens"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-10",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Acerca das diárias, segundo a Lei nº 1.207/1994 (Estatuto dos Servidores de Cristalina), analise as afirmativas a seguir.\nI. Nos casos em que o deslocamento não exija pernoite fora da sede, mas exija pelo menos duas refeições, as diárias serão pagas por metade.\nII. Se o deslocamento do servidor constituir exigência permanente do cargo, as diárias serão pagas em dobro.\nIII. O valor das diárias será estabelecido por Decreto do Chefe do Poder Executivo Municipal.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "III, apenas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta (art. 73, § 1º). III está correta (art. 74). II está errada: pelo art. 73, § 3º, se o deslocamento 'constituir exigência permanente do cargo, em tal caso, não fará jus a diárias'. Não há pagamento em dobro. Por isso A e C (incluem II) e D (omite I) erram. Modelo: Câmara de Caratinga/MG · Controlador Interno · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/107842/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-controlador-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Caratinga/MG",
+   "cargo": "Controlador Interno",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/107842/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-controlador-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 73",
+    "trecho": "Nos casos em que o deslocamento não exija pernoite fora da sede, mas exija pelo menos duas refeições, as diárias serão pagas por metade"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 73",
+    "trecho": "não fará jus a diárias"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 74",
+    "trecho": "O valor das diárias será estabelecido por Decreto do Chefe do Poder Executivo Municipal"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 73",
+    "termo": "dobro"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-11",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Ana, servidora do Município de Cristalina com vencimento de R$ 3.000,00, foi designada para missão em outro Estado, por tempo que justifica a mudança temporária de residência. Segundo a Lei nº 1.207/1994, a ajuda de custo de Ana poderá ser de, no máximo,",
+  "options": [
+   "R$ 3.000,00.",
+   "R$ 4.500,00.",
+   "R$ 12.000,00.",
+   "R$ 6.000,00."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A ajuda de custo cobre 'as despesas de viagens e instalação do servidor que for designado para exercer missão ou estudo fora do Município' (art. 76). Pelo art. 77, ela 'não poderá exceder o dobro do vencimento do servidor', e chega a 'no máximo, quatro vezes o vencimento' só quando o deslocamento for para o exterior. Como a missão é no país: 2 × R$ 3.000,00 = R$ 6.000,00. C aplica o limite do exterior (4 vezes). A e B usam multiplicadores sem base legal. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 77",
+    "trecho": "A ajuda de custo não poderá exceder o dobro do vencimento do servidor, salvo quando o deslocamento for para o exterior"
+   },
+   {
+    "tipo": "conta",
+    "expr": "3000*2"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-12",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Sobre as férias, segundo a Lei nº 1.207/1994 (Estatuto dos Servidores de Cristalina), assinale a afirmativa INCORRETA.",
+  "options": [
+   "O servidor em férias perceberá a remuneração integral, acrescida de um adicional correspondente a 1/3 (um terço) daquela remuneração.",
+   "O pagamento da remuneração das férias, por solicitação do servidor, será feito dentro dos 5 (cinco) dias anteriores ao início do gozo.",
+   "O adicional por tempo de serviço não percebido durante todo o período aquisitivo será computado proporcionalmente aos meses de sua ocorrência.",
+   "O servidor que opera direta e permanentemente com Raios-X ou substâncias radioativas gozará 20 (vinte) dias consecutivos de férias, por semestre de atividade profissional, proibida a acumulação."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. C é a incorreta. O art. 105, § 1º, manda computar proporcionalmente os adicionais, as gratificações e o valor de função gratificada não percebidos durante todo o período aquisitivo, 'exceto o adicional por tempo de serviço, que será computado sempre integralmente'. A é o caput do art. 105, B é o § 2º do art. 105 e D é o art. 104. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 105",
+    "trecho": "exceto o adicional por tempo de serviço, que será computado sempre integralmente"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 105",
+    "trecho": "será feito dentro dos 5 (cinco) dias anteriores ao início do gozo"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 104",
+    "trecho": "gozará 20 (vinte) dias consecutivos de férias, por semestre de atividade profissional"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-13",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Quanto às licenças previstas no art. 107 da Lei nº 1.207/1994 (Estatuto dos Servidores de Cristalina), assinale a afirmativa INCORRETA.",
+  "options": [
+   "O servidor não poderá permanecer em licença da mesma espécie por período superior a 24 (vinte e quatro) meses, sem nenhuma exceção.",
+   "Será concedida licença ao servidor para desempenho de mandato classista.",
+   "Será concedida licença ao servidor por acidente em serviço.",
+   "Será concedida licença à servidora adotante."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A é a incorreta. O parágrafo único do art. 107 fixa o limite de 24 (vinte e quatro) meses em licença da mesma espécie, 'salvo nos casos do inciso II, V e VI'. Ficam de fora o serviço militar obrigatório, o mandato classista e o mandato eletivo, de modo que o limite tem exceções. B (inciso V), C (inciso XII) e D (inciso X) estão no rol do art. 107. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 107",
+    "trecho": "por período superior a 24 (vinte e quatro) meses, salvo nos casos do inciso II, V e VI"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 107",
+    "trecho": "para desempenho de mandato classista"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 107",
+    "trecho": "por acidente em serviço"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 107",
+    "trecho": "adotante"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 107",
+    "termo": "nenhuma exceção"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-14",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Tiago, servidor efetivo do Município de Cristalina, matriculou-se num curso cujas aulas coincidem com parte do seu horário de trabalho. Nos termos da Lei nº 1.207/1994, comprovada a incompatibilidade de horários,",
+  "options": [
+   "Tiago terá direito a licença remunerada pelo período do curso.",
+   "poderá ser concedido a Tiago horário especial, exigida a compensação de horários na repartição, respeitada a duração semanal do trabalho.",
+   "poderá ser concedida a Tiago redução da jornada, sem compensação e sem prejuízo da remuneração.",
+   "Tiago só poderá frequentar o curso fora do horário de trabalho, pois o Estatuto não prevê horário especial para estudante."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 121: 'Poderá ser concedido horário especial ao servidor estudante, quando comprovada a incompatibilidade entre o horário escolar e o da repartição, sem prejuízo do exercício do cargo'. O parágrafo único exige 'a compensação de horários na repartição, respeitada a duração semanal do trabalho'. A troca horário especial por licença. C dispensa a compensação. D nega um direito que a lei prevê. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 121",
+    "trecho": "Poderá ser concedido horário especial ao servidor estudante, quando comprovada a incompatibilidade entre o horário escolar e o da repartição"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 121",
+    "trecho": "será exigida a compensação de horários na repartição, respeitada a duração semanal do trabalho"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-15",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Sobre a apuração do tempo de serviço, segundo a Lei nº 1.207/1994 (Estatuto dos Servidores de Cristalina), analise as afirmativas a seguir.\nI. A apuração do tempo de serviço será feita em dias, convertidos em anos de 365 (trezentos e sessenta e cinco) dias.\nII. É permitida a contagem acumulada de tempo de serviço simultâneo, quando prestado em cargos acumuláveis.\nIII. Para efeito de cálculo de proventos de aposentadoria, feita a conversão, os dias restantes que excederem 182 (cento e oitenta e dois) serão arredondados para um ano.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I, II e III.",
+   "I e III, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I está correta (art. 125, caput e § 1º). III está correta (art. 125, § 2º): os dias restantes 'até 182 (cento e oitenta e dois), não serão computados, arredondando-os para um ano, quando excederem este número, para efeito de cálculo de proventos de aposentadoria'. II está errada: 'É vedada a contagem acumulada de tempo de serviço simultâneo' (art. 130), sem exceção para cargos acumuláveis. Por isso A (omite III), B e C (incluem II) erram. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 125",
+    "trecho": "A apuração do tempo de serviço será feita em dias"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 125",
+    "trecho": "considerados de 365 (trezentos e sessenta e cinco) dias"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 125",
+    "trecho": "arredondando-os para um ano, quando excederem este número"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 130",
+    "trecho": "É vedada a contagem acumulada de tempo de serviço simultâneo"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 130",
+    "termo": "permitida"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-16",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Bruna, servidora municipal de Cristalina, apresentou representação ao seu chefe imediato. Passados 5 (cinco) dias, nenhum andamento foi dado à representação. Segundo a Lei nº 1.207/1994, Bruna",
+  "options": [
+   "deverá aguardar o prazo de 30 (trinta) dias para decisão final antes de qualquer outra providência.",
+   "só poderá renovar a representação perante o Poder Judiciário.",
+   "poderá dirigir a representação direta e sucessivamente às chefias superiores.",
+   "deverá interpor recurso à Câmara Municipal, no prazo de 10 (dez) dias."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 131 assegura o direito de 'requerer, pedir reconsideração, recorrer e representar'. Pelo art. 136, a representação vai ao chefe imediato, e o parágrafo único diz: 'Se não for dado andamento à representação, dentro do prazo de 5 (cinco) dias, poderá o servidor dirigi-la direta e sucessivamente às chefias superiores'. A usa o prazo de 30 dias, que o parágrafo único do art. 131 dá para a decisão final das petições, e não para a representação parada. B e D criam caminhos (Judiciário obrigatório; recurso à Câmara em 10 dias) que a lei não prevê. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 136",
+    "trecho": "Se não for dado andamento à representação, dentro do prazo de 5 (cinco) dias, poderá o servidor dirigi-la direta e sucessivamente às chefias superiores"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 131",
+    "trecho": "É assegurado ao servidor o direito de requerer, pedir reconsideração, recorrer e representar"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 136",
+    "termo": "10 (dez)"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 136",
+    "termo": "Câmara"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 136",
+    "termo": "Judici"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-17",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "São deveres do servidor, segundo o art. 138 da Lei nº 1.207/1994 (Estatuto dos Servidores de Cristalina), EXCETO:",
+  "options": [
+   "guardar sigilo sobre assuntos da repartição.",
+   "cumprir as ordens superiores, inclusive quando manifestamente ilegais.",
+   "representar contra ilegalidade ou abuso de poder.",
+   "ser assíduo e pontual ao serviço."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. B não é dever: o art. 138, IV, impõe o 'cumprimento às ordens superiores, exceto quando manifestadamente ilegais'. A ordem manifestamente ilegal não deve ser cumprida, e o inciso XII manda 'representar contra ilegalidade ou abuso de poder'. A (inciso VIII), C (inciso XII) e D (inciso X) são deveres listados. Modelo: Câmara de Caratinga/MG · Controlador Interno · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/107842/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-controlador-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Caratinga/MG",
+   "cargo": "Controlador Interno",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/107842/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-controlador-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 138",
+    "trecho": "cumprimento às ordens superiores, exceto quando manifestadamente ilegais"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 138",
+    "trecho": "guardar sigilo sobre assuntos da repartição"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 138",
+    "trecho": "representar contra ilegalidade ou abuso de poder"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 138",
+    "trecho": "ser assíduo e pontual ao serviço"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 138",
+    "termo": "inclusive quando"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-18",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Sobre as responsabilidades do servidor, segundo a Lei nº 1.207/1994 (Estatuto dos Servidores de Cristalina), analise as afirmativas a seguir.\nI. O servidor responde civil, penal e administrativamente pelo exercício irregular de suas atribuições.\nII. Tratando-se de dano causado a terceiros, responderá o servidor perante a Fazenda Pública, em ação regressiva.\nIII. As sanções civis, penais e administrativas não se cumulam: aplicada a sanção penal, ficam excluídas as demais.\nIV. A responsabilidade civil ou administrativa do servidor será afastada no caso de decisão em ação penal que negue a existência do fato ou de sua autoria.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e IV, apenas.",
+   "I e II, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I é o art. 142, II é o art. 143, § 2º, e IV é o art. 147. III está errada: pelo art. 146, 'As sanções civis, penais e administrativas poderão cumular-se, sendo independentes entre si'. Por isso B (omite IV), C (inclui III e omite I) e D (inclui III) erram. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 142",
+    "trecho": "O servidor responde civil, penal e administrativamente pelo exercício irregular de suas atribuições"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 143",
+    "trecho": "Tratando-se de dano causado a terceiros, responderá o servidor perante a Fazenda Pública, em ação regressiva"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 146",
+    "trecho": "As sanções civis, penais e administrativas poderão cumular-se, sendo independentes entre si"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 147",
+    "trecho": "que negue a existência do fato ou de sua autoria"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 146",
+    "termo": "excluíd"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-19",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Marcos e Sílvia são casados, vivem em comum e são ambos servidores do Município de Cristalina. Moram com eles o filho do casal, de 6 anos, a filha do casal, de 15 anos (que não é inválida), e o enteado de Marcos, de 10 anos, que vive às expensas dele. Segundo a Lei nº 1.207/1994, quanto ao salário-família,",
+  "options": [
+   "Marcos e Sílvia receberão, cada um, três cotas.",
+   "apenas um deles receberá três cotas, uma para cada criança ou adolescente da família.",
+   "apenas um deles receberá uma cota, porque o enteado não é equiparado a filho.",
+   "apenas um deles terá direito, recebendo duas cotas: pelo filho de 6 anos e pelo enteado de 10 anos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O enteado que vive em companhia e às expensas do servidor é equiparado a filho (art. 212, parágrafo único), o que afasta C. A cota é devida 'por filho menor ou equiparado, até completar 14 (quatorze) anos, ou inválido de qualquer idade' (art. 213). A filha de 15 anos, que não é inválida, fica de fora, o que afasta B. Quando ambos os cônjuges forem servidores e viverem em comum, 'assistirá a apenas um deles' o direito (art. 213, § 1º), o que afasta A. Restam 2 cotas, pagas a um só dos cônjuges. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Salário-família (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 212",
+    "trecho": "Consideram-se equiparados, para efeitos deste artigo, o enteado e o menor sob guarda, que viver em companhia e às expensas do servidor ou inativo"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 213",
+    "trecho": "até completar 14 (quatorze) anos, ou inválido de qualquer idade"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 213",
+    "trecho": "Quando ambos os cônjuges forem servidores do Município e viverem em comum, assistirá a apenas um deles"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-20",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Faleceu um servidor aposentado do Município de Cristalina. O funeral foi custeado por um vizinho, que gastou R$ 4.000,00. Suponha que o menor vencimento do quadro de servidores do Município seja de R$ 1.600,00. Segundo a Lei nº 1.207/1994, o vizinho será indenizado em",
+  "options": [
+   "R$ 4.000,00, valor integral das despesas comprovadas.",
+   "R$ 1.600,00, valor equivalente a um menor vencimento.",
+   "R$ 3.200,00, valor máximo do auxílio-funeral.",
+   "nenhum valor, pois o auxílio-funeral só é devido pelo falecimento de servidor em atividade."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Pelo art. 236, o auxílio-funeral é devido pelo servidor falecido 'na atividade, em disponibilidade ou aposentado', em valor equivalente a 2 (duas) vezes o menor vencimento do quadro. Isso afasta D. Se o funeral for custeado por terceiro, 'este será indenizado das despesas realizadas, até o valor máximo previsto neste artigo' (§ 1º): 2 × R$ 1.600,00 = R$ 3.200,00. A ignora o teto e B usa uma só vez o menor vencimento. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Auxílio-funeral (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 236",
+    "trecho": "em valor equivalente a 2 (duas) vezes o menor vencimento do quadro de servidores do Município"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 236",
+    "trecho": "Se o funeral for custeado por terceiro, este será indenizado das despesas realizadas, até o valor máximo previsto neste artigo"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 236",
+    "trecho": "falecido na atividade, em disponibilidade ou aposentado"
+   },
+   {
+    "tipo": "conta",
+    "expr": "1600*2"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-21",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Helena, servidora do Município de Cristalina, adotou uma criança de 3 (três) anos de idade. Nos termos da Lei nº 1.207/1994, Helena terá direito a licença remunerada, para ajustamento do adotado ao novo lar, de",
+  "options": [
+   "30 (trinta) dias.",
+   "90 (noventa) dias.",
+   "120 (cento e vinte) dias.",
+   "180 (cento e oitenta) dias."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 221 concede 90 (noventa) dias à servidora que adotar criança 'de até 1 (um) ano de idade'. O parágrafo único reduz o prazo: 'No caso de adoção de criança com mais de 1 (um) ano e até 7 (sete) anos de idade, o prazo de que trata este artigo será de 30 (trinta) dias'. A criança tem 3 anos, logo são 30 dias. B aplica a regra da criança de até 1 ano. C e D trazem prazos que o artigo não prevê. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 221",
+    "trecho": "No caso de adoção de criança com mais de 1 (um) ano e até 7 (sete) anos de idade, o prazo de que trata este artigo será de 30 (trinta) dias"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 221",
+    "termo": "120"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 221",
+    "termo": "180"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-22",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Sobre o servidor acidentado em serviço, segundo a Lei nº 1.207/1994 (Estatuto dos Servidores de Cristalina), assinale a afirmativa correta.",
+  "options": [
+   "Será licenciado com 2/3 (dois terços) da remuneração, e a prova do acidente deverá ser feita no prazo improrrogável de 5 (cinco) dias.",
+   "Será licenciado com remuneração integral, e a prova do acidente deverá ser feita no prazo improrrogável de 30 (trinta) dias.",
+   "Será licenciado sem remuneração, recebendo apenas o benefício do plano de seguridade.",
+   "Será licenciado com remuneração integral, e a prova do acidente será feita no prazo de 5 (cinco) dias, prorrogável quando as circunstâncias o exigirem."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 223: 'Será licenciado, com remuneração integral, o servidor acidentado em serviço'. Art. 226: 'A prova do acidente será feita no prazo de 5 (cinco) dias, prorrogável quando as circunstâncias o exigirem'. A reduz a remuneração e chama o prazo de improrrogável. B troca o prazo e também o chama de improrrogável. C nega a remuneração. Modelo: Câmara de Caratinga/MG · Controlador Interno · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/107842/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-controlador-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Caratinga/MG",
+   "cargo": "Controlador Interno",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/107842/instituto-consulplan-2024-camara-municipal-de-caratinga-mg-controlador-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 223",
+    "trecho": "Será licenciado, com remuneração integral, o servidor acidentado em serviço"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 226",
+    "trecho": "A prova do acidente será feita no prazo de 5 (cinco) dias, prorrogável quando as circunstâncias o exigirem"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 226",
+    "termo": "30 (trinta)"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 226",
+    "termo": "improrrog"
+   },
+   {
+    "lei": "est",
+    "artigo": "Art. 223",
+    "termo": "dois terços"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-23",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Sobre a contratação por tempo determinado para atender necessidade temporária de excepcional interesse público, segundo a Lei nº 1.207/1994 (Estatuto dos Servidores de Cristalina), assinale a afirmativa INCORRETA.",
+  "options": [
+   "As contratações terão dotação orçamentária específica.",
+   "Persistindo a necessidade, o contratado poderá ser recontratado imediatamente após o término do contrato anterior.",
+   "As contratações não poderão ultrapassar o prazo de 6 (seis) meses.",
+   "É vedado o desvio de função da pessoa contratada."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. B é a incorreta. O art. 244 veda a recontratação 'antes de decorridos 6 (seis) meses do término do contrato anterior, sob pena de nulidade do contrato e responsabilidade administrativa e civil da autoridade contratante'. A e C reproduzem o art. 243. D é a primeira parte do art. 244. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Estatuto dos Servidores (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 244",
+    "trecho": "bem como sua recontratação, antes de decorridos 6 (seis) meses do término do contrato anterior"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 243",
+    "trecho": "terão dotação orçamentária específica e não poderão ultrapassar o prazo de 6 (seis) meses"
+   },
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 244",
+    "trecho": "É vedado o desvio de função de pessoa contratada"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 244",
+    "termo": "imediatamente"
+   }
+  ]
+ },
+ {
+  "id": "legislacao03-24",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_418",
+  "tipo": "abcd",
+  "text": "Um servidor do Município de Cristalina foi notificado numa segunda-feira, dia 7, para se manifestar em processo regido pela Lei nº 1.207/1994, no prazo de 10 (dez) dias. No mês não há feriados, e há expediente de segunda a sexta-feira. Segundo a contagem de prazos do Estatuto, o prazo vence na",
+  "options": [
+   "quarta-feira, dia 16.",
+   "segunda-feira, dia 21.",
+   "quinta-feira, dia 17.",
+   "sexta-feira, dia 18."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 247: os prazos 'serão contados em dias corridos, excluindo-se o dia do começo e incluindo-se o do vencimento', prorrogando-se para o primeiro dia útil o prazo vencido em dia sem expediente. Exclui-se o dia 7 e contam-se 10 dias corridos, do dia 8 ao dia 17. O dia 17 é uma quinta-feira, dia útil, e não há prorrogação. A inclui o dia do começo. B conta só dias úteis. D soma um dia a mais. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Contagem de prazos (Lei 1.207/1994)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "est",
+    "artigo": "Art. 247",
+    "trecho": "Os prazos previstos nesta lei serão contados em dias corridos, excluindo-se o dia do começo e incluindo-se o do vencimento"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "est",
+    "artigo": "Art. 247",
+    "termo": "dias úteis"
+   }
+  ]
+ }
+]

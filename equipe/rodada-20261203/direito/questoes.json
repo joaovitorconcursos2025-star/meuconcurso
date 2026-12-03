@@ -1,0 +1,1207 @@
+[
+ {
+  "id": "direito03-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "De acordo com o art. 20 da Constituição Federal, são bens da União, EXCETO:",
+  "options": [
+   "o mar territorial.",
+   "os potenciais de energia hidráulica.",
+   "as cavidades naturais subterrâneas e os sítios arqueológicos e pré-históricos.",
+   "as terras devolutas não compreendidas entre as da União."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. D é a exceção: 'as terras devolutas não compreendidas entre as da União' são bens dos Estados (art. 26, IV). À União pertencem só as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental (art. 20, II). A (art. 20, VI), B (art. 20, VIII) e C (art. 20, X) são bens da União. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 26",
+    "trecho": "IV - as terras devolutas não compreendidas entre as da União."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "trecho": "VI - o mar territorial;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "trecho": "VIII - os potenciais de energia hidráulica;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "trecho": "X - as cavidades naturais subterrâneas e os sítios arqueológicos e pré-históricos;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "termo": "não compreendidas"
+   }
+  ]
+ },
+ {
+  "id": "direito03-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Foi descoberta uma jazida de gás natural no território de um Município goiano. Os vereadores querem saber o que a Constituição Federal assegura ao Município nesse caso. Segundo o art. 20, § 1º, é assegurada ao Município, nos termos da lei,",
+  "options": [
+   "a propriedade da jazida, por se tratar de recurso natural localizado em seu território.",
+   "a participação no resultado da exploração ou compensação financeira por essa exploração.",
+   "a exploração exclusiva do gás, mediante concessão municipal, por ser serviço de interesse local.",
+   "nenhuma participação, pois só a União e o Estado participam do resultado da exploração."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 20, § 1º, assegura 'à União, aos Estados, ao Distrito Federal e aos Municípios a participação no resultado da exploração de petróleo ou gás natural' no respectivo território, 'ou compensação financeira por essa exploração'. A erra porque os recursos minerais, inclusive os do subsolo, são bens da União (art. 20, IX). C erra porque a jazida não é serviço local do Município. D exclui o Município, que a Constituição inclui expressamente. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "trecho": "à União, aos Estados, ao Distrito Federal e aos Municípios a participação no resultado da exploração de petróleo ou gás natural"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "trecho": "ou compensação financeira por essa exploração"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "trecho": "IX - os recursos minerais, inclusive os do subsolo;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "termo": "exploração exclusiva"
+   }
+  ]
+ },
+ {
+  "id": "direito03-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Segundo o art. 20, § 2º, da Constituição Federal, a faixa de fronteira",
+  "options": [
+   "tem até cento e cinquenta quilômetros de largura ao longo das fronteiras terrestres, é considerada fundamental para defesa do território nacional, e sua ocupação e utilização serão reguladas em lei.",
+   "tem até duzentos quilômetros de largura ao longo das fronteiras terrestres e marítimas, e sua ocupação será regulada por decreto do Presidente da República.",
+   "tem até cem quilômetros de largura ao longo das fronteiras terrestres, e sua ocupação é livre, por não se tratar de bem da União.",
+   "corresponde ao mar territorial e à zona econômica exclusiva, e sua utilização será regulada pelos Estados limítrofes."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 20, § 2º: 'A faixa de até cento e cinqüenta quilômetros de largura, ao longo das fronteiras terrestres, designada como faixa de fronteira, é considerada fundamental para defesa do território nacional, e sua ocupação e utilização serão reguladas em lei'. B troca a largura, inclui fronteiras marítimas e põe decreto no lugar de lei. C troca a largura e afasta a regulação. D confunde a faixa de fronteira com o mar territorial (inciso VI) e a zona econômica exclusiva (inciso V). Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "trecho": "A faixa de até cento e cinqüenta quilômetros de largura, ao longo das fronteiras terrestres, designada como faixa de fronteira"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "termo": "duzentos"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "termo": "cem quilômetros"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "termo": "decreto"
+   }
+  ]
+ },
+ {
+  "id": "direito03-04",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Sobre a titularidade das ilhas, segundo a Constituição Federal, analise as afirmativas a seguir.\nI. As ilhas fluviais e lacustres nas zonas limítrofes com outros países são bens da União.\nII. As ilhas fluviais e lacustres não pertencentes à União incluem-se entre os bens dos Estados.\nIII. As ilhas costeiras que contenham a sede de Municípios são bens da União em toda a sua extensão, inclusive nas áreas não afetadas ao serviço público.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I está correta (art. 20, IV). II está correta (art. 26, III). III está errada: o art. 20, IV, inclui entre os bens da União as ilhas oceânicas e costeiras, 'excluídas, destas, as que contenham a sede de Municípios, exceto aquelas áreas afetadas ao serviço público e a unidade ambiental federal'. Só essas áreas afetadas continuam sendo da União, e não a ilha inteira. Por isso A (omite II), B (inclui III e omite I) e D (inclui III) erram. Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "trecho": "IV - as ilhas fluviais e lacustres nas zonas limítrofes com outros países"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 26",
+    "trecho": "III - as ilhas fluviais e lacustres não pertencentes à União;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "trecho": "excluídas, destas, as que contenham a sede de Municípios, exceto aquelas áreas afetadas ao serviço público"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 20",
+    "termo": "toda a sua extensão"
+   }
+  ]
+ },
+ {
+  "id": "direito03-05",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que indica competência atribuída somente à União pelo art. 21 da Constituição Federal, e não competência comum da União, dos Estados, do Distrito Federal e dos Municípios (art. 23).",
+  "options": [
+   "Proteger o meio ambiente e combater a poluição em qualquer de suas formas.",
+   "Emitir moeda.",
+   "Combater as causas da pobreza e os fatores de marginalização, promovendo a integração social dos setores desfavorecidos.",
+   "Estabelecer e implantar política de educação para a segurança do trânsito."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. 'Emitir moeda' está no art. 21, VII: é competência material exclusiva da União. As demais são competências comuns do art. 23: A (inciso VI), C (inciso X) e D (inciso XII). A pegadinha está em D, porque legislar sobre trânsito é privativo da União (art. 22, XI), mas a política de educação para a segurança do trânsito é tarefa comum. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 21",
+    "trecho": "VII - emitir moeda;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 23",
+    "trecho": "VI - proteger o meio ambiente e combater a poluição em qualquer de suas formas;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 23",
+    "trecho": "XII - estabelecer e implantar política de educação para a segurança do trânsito."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 23",
+    "termo": "emitir moeda"
+   }
+  ]
+ },
+ {
+  "id": "direito03-06",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Um vereador apresentou projeto de lei para criar um serviço municipal de entrega de correspondências, que concorreria com o serviço postal federal, sob o argumento de interesse local. À luz da Constituição Federal, o projeto",
+  "options": [
+   "é inconstitucional, pois compete à União manter o serviço postal e legislar privativamente sobre ele.",
+   "é constitucional, pois o serviço postal é serviço público de interesse local (art. 30, V).",
+   "é constitucional, pois manter o serviço postal é competência comum da União, dos Estados, do Distrito Federal e dos Municípios.",
+   "é constitucional, desde que o Estado não tenha legislado antes sobre o tema, por se tratar de competência concorrente."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 21, X, atribui à União 'manter o serviço postal e o correio aéreo nacional', e o art. 22, V, reserva à União a competência privativa para legislar sobre 'serviço postal'. B rotula como interesse local um serviço que a Constituição deu à União. C chama de comum uma competência que não está no art. 23. D chama de concorrente uma matéria que não está no art. 24. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 21",
+    "trecho": "X - manter o serviço postal e o correio aéreo nacional;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 22",
+    "trecho": "V - serviço postal;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 23",
+    "termo": "serviço postal"
+   }
+  ]
+ },
+ {
+  "id": "direito03-07",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Considerando a repartição de competências na Constituição Federal, analise as afirmativas a seguir.\nI. Compete à União explorar, diretamente ou mediante autorização, concessão ou permissão, os serviços de radiodifusão sonora, e de sons e imagens.\nII. Legislar sobre telecomunicações e radiodifusão é competência comum da União, dos Estados, do Distrito Federal e dos Municípios.\nIII. Compete à União organizar e fiscalizar a proteção e o tratamento de dados pessoais, nos termos da lei.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I está correta (art. 21, XII, a). III está correta (art. 21, XXVI, incluído pela EC nº 115/2022). II está errada: legislar sobre 'águas, energia, informática, telecomunicações e radiodifusão' é competência privativa da União (art. 22, IV). O art. 23 trata de tarefas materiais comuns, não dessa competência legislativa. Por isso A (omite III), B e D (incluem II) erram. Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 21",
+    "trecho": "a) os serviços de radiodifusão sonora, e de sons e imagens;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 21",
+    "trecho": "XXVI - organizar e fiscalizar a proteção e o tratamento de dados pessoais, nos termos da lei."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 22",
+    "trecho": "IV - águas, energia, informática, telecomunicações e radiodifusão;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 23",
+    "termo": "radiodifusão"
+   }
+  ]
+ },
+ {
+  "id": "direito03-08",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Nos termos do art. 21 da Constituição Federal, compete à União, EXCETO:",
+  "options": [
+   "declarar a guerra e celebrar a paz.",
+   "conceder anistia.",
+   "executar os serviços de polícia marítima, aeroportuária e de fronteiras.",
+   "organizar e manter a polícia civil e a polícia militar dos Estados."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. D é a exceção: o art. 21, XIV, manda a União 'organizar e manter a polícia civil, a polícia penal, a polícia militar e o corpo de bombeiros militar do Distrito Federal', e não as dos Estados. A (inciso II), B (inciso XVII) e C (inciso XXII) são competências da União. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 21",
+    "trecho": "XIV - organizar e manter a polícia civil, a polícia penal, a polícia militar e o corpo de bombeiros militar do Distrito Federal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 21",
+    "trecho": "II - declarar a guerra e celebrar a paz;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 21",
+    "trecho": "XVII - conceder anistia;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 21",
+    "trecho": "XXII - executar os serviços de polícia marítima, aeroportuária e de fronteiras;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 21",
+    "termo": "militar dos Estados"
+   }
+  ]
+ },
+ {
+  "id": "direito03-09",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Uma empresa pretende operar linha regular de ônibus de passageiros entre Cristalina (GO) e Unaí (MG). Segundo a Constituição Federal, a exploração desse serviço compete",
+  "options": [
+   "à União, diretamente ou mediante autorização, concessão ou permissão, por se tratar de transporte rodoviário interestadual de passageiros.",
+   "ao Município de Cristalina, por se tratar de transporte coletivo de interesse local, de caráter essencial.",
+   "ao Estado de Goiás, por ser o Estado de origem da linha.",
+   "aos dois Municípios envolvidos, em regime de competência comum."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 21, XII, e, dá à União a exploração, 'diretamente ou mediante autorização, concessão ou permissão', dos 'serviços de transporte rodoviário interestadual e internacional de passageiros'. A linha liga Goiás a Minas Gerais e, portanto, é interestadual. B erra porque o transporte coletivo de interesse local do art. 30, V, é o que fica dentro do Município. C e D atribuem o serviço a entes que não têm competência sobre linha interestadual. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 21",
+    "trecho": "e) os serviços de transporte rodoviário interestadual e internacional de passageiros;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 21",
+    "trecho": "XII - explorar, diretamente ou mediante autorização, concessão ou permissão:"
+   }
+  ]
+ },
+ {
+  "id": "direito03-10",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Sobre a política urbana na repartição de competências da Constituição Federal, assinale a afirmativa correta.",
+  "options": [
+   "Instituir diretrizes para o desenvolvimento urbano, inclusive habitação, saneamento básico e transportes urbanos, é competência exclusiva dos Municípios.",
+   "Compete à União instituir diretrizes para o desenvolvimento urbano, inclusive habitação, saneamento básico e transportes urbanos, e compete aos Municípios promover, no que couber, adequado ordenamento territorial.",
+   "Compete aos Estados instituir diretrizes para o desenvolvimento urbano, e aos Municípios apenas executar as obras definidas pelo Estado.",
+   "Promover o ordenamento territorial urbano é competência privativa da União, vedada a atuação municipal sobre o uso do solo urbano."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 21, XX, atribui à União 'instituir diretrizes para o desenvolvimento urbano, inclusive habitação, saneamento básico e transportes urbanos'. O art. 30, VIII, atribui aos Municípios 'promover, no que couber, adequado ordenamento territorial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano'. A tira as diretrizes da União. C dá as diretrizes ao Estado. D tira do Município o ordenamento do solo urbano. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 21",
+    "trecho": "XX - instituir diretrizes para o desenvolvimento urbano, inclusive habitação, saneamento básico e transportes urbanos;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 30",
+    "trecho": "VIII - promover, no que couber, adequado ordenamento territorial"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 21",
+    "termo": "exclusiva dos Municípios"
+   }
+  ]
+ },
+ {
+  "id": "direito03-11",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Estudos identificaram um grande reservatório de águas subterrâneas sob o território de um Município goiano, sem relação com obras da União. Segundo a Constituição Federal, essas águas incluem-se entre os bens",
+  "options": [
+   "do Município, por estarem situadas em seu território.",
+   "da União, por se tratar de recurso mineral do subsolo.",
+   "do Estado.",
+   "comuns da União, do Estado e do Município, em condomínio."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 26, I, inclui entre os bens dos Estados 'as águas superficiais ou subterrâneas, fluentes, emergentes e em depósito, ressalvadas, neste caso, na forma da lei, as decorrentes de obras da União'. Como as águas não decorrem de obra da União, são do Estado. A erra porque a Constituição não lista águas entre bens municipais. B confunde águas subterrâneas com recursos minerais (art. 20, IX). D inventa um condomínio que a Constituição não prevê. Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 26",
+    "trecho": "I - as águas superficiais ou subterrâneas, fluentes, emergentes e em depósito, ressalvadas, neste caso, na forma da lei"
+   }
+  ]
+ },
+ {
+  "id": "direito03-12",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Um Estado tem 20 (vinte) Deputados Federais. De acordo com o art. 27 da Constituição Federal, o número de Deputados à Assembleia Legislativa desse Estado será de",
+  "options": [
+   "44 (quarenta e quatro).",
+   "60 (sessenta).",
+   "36 (trinta e seis).",
+   "48 (quarenta e oito)."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O número de Deputados estaduais 'corresponderá ao triplo da representação do Estado na Câmara dos Deputados e, atingido o número de trinta e seis, será acrescido de tantos quantos forem os Deputados Federais acima de doze' (art. 27). Os primeiros 12 federais dão 36 estaduais (3 × 12). Os 8 federais acima de doze somam mais 8: 36 + (20 − 12) = 44. B aplica o triplo a todos (3 × 20). C para no número de 36. D soma 12 em vez de 8. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 27",
+    "trecho": "corresponderá ao triplo da representação do Estado na Câmara dos Deputados e, atingido o número de trinta e seis"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 27",
+    "trecho": "será acrescido de tantos quantos forem os Deputados Federais acima de doze"
+   },
+   {
+    "tipo": "conta",
+    "expr": "36+(20-12)"
+   }
+  ]
+ },
+ {
+  "id": "direito03-13",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Sobre os Deputados Estaduais e a Assembleia Legislativa, segundo o art. 27 da Constituição Federal, analise as afirmativas a seguir.\nI. Será de quatro anos o mandato dos Deputados Estaduais.\nII. Compete às Assembleias Legislativas dispor sobre seu regimento interno, polícia e serviços administrativos de sua secretaria, e prover os respectivos cargos.\nIII. O subsídio dos Deputados Estaduais será fixado por lei de iniciativa do Governador, na razão de, no máximo, cinquenta por cento daquele estabelecido para os Deputados Federais.\nIV. A lei disporá sobre a iniciativa popular no processo legislativo estadual.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV.",
+   "I, II e IV, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I (§ 1º), II (§ 3º) e IV (§ 4º) reproduzem o art. 27. III está errada duas vezes: o subsídio é fixado 'por lei de iniciativa da Assembléia Legislativa, na razão de, no máximo, setenta e cinco por cento' do subsídio dos Deputados Federais (§ 2º). Por isso A (omite IV), B e C (incluem III) erram. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 27",
+    "trecho": "Será de quatro anos o mandato dos Deputados Estaduais"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 27",
+    "trecho": "O subsídio dos Deputados Estaduais será fixado por lei de iniciativa da Assembléia Legislativa, na razão de, no máximo, setenta e cinco por cento"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 27",
+    "trecho": "A lei disporá sobre a iniciativa popular no processo legislativo estadual."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 27",
+    "termo": "Governador"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 27",
+    "termo": "cinquenta"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 27",
+    "termo": "cinqüenta"
+   }
+  ]
+ },
+ {
+  "id": "direito03-14",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Nas eleições gerais, um candidato foi eleito Governador de Estado em segundo turno. Segundo o art. 28 da Constituição Federal, com a redação da EC nº 111/2021, o segundo turno e a posse ocorrem, respectivamente,",
+  "options": [
+   "no último domingo de novembro e em 1º de janeiro do ano subsequente.",
+   "no último domingo de outubro e em 6 de janeiro do ano subsequente.",
+   "no último domingo de outubro e em 1º de janeiro do ano subsequente.",
+   "no primeiro domingo de novembro e em 5 de janeiro do ano subsequente."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 28 prevê eleição 'no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver', e 'a posse ocorrerá em 6 de janeiro do ano subsequente'. A e D erram o mês do segundo turno. C usa a data de posse do Prefeito (1º de janeiro, art. 29, III). D usa a data de posse do Presidente da República, que é 5 de janeiro. Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 28",
+    "trecho": "no último domingo de outubro, em segundo turno, se houver"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 28",
+    "trecho": "a posse ocorrerá em 6 de janeiro do ano subsequente"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 28",
+    "termo": "1º de janeiro"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 28",
+    "termo": "5 de janeiro"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 28",
+    "termo": "novembro"
+   }
+  ]
+ },
+ {
+  "id": "direito03-15",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Durante o mandato, um Governador de Estado aceitou assumir o cargo de diretor-presidente de uma sociedade de economia mista estadual, cargo para o qual não há concurso público. Segundo o art. 28, § 1º, da Constituição Federal, o Governador",
+  "options": [
+   "poderá acumular os dois cargos, desde que haja compatibilidade de horários.",
+   "ficará afastado do mandato enquanto exercer o outro cargo, podendo retornar a qualquer tempo.",
+   "perderá o mandato.",
+   "só perderá o mandato se a Assembleia Legislativa assim decidir, por maioria absoluta."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 28, § 1º: 'Perderá o mandato o Governador que assumir outro cargo ou função na administração pública direta ou indireta, ressalvada a posse em virtude de concurso público e observado o disposto no art. 38, I, IV e V'. A sociedade de economia mista integra a administração indireta, e o cargo não decorre de concurso, então o mandato se perde. A e B criam acumulação e afastamento que a regra não admite. D inventa uma deliberação da Assembleia que o dispositivo não prevê. Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 28",
+    "trecho": "Perderá o mandato o Governador que assumir outro cargo ou função na administração pública direta ou indireta"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 28",
+    "termo": "maioria absoluta"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 28",
+    "termo": "compatibilidade"
+   }
+  ]
+ },
+ {
+  "id": "direito03-16",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Quanto à fixação dos subsídios dos chefes do Poder Executivo estadual e municipal, segundo a Constituição Federal, assinale a afirmativa correta.",
+  "options": [
+   "Os subsídios do Governador, do Vice-Governador e dos Secretários de Estado são fixados por lei de iniciativa da Assembleia Legislativa, e os do Prefeito, do Vice-Prefeito e dos Secretários Municipais, por lei de iniciativa da Câmara Municipal.",
+   "Os subsídios do Governador e do Prefeito são fixados por lei de iniciativa do próprio chefe do Executivo.",
+   "Os subsídios do Governador são fixados por resolução do Tribunal de Contas do Estado, e os do Prefeito, por decreto municipal.",
+   "Os subsídios do Prefeito são fixados por lei de iniciativa do Prefeito, e os do Governador, por lei de iniciativa da Assembleia Legislativa."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 28, § 2º, manda fixar os subsídios do Governador, do Vice-Governador e dos Secretários de Estado 'por lei de iniciativa da Assembléia Legislativa'. O art. 29, V, faz o mesmo no Município: subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais 'fixados por lei de iniciativa da Câmara Municipal'. B e D dão a iniciativa ao próprio Executivo. C troca a lei por resolução do Tribunal de Contas e por decreto. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 28",
+    "trecho": "Os subsídios do Governador, do Vice-Governador e dos Secretários de Estado serão fixados por lei de iniciativa da Assembléia Legislativa"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 29",
+    "trecho": "V - subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais fixados por lei de iniciativa da Câmara Municipal"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 28",
+    "termo": "Tribunal de Contas"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 28",
+    "termo": "decreto"
+   }
+  ]
+ },
+ {
+  "id": "direito03-17",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Sobre o Distrito Federal, segundo o art. 32 da Constituição Federal, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O Distrito Federal reger-se-á por lei orgânica, votada em dois turnos com interstício mínimo de dez dias, e aprovada por dois terços da Câmara Legislativa, que a promulgará.",
+   "A eleição do Governador e do Vice-Governador do Distrito Federal e dos Deputados Distritais coincidirá com a dos Governadores e Deputados Estaduais, para mandato de igual duração.",
+   "Aos Deputados Distritais e à Câmara Legislativa aplica-se o disposto no art. 27 da Constituição.",
+   "O Distrito Federal poderá ser dividido em Municípios, mediante lei distrital aprovada por dois terços da Câmara Legislativa."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. D é a incorreta: o caput do art. 32 diz que o Distrito Federal se rege por lei orgânica, 'vedada sua divisão em Municípios'. A reproduz o caput, B o § 2º e C o § 3º do art. 32. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 32",
+    "trecho": "O Distrito Federal, vedada sua divisão em Municípios, reger-se-á por lei orgânica"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 32",
+    "trecho": "e dos Deputados Distritais coincidirá com a dos Governadores e Deputados Estaduais, para mandato de igual duração"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 32",
+    "trecho": "Aos Deputados Distritais e à Câmara Legislativa aplica-se o disposto no art. 27."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 32",
+    "termo": "lei distrital"
+   }
+  ]
+ },
+ {
+  "id": "direito03-18",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "A Câmara Legislativa do Distrito Federal aprovou uma lei sobre horário de funcionamento do comércio local e outra que suplementa norma geral federal de proteção ao meio ambiente. Segundo o art. 32, § 1º, da Constituição Federal, o Distrito Federal",
+  "options": [
+   "exerce apenas as competências legislativas dos Estados, cabendo à União legislar sobre os assuntos de interesse local do seu território.",
+   "exerce as competências legislativas reservadas aos Estados e aos Municípios.",
+   "exerce apenas as competências legislativas dos Municípios, por não ser Estado-membro.",
+   "só pode legislar mediante delegação da União, por ser sede da Capital Federal."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 32, § 1º: 'Ao Distrito Federal são atribuídas as competências legislativas reservadas aos Estados e Municípios'. Por isso o DF legisla tanto sobre interesse local quanto em caráter suplementar à norma geral federal. A e C reduzem a competência a um só tipo de ente. D inventa uma delegação da União que a Constituição não exige. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 32",
+    "trecho": "Ao Distrito Federal são atribuídas as competências legislativas reservadas aos Estados e Municípios."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 32",
+    "termo": "delegação"
+   }
+  ]
+ },
+ {
+  "id": "direito03-19",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Sobre a polícia civil, a polícia penal, a polícia militar e o corpo de bombeiros militar do Distrito Federal, a Constituição Federal estabelece que",
+  "options": [
+   "são organizados e mantidos pelo próprio Distrito Federal, com recursos exclusivamente distritais, e sua utilização é regulada por lei distrital.",
+   "são organizados e mantidos pela União, e sua utilização pelo Governo do Distrito Federal é regulada por decreto do Governador.",
+   "são organizados e mantidos pela União, e lei federal disporá sobre a sua utilização pelo Governo do Distrito Federal.",
+   "são organizados pelo Distrito Federal e mantidos pelos Estados vizinhos, por meio de fundo comum."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Compete à União 'organizar e manter a polícia civil, a polícia penal, a polícia militar e o corpo de bombeiros militar do Distrito Federal' (art. 21, XIV). Segundo o art. 32, § 4º, 'Lei federal disporá sobre a utilização, pelo Governo do Distrito Federal' dessas corporações. A erra quem organiza, quem mantém e a espécie normativa. B troca a lei federal por decreto. D inventa a participação dos Estados vizinhos. Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 32",
+    "trecho": "Lei federal disporá sobre a utilização, pelo Governo do Distrito Federal, da polícia civil, da polícia penal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 21",
+    "trecho": "XIV - organizar e manter a polícia civil, a polícia penal, a polícia militar e o corpo de bombeiros militar do Distrito Federal"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 32",
+    "termo": "decreto"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 32",
+    "termo": "lei distrital"
+   }
+  ]
+ },
+ {
+  "id": "direito03-20",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Sobre os Territórios Federais, segundo o art. 33 da Constituição Federal, analise as afirmativas a seguir.\nI. Os Territórios poderão ser divididos em Municípios.\nII. As contas do Governo do Território serão submetidas à Assembleia Legislativa do Estado de origem, com parecer prévio do Tribunal de Contas do Estado.\nIII. Nos Territórios Federais com mais de cem mil habitantes, além do Governador nomeado, haverá órgãos judiciários de primeira e segunda instância, membros do Ministério Público e defensores públicos federais.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta (art. 33, § 1º). III está correta (art. 33, § 3º). II está errada: 'As contas do Governo do Território serão submetidas ao Congresso Nacional, com parecer prévio do Tribunal de Contas da União' (art. 33, § 2º). Por isso A (omite III), C e D (incluem II) erram. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 33",
+    "trecho": "Os Territórios poderão ser divididos em Municípios"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 33",
+    "trecho": "As contas do Governo do Território serão submetidas ao Congresso Nacional, com parecer prévio do Tribunal de Contas da União."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 33",
+    "trecho": "Nos Territórios Federais com mais de cem mil habitantes, além do Governador nomeado na forma desta Constituição"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 33",
+    "termo": "Assembl"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 33",
+    "termo": "Tribunal de Contas do Estado"
+   }
+  ]
+ },
+ {
+  "id": "direito03-21",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Um Estado deixou de entregar aos seus Municípios, dentro dos prazos estabelecidos em lei, as receitas tributárias que a Constituição Federal lhes destina. Diante dessa situação, segundo a Constituição Federal,",
+  "options": [
+   "a União poderá intervir no Estado para reorganizar as finanças da unidade da Federação.",
+   "os Municípios prejudicados poderão intervir no Estado, mediante decreto conjunto dos Prefeitos.",
+   "o Tribunal de Justiça poderá decretar a intervenção no Estado, a pedido das Câmaras Municipais.",
+   "não cabe intervenção, pois a retenção de receitas é assunto de interesse exclusivo do Estado."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 34, V, b, autoriza a União a intervir para 'reorganizar as finanças da unidade da Federação que' 'deixar de entregar aos Municípios receitas tributárias fixadas nesta Constituição, dentro dos prazos estabelecidos em lei'. B erra porque Município não intervém em Estado. C erra porque a intervenção federal é decretada pela União, e não pelo Tribunal de Justiça. D erra porque a hipótese está expressamente prevista. Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 34",
+    "trecho": "b) deixar de entregar aos Municípios receitas tributárias fixadas nesta Constituição, dentro dos prazos estabelecidos em lei;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 34",
+    "trecho": "V - reorganizar as finanças da unidade da Federação que:"
+   }
+  ]
+ },
+ {
+  "id": "direito03-22",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Segundo o art. 36, § 3º, da Constituição Federal, nos casos de intervenção para prover a execução de lei federal, ordem ou decisão judicial e para assegurar a observância dos princípios sensíveis (art. 34, VI e VII), ou na intervenção estadual do art. 35, IV,",
+  "options": [
+   "o decreto será submetido à apreciação do Congresso Nacional ou da Assembleia Legislativa no prazo de quarenta e oito horas.",
+   "a intervenção dependerá de aprovação prévia do Senado Federal, por maioria absoluta.",
+   "o interventor será obrigatoriamente nomeado e as autoridades locais ficarão definitivamente afastadas.",
+   "dispensada a apreciação pelo Congresso Nacional ou pela Assembleia Legislativa, o decreto limitar-se-á a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da normalidade."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. É o texto do art. 36, § 3º. A erra porque, nesses casos, a apreciação legislativa é dispensada (e, quando ela cabe, o prazo é de vinte e quatro horas, § 1º). B inventa uma aprovação prévia do Senado. C contraria o próprio § 3º, que limita o decreto à suspensão do ato, e o § 4º, que manda as autoridades afastadas voltarem aos cargos quando cessam os motivos. Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 36",
+    "trecho": "dispensada a apreciação pelo Congresso Nacional ou pela Assembléia Legislativa, o decreto limitar-se-á a suspender a execução do ato impugnado"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 36",
+    "termo": "quarenta e oito"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 36",
+    "termo": "Senado"
+   }
+  ]
+ },
+ {
+  "id": "direito03-23",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Entre os preceitos que a Lei Orgânica Municipal deve atender, segundo o art. 29 da Constituição Federal, está",
+  "options": [
+   "a eleição indireta do Prefeito pela Câmara Municipal nos Municípios com menos de duzentos mil eleitores.",
+   "a iniciativa popular de projetos de lei de interesse específico do Município, mediante manifestação de, pelo menos, dez por cento do eleitorado.",
+   "a cooperação das associações representativas no planejamento municipal.",
+   "o julgamento do Prefeito, nos crimes comuns, perante a Assembleia Legislativa."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 29, XII, prevê a 'cooperação das associações representativas no planejamento municipal'. A erra porque a eleição do Prefeito é direta (inciso I); os 200 mil eleitores só importam para o segundo turno (inciso II). B erra o percentual: são 'pelo menos, cinco por cento do eleitorado' (inciso XIII). D erra porque o Prefeito é julgado 'perante o Tribunal de Justiça' (inciso X). Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 29",
+    "trecho": "XII - cooperação das associações representativas no planejamento municipal;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 29",
+    "trecho": "através de manifestação de, pelo menos, cinco por cento do eleitorado"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 29",
+    "trecho": "X - julgamento do Prefeito perante o Tribunal de Justiça;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 29",
+    "termo": "dez por cento"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 29",
+    "termo": "indireta"
+   }
+  ]
+ },
+ {
+  "id": "direito03-24",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_406",
+  "tipo": "abcd",
+  "text": "Segundo o parágrafo único do art. 22 da Constituição Federal, os Estados poderão legislar sobre questões específicas das matérias de competência privativa da União, desde que",
+  "options": [
+   "haja omissão da União por mais de dois anos.",
+   "lei ordinária federal delegue a matéria a todos os Estados e Municípios.",
+   "a Assembleia Legislativa aprove a matéria por dois terços de seus membros.",
+   "lei complementar os autorize."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 22, parágrafo único: 'Lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas neste artigo'. A cria uma omissão com prazo que não existe. B troca a lei complementar por lei ordinária e inclui os Municípios. C inventa um quórum na Assembleia. Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: organização do Estado",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 22",
+    "trecho": "Lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas neste artigo."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 22",
+    "termo": "lei ordinária"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 22",
+    "termo": "dois terços"
+   }
+  ]
+ }
+]
