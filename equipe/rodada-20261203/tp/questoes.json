@@ -1,0 +1,1145 @@
+[
+ {
+  "id": "tp03-01",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_1",
+  "tipo": "abcd",
+  "text": "Ao montar a agenda anual de um vereador, o Técnico Parlamentar consulta o Regimento Interno da Câmara Municipal de Cristalina sobre as reuniões ordinárias. Segundo o Regimento, essas reuniões serão realizadas",
+  "options": [
+   "em número não inferior a 5 (cinco) por mês, com início às 9 (nove) horas, preferencialmente às quintas-feiras.",
+   "em número fixo de 4 (quatro) por mês, uma por semana, sempre às segundas-feiras.",
+   "com duração mínima de 3 (três) horas, em calendário definido mês a mês pelo Presidente.",
+   "em número não inferior a 5 (cinco) por mês, com início às 19 (dezenove) horas, preferencialmente às terças-feiras."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 143 do RI determina que as reuniões ordinárias serão realizadas em número não inferior a 5 (cinco) por mês, em calendário agendado no início de cada sessão legislativa, com duração de até 3 (três) horas, iniciando-se às 9 (nove) horas, preferencialmente às quintas-feiras. B erra o número e o dia; C transforma a duração máxima (até 3 horas) em mínima e troca o calendário anual por mensal; D erra o horário e o dia. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Agenda: reuniões ordinárias (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 143",
+    "trecho": "As reuniões ordinárias serão realizadas em número não inferior a 5 (cinco) reuniões por mês"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 143",
+    "trecho": "iniciando-se às 9 (nove) horas, realizadas preferencialmente às quintas-feiras"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 143",
+    "termo": "segundas-feiras"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 143",
+    "termo": "19 (dezenove)"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 143",
+    "termo": "terças-feiras"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 143",
+    "termo": "duração mínima"
+   }
+  ]
+ },
+ {
+  "id": "tp03-02",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_1",
+  "tipo": "abcd",
+  "text": "Ao conferir o calendário de reuniões ordinárias, o servidor do gabinete constata que uma delas coincide com um feriado. Nos termos do Regimento Interno da Câmara Municipal de Cristalina, essa reunião",
+  "options": [
+   "será realizada normalmente, pois o calendário aprovado no início da sessão legislativa não pode ser alterado.",
+   "será transferida para o primeiro dia útil subsequente ou cancelada.",
+   "será antecipada para o último dia útil anterior ao feriado.",
+   "será convertida em reunião extraordinária, convocada com antecedência de 24 horas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 143, § 1º: caso ocorra coincidência entre a data da reunião ordinária e feriado, ou quando não houver expediente nas repartições do Município, a reunião será transferida para o primeiro dia útil subsequente ou cancelada. A ignora a regra do § 1º; C fala em antecipação, que o RI não prevê; D cria uma conversão em reunião extraordinária inexistente. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Agenda: reunião em feriado (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 143",
+    "trecho": "a reunião será transferida para o primeiro dia útil subsequente ou cancelada"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 143",
+    "termo": "antecipada"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 143",
+    "termo": "dia útil anterior"
+   }
+  ]
+ },
+ {
+  "id": "tp03-03",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_1",
+  "tipo": "abcd",
+  "text": "Um vereador integra a Comissão de Orçamento, Finanças e Tributação, e o seu gabinete precisa reservar na agenda as reuniões ordinárias da Comissão. Segundo o Regimento Interno da Câmara Municipal de Cristalina, as Comissões Permanentes reúnem-se ordinariamente",
+  "options": [
+   "no mesmo dia em que ocorrer a reunião ordinária da Câmara, presentes pelo menos 2 (dois) de seus membros, independentemente de convocação.",
+   "uma vez por mês, mediante convocação escrita do Presidente da Câmara Municipal.",
+   "no dia seguinte ao da reunião ordinária da Câmara, presentes todos os seus membros.",
+   "às segundas-feiras, em horário fixado pela Mesa Diretora."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 38: as Comissões Permanentes reunir-se-ão ordinariamente no mesmo dia em que ocorrer a reunião ordinária da Câmara, presentes pelo menos 2 (dois) de seus membros, independentemente de convocação; o § 2º diz que o horário é designado pelo Presidente de cada Comissão. B exige convocação e periodicidade que o artigo não prevê; C erra o dia e o quórum; D erra o dia e atribui o horário à Mesa Diretora. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Agenda: reuniões das Comissões Permanentes (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 38",
+    "trecho": "reunir-se-ão ordinariamente, no mesmo dia em que ocorrer a reunião ordinária da Câmara, presentes pelo menos 2 (dois) de seus membros, independentemente de convocação"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 38",
+    "trecho": "O horário das reuniões ordinárias das Comissões Permanentes será designado pelo Presidente de cada Comissão"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 38",
+    "termo": "dia seguinte"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 38",
+    "termo": "Mesa Diretora"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 38",
+    "termo": "uma vez por mês"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 38",
+    "termo": "segundas-feiras"
+   }
+  ]
+ },
+ {
+  "id": "tp03-04",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_1",
+  "tipo": "abcd",
+  "text": "Aprovado pelo Plenário um requerimento apresentado por um vereador, a revisão e, quando for o caso, a correção da sua redação, antes do encaminhamento pelo Presidente da Câmara, cabem, segundo o Regimento Interno da Câmara Municipal de Cristalina,",
+  "options": [
+   "à Comissão de Constituição, Legislação, Justiça e Redação Final.",
+   "à assessoria de gabinete do Vereador.",
+   "à Procuradoria da Câmara Municipal.",
+   "ao Primeiro-Secretário da Mesa Diretora."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 180: a redação das indicações e dos requerimentos aprovados pelo Plenário será revista e, quando for o caso, corrigida pela assessoria de gabinete do Vereador, previamente ao seu encaminhamento pelo Presidente da Câmara Municipal. É rotina típica do gabinete parlamentar. A Comissão de Constituição, Legislação, Justiça e Redação Final, a Procuradoria e a Mesa não aparecem no art. 180. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Gabinete: revisão de indicações e requerimentos (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 180",
+    "trecho": "será revista e, quando for o caso, corrigida pela assessoria de gabinete do Vereador, previamente ao seu encaminhamento pelo Presidente da Câmara Municipal"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 180",
+    "termo": "Comissão"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 180",
+    "termo": "Procuradoria"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 180",
+    "termo": "Secretário"
+   }
+  ]
+ },
+ {
+  "id": "tp03-05",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_1",
+  "tipo": "abcd",
+  "text": "Sobre a convocação de reuniões extraordinárias da Câmara Municipal de Cristalina, informação essencial para o controle da agenda parlamentar, analise as afirmativas a seguir, segundo o Regimento Interno.\nI. Podem ser convocadas verbalmente pelo Presidente da Câmara, por ocasião das reuniões ordinárias.\nII. Quando feita por comunicação escrita aos Vereadores, a convocação deve observar a antecedência mínima de 24 (vinte e quatro) horas.\nIII. Os Vereadores ausentes à reunião em que houve a convocação verbal consideram-se convocados, dispensada a sua cientificação.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 155: as reuniões extraordinárias poderão ser convocadas verbalmente pelo Presidente, por ocasião das reuniões ordinárias, ou mediante comunicação escrita com a antecedência mínima de 24 (vinte e quatro) horas (I e II corretas). O parágrafo único manda cientificar por escrito, em 24 horas, os Vereadores ausentes à reunião em que houve a convocação verbal — III é incorreta. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Agenda: convocação de reunião extraordinária (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 155",
+    "trecho": "poderão ser convocadas verbalmente pelo Presidente da Câmara Municipal, por ocasião das reuniões ordinárias, ou mediante comunicação escrita aos Vereadores, com a antecedência mínima de 24 (vinte e quatro) horas"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 155",
+    "trecho": "Os Vereadores ausentes à reunião na qual foi realizada a convocação verbal serão cientificados por escrito"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 155",
+    "termo": "dispensada"
+   }
+  ]
+ },
+ {
+  "id": "tp03-06",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_1",
+  "tipo": "abcd",
+  "text": "Um vereador pretende realizar uma visita técnica a outro município, e o seu gabinete prepara o pedido de diária. Segundo o Regimento Interno da Câmara Municipal de Cristalina, deferir ou indeferir pedido de diária de Vereador compete",
+  "options": [
+   "ao Plenário, por maioria simples.",
+   "à Mesa Diretora, em decisão colegiada.",
+   "exclusivamente ao Presidente da Câmara.",
+   "ao Presidente da Comissão Permanente de que o Vereador faça parte."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 20, XXXV, inclui entre as competências do Presidente da Câmara deferir ou indeferir pedido de diária de Vereador, e o art. 223, parágrafo único, manda que a resolução de diárias diga que isso compete exclusivamente ao Presidente da Câmara, para manter o equilíbrio financeiro. Plenário, Mesa Diretora e Presidente de Comissão não têm essa competência. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Gabinete: diária para visita técnica (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 223",
+    "trecho": "compete exclusivamente ao Presidente da Câmara deferir ou indeferir pedido de"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 20",
+    "trecho": "XXXV – deferir ou indeferir pedido de"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 223",
+    "termo": "Plenário"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 223",
+    "termo": "maioria simples"
+   }
+  ]
+ },
+ {
+  "id": "tp03-07",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_2",
+  "tipo": "abcd",
+  "text": "Um grupo de vereadores deseja realizar audiência pública sobre o transporte escolar na zona rural. Segundo o Regimento Interno da Câmara Municipal de Cristalina, a audiência pública deverá ser precedida de requerimento de",
+  "options": [
+   "1/3 (um terço) dos Vereadores, e a sua autorização se dará por resolução específica, aprovada por maioria absoluta dos membros da Câmara.",
+   "qualquer Vereador, e a sua autorização caberá ao Presidente da Câmara, por ato próprio.",
+   "2/3 (dois terços) dos Vereadores, e a sua autorização se dará por decreto legislativo aprovado por maioria simples.",
+   "maioria absoluta dos Vereadores, e a sua autorização caberá à Mesa Diretora."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 224, § 2º: a audiência pública deverá ser precedida de requerimento de 1/3 (um terço) dos Vereadores, e a autorização será mediante resolução específica, aprovada por maioria absoluta dos membros da Câmara, constando o tema, o dia, o local e o público destinatário. B dispensa o requerimento coletivo e a resolução; C erra a fração, a espécie normativa e o quórum; D erra a fração e atribui a autorização à Mesa. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Audiência pública: requerimento e autorização (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 224",
+    "trecho": "deverá ser precedida de requerimento de 1/3 (um terço) dos Vereadores"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 224",
+    "trecho": "a autorização da realização de Audiência Pública será mediante resolução específica, aprovada por maioria absoluta dos membros da Câmara Municipal"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 224",
+    "termo": "2/3"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 224",
+    "termo": "decreto legislativo"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 224",
+    "termo": "maioria simples"
+   }
+  ]
+ },
+ {
+  "id": "tp03-08",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_2",
+  "tipo": "abcd",
+  "text": "Sobre as audiências públicas realizadas pela Câmara Municipal de Cristalina, assinale a afirmativa INCORRETA, segundo o Regimento Interno.",
+  "options": [
+   "A audiência pública pode ser realizada fora da sede da Câmara, em recinto previamente escolhido, constante da resolução autorizativa.",
+   "A Câmara deve dar ampla divulgação à audiência pública com antecedência mínima de 15 (quinze) dias da data prevista.",
+   "Na audiência pública será tratado apenas o tema para o qual ela foi autorizada, devendo o Presidente da Câmara, sempre que possível, impedir a deliberação sobre assuntos estranhos.",
+   "Aprovada a audiência pública, a presença dos Vereadores é facultativa, sem reflexo no subsídio."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 224, § 3º: aprovada a audiência pública, fica obrigatória a presença de todos os Vereadores, e a ausência injustificada implica desconto de 3,33% no subsídio mensal — por isso a afirmativa sobre presença facultativa é a incorreta. As demais reproduzem o art. 224: realização fora da sede em recinto constante da resolução (§ 2º, II), ampla divulgação com antecedência mínima de 15 dias (§ 2º, III) e restrição ao tema autorizado (§ 1º). Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Audiência pública: divulgação, local e presença (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 224",
+    "trecho": "Aprovada a Audiência Pública, fica obrigatória a presença nela de todos os Vereadores"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 224",
+    "trecho": "as Audiências Públicas poderão ser realizadas fora da sede da Câmara Municipal, em recinto previamente escolhido constante da resolução autorizativa"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 224",
+    "trecho": "será dada ampla divulgação pela Câmara Municipal, com antecedência mínima de 15 (quinze) dias da data prevista"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 224",
+    "termo": "facultativa"
+   }
+  ]
+ },
+ {
+  "id": "tp03-09",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_2",
+  "tipo": "abcd",
+  "text": "A Comissão de Obras, Bens e Serviços Públicos da Câmara Municipal de Cristalina pretende convocar uma audiência pública. Para a necessária programação, o Regimento Interno atribui ao Presidente da Comissão a tarefa de",
+  "options": [
+   "publicar diretamente o edital de convocação no Diário Oficial do Município.",
+   "comunicar a convocação ao Prefeito, a quem cabe definir a data e o local.",
+   "comunicar à Presidência da Câmara Municipal a convocação da audiência pública.",
+   "submeter a convocação à Comissão de Constituição, Legislação, Justiça e Redação Final, que fixará a pauta."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 41, VIII: compete ao Presidente de cada Comissão Permanente comunicar à Presidência da Câmara Municipal a convocação de audiência pública, para a necessária programação. O artigo não prevê publicação direta pelo Presidente da Comissão, comunicação ao Prefeito nem submissão à Comissão de Constituição, Legislação, Justiça e Redação Final. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Audiência pública convocada por Comissão (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 41",
+    "trecho": "comunicar à Presidência da Câmara Municipal a convocação de audiência pública, para a necessária programação"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 41",
+    "termo": "Diário Oficial"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 41",
+    "termo": "Prefeito"
+   }
+  ]
+ },
+ {
+  "id": "tp03-10",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_2",
+  "tipo": "abcd",
+  "text": "O gabinete da Presidência organiza uma reunião solene da Câmara Municipal de Cristalina para homenagear professores da rede pública. Segundo o Regimento Interno, é correto afirmar que a reunião solene",
+  "options": [
+   "será convocada pelo Presidente da Câmara com antecedência mínima de 24 (vinte e quatro) horas, por escrito, indicando-se a sua finalidade.",
+   "só pode ser realizada no Plenário da sede da Câmara, sob pena de nulidade.",
+   "exige a presença de pelo menos 1/3 (um terço) dos Vereadores para ser aberta.",
+   "terá Expediente e Ordem do Dia formais, com leitura obrigatória da ata da reunião anterior."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 159: as reuniões solenes serão convocadas pelo Presidente com antecedência mínima de 24 (vinte e quatro) horas, por escrito, indicando-se a sua finalidade. B erra: o art. 158, § 1º, permite realizá-las em qualquer local, a critério do Plenário, desde que seguro e acessível. C erra: o art. 139, § 1º, diz que as reuniões solenes se realizam com qualquer número de Vereadores. D erra: o parágrafo único do art. 159 diz que nelas não há Expediente nem Ordem do Dia formais, dispensada a leitura da ata. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Eventos: reunião solene (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 159",
+    "trecho": "As reuniões solenes ou comemorativas serão convocadas pelo Presidente da Câmara Municipal com antecedência mínima de 24 (vinte e quatro) horas, por escrito, indicando-se a sua finalidade"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 158",
+    "trecho": "As reuniões solenes poderão, a critério do Plenário, ser realizadas em qualquer local, desde que seguro e acessível"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 139",
+    "trecho": "O disposto neste artigo não se aplica às reuniões solenes, que se realizarão com qualquer número de Vereadores presentes"
+   }
+  ]
+ },
+ {
+  "id": "tp03-11",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_2",
+  "tipo": "abcd",
+  "text": "Em dia de reunião, uma comitiva de deputados estaduais visita oficialmente a Câmara Municipal de Cristalina. Segundo o Regimento Interno, os visitantes oficiais",
+  "options": [
+   "serão recebidos pelo chefe de gabinete da Presidência, e a saudação oficial caberá exclusivamente ao Presidente da Câmara.",
+   "serão recebidos pela Mesa Diretora completa, e a saudação oficial caberá ao Vereador mais idoso presente.",
+   "somente poderão ingressar no plenário após deliberação do Plenário, sendo-lhes vedado discursar.",
+   "serão recebidos e introduzidos no plenário por uma comissão de Vereadores designados pelo Presidente, e a saudação oficial será feita em nome da Câmara por um Vereador que o Presidente designar."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 136, §§ 3º e 4º: os visitantes oficiais, nos dias de reunião, serão recebidos e introduzidos no plenário por uma comissão de Vereadores designados pelo Presidente, e a saudação oficial será feita em nome da Câmara por um Vereador que o Presidente designar. O art. 221, § 6º, ainda permite que os visitantes discursem por 5 minutos para agradecer a saudação, o que torna errada a alternativa que veda o discurso. As demais trocam quem recebe e quem saúda. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Eventos: recepção de visitantes oficiais (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "trecho": "Os visitantes oficiais nos dias de reunião serão recebidos e introduzidos no plenário por uma comissão de Vereadores, designados pelo Presidente"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "trecho": "A saudação oficial do visitante será feita em nome da Câmara, por um Vereador que o Presidente designar"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 221",
+    "trecho": "Os visitantes poderão discursar para agradecer a saudação que lhes for feita, por 5 (cinco) minutos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "termo": "chefe de gabinete"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "termo": "mais idoso"
+   }
+  ]
+ },
+ {
+  "id": "tp03-12",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_2",
+  "tipo": "abcd",
+  "text": "Uma associação de moradores, oficialmente reconhecida, solicita o Plenário da Câmara Municipal de Cristalina para realizar um seminário de interesse público. São regras do Regimento Interno sobre a cessão do Plenário, EXCETO:",
+  "options": [
+   "O responsável pela entidade solicitante assinará termo de responsabilidade com relação ao salão e a todos os seus equipamentos.",
+   "O dano material ocorrido durante o uso do salão será ressarcido pela entidade responsável no prazo de 15 (quinze) dias.",
+   "É vedada a cessão para eventos que exijam procedimentos técnico-científicos incompatíveis com as dependências do Legislativo.",
+   "O Plenário pode ser cedido em dia de reunião ordinária, desde que o evento termine antes do início dos trabalhos legislativos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 222, § 5º: o Plenário somente poderá ser cedido para os dias em que não estejam marcadas reuniões ordinárias, extraordinárias e solenes (salvo velório de autoridade, caso em que a reunião é cancelada ou adiada) — por isso a cessão em dia de reunião ordinária é a exceção. As demais estão no art. 222: termo de responsabilidade (§ 3º), ressarcimento em 15 dias (§ 4º) e vedação de eventos técnico-científicos incompatíveis (§ 1º). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Eventos: cessão do Plenário (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 222",
+    "trecho": "O Plenário da Câmara somente poderá ser cedido para os dias que não estejam marcadas Reuniões Ordinárias, Extraordinárias e Solenes"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 222",
+    "trecho": "assinará termo de responsabilidade com relação ao salão e a todos os seus equipamentos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 222",
+    "trecho": "será ressarcido pela entidade responsável, no prazo de 15 (quinze) dias"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 222",
+    "trecho": "Fica vedada a cessão da Câmara Municipal para eventos que exijam procedimentos técnico-científicos"
+   }
+  ]
+ },
+ {
+  "id": "tp03-13",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_3",
+  "tipo": "abcd",
+  "text": "Um morador procura a recepção da Câmara Municipal de Cristalina querendo usar a Tribuna Livre do Cidadão para expor um problema do seu bairro. Segundo o Regimento Interno, o servidor deve orientá-lo de que",
+  "options": [
+   "a inscrição é feita mediante protocolo na Secretaria da Câmara até 48 (quarenta e oito) horas antes da reunião, por escrito, com um resumo do pronunciamento.",
+   "a inscrição depende de requerimento subscrito por 1/3 (um terço) dos Vereadores, com antecedência mínima de 15 (quinze) dias.",
+   "o tempo de uso da Tribuna Livre é ilimitado, desde que o assunto seja de interesse da comunidade.",
+   "cada reunião admite até três usos da Tribuna Livre, um para cada bairro inscrito."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 152: as inscrições são feitas para cada reunião, inclusive por cidadão, mediante protocolo na Secretaria da Câmara até 48 horas antes da reunião (§ 1º), por escrito, com resumo do pronunciamento (§ 2º). O prazo máximo de uso é de 10 minutos (§ 3º) e só se permite uma utilização por reunião, salvo deliberação da maioria absoluta (§ 4º). B mistura as regras da audiência pública; C e D contrariam os §§ 3º e 4º. Modelo: Prefeitura de Vermelho Novo/MG · Recepcionista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Atendimento à comunidade: Tribuna Livre do Cidadão (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Recepcionista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 152",
+    "trecho": "mediante protocolo na Secretaria da Câmara Municipal até 48 (quarenta e oito horas) antes da reunião"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 152",
+    "trecho": "As solicitações deverão ser apresentadas por escrito, contendo um resumo do pronunciamento"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 152",
+    "trecho": "O prazo máximo para utilização da Tribuna Livre do Cidadão será de 10 (dez) minutos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 152",
+    "termo": "um terço"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 152",
+    "termo": "ilimitado"
+   }
+  ]
+ },
+ {
+  "id": "tp03-14",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_3",
+  "tipo": "abcd",
+  "text": "Na recepção da Câmara Municipal de Cristalina, um grupo de cidadãos pergunta em que condições pode assistir a uma reunião do Plenário. Segundo o Regimento Interno, qualquer cidadão poderá assistir às reuniões, ocupando a parte do recinto reservada ao público, desde que, entre outras condições,",
+  "options": [
+   "apresente requerimento escrito à Presidência com 24 (vinte e quatro) horas de antecedência.",
+   "comprove ser eleitor do Município, mediante apresentação do título de eleitor.",
+   "conserve-se em silêncio durante os trabalhos e não manifeste apoio ou desaprovação ao que se passar em Plenário.",
+   "seja convidado por um Vereador e acompanhado por servidor do gabinete."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 136, § 1º: qualquer cidadão poderá assistir às reuniões, desde que se apresente convenientemente trajado, não porte arma, conserve-se em silêncio durante os trabalhos, não manifeste apoio ou desaprovação ao que se passar em Plenário e atenda às determinações do Presidente. Não há exigência de requerimento prévio, de título de eleitor nem de convite de Vereador; as reuniões são públicas (caput). Modelo: Prefeitura de Vermelho Novo/MG · Recepcionista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Recepção: público nas reuniões (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Recepcionista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "trecho": "III – conserve-se em silêncio durante os trabalhos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "trecho": "IV – não manifeste apoio ou desaprovação ao que se passar em Plenário"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "termo": "eleitor"
+   },
+   {
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "termo": "requerimento"
+   }
+  ]
+ },
+ {
+  "id": "tp03-15",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_3",
+  "tipo": "abcd",
+  "text": "Na recepção de um órgão público municipal formou-se fila de atendimento. Segundo a Lei nº 13.460/2017, que trata da participação, proteção e defesa dos direitos do usuário dos serviços públicos, o atendimento deve observar",
+  "options": [
+   "a relevância do assunto trazido por cada usuário, segundo avaliação do servidor responsável.",
+   "a ordem de chegada, sem nenhuma exceção, como forma de garantir a igualdade entre os usuários.",
+   "a precedência das autoridades e das pessoas encaminhadas por agentes políticos.",
+   "a ordem de chegada, ressalvados os casos de urgência e aqueles em que houver possibilidade de agendamento, asseguradas as prioridades legais às pessoas com deficiência, aos idosos, às gestantes, às lactantes e às pessoas acompanhadas por crianças de colo."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Lei 13.460/2017, art. 5º, III: entre as diretrizes do atendimento está o atendimento por ordem de chegada, ressalvados casos de urgência e aqueles em que houver possibilidade de agendamento, asseguradas as prioridades legais (pessoas com deficiência, idosos, gestantes, lactantes e pessoas com crianças de colo). A deixa a ordem ao arbítrio do servidor; B ignora as prioridades legais; C cria privilégio contrário à igualdade de tratamento (art. 5º, V). Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Atendimento: ordem de chegada e prioridades (Lei 13.460/2017)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Lei nº 13.460/2017 (Código de Defesa do Usuário do Serviço Público), texto do Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+    "regra": "Art. 5º, III: atendimento por ordem de chegada, ressalvados casos de urgência e aqueles com possibilidade de agendamento, asseguradas as prioridades legais a pessoas com deficiência, idosos, gestantes, lactantes e pessoas com crianças de colo; art. 5º, V: igualdade no tratamento, vedada discriminação."
+   }
+  ]
+ },
+ {
+  "id": "tp03-16",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_3",
+  "tipo": "abcd",
+  "text": "Um cidadão apresenta, no balcão de atendimento de um órgão público municipal, o original e a cópia de um documento exigido para o seu pedido. Segundo a Lei nº 13.460/2017, cabe ao agente público",
+  "options": [
+   "exigir que a cópia seja autenticada em cartório, pois o servidor não tem fé pública.",
+   "exigir reconhecimento de firma em todos os documentos assinados pelo usuário.",
+   "recusar a cópia e exigir que o usuário deixe o original arquivado no órgão.",
+   "autenticar a cópia à vista do original, sendo vedada a exigência de reconhecimento de firma, salvo em caso de dúvida de autenticidade."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Lei 13.460/2017, art. 5º, IX: é diretriz do atendimento a autenticação de documentos pelo próprio agente público, à vista dos originais apresentados pelo usuário, vedada a exigência de reconhecimento de firma, salvo em caso de dúvida de autenticidade. A e B impõem exigências que a lei afasta; C cria exigência desproporcional, contrária à eliminação de formalidades (art. 5º, XI). Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Atendimento: autenticação de documentos (Lei 13.460/2017)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Lei nº 13.460/2017 (Código de Defesa do Usuário do Serviço Público), texto do Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+    "regra": "Art. 5º, IX: autenticação de documentos pelo próprio agente público, à vista dos originais apresentados pelo usuário, vedada a exigência de reconhecimento de firma, salvo em caso de dúvida de autenticidade."
+   }
+  ]
+ },
+ {
+  "id": "tp03-17",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_3",
+  "tipo": "abcd",
+  "text": "São diretrizes que os agentes públicos devem observar no atendimento ao usuário, segundo o art. 5º da Lei nº 13.460/2017, EXCETO:",
+  "options": [
+   "urbanidade, respeito, acessibilidade e cortesia no atendimento aos usuários.",
+   "presunção de boa-fé do usuário.",
+   "utilização de linguagem técnica e especializada, com as siglas e os jargões próprios da Administração, para assegurar precisão.",
+   "vedação da exigência de nova prova sobre fato já comprovado em documentação válida apresentada."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 5º, XIV, da Lei 13.460/2017 exige justamente o contrário: utilização de linguagem simples e compreensível, evitando o uso de siglas, jargões e estrangeirismos. As demais alternativas reproduzem diretrizes do mesmo artigo: urbanidade, respeito, acessibilidade e cortesia (I), presunção de boa-fé (II) e vedação de nova prova sobre fato já comprovado (XV). Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Atendimento: diretrizes do art. 5º (Lei 13.460/2017)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Lei nº 13.460/2017 (Código de Defesa do Usuário do Serviço Público), texto do Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+    "regra": "Art. 5º: I – urbanidade, respeito, acessibilidade e cortesia; II – presunção de boa-fé do usuário; XIV – linguagem simples e compreensível, evitando siglas, jargões e estrangeirismos; XV – vedação de exigir nova prova sobre fato já comprovado em documentação válida."
+   }
+  ]
+ },
+ {
+  "id": "tp03-18",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_3",
+  "tipo": "abcd",
+  "text": "Um cidadão comparece ao balcão de um órgão público municipal para registrar, oralmente, uma reclamação sobre um serviço. À luz da Lei nº 13.460/2017, analise as afirmativas a seguir.\nI. A manifestação pode ser feita verbalmente, hipótese em que deverá ser reduzida a termo.\nII. O servidor pode condicionar o registro à exposição dos motivos que levaram o cidadão a reclamar.\nIII. Em nenhuma hipótese será recusado o recebimento da manifestação, sob pena de responsabilidade do agente público.\nIV. A identificação do requerente é informação pessoal protegida com restrição de acesso.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e III, apenas.",
+   "I, III e IV, apenas.",
+   "II e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Lei 13.460/2017: a manifestação pode ser feita por meio eletrônico, correspondência convencional ou verbalmente, caso em que será reduzida a termo (art. 10, § 4º — I correta); são vedadas exigências relativas aos motivos determinantes da manifestação (art. 10, § 2º — II incorreta); em nenhuma hipótese será recusado o recebimento das manifestações, sob pena de responsabilidade do agente (art. 11 — III correta); a identificação do requerente é informação pessoal protegida com restrição de acesso (art. 10, § 7º — IV correta). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Atendimento: recebimento de manifestações (Lei 13.460/2017)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Lei nº 13.460/2017 (Código de Defesa do Usuário do Serviço Público), texto do Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+    "regra": "Art. 10, § 2º: vedadas exigências relativas aos motivos determinantes da manifestação; § 4º: manifestação por meio eletrônico, correspondência ou verbalmente, reduzida a termo; § 7º: identificação do requerente é informação pessoal protegida com restrição de acesso; art. 11: em nenhuma hipótese será recusado o recebimento de manifestações, sob pena de responsabilidade do agente."
+   }
+  ]
+ },
+ {
+  "id": "tp03-19",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_3",
+  "tipo": "abcd",
+  "text": "Um munícipe registrou reclamação na ouvidoria de um órgão público municipal e quer saber em quanto tempo receberá a resposta. Segundo a Lei nº 13.460/2017, a ouvidoria encaminhará a decisão administrativa final ao usuário no prazo de",
+  "options": [
+   "10 (dez) dias, prorrogável por igual período.",
+   "20 (vinte) dias, improrrogável.",
+   "30 (trinta) dias, prorrogável de forma justificada uma única vez, por igual período.",
+   "60 (sessenta) dias, prorrogável quantas vezes forem necessárias."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Lei 13.460/2017, art. 16: a ouvidoria encaminhará a decisão administrativa final ao usuário, observado o prazo de trinta dias, prorrogável de forma justificada uma única vez, por igual período. Os demais prazos não constam da lei; D ainda contraria a regra de prorrogação única. Modelo: Prefeitura de Vermelho Novo/MG · Recepcionista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Atendimento: prazo de resposta da ouvidoria (Lei 13.460/2017)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Recepcionista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Lei nº 13.460/2017 (Código de Defesa do Usuário do Serviço Público), texto do Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+    "regra": "Art. 16: a ouvidoria encaminhará a decisão administrativa final ao usuário no prazo de trinta dias, prorrogável de forma justificada uma única vez, por igual período."
+   }
+  ]
+ },
+ {
+  "id": "tp03-20",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_4",
+  "tipo": "abcd",
+  "text": "O gabinete controla as visitas técnicas do vereador numa planilha do Excel: a coluna B (B2:B40) traz o bairro visitado e a coluna D (D2:D40), a quilometragem percorrida em cada visita. Para obter o total de quilômetros percorridos nas visitas ao bairro \"Centro\", a fórmula correta é",
+  "options": [
+   "=SOMASE(D2:D40;\"Centro\";B2:B40)",
+   "=CONT.SE(B2:B40;\"Centro\")",
+   "=SOMASE(B2:B40;\"Centro\";D2:D40)",
+   "=SOMA(B2:B40;\"Centro\";D2:D40)"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. SOMASE(intervalo; critérios; [intervalo_soma]) soma as células de intervalo_soma cujas correspondentes em intervalo atendem ao critério: o critério (\"Centro\") é procurado em B2:B40 e somam-se os valores de D2:D40. A inverte os intervalos (procura \"Centro\" na coluna de números); B apenas conta as visitas ao Centro, sem somar a quilometragem; D usa SOMA, que não aplica critério. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Planilha de controle: SOMASE",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR) — Função SOMASE",
+    "url": "https://support.microsoft.com/pt-br/excel/functions/sumif-function",
+    "regra": "SOMASE(intervalo; critérios; [intervalo_soma]) soma as células de intervalo_soma cujas correspondentes em intervalo atendem ao critério; critério de texto vai entre aspas."
+   }
+  ]
+ },
+ {
+  "id": "tp03-21",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_4",
+  "tipo": "abcd",
+  "text": "No âmbito da comunicação institucional da Câmara Municipal de Cristalina, o credenciamento de agente de imprensa, rádio ou televisão para o acompanhamento dos trabalhos legislativos é autorizado, segundo o Regimento Interno,",
+  "options": [
+   "pelo Presidente da Câmara Municipal.",
+   "pelo Plenário, mediante requerimento aprovado por maioria simples.",
+   "pela Comissão de Constituição, Legislação, Justiça e Redação Final.",
+   "pela Procuradoria Especial da Mulher."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 20, IV: compete ao Presidente da Câmara autorizar o credenciamento de agente de imprensa, rádio ou televisão para o acompanhamento dos trabalhos legislativos. Plenário, Comissão de Constituição, Legislação, Justiça e Redação Final e Procuradoria Especial da Mulher não têm essa atribuição no RI. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Comunicação institucional: credenciamento da imprensa (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 20",
+    "trecho": "IV – autorizar o credenciamento de agente de imprensa, rádio ou televisão para o acompanhamento dos trabalhos legislativos"
+   }
+  ]
+ },
+ {
+  "id": "tp03-22",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_4",
+  "tipo": "abcd",
+  "text": "Sobre relatórios e demonstrativos previstos no Regimento Interno da Câmara Municipal de Cristalina, analise as afirmativas.\nI. O Presidente da Câmara deve apresentar ou colocar à disposição do Plenário, mensalmente, o balancete da Câmara referente ao mês anterior.\nII. Compete ao Presidente da Câmara fazer publicar, ao final de cada quadrimestre, o relatório de gestão fiscal.\nIII. O relatório de gestão fiscal é publicado uma única vez por ano, ao término da sessão legislativa.\nIV. A Comissão Representativa que atuar durante o recesso apresentará relatório à Mesa Diretora no reinício do período ordinário, caso tenha exercido qualquer atividade.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e IV, apenas.",
+   "III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 20, XVII: o Presidente apresenta ou coloca à disposição do Plenário, mensalmente, o balancete do mês anterior (I correta). Art. 20, XXXIII: faz publicar, ao final de cada quadrimestre, o relatório de gestão fiscal (II correta; III incorreta, pois a periodicidade é quadrimestral, não anual). Art. 36, parágrafo único: a Comissão Representativa apresentará relatório à Mesa Diretora no reinício do funcionamento ordinário, caso tenha exercido atividade (IV correta). Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Relatórios e demonstrativos (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 20",
+    "trecho": "apresentar ou colocar à disposição do Plenário, mensalmente, o balancete da Câmara Municipal, referente ao mês anterior"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 20",
+    "trecho": "fazer publicar, ao final de cada quadrimestre, relatório de gestão fiscal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 36",
+    "trecho": "A Comissão Representativa apresentará relatório à Mesa Diretora da Câmara, quando do reinício do período de funcionamento ordinário desta, caso tenha exercido qualquer atividade"
+   }
+  ]
+ },
+ {
+  "id": "tp03-23",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_4",
+  "tipo": "abcd",
+  "text": "A equipe responsável pelos sistemas e pela transmissão das reuniões da Câmara Municipal de Cristalina consulta o Regimento Interno sobre reuniões por videoconferência. Segundo o Regimento, é correto afirmar que",
+  "options": [
+   "as reuniões da Câmara são sempre públicas, sem nenhuma exceção, inclusive quando realizadas a distância.",
+   "o sistema utilizado deverá garantir a identificação de cada Vereador, a transmissão simultânea de imagem e voz, a publicidade dos trabalhos e a integridade das votações.",
+   "é vedada a participação híbrida, devendo todos os Vereadores participar do mesmo modo.",
+   "a regulamentação das reuniões por videoconferência cabe ao Plenário, por meio de resolução."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 136, § 6º: o sistema das reuniões por videoconferência deverá garantir a identificação de cada Vereador, a transmissão simultânea de imagem e voz, a publicidade dos trabalhos e a integridade das votações, facultada a participação híbrida. A erra porque o caput admite deliberação em contrário por maioria absoluta, havendo motivo relevante (e o art. 160 prevê reuniões secretas); C contraria a participação híbrida facultada; D erra: o § 7º atribui a regulamentação ao Presidente da Câmara, por ato próprio. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Publicidade e reuniões por videoconferência (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "trecho": "deverá garantir a identificação de cada Vereador, a transmissão simultânea de imagem e voz, a publicidade dos trabalhos e a integridade das votações, facultada a participação híbrida"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "trecho": "Compete ao Presidente da Câmara Municipal regulamentar, por ato próprio"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "trecho": "serão públicas, salvo deliberação em contrário, tomada pela maioria absoluta dos Vereadores, quando ocorrer motivo relevante"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ri",
+    "artigo": "Art. 136",
+    "termo": "vedada"
+   }
+  ]
+ },
+ {
+  "id": "tp03-24",
+  "materiaRef": "mTP",
+  "topicoRef": "tp3",
+  "subtopicoRef": "tp3_4",
+  "tipo": "abcd",
+  "text": "Na preparação do Plenário da Câmara Municipal de Cristalina para um evento institucional, a equipe de comunicação pretende afixar faixas e painéis no recinto. Segundo o Regimento Interno, no recinto de reuniões plenárias",
+  "options": [
+   "podem ser afixadas fotografias dos Vereadores em exercício, para divulgação dos mandatos.",
+   "é vedada a colocação de qualquer símbolo, inclusive o brasão e a bandeira do Município.",
+   "a escolha do material afixado fica a critério do gabinete organizador, sem restrições regimentais.",
+   "não poderão ser afixados símbolos, quadros, faixas, cartazes ou fotografias que impliquem propaganda político-partidária, ideológica, religiosa ou de promoção de pessoas vivas ou de entidades, o que não se aplica ao brasão ou à bandeira do País, do Estado ou do Município."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 2º, § 1º: no recinto de reuniões plenárias não poderão ser afixados quaisquer símbolos, quadros, faixas, cartazes ou fotografias que impliquem propaganda político-partidária, ideológica, religiosa ou de promoção de pessoas vivas ou de entidades de qualquer natureza; o § 2º excepciona o brasão ou a bandeira do País, do Estado ou do Município, e o crucifixo. A configura promoção de pessoas vivas; B ignora a exceção do § 2º; C ignora a vedação do § 1º. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Comunicação visual no Plenário (RI)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 2º",
+    "trecho": "No recinto de reuniões plenárias não poderão ser afixados quaisquer símbolos, quadros, faixas, cartazes ou fotografias que impliquem propaganda político-partidária, ideológica, religiosa ou de promoção de pessoas vivas"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ri",
+    "artigo": "Art. 2º",
+    "trecho": "O disposto no parágrafo anterior não se aplica à colocação de brasão ou bandeira do País, do Estado ou do Município"
+   }
+  ]
+ }
+]

@@ -1,0 +1,36 @@
+{
+ "aprovadas": [
+  "direito03-01",
+  "direito03-02",
+  "direito03-03",
+  "direito03-04",
+  "direito03-05",
+  "direito03-06",
+  "direito03-07",
+  "direito03-08",
+  "direito03-09",
+  "direito03-10",
+  "direito03-11",
+  "direito03-12",
+  "direito03-13",
+  "direito03-14",
+  "direito03-15",
+  "direito03-16",
+  "direito03-17",
+  "direito03-18",
+  "direito03-19",
+  "direito03-20",
+  "direito03-21",
+  "direito03-22",
+  "direito03-23",
+  "direito03-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "direito03-24": "Fora da distribuição da ordem: é a 4ª questão 'extra' (ordem: até 3, e só dos arts. 29/29-A/30/34-36); art. 22, p.ú. não estava na lista. Não repete questão do app e cabe no item; o coordenador decide se conta para o mínimo ou troca por questão dos arts. 20/21/26-28/32/33.",
+  "direito03-16": "Metade do conteúdo (subsídio do Prefeito por lei de iniciativa da Câmara, art. 29, V) já é a assertiva III de questão existente do art. 29; o ângulo novo (Governador, art. 28, §2º) justifica, mas pode-se trocar a parte municipal.",
+  "direito03-21": "Explanation: 'a intervenção federal é decretada pela União' — mais preciso: decretada pelo Presidente da República (art. 84, X; art. 36).",
+  "direito03-22": "Distrator A (48 horas) repete o distrator da questão existente do art. 36; aceitável, ângulo do §3º é novo.",
+  "direito03-23": "Distratores B e D repetem ideias de questões existentes do art. 29 (5% e TJ); a correta (inciso XII) é nova. Aceitável."
+ }
+}

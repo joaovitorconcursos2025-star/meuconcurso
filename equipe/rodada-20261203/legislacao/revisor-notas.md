@@ -1,0 +1,35 @@
+# Revisor 3 · legislacao · FASE 1 (às cegas, texto de leis.json "est")
+- legislacao03-01: A (art. 4º). Única.
+- legislacao03-02: C (art. 11). Única.
+- legislacao03-03: B (art. 38; relação anual do art. 37 §1º é facultativa, §2º designação caso a caso). Única.
+- legislacao03-04: B (I art. 39; II falsa: de ofício é no interesse da administração; III art. 41). Única.
+- legislacao03-05: D (art. 47: dois dias do ato de investidura). Única.
+- legislacao03-06: A (art. 62; B/C/D distorcem art. 61). Única.
+- legislacao03-07: C (art. 64: 10 × 1.600 = 16.000). Única.
+- legislacao03-08: D (art. 67 p.ú.: limite é 35%, Lei 2.773/2025). Única.
+- legislacao03-09: A (art. 75). Única.
+- legislacao03-10: B (II falsa: art. 73 §3º, não faz jus a diárias). Única.
+- legislacao03-11: D (art. 77: dobro do vencimento = 6.000). Única.
+- legislacao03-12: C (art. 105 §1º: adicional por tempo de serviço é computado sempre integralmente). Única.
+- legislacao03-13: A (art. 107 p.ú.: salvo incisos II, V e VI). Única.
+- legislacao03-14: B (art. 121). Única.
+- legislacao03-15: D (II falsa: art. 130 veda a contagem acumulada de tempo simultâneo; I art. 125 caput/§1º; III §2º). Única.
+- legislacao03-16: C (art. 136 p.ú.). Única.
+- legislacao03-17: B (art. 138 IV: exceto quando manifestamente ilegais). Única.
+- legislacao03-18: A (I art. 142; II art. 143 §2º; III falsa, art. 146; IV art. 147). Única.
+- legislacao03-19: D (arts. 212 p.ú. e 213: cota até 14 anos; casal servidor que vive em comum: só um recebe). Única.
+- legislacao03-20: C (art. 236 §1º: até 2 × 1.600 = 3.200; aposentado está incluído). Única.
+- legislacao03-21: A (art. 221 p.ú.: mais de 1 e até 7 anos = 30 dias). Única.
+- legislacao03-22: D (arts. 223 e 226). Única.
+- legislacao03-23: B (art. 244: recontratação só após 6 meses). Única.
+- legislacao03-24: C (art. 247: exclui o dia 7, conta 8 a 17 corridos; 17 é quinta, dia útil). Única.
+
+# FASE 2 (conferência)
+- Gabarito às cegas = gabarito do Elaborador em 24/24.
+- confere_esteira.py: "24 questões · reprovadas 0 · gabarito A-D [6, 6, 6, 6]".
+- confere.py (base convertida para [[lei, artigo, trecho]] em /tmp/claude-0/-home-claude-meuconcurso/b5a61777-bdb5-53ce-898e-cdae7814d8e5/scratchpad/legislacao-confere.json; bases do tipo "conta" de 07, 11, 20 ficaram de fora e foram refeitas à mão: 16.000, 6.000, 3.200): "24 questões · reprovadas 0 · gabarito A-D [6, 6, 6, 6]", exit 0.
+- (a) nenhuma com duas ou nenhuma correta. (b) todos os trechos estão no artigo indicado e sustentam a explanation; citações acessórias (art. 13 em 05; art. 131 p.ú. em 16) conferidas.
+- Artigos usados (4, 10, 11, 37-41, 47, 61-67, 73-77, 104-107, 121, 125, 130, 131, 136, 138, 142-147, 212, 213, 221, 223, 226, 236, 243, 244, 247) estão todos na lista "sem questão" da ordem; nenhum em artigos_ja_cobertos.est, nenhum dos proibidos (84, 86, 117, 23 §1º). Art. 67 p.ú. na redação da Lei 2.773/2025 (35%).
+- (c) todas no item Estatuto (Lei 1.207/94). 10 casos práticos, 5 INCORRETA/EXCETO.
+- (d) modelos: Cotia ASP 2024 (gabarito pós-recursos), Mariana Corregedor 2025, Caratinga Controlador 2024, Araraquara AGP 2025 (só formato); todas as urls estão em banca/legislacao-estatuto.md.
+- (e) nenhuma explanation cita "gabarito oficial"; nada falso encontrado. Ajustes de forma em 05 e 19.

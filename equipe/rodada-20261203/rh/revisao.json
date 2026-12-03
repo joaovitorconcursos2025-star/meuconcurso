@@ -1,0 +1,20 @@
+{
+ "aprovadas": ["rh03-01","rh03-02","rh03-03","rh03-04","rh03-05","rh03-06","rh03-07","rh03-08","rh03-09","rh03-10","rh03-11","rh03-12","rh03-13","rh03-14","rh03-15","rh03-16","rh03-17","rh03-18","rh03-19","rh03-20","rh03-21","rh03-22","rh03-23","rh03-24"],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rh03-01": "base fraca: Thomas-Kilmann não aparece na apostila Enap DGO Mód. 5 (URL citada). Conceito consensual.",
+  "rh03-02": "base fraca: estilos competição/colaboração/compromisso não estão na URL citada. Conceito consensual.",
+  "rh03-03": "base fraca: tipologia de Robbins & Judge (tarefa/relacionamento/processo) não está na URL citada (Robbins só aparece para definir liderança). Consensual e atribuída no enunciado.",
+  "rh03-06": "base fraca: transacional/transformacional (Bass) não está na URL citada. Consensual.",
+  "rh03-07": "base fraca: componentes de Bass não estão na URL citada. Consensual.",
+  "rh03-08": "base fraca: Hersey & Blanchard não está na URL citada. Consensual.",
+  "rh03-10": "A apostila fala em 'representações compartilhadas das percepções'; a afirmativa I parafraseia ('percepção coletiva'). Aceitável.",
+  "rh03-11": "base fraca: Handy não está na URL citada. Consensual e atribuído no enunciado.",
+  "rh03-16": "base fraca: diversidade superficial/profunda não está na URL citada. Consensual (Robbins & Judge).",
+  "rh03-17": "base fraca: idem rh03-16.",
+  "rh03-18": "base parcial: a apostila diz que a GP 'deve responder à estratégia organizacional'; o resto (responsabilidade de linha) vem da literatura. Consensual.",
+  "rh03-19": "base fraca: Balanced Scorecard não está na URL citada. Consensual.",
+  "rh03-21": "base fraca: Moscovici só consta nas referências da apostila; conceito de competência interpessoal não está no texto. Consensual.",
+  "rh03-23": "base fraca: os seis processos de Chiavenato não estão na URL citada. Consensual e atribuído no enunciado."
+ }
+}

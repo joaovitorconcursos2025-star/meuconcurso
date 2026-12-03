@@ -1,0 +1,818 @@
+[
+ {
+  "id": "portugues03-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "As palavras “terreno”, “enterrar” e “terráqueo” pertencem à mesma família porque têm em comum o mesmo radical, que é",
+  "options": [
+   "“terra-”.",
+   "“terr-”.",
+   "“enterr-”.",
+   "“-eno”."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Radical é a parte comum e irredutível que carrega o sentido básico da família: terr-eno, en-terr-ar, terr-áqueo. Teste: corte prefixos, sufixos e desinências de cada palavra e veja o que sobra igual em todas. A erra: “terra-” inclui a vogal final de “terra”, que não aparece em “terreno” nem em “terráqueo”. C erra: “enterr-” traz o prefixo en-, ausente em “terreno”. D erra: “-eno” é sufixo, não radical. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Radical",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Estrutura das palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 5 (\"Estrutura das palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Radical é o elemento irredutível e comum às palavras da mesma família, portador do significado básico; prefixos, sufixos e desinências se juntam a ele."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Na forma verbal “falássemos”, a segmentação correta em elementos mórficos é",
+  "options": [
+   "fal- (radical) + -á- (vogal temática) + -sse- (desinência número-pessoal) + -mos (desinência modo-temporal).",
+   "fala- (radical) + -sse- (sufixo) + -mos (desinência número-pessoal).",
+   "fal- (radical) + -ásse- (vogal temática) + -mos (desinência modo-temporal).",
+   "fal- (radical) + -á- (vogal temática) + -sse- (desinência modo-temporal) + -mos (desinência número-pessoal)."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. fal- é o radical; -á- é a vogal temática da 1ª conjugação; -sse- é a desinência modo-temporal do pretérito imperfeito do subjuntivo; -mos é a desinência número-pessoal da 1ª pessoa do plural. Teste: troque o tempo (“falávamos”, “falaremos”) e só o -sse- muda; troque a pessoa (“falasse”, “falassem”) e só o -mos muda. A erra ao inverter as duas desinências. B erra: “fala-” é o tema (radical + vogal temática), e -sse- é desinência, não sufixo (não forma palavra nova). C erra ao juntar a vogal temática com a desinência e ao chamar -mos de modo-temporal. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Desinências verbais",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Estrutura das palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 5 (\"Estrutura das palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "No verbo, a vogal temática segue o radical; a desinência modo-temporal indica tempo e modo (-sse- = pretérito imperfeito do subjuntivo) e a desinência número-pessoal indica número e pessoa (-mos = 1ª do plural)."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Sobre a estrutura do substantivo “meninas”, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O elemento “-s” é um sufixo, pois forma uma palavra nova a partir de “menina”.",
+   "“menin-” é o radical, parte que carrega o significado básico da palavra.",
+   "O “-a” é desinência de gênero, indicando o feminino.",
+   "O “-s” é desinência de número, indicando o plural."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A afirmativa A é a incorreta: o -s não forma palavra nova; “meninas” é a mesma palavra “menina” flexionada no plural, logo -s é desinência de número, como diz D. Teste: sufixo cria outra palavra, com outro sentido (“menin-ada”, “menin-ice”); desinência só flexiona a mesma palavra. B está correta (menin- é o radical). C está correta (-a marca o feminino). D está correta. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Desinência × sufixo (nomes)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Estrutura das palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 5 (\"Estrutura das palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Desinências nominais indicam as flexões de gênero (-a) e número (-s); sufixos derivacionais formam palavras novas."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "No verbo “vender”, o tema é",
+  "options": [
+   "“vend-”.",
+   "“-er”.",
+   "“vende-”.",
+   "“vender”."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Tema é o radical acrescido da vogal temática: vend- (radical) + -e- (vogal temática da 2ª conjugação) = vende-, ao qual se juntam as desinências (vende-r, vende-mos). A erra: “vend-” é só o radical. B erra: “-er” é a vogal temática somada à desinência -r do infinitivo. D erra: “vender” é a forma completa, já com a desinência -r. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Tema e vogal temática",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Estrutura das palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 5 (\"Estrutura das palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Tema é o radical acrescido da vogal temática (no verbo, -a-, -e- ou -i-, conforme a conjugação), pronto para receber as desinências."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre os elementos de ligação.\nI. Em “gasômetro”, o “-ô-” é vogal de ligação entre “gás” e “metro”.\nII. Em “cafeteira”, o “-t-” é consoante de ligação, empregada para facilitar a pronúncia.\nIII. Vogais e consoantes de ligação têm significado próprio, assim como os radicais.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I está correta: gas-ô-metro, com -ô- de ligação. II está correta: café + -t- + -eira, com -t- de ligação, que evita o encontro “cafeeira”. III está errada: vogais e consoantes de ligação não têm significado; só servem à eufonia (facilitar a pronúncia). Por isso A (omite II), B (só a errada) e D (inclui III) erram. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vogal e consoante de ligação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Estrutura das palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 5 (\"Estrutura das palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Vogais e consoantes de ligação são elementos sem significado que se intercalam entre os morfemas para facilitar a pronúncia: gas-ô-metro, cafe-t-eira."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre a estrutura das palavras.\nI. As desinências indicam as flexões da palavra, como gênero, número, pessoa, tempo e modo.\nII. Os sufixos, ao contrário das desinências, servem para formar palavras novas, derivadas.\nIII. Afixo é o nome comum aos prefixos e aos sufixos.\nIV. Os prefixos são colocados depois do radical.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e III, apenas.",
+   "II e IV, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I, II e III estão corretas: desinência flexiona (menino/meninos; falo/falamos); sufixo deriva palavra nova (leal → lealdade); afixo é o gênero de que prefixo e sufixo são espécies. IV está errada: o prefixo vem ANTES do radical (re-ler, des-leal); depois do radical vem o sufixo. A erra por omitir III; C e D erram por incluir IV. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Desinência, sufixo e afixo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Estrutura das palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 5 (\"Estrutura das palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Desinências marcam as flexões (gênero, número, pessoa, tempo e modo); afixos (prefixos, antes do radical, e sufixos, depois dele) formam palavras derivadas."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-07",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Em “O menino ganhou um livrinho”, o elemento “-inho” é",
+  "options": [
+   "desinência de gênero.",
+   "desinência de número.",
+   "vogal temática.",
+   "sufixo, que acrescenta ao radical a ideia de diminutivo."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. “-inho” é sufixo diminutivo: livr-o → livr-inho (derivação sufixal). A erra: não indica feminino ou masculino (“livrinho” continua masculino). B erra: o plural seria “livrinhos”, com a desinência -s. C erra: vogal temática não acrescenta sentido de tamanho ou afeto. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sufixo diminutivo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "O grau diminutivo sintético se forma com sufixos como -inho e -zinho acrescentados ao radical (livr-inho); sufixo não se confunde com desinência de gênero ou de número."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-08",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Assinale a palavra cujo processo de formação NÃO é igual ao de “felizmente”.",
+  "options": [
+   "infeliz",
+   "rapidamente",
+   "lealdade",
+   "livraria"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. “felizmente” é derivação sufixal: feliz + -mente. “Infeliz” é derivação prefixal: in- + feliz, sem sufixo — por isso é a diferente. Teste: veja de que lado do radical está o acréscimo (antes = prefixo; depois = sufixo). B (rápida + -mente), C (leal + -dade) e D (livro + -aria) são sufixais, como “felizmente”, apenas com sufixos diferentes. Modelo: Hemobrás · Cargo não informado (questão 1100788, sem caderno) · 2025 — https://www.estudegratis.com.br/questao-de-concurso/1100788",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Derivação sufixal × prefixal",
+  "modelo": {
+   "orgao": "Hemobrás",
+   "cargo": "Cargo não informado (questão 1100788, sem caderno)",
+   "ano": "2025",
+   "url": "https://www.estudegratis.com.br/questao-de-concurso/1100788"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Derivação sufixal acrescenta sufixo ao radical (feliz-mente, leal-dade); derivação prefixal acrescenta prefixo (in-feliz, des-leal)."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-09",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Assinale a palavra cujo processo de formação NÃO é igual ao de “desleal”.",
+  "options": [
+   "reler",
+   "ilegal",
+   "desfazer",
+   "lealdade"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. “desleal” é derivação prefixal: des- + leal. “Lealdade” é derivação sufixal: leal + -dade — é a diferente. A (re- + ler), B (i(n)- + legal) e C (des- + fazer) são prefixais, como “desleal”, com prefixos diferentes. Teste: o acréscimo de “lealdade” fica depois do radical. Modelo: Hemobrás · Cargo não informado (questão 1100788, sem caderno) · 2025 — https://www.estudegratis.com.br/questao-de-concurso/1100788",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Derivação prefixal × sufixal",
+  "modelo": {
+   "orgao": "Hemobrás",
+   "cargo": "Cargo não informado (questão 1100788, sem caderno)",
+   "ano": "2025",
+   "url": "https://www.estudegratis.com.br/questao-de-concurso/1100788"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Derivação prefixal: prefixo antes do radical (des-leal, re-ler, des-fazer, i-legal); derivação sufixal: sufixo depois do radical (leal-dade)."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-10",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Em “Com o passar dos anos, o velho escrivão começou a envelhecer e a emagrecer.”, os verbos “envelhecer” e “emagrecer” foram formados por",
+  "options": [
+   "derivação prefixal e sufixal, pois existem as formas “envelho” e “velhecer”.",
+   "derivação parassintética, pois o prefixo e o sufixo foram acrescentados ao mesmo tempo.",
+   "derivação sufixal, pois apenas o sufixo “-ecer” foi acrescentado.",
+   "composição por aglutinação, pois houve perda de sons."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. en- + velho + -ecer e e(m)- + magro + -ecer: prefixo e sufixo entram juntos (parassíntese). Teste: tire só o prefixo (“velhecer”, “magrecer”) ou só o sufixo (“envelho”, “emagro”) — nenhuma forma existe. A erra: essas formas não existem; na prefixal e sufixal (ex.: “deslealdade”) tirar um afixo deixa palavra real. C erra: também há prefixo. D erra: há um só radical, então não é composição. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Derivação parassintética",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Na derivação parassintética, prefixo e sufixo se juntam ao radical simultaneamente; sem um deles a forma não existe (en-velh-ecer, e-magr-ecer)."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-11",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que a classificação do processo de formação está INCORRETA.",
+  "options": [
+   "apedrejar – derivação parassintética.",
+   "reler – derivação prefixal.",
+   "desigualdade – derivação parassintética.",
+   "beleza – derivação sufixal."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. C está incorreta: “desigualdade” é derivação prefixal e sufixal, porque existem tanto “desigual” (des- + igual) quanto “igualdade” (igual + -dade); os afixos podem entrar um de cada vez. Na parassintética, isso não acontece. A está correta: a- + pedra + -ejar, sem “pedrejar” nem “apedra” como verbo de origem. B está correta (re- + ler). D está correta (belo + -eza). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parassintética × prefixal e sufixal",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Prefixal e sufixal: os afixos se juntam em etapas, e cada forma intermediária existe (desigual, igualdade); parassintética: os dois entram ao mesmo tempo (a-pedr-ejar)."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-12",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Os substantivos abaixo se relacionam com os verbos “debater” e “falar”. O único formado por derivação regressiva é",
+  "options": [
+   "debate.",
+   "debatedor.",
+   "falatório.",
+   "falante."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. “Debate” vem de “debater” pela redução da terminação verbal: é a derivação regressiva (substantivo deverbal que indica a ação). Teste: a palavra nova é MENOR que a primitiva e não ganhou sufixo. B (debate + -dor), C (fala- + -tório) e D (fala- + -nte) cresceram com sufixo: são derivação sufixal. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Derivação regressiva",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Na derivação regressiva, a palavra nova se forma pela supressão de elemento da primitiva, como nos substantivos de ação tirados de verbos (debater → debate)."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-13",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que a palavra entre aspas passou por derivação imprópria.",
+  "options": [
+   "Ele “não” aceitou a proposta.",
+   "“Sim”, irei à sessão de amanhã.",
+   "Recebi um “não” como resposta.",
+   "A vereadora “olhou” o relatório com atenção."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Em C, o advérbio “não” vira substantivo (precedido do artigo “um”) sem receber afixo: é a derivação imprópria (mudança de classe). Teste: a palavra aceita artigo e plural (“os nãos”). A erra: “não” continua advérbio de negação. B erra: “sim” é advérbio de afirmação, em sua classe original. D erra: “olhou” é verbo, sua própria classe. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Derivação imprópria",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Derivação imprópria (conversão) é a passagem de uma palavra de uma classe para outra sem alteração de forma, como o advérbio substantivado (um não)."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-14",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Assinale a palavra cujo processo de formação NÃO é igual ao de “anoitecer”.",
+  "options": [
+   "embarcar",
+   "ajoelhar",
+   "enriquecer",
+   "infelizmente"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. “anoitecer” é parassintética: a- + noite + -ecer, e não existem “noitecer” nem “anoite”. “Infelizmente” é prefixal e sufixal: existem “infeliz” e “felizmente” — por isso é a diferente. A (em- + barco + -ar), B (a- + joelho + -ar) e C (en- + rico + -ecer) são parassintéticas: “barcar”, “joelhar” e “riquecer” não existem. Teste: tire um só afixo e veja se sobra palavra real. Modelo: Hemobrás · Cargo não informado (questão 1100788, sem caderno) · 2025 — https://www.estudegratis.com.br/questao-de-concurso/1100788",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parassintética × prefixal e sufixal",
+  "modelo": {
+   "orgao": "Hemobrás",
+   "cargo": "Cargo não informado (questão 1100788, sem caderno)",
+   "ano": "2025",
+   "url": "https://www.estudegratis.com.br/questao-de-concurso/1100788"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Parassintéticos verbais juntam prefixo e sufixo de uma vez a substantivo ou adjetivo (em-barc-ar, a-joelh-ar, en-riqu-ecer); em in-feliz-mente cada etapa existe."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-15",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre os processos de formação de palavras.\nI. Na derivação regressiva, a palavra nova é formada pela redução da primitiva, como em “a busca” (de “buscar”).\nII. Na derivação imprópria, a palavra muda de classe gramatical sem receber afixo, como em “o olhar”.\nIII. Na derivação parassintética, prefixo e sufixo são acrescentados ao mesmo tempo, de modo que a retirada de um deles não deixa palavra existente.\nIV. Na derivação prefixal, o prefixo sempre muda a classe gramatical da palavra primitiva.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e III, apenas.",
+   "I e IV, apenas.",
+   "II e III, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I, II e III estão corretas (busca ← buscar; “olhar” verbo → substantivo com artigo; a-noit-ecer). IV está errada: o prefixo em geral NÃO muda a classe (leal e desleal são adjetivos; fazer e refazer são verbos). B e D erram por incluir IV; C erra por omitir I. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Processos de derivação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Regressiva reduz a primitiva; imprópria muda a classe sem afixo; parassintética junta prefixo e sufixo ao mesmo tempo; o prefixo, em regra, mantém a classe da palavra primitiva."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-16",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Em “A vereadora respondeu calmamente às críticas”, a palavra “calmamente” foi formada por",
+  "options": [
+   "derivação parassintética, pois recebeu prefixo e sufixo ao mesmo tempo.",
+   "derivação sufixal: o sufixo “-mente” foi acrescentado à forma feminina do adjetivo “calmo”, formando um advérbio.",
+   "derivação imprópria, pois mudou de classe gramatical sem receber afixo.",
+   "derivação sufixal: o sufixo “-mente” foi acrescentado à forma masculina do adjetivo, formando um substantivo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. calma (feminino de “calmo”) + -mente = advérbio de modo; é derivação sufixal, e o sufixo -mente se junta ao adjetivo no feminino (rápida → rapidamente). A erra: não há prefixo. C erra: houve acréscimo do sufixo -mente. D erra duas vezes: a base é a forma feminina, e o resultado é advérbio, não substantivo. Modelo: Hemobrás · Cargo não informado (questão 1100788, sem caderno) · 2025 — https://www.estudegratis.com.br/questao-de-concurso/1100788",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sufixo -mente",
+  "modelo": {
+   "orgao": "Hemobrás",
+   "cargo": "Cargo não informado (questão 1100788, sem caderno)",
+   "ano": "2025",
+   "url": "https://www.estudegratis.com.br/questao-de-concurso/1100788"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "O sufixo -mente forma advérbios de modo a partir da forma feminina dos adjetivos (calma-mente, rápida-mente)."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-17",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "As palavras “guarda-chuva”, “segunda-feira” e “ano-luz” são formadas por",
+  "options": [
+   "composição por justaposição, pois os elementos conservam sua forma e sua acentuação.",
+   "composição por aglutinação, pois os elementos perdem sons ao se unirem.",
+   "derivação prefixal, pois o primeiro elemento é um prefixo.",
+   "hibridismo, pois reúnem elementos de línguas diferentes."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Há dois radicais (composição) e cada um fica íntegro, com seu acento próprio, ligados por hífen: justaposição. O Acordo Ortográfico (Base XV, 1) cita “ano-luz” e “guarda-chuva” entre os compostos por justaposição com hífen. Teste: separe os elementos — “guarda” + “chuva” saem inteiros. B erra: nada se perdeu (compare “pern(a) + alta” = pernalta). C erra: “guarda”, “segunda” e “ano” são palavras, não prefixos. D erra: todos os elementos são portugueses. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Composição por justaposição",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\"); grafia dos compostos conferida no Acordo Ortográfico (Decreto 6.583/2008, Anexo I, Base XV), Planalto — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Na justaposição, os radicais se unem conservando cada um sua integridade (guarda-chuva, ano-luz); o Acordo, Base XV, 1, manda grafá-los com hífen."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-18",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "A palavra “pernalta”, que designa ave de pernas longas, resulta da união de “perna” e “alta”. Quanto ao processo de formação, trata-se de",
+  "options": [
+   "composição por justaposição, pois os dois elementos estão inteiros.",
+   "derivação sufixal, com o sufixo “-alta”.",
+   "hibridismo.",
+   "composição por aglutinação, pois os elementos se fundem num só vocábulo, com perda de som."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. perna + alta → pern(a)alta → pernalta: dois radicais (composição) fundidos num só vocábulo, com perda do -a final de “perna”: aglutinação. Teste: tente separar e veja se as duas palavras voltam inteiras — aqui falta um som. A erra: “perna” perdeu o -a. B erra: “alta” é palavra (radical), não sufixo. C erra: os dois elementos são da mesma língua. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Composição por aglutinação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Na aglutinação, os radicais se fundem num só vocábulo, com perda de elementos fonéticos de algum deles (perna + alta → pernalta)."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-19",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Quanto ao processo de formação, assinale a alternativa INCORRETA.",
+  "options": [
+   "beija-flor – composição por justaposição.",
+   "vinagre – composição por justaposição, pois “vinho” e “acre” permanecem intactos.",
+   "sociologia – hibridismo.",
+   "moto – abreviação vocabular."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. B está incorreta: “vinagre” vem de vinho + acre com perda de sons (“vinho” perdeu o -ho), logo é composição por aglutinação, não justaposição. A está correta (beija + flor, íntegros, com hífen). C está correta (latim socio- + grego -logia). D está correta (redução de “motocicleta”). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Justaposição × aglutinação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Justaposição: radicais íntegros (beija-flor); aglutinação: fusão com perda fonética (vinho + acre → vinagre); hibridismo: elementos de línguas diferentes; abreviação: redução da palavra longa."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-20",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Assinale a palavra cujo processo de formação NÃO é igual ao de “couve-flor”.",
+  "options": [
+   "guarda-roupa",
+   "arco-íris",
+   "pernalta",
+   "beija-flor"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. “couve-flor” é composição por justaposição: couve + flor, íntegros. “Pernalta” é composição por aglutinação (perna + alta, com perda do -a) — é a diferente. A, B e D são justapostos, como “couve-flor”: guarda + roupa, arco + íris (citado no Acordo, Base XV, 1) e beija + flor mantêm cada elemento inteiro. Teste: os dois processos são composição; o que os separa é a perda de som. Modelo: Hemobrás · Cargo não informado (questão 1100788, sem caderno) · 2025 — https://www.estudegratis.com.br/questao-de-concurso/1100788",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Justaposição × aglutinação",
+  "modelo": {
+   "orgao": "Hemobrás",
+   "cargo": "Cargo não informado (questão 1100788, sem caderno)",
+   "ano": "2025",
+   "url": "https://www.estudegratis.com.br/questao-de-concurso/1100788"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\"); grafia dos compostos conferida no Acordo Ortográfico (Decreto 6.583/2008, Anexo I, Base XV), Planalto — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Justaposição conserva os elementos (couve-flor, arco-íris); aglutinação os funde com perda fonética (pernalta)."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-21",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre o hibridismo.\nI. “Sociologia” é hibridismo, pois une elemento latino (“socio-”) a elemento grego (“-logia”).\nII. “Automóvel” é hibridismo, pois une elemento grego (“auto-”) a elemento latino (“móvel”).\nIII. “Geografia” é hibridismo, pois une dois elementos gregos.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Hibridismo é a palavra formada com elementos de LÍNGUAS DIFERENTES. I e II estão corretas (latim + grego; grego + latim). III está errada: “geo-” e “-grafia” são ambos gregos; mesma língua não é hibridismo. A erra por omitir II; C e D erram por incluir III. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Hibridismo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Hibridismo é a palavra formada de elementos tirados de línguas diferentes (sociologia: latim + grego; automóvel: grego + latim)."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-22",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Em “O miau do gato e o cocoricó do galo acordaram a vizinhança.”, as palavras “miau” e “cocoricó” foram formadas por",
+  "options": [
+   "onomatopeia, pois imitam sons.",
+   "abreviação vocabular.",
+   "hibridismo.",
+   "derivação regressiva."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Palavras que reproduzem, aproximadamente, sons e ruídos (vozes de animais, barulhos) são formadas por onomatopeia. B erra: não são reduções de palavras maiores. C erra: não há elementos de línguas diferentes. D erra: não vêm de verbo reduzido. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Onomatopeia",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Onomatopeia é a palavra criada para imitar sons e ruídos (miau, cocoricó)."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-23",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Em “Deixei a moto na garagem e fui ao INSS resolver a aposentadoria.”, as palavras “moto” e “INSS” exemplificam, respectivamente,",
+  "options": [
+   "sigla e abreviação vocabular.",
+   "hibridismo e sigla.",
+   "abreviação vocabular e onomatopeia.",
+   "abreviação vocabular e sigla."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. “Moto” é abreviação vocabular: redução de “motocicleta” a uma parte da palavra, com o mesmo sentido. “INSS” é sigla: formada pelas letras iniciais de Instituto Nacional do Seguro Social. A inverte os dois. B erra: “moto” não junta línguas diferentes. C erra: “INSS” não imita som. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Abreviação vocabular × sigla",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Formação de palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 6 (\"Formação de palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Abreviação vocabular reduz a palavra longa a uma parte dela (motocicleta → moto); sigla reúne letras ou sílabas iniciais de uma expressão (INSS)."
+   }
+  ]
+ },
+ {
+  "id": "portugues03-24",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Na palavra “reorganização”, os elementos “re-” e “-ção” são, respectivamente,",
+  "options": [
+   "sufixo e prefixo.",
+   "prefixo e desinência.",
+   "prefixo e sufixo.",
+   "radical e sufixo."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. re- vem antes do radical (organiz-) e é prefixo; -ção vem depois e forma substantivo a partir do verbo “reorganizar”, logo é sufixo. A inverte as posições. B erra: -ção não flexiona (não marca gênero, número, pessoa, tempo ou modo); forma palavra nova. D erra: re- não é o radical; o radical, que carrega o sentido, é organiz-. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Prefixo e sufixo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Evanildo Bechara, Moderna Gramática Portuguesa, capítulo \"Estrutura das palavras\"; Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. 5 (\"Estrutura das palavras\") — URL: Acordo Ortográfico (Decreto 6.583/2008), Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Prefixo é o afixo anteposto ao radical (re-); sufixo é o afixo posposto que forma palavra nova (-ção); desinência só flexiona."
+   }
+  ]
+ }
+]

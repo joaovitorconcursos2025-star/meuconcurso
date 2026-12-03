@@ -1,0 +1,38 @@
+{
+ "aprovadas": [
+  "informatica03-01",
+  "informatica03-02",
+  "informatica03-03",
+  "informatica03-04",
+  "informatica03-05",
+  "informatica03-06",
+  "informatica03-07",
+  "informatica03-08",
+  "informatica03-09",
+  "informatica03-10",
+  "informatica03-11",
+  "informatica03-12",
+  "informatica03-13",
+  "informatica03-14",
+  "informatica03-16",
+  "informatica03-17",
+  "informatica03-18",
+  "informatica03-19",
+  "informatica03-20",
+  "informatica03-21",
+  "informatica03-22",
+  "informatica03-23",
+  "informatica03-24"
+ ],
+ "vetadas": {
+  "informatica03-15": "Fora do item: o que se cobra é reconhecer o NAVEGADOR (programa que recebe as páginas Web), conteúdo do item 'Programas de navegação (Microsoft Edge, Mozilla Firefox, Google Chrome)', separado de 'Redes de computadores… Internet e intranet'. Para voltar: trocar por questão de intranet/extranet ou LAN/WAN (temas pedidos na ordem e ausentes no pacote), com fonte oficial."
+ },
+ "ajustes_sugeridos": {
+  "geral": "Distribuição fora da ordem: nenhuma questão de Internet × intranet × extranet (~4 pedidas), LAN/MAN/WAN/switch (~4) nem Teams/download; o glossário HTTP/SMTP/IP/URL se repete em 01, 03, 04, 05, 08, 16 (ângulos muito parecidos). Próxima rodada deve cobrir intranet/extranet e tipos de rede.",
+  "informatica03-10": "Alternativa D (correta, não é a resposta) afirma 'recomenda-se WPA2, evitando WPA e WEP' sem fonte no enunciado; como hoje existe WPA3, sugerir 'segundo a Cartilha (fascículo Redes)' para não parecer desatualizada.",
+  "informatica03-13": "Regra conferida no fascículo Redes (2017). Gabarito único porque WPA3 não está nas opções; sugerir na explanation uma nota de que o WPA3 é posterior ao fascículo, para o João não estranhar.",
+  "informatica03-14": "Wi-Fi público fica na fronteira com 'Segurança da informação'; aprovada porque a base é o fascículo Redes e trata de procedimento de rede/Internet.",
+  "informatica03-21": "Alternativa C ('pode ser mostrado ou ocultado') apoia-se no título da página da Microsoft; o corpo só descreve como mostrar. Aceitável.",
+  "informatica03-17": "URL da base é support.microsoft.com/pt-PT (texto de Portugal, 'eliminadas'); a ordem pedia pt-BR — trocar para /pt-br/ se existir."
+ }
+}

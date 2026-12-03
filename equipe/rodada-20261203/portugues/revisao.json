@@ -1,0 +1,36 @@
+{
+ "aprovadas": [
+  "portugues03-01",
+  "portugues03-02",
+  "portugues03-03",
+  "portugues03-04",
+  "portugues03-05",
+  "portugues03-06",
+  "portugues03-07",
+  "portugues03-08",
+  "portugues03-09",
+  "portugues03-10",
+  "portugues03-11",
+  "portugues03-12",
+  "portugues03-13",
+  "portugues03-14",
+  "portugues03-15",
+  "portugues03-16",
+  "portugues03-17",
+  "portugues03-18",
+  "portugues03-19",
+  "portugues03-21",
+  "portugues03-22",
+  "portugues03-23",
+  "portugues03-24"
+ ],
+ "vetadas": {
+  "portugues03-20": "Repete a ideia da portugues03-18: mesma palavra ('pernalta') com a mesma resposta (aglutinação) e a explanation da 17 também usa 'pernalta'; com a 19 (vinagre) e a questão do app (planalto/aguardente) são 4 itens sobre reconhecer aglutinação. Para aprovar: trocar a alternativa correta 'pernalta' por uma palavra DERIVADA de uso comum (ex.: 'florista' ou 'jornaleiro'), passando a cobrar composição × derivação — ideia nova no tópico."
+ },
+ "ajustes_sugeridos": {
+  "portugues03-14": "A palavra-resposta 'infelizmente' (prefixal e sufixal) já é distrator da questão de parassintética do app (entardecer × infelizmente/deslealdade): mesma discriminação com a mesma palavra. Sugiro trocar 'infelizmente' por 'descontentamento' ou 'inutilmente' (prefixal e sufixal com palavras-ponte existentes).",
+  "portugues03-19": "A alternativa C (sociologia – hibridismo) repete a afirmativa I da 21. Sugiro trocar por outro hibridismo consensual (ex.: 'burocracia' – hibridismo, francês + grego).",
+  "portugues03-01": "Em todas exceto 17 e 20, base.url aponta para o Acordo Ortográfico (Decreto 6.583/2008), que NÃO contém as regras de radical, desinência, derivação etc.; a prova da regra é a gramática citada em base.fonte. Sugiro deixar a url só onde o Acordo é pertinente (17, 20: Base XV) e, nas demais, registrar a gramática com capítulo sem url (ou marcar url como 'sem fonte online oficial') para não sugerir que o decreto prova a regra.",
+  "portugues03-05": "OK pela tradição normativa (Cunha & Cintra citam gasômetro e cafeteira). Opcional: na explanation, dizer 'segundo a gramática normativa', pois há linguistas que tratam -teira como variante do sufixo -eira."
+ }
+}

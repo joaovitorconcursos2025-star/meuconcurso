@@ -1,0 +1,34 @@
+# Revisor 3 · direito · FASE 1 (às cegas)
+- direito03-01: D (art. 26, IV: terras devolutas não compreendidas entre as da União são dos Estados). Única.
+- direito03-02: B (art. 20, §1º). Única.
+- direito03-03: A (art. 20, §2º). Única.
+- direito03-04: C (I art. 20 IV; II art. 26 III; III falsa: costeiras com sede de Município são excluídas). Única.
+- direito03-05: B (art. 21 VII; A, C, D estão no art. 23 VI, X, XII). Única.
+- direito03-06: A (art. 21 X e 22 V). Única.
+- direito03-07: C (I art. 21 XII a; II falsa, art. 22 IV privativa; III art. 21 XXVI, EC 115/2022). Única.
+- direito03-08: D (art. 21 XIV: polícias do DF, não dos Estados). Única.
+- direito03-09: A (art. 21 XII e). Única.
+- direito03-10: B (art. 21 XX + art. 30 VIII). Única.
+- direito03-11: C (art. 26 I). Única.
+- direito03-12: A (36 + (20-12) = 44). Única.
+- direito03-13: D (III falsa: iniciativa da ALE e 75%). Única.
+- direito03-14: B (EC 111/2021: 2º turno último domingo de outubro, posse 6/jan). Única.
+- direito03-15: C (art. 28 §1º). Única.
+- direito03-16: A (art. 28 §2º e art. 29 V). Única.
+- direito03-17: D (art. 32 caput: vedada a divisão em Municípios). Única.
+- direito03-18: B (art. 32 §1º). Única.
+- direito03-19: C (art. 21 XIV + art. 32 §4º). Única.
+- direito03-20: B (II falsa: Congresso Nacional com parecer do TCU). Única.
+- direito03-21: A (art. 34 V b). Única.
+- direito03-22: D (art. 36 §3º). Única.
+- direito03-23: C (art. 29 XII; B falsa: 5%). Única.
+- direito03-24: D (art. 22 parágrafo único). Única.
+
+# FASE 2 (conferência)
+- Gabarito às cegas = gabarito do Elaborador em 24/24. confere_esteira.py: "24 questões · reprovadas 0 · gabarito A-D [6, 6, 6, 6]".
+- (a) Nenhuma questão com duas corretas ou nenhuma. (b) Todos os trechos conferem com cf.txt e dizem o que a explanation afirma; conta de 03-12 = 36+(20-12)=44 ok.
+- Planalto (WebFetch constituicao.htm, 03/12/2026): conferidos literalmente os trechos de 03-01, 02, 03, 04 (art. 20 IV), 05, 06, 08, 09, 10, 11, 12, 13, 14, 15, 16 (arts. 20, 21, 26, 27, 28) e, em segunda leitura, 03-17, 18, 19, 20 (arts. 32 e 33). Tudo confere com cf.txt.
+- (c) Todas cabem em "Organização do Estado". 03-24 (art. 22, p.ú.) excede o "até 3 extras" da ordem: ajuste, não veto.
+- (d) Modelos: Araraquara AL 2025, Cotia Procurador 2024, Cotia ASP 2024 e Mariana Advogado 2025 (este sem gabarito confirmado: usado só como formato, e 03-23 não cita gabarito oficial). Todas as urls estão no arquivo de banca.
+- (e) Nenhuma explanation cita "gabarito oficial"; nada falso. Imprecisão menor em 03-21 ("decretada pela União").
+- Repetição com as 28 do app: sem enunciado repetido; sobreposições parciais anotadas em 03-16, 22, 23.

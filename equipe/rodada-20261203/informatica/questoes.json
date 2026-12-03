@@ -1,0 +1,1064 @@
+[
+ {
+  "id": "informatica03-01",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Sobre conceitos básicos de Internet, assinale a afirmativa correta.",
+  "options": [
+   "O SMTP é o protocolo usado para exibir as páginas Web no navegador.",
+   "A URL é um código de segurança usado para criptografar as senhas digitadas em sites.",
+   "O endereço IP é o nome, escrito em letras, que identifica um site, como www.exemplo.leg.br.",
+   "O HTTP é o protocolo usado para transferir páginas Web entre um servidor e um cliente, como o navegador."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A definição do HTTP está correta (Cartilha, p. 116). As demais trocam funções e categorias: o SMTP transporta mensagens de e-mail, não exibe páginas (p. 120); a URL indica a localização de um recurso na Internet, não é código de criptografia (p. 121); o endereço IP é uma sequência de números associada a cada computador conectado à Internet, e não o nome em letras do site (p. 114). Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Protocolos (HTTP)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 116",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "HTTP: protocolo usado para transferir páginas Web entre um servidor e um cliente (por exemplo, o navegador)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 120",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "SMTP (Simple Mail Transfer Protocol): protocolo responsável pelo transporte de mensagens de e-mail na Internet."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 121",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "URL: sequência de caracteres que indica a localização de um recurso na Internet."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 114",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Endereço IP: sequência de números associada a cada computador conectado à Internet."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-02",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Um servidor vai preencher, no portal da Câmara, um formulário com seus dados pessoais e quer confirmar que a conexão usa mecanismos de segurança. No endereço da página, ele deve verificar o uso do protocolo",
+  "options": [
+   "HTTP, que é a versão segura e criptografada do HTTPS.",
+   "SMTP, responsável por criptografar os formulários enviados pelos sites.",
+   "HTTPS, que combina o HTTP com mecanismos de segurança, como o SSL e o TLS.",
+   "DNS, responsável por criptografar as páginas antes de exibi-las."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O HTTPS combina o HTTP com mecanismos de segurança (SSL/TLS) para prover conexões seguras (Cartilha, p. 116), e o fascículo Redes recomenda usar o HTTPS nas conexões Web. A alternativa do HTTP inverte a relação: o seguro é o HTTPS. O SMTP transporta e-mail (p. 120), e o DNS traduz nomes de domínio (p. 114); nenhum dos dois criptografa páginas. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Protocolos (HTTPS)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 116",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "HTTPS: protocolo que combina o uso do HTTP com mecanismos de segurança, como o SSL e o TLS, a fim de prover conexões seguras."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Fascículo \"Redes\" da Cartilha de Segurança para Internet (CERT.br/NIC.br, 2017)",
+    "url": "https://nic.br/media/docs/publicacoes/13/fasciculo-redes.pdf",
+    "regra": "Utilize sempre aplicações e protocolos que ofereçam criptografia, como o HTTPS para conexões Web."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-03",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre conceitos de Internet.\nI. O DNS é o sistema de nomes de domínios, responsável pela tradução de nomes de máquinas e domínios para o endereço IP correspondente.\nII. O endereço IP é uma sequência de números associada a cada computador conectado à Internet.\nIII. O HTTPS é o protocolo responsável pelo transporte das mensagens de e-mail na Internet.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I e II reproduzem o glossário da Cartilha (DNS e endereço IP, p. 114). III está errada: quem transporta mensagens de e-mail é o SMTP (p. 120); o HTTPS é o HTTP com mecanismos de segurança para conexões Web (p. 116). Por isso A omite II, e C e D incluem a afirmativa III. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — DNS, IP e HTTPS",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 114",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "DNS: sistema de nomes de domínios, responsável pela tradução de nomes de máquinas/domínios para o endereço IP correspondente."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 114",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Endereço IP: sequência de números associada a cada computador conectado à Internet."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 116",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "HTTPS: protocolo que combina o uso do HTTP com mecanismos de segurança, como o SSL e o TLS, a fim de prover conexões seguras."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 120",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "SMTP (Simple Mail Transfer Protocol): protocolo responsável pelo transporte de mensagens de e-mail na Internet."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-04",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Assinale a afirmativa INCORRETA sobre conceitos de Internet.",
+  "options": [
+   "O endereço IP identifica apenas os servidores de correio eletrônico, e não os computadores dos usuários.",
+   "O endereço IP é uma sequência de números associada a cada computador conectado à Internet.",
+   "O HTTP é usado para transferir páginas Web entre um servidor e um cliente.",
+   "O SMTP é responsável pelo transporte de mensagens de e-mail na Internet."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A afirmativa incorreta impõe ao IP uma restrição falsa: o endereço IP é associado a cada computador conectado à Internet, não apenas a servidores de e-mail (Cartilha, p. 114). As outras três estão corretas: IP (p. 114), HTTP (p. 116) e SMTP (p. 120). Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Endereço IP",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 114",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Endereço IP: sequência de números associada a cada computador conectado à Internet."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 116",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "HTTP: protocolo usado para transferir páginas Web entre um servidor e um cliente (por exemplo, o navegador)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 120",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "SMTP (Simple Mail Transfer Protocol): protocolo responsável pelo transporte de mensagens de e-mail na Internet."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-05",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Na Internet, a sequência de caracteres que indica a localização de um recurso, como uma página ou um arquivo, é denominada",
+  "options": [
+   "Wi-Fi.",
+   "SMTP.",
+   "banda larga.",
+   "URL."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. URL é a sequência de caracteres que indica a localização de um recurso na Internet (Cartilha, p. 121). Wi-Fi é o nome genérico das redes sem fio 802.11 (p. 122); SMTP é o protocolo de transporte de e-mail (p. 120); banda larga é um tipo de conexão de maior capacidade (p. 112). Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — URL",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 121",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "URL: sequência de caracteres que indica a localização de um recurso na Internet."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 122",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Wi-Fi: marca registrada, genericamente usada para se referir a redes sem fio que utilizam qualquer um dos padrões 802.11."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 120",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "SMTP (Simple Mail Transfer Protocol): protocolo responsável pelo transporte de mensagens de e-mail na Internet."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 112",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Banda larga: tipo de conexão à rede com capacidade acima daquela conseguida, usualmente, em conexão discada via sistema telefônico."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-06",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Um servidor acessa o endereço https://www.exemplo.leg.br/transparencia. Sobre esse endereço, é correto afirmar que",
+  "options": [
+   "o trecho \".leg.br\" indica o protocolo usado para transferir a página.",
+   "o endereço completo é uma URL, e o trecho \"https\" indica um protocolo que combina o HTTP com mecanismos de segurança.",
+   "o trecho \"https\" identifica o órgão do Poder Legislativo dono do site.",
+   "o endereço é um endereço IP, pois todo endereço de site é uma sequência de números."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O endereço inteiro é uma URL, pois indica a localização de um recurso na Internet (Cartilha, p. 121), e começa pelo protocolo HTTPS, que é o HTTP com SSL/TLS (p. 116). O \".leg\" é domínio, que identifica órgãos do Poder Legislativo (Interlegis), não é protocolo; o \"https\" não identifica o dono do site; e o endereço IP é uma sequência de números (p. 114), o que não é o caso do endereço apresentado. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Partes de um endereço (URL)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 121",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "URL: sequência de caracteres que indica a localização de um recurso na Internet."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 116",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "HTTPS: protocolo que combina o uso do HTTP com mecanismos de segurança, como o SSL e o TLS, a fim de prover conexões seguras."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 114",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Endereço IP: sequência de números associada a cada computador conectado à Internet."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal / Programa Interlegis — página \"Domínio .leg\"",
+    "url": "https://www12.senado.leg.br/interlegis/produtos/dominio-leg",
+    "regra": "O domínio .leg identifica os órgãos do Poder Legislativo na internet; todos os órgãos do Poder Legislativo no Brasil podem (e devem) utilizá-lo."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-07",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "O domínio .leg, oferecido pelo Programa Interlegis, identifica na internet os órgãos do",
+  "options": [
+   "Poder Judiciário.",
+   "Poder Executivo municipal.",
+   "Poder Legislativo.",
+   "Ministério Público."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo a página do Interlegis (Senado Federal), o domínio .leg identifica os órgãos do Poder Legislativo na internet, e todos esses órgãos podem (e devem) utilizá-lo. Judiciário, Executivo e Ministério Público não são os destinatários desse domínio. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Domínio .leg",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal / Programa Interlegis — página \"Domínio .leg\"",
+    "url": "https://www12.senado.leg.br/interlegis/produtos/dominio-leg",
+    "regra": "O domínio .leg identifica os órgãos do Poder Legislativo na internet; todos os órgãos do Poder Legislativo no Brasil podem (e devem) utilizá-lo."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-08",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas a seguir.\nI. O domínio .leg identifica os órgãos do Poder Legislativo na internet.\nII. URL é a sequência de caracteres que indica a localização de um recurso na Internet.\nIII. O HTTP é a versão segura do HTTPS, pois acrescenta a ele mecanismos como o SSL e o TLS.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I está correta (página do Interlegis) e II também (Cartilha, p. 121). III inverte a relação: é o HTTPS que combina o HTTP com mecanismos de segurança, como SSL e TLS (p. 116). Assim, A e B omitem uma afirmativa correta, e D inclui a III. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — .leg, URL e HTTPS",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal / Programa Interlegis — página \"Domínio .leg\"",
+    "url": "https://www12.senado.leg.br/interlegis/produtos/dominio-leg",
+    "regra": "O domínio .leg identifica os órgãos do Poder Legislativo na internet; todos os órgãos do Poder Legislativo no Brasil podem (e devem) utilizá-lo."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 121",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "URL: sequência de caracteres que indica a localização de um recurso na Internet."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 116",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "HTTPS: protocolo que combina o uso do HTTP com mecanismos de segurança, como o SSL e o TLS, a fim de prover conexões seguras."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-09",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "A Câmara contratou uma conexão de banda larga para seus setores. Segundo o glossário da Cartilha de Segurança para Internet, banda larga é",
+  "options": [
+   "o tipo de conexão à rede com capacidade acima daquela conseguida, usualmente, em conexão discada via sistema telefônico.",
+   "a rede que funciona exclusivamente sem fio, por sinais de rádio.",
+   "o programa usado para acessar as páginas Web.",
+   "o protocolo usado para enviar mensagens de e-mail."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A definição está no glossário (Cartilha, p. 112). Banda larga fala da capacidade da conexão, não do meio: rede por sinais de rádio é a rede sem fio (p. 119); o programa que acessa páginas é o navegador, cliente do HTTP (p. 116); o protocolo de transporte de e-mail é o SMTP (p. 120). Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Banda larga",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 112",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Banda larga: tipo de conexão à rede com capacidade acima daquela conseguida, usualmente, em conexão discada via sistema telefônico."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 119",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Rede sem fio: rede que permite a conexão entre computadores e outros dispositivos por meio da transmissão e recepção de sinais de rádio."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 116",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "HTTP: protocolo usado para transferir páginas Web entre um servidor e um cliente (por exemplo, o navegador)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 120",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "SMTP (Simple Mail Transfer Protocol): protocolo responsável pelo transporte de mensagens de e-mail na Internet."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-10",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Sobre redes sem fio, assinale a afirmativa INCORRETA.",
+  "options": [
+   "A rede sem fio permite a conexão entre computadores e outros dispositivos por meio da transmissão e recepção de sinais de rádio.",
+   "A rede sem fio depende de cabos de fibra óptica ligando cada computador ao roteador.",
+   "O termo Wi-Fi é usado genericamente para se referir a redes sem fio que utilizam qualquer um dos padrões 802.11.",
+   "Na configuração da rede sem fio, recomenda-se o modo WPA2 de criptografia, evitando WPA e WEP."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A afirmativa incorreta contradiz a definição: a rede sem fio conecta os dispositivos por sinais de rádio, e não por cabos (Cartilha, p. 119). As outras estão corretas: rede sem fio (p. 119), Wi-Fi (p. 122) e a recomendação do WPA2 no fascículo Redes. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Redes sem fio",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 119",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Rede sem fio: rede que permite a conexão entre computadores e outros dispositivos por meio da transmissão e recepção de sinais de rádio."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 122",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Wi-Fi: marca registrada, genericamente usada para se referir a redes sem fio que utilizam qualquer um dos padrões 802.11."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Fascículo \"Redes\" da Cartilha de Segurança para Internet (CERT.br/NIC.br, 2017)",
+    "url": "https://nic.br/media/docs/publicacoes/13/fasciculo-redes.pdf",
+    "regra": "Configure o modo WPA2 de criptografia. Evite usar WPA e WEP."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-11",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Em um gabinete, um servidor comenta que \"o Wi-Fi está fora do ar\". Tecnicamente, o termo Wi-Fi corresponde",
+  "options": [
+   "ao aparelho físico que recebe o sinal da operadora de Internet.",
+   "ao protocolo de transporte de mensagens de e-mail.",
+   "à sequência de números que identifica cada computador conectado à Internet.",
+   "ao nome (marca registrada) usado genericamente para redes sem fio que utilizam qualquer um dos padrões 802.11."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Wi-Fi é marca registrada usada genericamente para redes sem fio 802.11 (Cartilha, p. 122): é tecnologia/rede, não equipamento. O aparelho é o roteador ou o modem de banda larga (fascículo Redes); o transporte de e-mail é do SMTP (p. 120); a sequência de números é o endereço IP (p. 114). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Wi-Fi",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 122",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Wi-Fi: marca registrada, genericamente usada para se referir a redes sem fio que utilizam qualquer um dos padrões 802.11."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 120",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "SMTP (Simple Mail Transfer Protocol): protocolo responsável pelo transporte de mensagens de e-mail na Internet."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 114",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Endereço IP: sequência de números associada a cada computador conectado à Internet."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-12",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Na sala de um vereador, um único equipamento recebe a conexão de banda larga e a disponibiliza para notebooks e celulares pela rede sem fio. Esse equipamento é o",
+  "options": [
+   "navegador.",
+   "endereço IP.",
+   "roteador.",
+   "SMTP."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Entre as opções, o único equipamento é o roteador; o fascículo Redes registra que o acesso costuma ser feito por meio de roteadores ou modems de banda larga. O navegador é programa (o cliente do HTTP, Cartilha p. 116); o endereço IP é uma sequência de números (p. 114); o SMTP é protocolo de e-mail (p. 120): nenhum deles é equipamento. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Roteador",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Fascículo \"Redes\" da Cartilha de Segurança para Internet (CERT.br/NIC.br, 2017)",
+    "url": "https://nic.br/media/docs/publicacoes/13/fasciculo-redes.pdf",
+    "regra": "O acesso residencial costuma ser feito por meio de roteadores ou modems de banda larga."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 116",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "HTTP: protocolo usado para transferir páginas Web entre um servidor e um cliente (por exemplo, o navegador)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 114",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Endereço IP: sequência de números associada a cada computador conectado à Internet."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 120",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "SMTP (Simple Mail Transfer Protocol): protocolo responsável pelo transporte de mensagens de e-mail na Internet."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-13",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Ao configurar a rede sem fio de um setor, o modo de criptografia recomendado pelo fascículo \"Redes\" da Cartilha de Segurança para Internet é o",
+  "options": [
+   "WEP.",
+   "WPA.",
+   "WPA2.",
+   "modo aberto, sem senha, para facilitar o acesso."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O fascículo manda configurar o modo WPA2 e evitar WPA e WEP. Rede aberta, sem criptografia, contraria a orientação. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Criptografia da rede sem fio",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Fascículo \"Redes\" da Cartilha de Segurança para Internet (CERT.br/NIC.br, 2017)",
+    "url": "https://nic.br/media/docs/publicacoes/13/fasciculo-redes.pdf",
+    "regra": "Configure o modo WPA2 de criptografia. Evite usar WPA e WEP."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-14",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Sobre o uso de redes Wi-Fi públicas, analise as afirmativas.\nI. A autenticação exigida em uma rede pública serve apenas para restringir os usuários e não garante que as informações trafegadas serão criptografadas.\nII. Recomenda-se permitir que os dispositivos se conectem automaticamente às redes públicas disponíveis.\nIII. Recomenda-se utilizar aplicações e protocolos que ofereçam criptografia, como o HTTPS para conexões Web.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I e III reproduzem as orientações do fascículo Redes. II contraria o fascículo, que recomenda NÃO permitir a conexão automática a redes públicas. A omite III, e B e C incluem a afirmativa II. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Wi-Fi público",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Fascículo \"Redes\" da Cartilha de Segurança para Internet (CERT.br/NIC.br, 2017)",
+    "url": "https://nic.br/media/docs/publicacoes/13/fasciculo-redes.pdf",
+    "regra": "Em redes públicas, a autenticação serve apenas para restringir os usuários e não garante que as informações trafegadas serão criptografadas; não permita que seus dispositivos conectem-se automaticamente a redes públicas; utilize sempre aplicações e protocolos que ofereçam criptografia, como o HTTPS para conexões Web."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-15",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "O programa que atua como cliente, recebendo as páginas Web transferidas de um servidor por meio do protocolo HTTP, é o",
+  "options": [
+   "navegador.",
+   "roteador.",
+   "DNS.",
+   "SMTP."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O glossário da Cartilha (p. 116) define o HTTP como o protocolo que transfere páginas Web entre um servidor e um cliente, \"por exemplo, o navegador\". Roteador é equipamento (fascículo Redes); o DNS traduz nomes de domínio para endereços IP (p. 114); o SMTP transporta e-mail (p. 120). Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Navegador e HTTP",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 116",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "HTTP: protocolo usado para transferir páginas Web entre um servidor e um cliente (por exemplo, o navegador)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 114",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "DNS: sistema de nomes de domínios, responsável pela tradução de nomes de máquinas/domínios para o endereço IP correspondente."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 120",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "SMTP (Simple Mail Transfer Protocol): protocolo responsável pelo transporte de mensagens de e-mail na Internet."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-16",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Sobre os protocolos usados na Internet, assinale a afirmativa correta.",
+  "options": [
+   "O HTTP é responsável pelo transporte de mensagens de e-mail, e o SMTP transfere páginas Web entre servidor e cliente.",
+   "O SMTP é responsável pelo transporte de mensagens de e-mail na Internet, e o HTTP transfere páginas Web entre servidor e cliente.",
+   "O SMTP e o HTTP são equipamentos que interligam os computadores de uma rede.",
+   "O HTTPS é a versão do SMTP usada para enviar e-mails criptografados."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A alternativa correta traz as duas definições do glossário (SMTP, p. 120; HTTP, p. 116). A outra troca as funções dos dois protocolos (pegadinha típica da banca); a terceira chama protocolos de equipamentos; e o HTTPS combina o HTTP, não o SMTP, com mecanismos de segurança (p. 116). Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Protocolos (SMTP × HTTP)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 120",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "SMTP (Simple Mail Transfer Protocol): protocolo responsável pelo transporte de mensagens de e-mail na Internet."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 116",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "HTTP: protocolo usado para transferir páginas Web entre um servidor e um cliente (por exemplo, o navegador)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 116",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "HTTPS: protocolo que combina o uso do HTTP com mecanismos de segurança, como o SSL e o TLS, a fim de prover conexões seguras."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-17",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Um servidor configurou sua conta de e-mail no programa de correio do computador do setor. As mensagens novas são transferidas para esse computador e, em seguida, eliminadas do serviço de e-mail, de modo que ele não as encontra mais ao consultar a conta pelo celular. Esse funcionamento é característico do protocolo",
+  "options": [
+   "IMAP.",
+   "HTTPS.",
+   "DNS.",
+   "POP."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Segundo o suporte da Microsoft (\"O que são IMAP e POP?\"), o POP transfere as mensagens novas para o computador e, depois disso, elas são eliminadas do serviço de e-mail, ficando acessíveis só naquele computador. O IMAP faz o contrário: lê as mensagens no próprio serviço e permite o acesso por vários dispositivos. HTTPS (conexões Web seguras) e DNS (tradução de nomes) não são protocolos de recebimento de e-mail. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Correio eletrônico (POP)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"O que são IMAP e POP?\"",
+    "url": "https://support.microsoft.com/pt-PT/Outlook/what-are-imap-and-pop",
+    "regra": "POP: contacta o serviço de e-mail e transfere as mensagens novas para o PC/Mac; depois de transferidas, são eliminadas do serviço de e-mail, ficando acessíveis só naquele computador."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"O que são IMAP e POP?\"",
+    "url": "https://support.microsoft.com/pt-PT/Outlook/what-are-imap-and-pop",
+    "regra": "IMAP: lê as mensagens diretamente no serviço de e-mail, sem guardá-las permanentemente no computador, o que permite consultar o correio a partir de vários dispositivos; só transfere a mensagem ao abri-la e não descarrega anexos automaticamente."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 116",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "HTTPS: protocolo que combina o uso do HTTP com mecanismos de segurança, como o SSL e o TLS, a fim de prover conexões seguras."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 114",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "DNS: sistema de nomes de domínios, responsável pela tradução de nomes de máquinas/domínios para o endereço IP correspondente."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-18",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Uma vereadora quer ler os mesmos e-mails no notebook, no celular e no computador do gabinete, mantendo as mensagens no serviço de e-mail. Ao configurar a conta em um programa de correio, o protocolo de recebimento indicado para essa situação é o",
+  "options": [
+   "IMAP.",
+   "POP.",
+   "SMTP.",
+   "HTTP."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O IMAP lê as mensagens diretamente no serviço de e-mail, sem guardá-las permanentemente no computador, e por isso permite consultar o correio a partir de vários dispositivos (suporte Microsoft, \"O que são IMAP e POP?\"). O POP transfere e elimina as mensagens do serviço, deixando-as num só computador. O SMTP é o protocolo de transporte/envio de e-mail (Cartilha, p. 120), e o HTTP transfere páginas Web (p. 116). Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Correio eletrônico (IMAP)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"O que são IMAP e POP?\"",
+    "url": "https://support.microsoft.com/pt-PT/Outlook/what-are-imap-and-pop",
+    "regra": "IMAP: lê as mensagens diretamente no serviço de e-mail, sem guardá-las permanentemente no computador, o que permite consultar o correio a partir de vários dispositivos; só transfere a mensagem ao abri-la e não descarrega anexos automaticamente."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"O que são IMAP e POP?\"",
+    "url": "https://support.microsoft.com/pt-PT/Outlook/what-are-imap-and-pop",
+    "regra": "POP: contacta o serviço de e-mail e transfere as mensagens novas para o PC/Mac; depois de transferidas, são eliminadas do serviço de e-mail, ficando acessíveis só naquele computador."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 120",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "SMTP (Simple Mail Transfer Protocol): protocolo responsável pelo transporte de mensagens de e-mail na Internet."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 116",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "HTTP: protocolo usado para transferir páginas Web entre um servidor e um cliente (por exemplo, o navegador)."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-19",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre os protocolos de correio eletrônico.\nI. O SMTP é o protocolo responsável pelo transporte de mensagens de e-mail na Internet.\nII. No funcionamento do POP descrito pelo suporte da Microsoft, as mensagens novas são transferidas para o computador e, depois, eliminadas do serviço de e-mail.\nIII. O IMAP transfere automaticamente todos os anexos e elimina as mensagens do serviço de e-mail, deixando-as acessíveis em um único computador.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está no glossário da Cartilha (p. 120). II descreve o POP conforme o suporte da Microsoft. III está errada: o IMAP mantém as mensagens no serviço de e-mail, permite o acesso por vários dispositivos, só transfere a mensagem quando ela é aberta e não descarrega anexos automaticamente (a descrição de III mistura características do POP). B, C e D incluem a afirmativa III. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Correio eletrônico (SMTP, POP, IMAP)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 120",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "SMTP (Simple Mail Transfer Protocol): protocolo responsável pelo transporte de mensagens de e-mail na Internet."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"O que são IMAP e POP?\"",
+    "url": "https://support.microsoft.com/pt-PT/Outlook/what-are-imap-and-pop",
+    "regra": "POP: contacta o serviço de e-mail e transfere as mensagens novas para o PC/Mac; depois de transferidas, são eliminadas do serviço de e-mail, ficando acessíveis só naquele computador."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"O que são IMAP e POP?\"",
+    "url": "https://support.microsoft.com/pt-PT/Outlook/what-are-imap-and-pop",
+    "regra": "IMAP: lê as mensagens diretamente no serviço de e-mail, sem guardá-las permanentemente no computador, o que permite consultar o correio a partir de vários dispositivos; só transfere a mensagem ao abri-la e não descarrega anexos automaticamente."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-20",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "A secretaria de uma Câmara enviará, numa única mensagem, um convite a 60 cidadãos e não quer que cada destinatário veja os endereços dos demais. Para isso, os endereços devem ser inseridos no campo",
+  "options": [
+   "Para.",
+   "Cc.",
+   "Cco (cópia oculta).",
+   "Assunto."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo o suporte da Microsoft, quem está no campo Cco recebe uma cópia do e-mail, e as outras pessoas que recebem a mensagem não veem o endereço de quem está na linha Cco: é o recurso para manter a lista de destinatários privada. Endereços em Para e Cc não ficam ocultos, e o campo Assunto não é campo de destinatário. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Correio eletrônico (Cco)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Mostrar, ocultar e exibir o campo Bcc (cópia de carbono cego) no Outlook para Windows\"",
+    "url": "https://support.microsoft.com/pt-br/outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows",
+    "regra": "O destinatário inserido no campo Cco (cópia oculta) recebe uma cópia do e-mail, e as outras pessoas que recebem a mensagem não veem o endereço de quem está na linha Cco; serve para manter a lista de destinatários privada. O campo pode ser mostrado ou ocultado na mensagem."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-21",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Sobre o campo Cco (cópia oculta) de uma mensagem de e-mail no Outlook, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O destinatário colocado em Cco recebe uma cópia do e-mail.",
+   "As outras pessoas que recebem a mensagem não veem o endereço de quem está na linha Cco.",
+   "No Outlook para Windows, o campo Cco pode ser mostrado ou ocultado na janela da mensagem.",
+   "O destinatário colocado em Cco não recebe a mensagem; ele apenas fica registrado como observador oculto da conversa."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A afirmativa incorreta nega o que o suporte da Microsoft afirma: o destinatário em Cco recebe uma cópia do e-mail, apenas sem que seu endereço fique visível aos demais. As outras três estão de acordo com a página \"Mostrar, ocultar e exibir o campo Bcc\" (recebe cópia; os outros não veem o endereço; o campo pode ser mostrado ou ocultado). Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Correio eletrônico (Cco)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Mostrar, ocultar e exibir o campo Bcc (cópia de carbono cego) no Outlook para Windows\"",
+    "url": "https://support.microsoft.com/pt-br/outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows",
+    "regra": "O destinatário inserido no campo Cco (cópia oculta) recebe uma cópia do e-mail, e as outras pessoas que recebem a mensagem não veem o endereço de quem está na linha Cco; serve para manter a lista de destinatários privada. O campo pode ser mostrado ou ocultado na mensagem."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-22",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Os arquivos de um setor da Câmara passaram a ser guardados no OneDrive. Sobre esse recurso, é correto afirmar que ele",
+  "options": [
+   "é um protocolo de envio de mensagens de e-mail, semelhante ao SMTP.",
+   "é o serviço em nuvem da Microsoft que permite armazenar e proteger arquivos, compartilhá-los com outras pessoas e acessá-los a partir de qualquer um dos dispositivos do usuário.",
+   "é um dispositivo físico, como um pen drive, que precisa estar conectado ao computador para guardar os arquivos.",
+   "é o navegador padrão do Windows, usado para abrir páginas Web."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A definição está no suporte da Microsoft (\"O que é o OneDrive corporativo ou de estudante?\"): serviço em nuvem para armazenar, proteger, compartilhar e acessar arquivos de qualquer dispositivo. Não é protocolo de e-mail (esse papel é do SMTP, Cartilha p. 120), não é dispositivo físico (justamente guarda os arquivos na nuvem) e não é navegador. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Nuvem (OneDrive)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"O que é o OneDrive corporativo ou de estudante?\"",
+    "url": "https://support.microsoft.com/pt-br/office/introdu%C3%A7%C3%A3o-ao-onedrive-corporativo-ou-de-estudante-b30da4eb-ddd2-44b6-943b-e6fbfc6b8dde",
+    "regra": "O OneDrive é o serviço em nuvem da Microsoft que permite armazenar e proteger arquivos, compartilhá-los com outras pessoas (inclusive colegas, para colaborar em projetos) e acessá-los a partir de qualquer um dos dispositivos do usuário; a aplicação de sincronização sincroniza o OneDrive com o computador."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), glossário, p. 120",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "SMTP (Simple Mail Transfer Protocol): protocolo responsável pelo transporte de mensagens de e-mail na Internet."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-23",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "No OneDrive acessado pelo navegador, um servidor quer enviar (fazer o upload de) arquivos do computador para a nuvem. Segundo o suporte da Microsoft, ele deve selecionar a opção",
+  "options": [
+   "Carregar, escolher os arquivos e clicar em Abrir.",
+   "Excluir, escolher os arquivos e clicar em Abrir.",
+   "Restaurar versões anteriores.",
+   "Imprimir."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O suporte da Microsoft (\"Carregar e salvar arquivos e pastas no OneDrive\") orienta: selecione Carregar, escolha os arquivos e clique em Abrir. Excluir remove itens, Restaurar versões anteriores recupera versões de um arquivo que já está no OneDrive e Imprimir não envia nada para a nuvem. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Upload no OneDrive",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Carregar e salvar arquivos e pastas no OneDrive\"",
+    "url": "https://support.microsoft.com/pt-BR/onedrive/upload-and-save-files-and-folders-to-onedrive",
+    "regra": "No OneDrive pelo navegador, para carregar (fazer upload de) arquivos, seleciona-se Carregar, escolhem-se os arquivos e clica-se em Abrir; com o aplicativo de sincronização instalado, também é possível arrastar os arquivos para o OneDrive no painel de navegação do Explorador de Arquivos."
+   }
+  ]
+ },
+ {
+  "id": "informatica03-24",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Com o OneDrive, conforme a documentação de suporte da Microsoft, é possível realizar as ações a seguir, EXCETO:",
+  "options": [
+   "compartilhar arquivos e pastas com colegas para colaborar em projetos.",
+   "acessar os arquivos apenas no computador em que foram salvos pela primeira vez, sem possibilidade de acesso por outros dispositivos.",
+   "sincronizar o OneDrive com o computador por meio do aplicativo de sincronização.",
+   "carregar arquivos arrastando-os para o OneDrive no painel de navegação do Explorador de Arquivos, com o aplicativo de sincronização instalado."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O OneDrive permite acessar os arquivos a partir de qualquer um dos dispositivos do usuário (\"O que é o OneDrive corporativo ou de estudante?\"), então a restrição a um só computador é falsa. Compartilhar com colegas para colaborar e sincronizar com o computador estão na mesma página; arrastar os arquivos no Explorador de Arquivos está em \"Carregar e salvar arquivos e pastas no OneDrive\". Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes e Internet — Nuvem (OneDrive)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"O que é o OneDrive corporativo ou de estudante?\"",
+    "url": "https://support.microsoft.com/pt-br/office/introdu%C3%A7%C3%A3o-ao-onedrive-corporativo-ou-de-estudante-b30da4eb-ddd2-44b6-943b-e6fbfc6b8dde",
+    "regra": "O OneDrive é o serviço em nuvem da Microsoft que permite armazenar e proteger arquivos, compartilhá-los com outras pessoas (inclusive colegas, para colaborar em projetos) e acessá-los a partir de qualquer um dos dispositivos do usuário; a aplicação de sincronização sincroniza o OneDrive com o computador."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Carregar e salvar arquivos e pastas no OneDrive\"",
+    "url": "https://support.microsoft.com/pt-BR/onedrive/upload-and-save-files-and-folders-to-onedrive",
+    "regra": "No OneDrive pelo navegador, para carregar (fazer upload de) arquivos, seleciona-se Carregar, escolhem-se os arquivos e clica-se em Abrir; com o aplicativo de sincronização instalado, também é possível arrastar os arquivos para o OneDrive no painel de navegação do Explorador de Arquivos."
+   }
+  ]
+ }
+]

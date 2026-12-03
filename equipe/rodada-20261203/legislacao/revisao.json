@@ -1,0 +1,33 @@
+{
+ "aprovadas": [
+  "legislacao03-01",
+  "legislacao03-02",
+  "legislacao03-03",
+  "legislacao03-04",
+  "legislacao03-05",
+  "legislacao03-06",
+  "legislacao03-07",
+  "legislacao03-08",
+  "legislacao03-09",
+  "legislacao03-10",
+  "legislacao03-11",
+  "legislacao03-12",
+  "legislacao03-13",
+  "legislacao03-14",
+  "legislacao03-15",
+  "legislacao03-16",
+  "legislacao03-17",
+  "legislacao03-18",
+  "legislacao03-19",
+  "legislacao03-20",
+  "legislacao03-21",
+  "legislacao03-22",
+  "legislacao03-23",
+  "legislacao03-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "legislacao03-05": "Só a correta (D) vem com o número por extenso sem algarismo ('dois dias', como na lei), enquanto as erradas usam 'N (extenso)': pista de forma. Sugestão: 'D) 2 (dois) dias, a contar do ato de investidura.'",
+  "legislacao03-19": "Opcional: dizer no enunciado qual dos cônjuges recebe ou que o enteado vive às expensas do casal, para evitar recurso sobre o enteado ser 'equiparado' só em relação a Marcos (art. 212, p.ú.). O gabarito D não muda."
+ }
+}

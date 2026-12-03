@@ -1,0 +1,35 @@
+{
+ "aprovadas": [
+  "rlm03-01",
+  "rlm03-02",
+  "rlm03-03",
+  "rlm03-04",
+  "rlm03-05",
+  "rlm03-06",
+  "rlm03-07",
+  "rlm03-08",
+  "rlm03-09",
+  "rlm03-10",
+  "rlm03-11",
+  "rlm03-12",
+  "rlm03-13",
+  "rlm03-14",
+  "rlm03-15",
+  "rlm03-16",
+  "rlm03-17",
+  "rlm03-18",
+  "rlm03-19",
+  "rlm03-20",
+  "rlm03-21",
+  "rlm03-22",
+  "rlm03-23",
+  "rlm03-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "geral": "As 24 são diretas/caso prático; a ordem pedia ~1/5 INCORRETA/EXCETO e ~1/4 assertivas I–IV. Não é defeito de gabarito, mas o pacote não cobre esse formato.",
+  "rlm03-15": "Usa o mesmo cenário (7 servidores, trio = C(7,3)=35) da questão já existente no tópico; o ângulo é novo (diferença arranjo − combinação), por isso aprovada. Se quiser variar, trocar para 8 participantes (336 − 56 = 280).",
+  "rlm03-08": "Na explanation, a justificativa de C (36) ficou confusa ('esquece a restrição no trecho B→A ou o trecho inteiro'); sugerir: '36 = 12 · 3 conta só o trecho C→B da volta'.",
+  "rlm03-04": "Distrator A (72) explicado vagamente ('restringe demais'); opcional dizer 72 = 3 · 4! (fixa vogal e esquece uma posição)."
+ }
+}

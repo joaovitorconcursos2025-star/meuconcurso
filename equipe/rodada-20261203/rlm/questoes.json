@@ -1,0 +1,770 @@
+[
+ {
+  "id": "rlm03-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Para uma dinâmica de integração dos novos servidores da Câmara, foram contados todos os anagramas da palavra CRISTALINA. O número de anagramas dessa palavra é",
+  "options": [
+   "453.600",
+   "907.200",
+   "1.814.400",
+   "3.628.800"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. CRISTALINA tem 10 letras, com o I repetido 2 vezes e o A repetido 2 vezes (C, R, S, T, L e N aparecem uma vez). Permutação com repetição: 10!/(2!·2!) = 3.628.800/4 = 907.200. D (3.628.800 = 10!) esquece as repetições; C (1.814.400) divide só por uma delas; A (453.600) divide por 8, como se houvesse três letras repetidas. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Anagramas com letras repetidas",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "10*9*8*7*6*5*4*3*2*1/(2*1*2*1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Quantos anagramas distintos podem ser formados com as letras da palavra CAMARA?",
+  "options": [
+   "120",
+   "240",
+   "360",
+   "720"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. CAMARA tem 6 letras, com o A repetido 3 vezes (C, M e R aparecem uma vez). Permutação com repetição: 6!/3! = 720/6 = 120. D (720 = 6!) esquece a repetição; C (360 = 6!/2) e B (240 = 6!/3) dividem por um número errado: o divisor é 3! = 6, e não 2 nem 3. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Anagramas com letras repetidas",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6*5*4*3*2*1/(3*2*1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Considere os anagramas da palavra PAPEL que começam pela letra P. A quantidade desses anagramas é",
+  "options": [
+   "6",
+   "12",
+   "24",
+   "60"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Fixando um P na primeira posição, sobram A, P, E e L, quatro letras distintas, que permutam livremente: 4! = 24. Como sobrou apenas um P, não há mais repetição a descontar. D (60 = 5!/2!) é o total de anagramas de PAPEL, sem a restrição; B (12 = 4!/2!) divide pela repetição que já não existe; A (6 = 3!) fixa uma letra a mais. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Anagramas com restrição",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4*3*2*1"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Quantos anagramas da palavra SENADO começam por vogal?",
+  "options": [
+   "72",
+   "120",
+   "240",
+   "360"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. SENADO tem 6 letras distintas, com 3 vogais (E, A, O). A 1ª posição tem 3 escolhas, e as outras 5 letras permutam: 3 · 5! = 3 · 120 = 360. B (120 = 5!) esquece que a vogal inicial pode ser qualquer uma das três; C (240) usa 2 vogais; A (72) restringe demais as demais posições. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Anagramas com restrição",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3*5*4*3*2*1"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Com as letras da palavra LIMPEZA, quantos anagramas podem ser formados de modo que vogais e consoantes apareçam alternadas?",
+  "options": [
+   "36",
+   "72",
+   "144",
+   "288"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. LIMPEZA tem 7 letras distintas: 4 consoantes (L, M, P, Z) e 3 vogais (I, E, A). Com 4 consoantes e 3 vogais, a única alternância possível é C V C V C V C (começar por vogal exigiria 4 vogais). As consoantes permutam em 4! = 24 posições e as vogais em 3! = 6: 24 · 6 = 144. D (288) conta também o padrão que começa por vogal, que não existe aqui; B (72) e A (36) dividem por repetições que não há. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Anagramas com restrição",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4*3*2*1*3*2*1"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "O sistema de protocolo da Câmara exige senhas numéricas de 4 dígitos, todos distintos entre si, formadas com os algarismos de 0 a 9 (o zero pode ocupar a primeira posição). O número de senhas possíveis é",
+  "options": [
+   "210",
+   "5.040",
+   "6.561",
+   "10.000"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pelo princípio fundamental da contagem, com dígitos distintos e ordem importando (a senha 1234 é diferente de 4321): 10 · 9 · 8 · 7 = 5.040. D (10.000 = 10⁴) admite repetição; A (210 = C(10,4)) trata a senha como combinação, ignorando a ordem; C (6.561 = 9⁴) não corresponde à situação. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Princípio fundamental da contagem",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "10*9*8*7"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Os bens patrimoniais de um órgão recebem um código formado por 2 letras, escolhidas entre as 26 do alfabeto, seguidas de 3 algarismos, de 0 a 9. Letras e algarismos podem se repetir. Quantos códigos diferentes podem ser formados?",
+  "options": [
+   "67.600",
+   "468.000",
+   "676.000",
+   "6.760.000"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Com repetição permitida, cada posição é independente: 26 · 26 · 10 · 10 · 10 = 676 · 1.000 = 676.000. B (468.000 = 26 · 25 · 10 · 9 · 8) proíbe a repetição, contra o enunciado; A (67.600) usa só 2 algarismos; D (6.760.000) usa 4 algarismos. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Princípio fundamental da contagem",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "26*26*10*10*10"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Da cidade A à cidade B há 3 estradas, e da cidade B à cidade C há 4 estradas. Um motorista da Câmara irá de A até C, passando por B, e voltará de C até A, também passando por B, sem usar na volta nenhuma estrada já usada na ida. O número de trajetos possíveis (ida e volta) é",
+  "options": [
+   "12",
+   "24",
+   "36",
+   "72"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Ida: 3 · 4 = 12 trajetos. Volta: de C a B sobram 3 estradas (uma já foi usada) e de B a A sobram 2: 3 · 2 = 6. Total: 12 · 6 = 72. A (12) conta só a ida; C (36 = 3 · 4 · 3) esquece a restrição no trecho B→A ou o trecho inteiro; B (24) multiplica de forma incompleta. Se a volta pudesse repetir estradas, seriam 144. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Princípio fundamental da contagem",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3*4*3*2"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Um servidor dispõe de 4 camisas, 3 calças e 2 pares de sapatos, todos combináveis entre si. Usando uma camisa, uma calça e um par de sapatos, quantos trajes diferentes ele pode compor?",
+  "options": [
+   "24",
+   "36",
+   "48",
+   "72"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. As escolhas são sucessivas e independentes, então se multiplicam (princípio multiplicativo): 4 · 3 · 2 = 24. Somar (4 + 3 + 2 = 9) seria o erro clássico, e não está entre as opções; B (36), C (48) e D (72) multiplicam fatores a mais ou trocados (por exemplo, 4 · 3 · 3, 4 · 3 · 4, 4 · 3 · 6). Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Princípio fundamental da contagem",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4*3*2"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Utilizando apenas os algarismos 1, 2, 3, 4, 5, 6, 7, 8 e 9, quantos números pares de três algarismos distintos podem ser formados?",
+  "options": [
+   "224",
+   "252",
+   "336",
+   "504"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Comece pela restrição: o algarismo das unidades tem de ser par (2, 4, 6 ou 8): 4 opções. Restam 8 algarismos para a centena e 7 para a dezena: 4 · 8 · 7 = 224. D (504 = 9 · 8 · 7) ignora a exigência de ser par; C (336 = 8 · 7 · 6) e B (252) erram a contagem das posições. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Princípio fundamental da contagem",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4*8*7"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Uma Câmara tem 9 vereadores, dos quais 2 são líderes de bancada. Será eleita uma Mesa com presidente, vice-presidente e secretário, cargos distintos e ocupados por pessoas diferentes. O presidente deve ser um dos 2 líderes; os outros dois cargos podem ser ocupados por quaisquer dos vereadores restantes (inclusive o outro líder). O número de composições possíveis da Mesa é",
+  "options": [
+   "56",
+   "112",
+   "168",
+   "504"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Os cargos são distintos, então a ordem importa (arranjo). Presidente: 2 opções; vice: 8 restantes; secretário: 7. Total: 2 · 8 · 7 = 112. D (504 = 9 · 8 · 7) ignora a restrição do presidente; A (56 = 112/2) trata vice e secretário como se a ordem não importasse; C (168) não corresponde à restrição dada. Modelo: Prefeitura de Vermelho Novo/MG · Recepcionista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Arranjo com restrição",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Recepcionista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*8*7"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Uma comissão de 4 membros será formada a partir de 10 servidores, e a servidora Ana deve obrigatoriamente fazer parte dela. Quantas comissões diferentes podem ser formadas?",
+  "options": [
+   "56",
+   "84",
+   "126",
+   "210"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Comissão: a ordem não importa (combinação). Com Ana garantida, escolhem-se os outros 3 membros entre os 9 servidores restantes: C(9,3) = 9 · 8 · 7/(3 · 2 · 1) = 84. D (210 = C(10,4)) ignora a exigência; C (126 = C(9,4)) conta as comissões SEM Ana; A (56 = C(8,3)) exclui uma pessoa a mais. Modelo: Prefeitura de Vermelho Novo/MG · Recepcionista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Combinação com restrição",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Recepcionista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "9*8*7/(3*2*1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Um setor tem 6 servidores homens e 4 servidoras mulheres. Deseja-se formar uma comissão de 4 pessoas com pelo menos uma mulher. Quantas comissões diferentes atendem a essa condição?",
+  "options": [
+   "15",
+   "195",
+   "209",
+   "210"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pelo complementar: total de comissões de 4 entre 10, C(10,4) = 210, menos as comissões sem nenhuma mulher (só homens), C(6,4) = 15: 210 − 15 = 195. D (210) é o total, sem a condição; A (15) é justamente o caso excluído; C (209) subtrai só 1. Modelo: Prefeitura de Vermelho Novo/MG · Recepcionista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Combinação com \"pelo menos\"",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Recepcionista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "10*9*8*7/(4*3*2*1)-6*5*4*3/(4*3*2*1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "De um grupo de 5 mulheres e 7 homens, será escolhida uma comissão de 3 pessoas com exatamente 2 mulheres. O número de comissões possíveis é",
+  "options": [
+   "10",
+   "21",
+   "35",
+   "70"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Escolhem-se 2 mulheres entre 5, C(5,2) = 10, e 1 homem entre 7, 7 maneiras. Pelo princípio multiplicativo: 10 · 7 = 70. A (10) esquece o homem; B (21 = C(7,2)) e C (35 = C(7,3)) usam o grupo errado. Modelo: Prefeitura de Vermelho Novo/MG · Recepcionista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Combinação por casos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Recepcionista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "5*4/(2*1)*7"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Em um torneio interno com 7 servidores participantes, considere: (1) o número de pódios possíveis com 1º, 2º e 3º lugares; e (2) o número de trios que podem ser escolhidos para representar o órgão, sem distinção de posição. A diferença entre o número de pódios e o número de trios é",
+  "options": [
+   "35",
+   "140",
+   "175",
+   "210"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. No pódio a ordem importa (arranjo): A(7,3) = 7 · 6 · 5 = 210. No trio sem posições a ordem não importa (combinação): C(7,3) = 210/3! = 35. Diferença: 210 − 35 = 175. D (210) e A (35) são cada número isolado; B (140) não corresponde a nenhuma das contas. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Arranjo × combinação",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "7*6*5-7*6*5/(3*2*1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Cinco servidores, entre eles Ana e Bruno, vão se posicionar em fila para uma foto oficial. De quantas maneiras a fila pode ser organizada se Ana e Bruno devem ficar sempre lado a lado?",
+  "options": [
+   "48",
+   "96",
+   "120",
+   "240"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Trata-se o par Ana-Bruno como um bloco: são 4 elementos (o bloco e os outros 3), que permutam em 4! = 24 modos. Dentro do bloco, Ana e Bruno trocam de lugar: 2! = 2. Total: 24 · 2 = 48. C (120 = 5!) ignora a restrição; B (96) dobra indevidamente; D (240) não corresponde à situação. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Permutação com elementos juntos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4*3*2*1*2"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Em uma pilha de 12 processos, 3 são urgentes. Retirando-se um processo ao acaso, a probabilidade de que ele seja urgente é de",
+  "options": [
+   "3%",
+   "12%",
+   "20%",
+   "25%"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Probabilidade = casos favoráveis/casos possíveis = 3/12 = 1/4 = 25%. A (3%) confunde a quantidade com a porcentagem; C (20% = 3/15) soma urgentes ao total; B (12%) usa o total como percentual. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Probabilidade simples",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3/12*100"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Um dado comum, honesto, de seis faces, é lançado duas vezes. A probabilidade de que o número 6 apareça pelo menos uma vez é",
+  "options": [
+   "11/36",
+   "1/3",
+   "25/36",
+   "5/6"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pelo complementar: P(nenhum 6) = (5/6) · (5/6) = 25/36; logo P(pelo menos um 6) = 1 − 25/36 = 11/36. B (1/3 = 1/6 + 1/6) soma as probabilidades e conta duas vezes o caso (6, 6); C (25/36) é a probabilidade de não sair nenhum 6; D (5/6) é a de não sair 6 em um único lançamento. Modelo: Prefeitura de Vermelho Novo/MG · Recepcionista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Probabilidade complementar",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Recepcionista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1-(5/6)*(5/6)"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Uma urna contém 10 fichas: 6 azuis e 4 brancas. Retiram-se, ao acaso e sucessivamente, 2 fichas, sem reposição. A probabilidade de que as duas fichas tenham cores diferentes é",
+  "options": [
+   "4/15",
+   "12/25",
+   "8/15",
+   "3/5"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Há duas ordens possíveis: azul e depois branca, (6/10) · (4/9) = 24/90, ou branca e depois azul, (4/10) · (6/9) = 24/90. Somando: 48/90 = 8/15. A (4/15) esquece uma das ordens; B (12/25 = 2 · (6/10) · (4/10)) calcula como se houvesse reposição; D (3/5) é só a probabilidade de a primeira ficha ser azul. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Probabilidade sem reposição",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*(6/10)*(4/9)"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Em uma caixa há 12 crachás, dos quais 5 são de visitantes. Retiram-se ao acaso, sucessivamente e sem reposição, 2 crachás. A probabilidade de que ambos sejam de visitantes é",
+  "options": [
+   "5/33",
+   "25/144",
+   "5/12",
+   "5/11"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Eventos sucessivos sem reposição: na 1ª retirada, 5/12; na 2ª, restam 4 crachás de visitante entre 11: 4/11. Produto: 20/132 = 5/33. B (25/144 = (5/12)²) supõe reposição; C (5/12) considera só a 1ª retirada; D (5/11) mistura as duas retiradas. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Probabilidade sem reposição",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(5/12)*(4/11)"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Um setor tem 9 servidores, dos quais 4 são engenheiros. Dois deles serão sorteados para uma comissão. A probabilidade de que a comissão tenha pelo menos um engenheiro é",
+  "options": [
+   "1/6",
+   "4/9",
+   "5/9",
+   "13/18"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Total de duplas: C(9,2) = 36. Duplas sem engenheiro: C(5,2) = 10. Pelo complementar: 1 − 10/36 = 26/36 = 13/18. C (5/9 = 20/36) é a probabilidade de exatamente um engenheiro, esquecendo a dupla com dois (6/36); A (1/6 = 6/36) é a de dois engenheiros; B (4/9) é a de sortear um engenheiro em uma só escolha. Modelo: Prefeitura de Vermelho Novo/MG · Recepcionista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Probabilidade de \"pelo menos um\"",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Recepcionista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1-(5*4/(2*1))/(9*8/(2*1))"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Dois servidores, X e Y, faltam ao trabalho de forma independente: a probabilidade de X faltar em um dia é 10%, e a de Y faltar é 20%. A probabilidade de que, em determinado dia, nenhum dos dois falte é de",
+  "options": [
+   "70%",
+   "72%",
+   "80%",
+   "98%"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Eventos independentes: P(X não falta e Y não falta) = P(X não falta) · P(Y não falta) = 0,9 · 0,8 = 0,72 = 72%. A (70% = 100% − 10% − 20%) subtrai as probabilidades como se as faltas nunca ocorressem juntas; C (80%) considera só Y; D (98% = 1 − 0,1 · 0,2) é a probabilidade de os dois NÃO faltarem juntos. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Eventos independentes",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "0.9*0.8*100"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Em um órgão com 30 servidores, 18 são mulheres e, dessas, 12 têm pós-graduação. Sorteia-se um servidor e sabe-se que foi sorteada uma mulher. A probabilidade de que ela tenha pós-graduação é",
+  "options": [
+   "1/3",
+   "2/5",
+   "2/3",
+   "9/10"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Na probabilidade condicional, o espaço amostral se reduz ao que já se sabe: só as 18 mulheres. Favoráveis: 12. P = 12/18 = 2/3. B (2/5 = 12/30) usa o total de 30 servidores, ignorando a condição; A (1/3 = 6/18) é a probabilidade de NÃO ter pós-graduação; D não tem base na situação. Modelo: Prefeitura de Vermelho Novo/MG · Recepcionista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Probabilidade condicional",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Recepcionista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12/18"
+   }
+  ]
+ },
+ {
+  "id": "rlm03-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Um gabinete tem 40 processos: 25 são de recursos humanos (RH). Entre os 40, há 10 urgentes, dos quais 6 são de RH. Sorteia-se um processo e verifica-se que ele é urgente. A probabilidade de que seja de RH é",
+  "options": [
+   "3/20",
+   "6/25",
+   "2/5",
+   "3/5"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Dado que o processo é urgente, o espaço amostral passa a ser os 10 urgentes; os de RH entre eles são 6: P = 6/10 = 3/5. B (6/25) condiciona ao evento errado (RH em vez de urgente); A (3/20 = 6/40) é a probabilidade de ser urgente E de RH, sem a condição; C (2/5 = 4/10) é a de ser urgente e NÃO ser de RH. Modelo: Prefeitura de Vermelho Novo/MG · Recepcionista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória e probabilidade — Probabilidade condicional",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Recepcionista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6/10"
+   }
+  ]
+ }
+]

@@ -1,0 +1,35 @@
+{
+ "aprovadas": [
+  "tp03-01",
+  "tp03-02",
+  "tp03-03",
+  "tp03-04",
+  "tp03-05",
+  "tp03-06",
+  "tp03-07",
+  "tp03-08",
+  "tp03-09",
+  "tp03-10",
+  "tp03-11",
+  "tp03-12",
+  "tp03-13",
+  "tp03-14",
+  "tp03-15",
+  "tp03-16",
+  "tp03-17",
+  "tp03-18",
+  "tp03-19",
+  "tp03-20",
+  "tp03-21",
+  "tp03-22",
+  "tp03-23",
+  "tp03-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "tp03-05": "Cabe no item como controle de agenda (convocação de extraordinárias), mas é limítrofe com funcionamento do Plenário; manter o contexto de agenda no enunciado.",
+  "tp03-18": "Lei 13.460, art. 10 §2º veda exigências sobre os motivos de manifestações 'perante a ouvidoria'; o caso é de balcão. Sugere-se dizer que a reclamação é dirigida à ouvidoria do órgão (art. 10 caput).",
+  "tp03-20": "Cabe no item (planilha de controle de visitas técnicas do gabinete, tp3_4). Base em support.microsoft.com (fabricante), aceitável.",
+  "tp03-23": "Videoconferência: aceita como organização de reuniões e sistemas informatizados; limítrofe com funcionamento do Plenário."
+ }
+}

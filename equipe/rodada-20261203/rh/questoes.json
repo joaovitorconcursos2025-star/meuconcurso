@@ -1,0 +1,842 @@
+[
+ {
+  "id": "rh03-01",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_7",
+  "tipo": "abcd",
+  "text": "Na Câmara Municipal, a chefe do setor de pessoal percebe uma divergência entre dois servidores sobre a escala de férias e decide não tratar do assunto, adiando a conversa na expectativa de que a questão se resolva sozinha. No modelo de Thomas-Kilmann, que cruza assertividade e cooperação, esse comportamento corresponde ao estilo de",
+  "options": [
+   "competição, com alta assertividade e baixa cooperação.",
+   "evitação, com baixa assertividade e baixa cooperação.",
+   "acomodação, com baixa assertividade e alta cooperação.",
+   "compromisso, com assertividade e cooperação intermediárias."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. No modelo de Thomas-Kilmann, quem se afasta do conflito ou adia o seu tratamento não defende os próprios interesses (baixa assertividade) nem os do outro (baixa cooperação): é a evitação (ou fuga). A competição busca impor os próprios interesses; a acomodação cede ao outro, o que a chefe não fez; o compromisso exige que cada lado abra mão de parte do que quer, e não houve negociação alguma. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Conflitos: estilos de Thomas-Kilmann",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Literatura: Thomas & Kilmann, Thomas-Kilmann Conflict Mode Instrument; Robbins & Judge, Comportamento Organizacional (conceito consensual); referência oficial geral do tema: Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Thomas-Kilmann: cinco estilos definidos por assertividade × cooperação; evitação = baixa assertividade e baixa cooperação (retirar-se ou adiar o conflito); competição = alta assertividade/baixa cooperação; acomodação = baixa assertividade/alta cooperação; compromisso = intermediário em ambos."
+   }
+  ]
+ },
+ {
+  "id": "rh03-02",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_7",
+  "tipo": "abcd",
+  "text": "Relacione os estilos de administração de conflitos às respectivas descrições.\n1. Colaboração\n2. Competição\n3. Compromisso\n( ) Uma das partes procura satisfazer os próprios interesses, independentemente do impacto sobre a outra.\n( ) As partes buscam uma solução que satisfaça plenamente os interesses de ambas.\n( ) Cada parte abre mão de algo, chegando a uma solução que atende apenas parcialmente aos dois lados.\nA sequência está correta em",
+  "options": [
+   "1, 2, 3.",
+   "3, 1, 2.",
+   "1, 3, 2.",
+   "2, 1, 3."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Competição (2): busca dos próprios interesses sem considerar o outro. Colaboração (1): solução em que ambos os lados saem plenamente satisfeitos (ganha-ganha). Compromisso (3): concessões mútuas, satisfação parcial. As demais sequências trocam a competição pela colaboração ou pelo compromisso. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Conflitos: estilos de administração",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Literatura: Thomas & Kilmann; Robbins & Judge, Comportamento Organizacional (conceito consensual); referência oficial geral do tema: Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Competição = satisfazer os próprios interesses sem considerar o impacto sobre o outro; colaboração = satisfazer plenamente os interesses de todas as partes; compromisso = cada parte abre mão de algo e a satisfação é parcial."
+   }
+  ]
+ },
+ {
+  "id": "rh03-03",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_7",
+  "tipo": "abcd",
+  "text": "Segundo Robbins e Judge, os conflitos podem ser de tarefa, de relacionamento ou de processo. Na comissão que organiza um evento da Câmara, dois servidores discordam sobre quem deve ficar responsável por cada etapa e sobre como dividir o trabalho entre eles. Esse conflito é classificado como de",
+  "options": [
+   "tarefa, pois diz respeito ao conteúdo e às metas do trabalho.",
+   "relacionamento, pois toda discordância entre duas pessoas é interpessoal.",
+   "processo, pois diz respeito à maneira de realizar o trabalho, incluindo a atribuição de responsabilidades.",
+   "tarefa, pois envolve a definição do que o evento deve alcançar."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Robbins e Judge: conflito de tarefa trata do conteúdo e dos objetivos do trabalho; de relacionamento, das relações interpessoais (antipatias, choques pessoais); de processo, de como o trabalho é feito (delegação de deveres e responsabilidades). Discutir quem faz cada etapa e como dividir o trabalho é conflito de processo. A e D descrevem conflito de tarefa (conteúdo/metas), que não é o caso; B erra ao dizer que toda discordância é de relacionamento — não há choque pessoal no enunciado. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Conflitos: tarefa, relacionamento e processo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Literatura: Robbins & Judge, Comportamento Organizacional (conceito consensual); referência oficial geral do tema: Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Tipos de conflito: tarefa (conteúdo e objetivos do trabalho), relacionamento (relações interpessoais) e processo (como o trabalho é realizado, inclusive a delegação de deveres e responsabilidades)."
+   }
+  ]
+ },
+ {
+  "id": "rh03-04",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_7",
+  "tipo": "abcd",
+  "text": "Em apostila da Enap sobre gestão de pessoas, são apresentados os três métodos de Mary Parker Follett para lidar com o conflito: dominação, compromisso e integração. O método da integração caracteriza-se por",
+  "options": [
+   "assegurar a vitória de um dos lados sobre o outro.",
+   "fazer com que as partes abram mão de alguma coisa ou cedam um pouco.",
+   "integrar os desejos das duas partes, de modo que ambos sejam preservados.",
+   "adiar a decisão até que uma autoridade superior intervenha."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A apostila (Enap, DGO, Módulo 5) define: dominação, quando há a vitória de um lado sobre o outro (A); compromisso, quando as partes abrem mão de alguma coisa ou cedem um pouco (B); integração, que envolve a integração de dois desejos que são preservados (C). D não é nenhum dos três métodos de Follett. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Conflitos: métodos de Follett",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Follett: dominação = vitória de um lado sobre o outro; compromisso = as partes abrem mão de alguma coisa ou cedem um pouco; integração = integração de dois desejos, que são preservados."
+   }
+  ]
+ },
+ {
+  "id": "rh03-05",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_7",
+  "tipo": "abcd",
+  "text": "Em apostila da Enap sobre gestão de pessoas, os conflitos são classificados, quanto ao grau de manifestação, em latentes, percebidos, sentidos e manifestos. O conflito que já foi declarado, é percebido pelas partes e influencia o ambiente é o conflito",
+  "options": [
+   "latente.",
+   "percebido.",
+   "sentido.",
+   "manifesto."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A apostila da Enap (DGO, Módulo 5) descreve os conflitos manifestos como declarados, percebidos e influentes no ambiente. O latente ainda não é declarado nem percebido; o percebido é reconhecido pelas partes, mas não declarado; o sentido já atinge as emoções das partes, sem ter sido manifestado. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Conflitos: grau de manifestação",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Quanto ao grau de manifestação: conflitos latentes, percebidos, sentidos e manifestos; manifestos = declarados, percebidos e influentes no ambiente."
+   }
+  ]
+ },
+ {
+  "id": "rh03-06",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_2",
+  "tipo": "abcd",
+  "text": "O diretor administrativo de uma Câmara estabelece metas claras para cada servidor, concede o reconhecimento e as vantagens previstas quando as metas são cumpridas e intervém apenas quando identifica desvios em relação ao padrão. Esse comportamento é característico da liderança",
+  "options": [
+   "transformacional.",
+   "carismática.",
+   "servidora.",
+   "transacional."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A liderança transacional (Burns; Bass) orienta os seguidores pela definição de metas e pela troca de recompensas por desempenho (recompensa contingente), com intervenção quando há desvio do padrão (administração por exceção). A transformacional inspira os seguidores a transcender os interesses próprios, com estímulo intelectual e atenção individual; a carismática apoia-se na visão e na atração pessoal do líder; a servidora coloca o crescimento das pessoas em primeiro lugar — nenhuma delas se define pela troca recompensa × meta. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Liderança transacional",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Literatura: Bass; Robbins & Judge, Comportamento Organizacional (conceito consensual); referência oficial geral do tema: Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Liderança transacional: estabelece metas e papéis, troca recompensas por esforço e desempenho (recompensa contingente) e intervém quando há desvios (administração por exceção)."
+   }
+  ]
+ },
+ {
+  "id": "rh03-07",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_2",
+  "tipo": "abcd",
+  "text": "Na teoria de Bernard Bass, a liderança transformacional manifesta-se por meio dos componentes listados a seguir, EXCETO:",
+  "options": [
+   "influência idealizada, em que o líder transmite visão e senso de missão e conquista respeito e confiança.",
+   "motivação inspiradora, em que o líder comunica expectativas elevadas e usa símbolos para concentrar esforços.",
+   "estimulação intelectual, em que o líder promove a inteligência, a racionalidade e a solução cuidadosa de problemas.",
+   "recompensa contingente, em que o líder negocia a troca de recompensas por esforço e bom desempenho."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Os componentes da liderança transformacional em Bass são influência idealizada (carisma), motivação inspiradora, estimulação intelectual e consideração individualizada. A recompensa contingente — troca de recompensas por esforço e desempenho — é característica da liderança transacional, por isso é a exceção. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Liderança transformacional",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Literatura: Bass; Robbins & Judge, Comportamento Organizacional (conceito consensual); referência oficial geral do tema: Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Transformacional: influência idealizada, motivação inspiradora, estimulação intelectual e consideração individualizada. Recompensa contingente e administração por exceção são da liderança transacional."
+   }
+  ]
+ },
+ {
+  "id": "rh03-08",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_2",
+  "tipo": "abcd",
+  "text": "Na liderança situacional de Hersey e Blanchard, um servidor recém-chegado ao setor de pessoal está motivado e disposto a aprender, mas ainda não domina as rotinas da folha de pagamento. Para esse nível de maturidade dos liderados, o estilo indicado ao líder é",
+  "options": [
+   "determinar: alto comportamento de tarefa e baixo comportamento de relacionamento.",
+   "persuadir: alto comportamento de tarefa e alto comportamento de relacionamento.",
+   "compartilhar: baixo comportamento de tarefa e alto comportamento de relacionamento.",
+   "delegar: baixo comportamento de tarefa e baixo comportamento de relacionamento."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Hersey e Blanchard: liderado sem capacidade e sem disposição (M1) → determinar; sem capacidade, mas disposto (M2) → persuadir (vender), com muita orientação para a tarefa e muito apoio; capaz, mas inseguro ou pouco disposto (M3) → compartilhar; capaz e disposto (M4) → delegar. O servidor do caso está disposto, mas ainda não é capaz: M2, estilo persuadir. Determinar seria para quem também não tem disposição; compartilhar e delegar supõem que ele já domine a tarefa. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Liderança situacional",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Literatura: Hersey & Blanchard, Psicologia para administradores (conceito consensual); referência oficial geral do tema: Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Liderança situacional: M1 (incapaz e não disposto) → determinar; M2 (incapaz, mas disposto) → persuadir (alta tarefa, alto relacionamento); M3 (capaz, mas não disposto/inseguro) → compartilhar; M4 (capaz e disposto) → delegar."
+   }
+  ]
+ },
+ {
+  "id": "rh03-09",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_2",
+  "tipo": "abcd",
+  "text": "Material didático sobre liderança e comunicação, disponível no repositório da Enap, apresenta a liderança servidora formulada por Robert Greenleaf. Entre as características do líder servidor ali relacionadas está",
+  "options": [
+   "procurar convencer as outras pessoas em vez de forçá-las a fazer alguma coisa.",
+   "centralizar as decisões para garantir rapidez e evitar divergências na equipe.",
+   "trocar recompensas por resultados, intervindo somente quando houver desvio do padrão.",
+   "manter distância da equipe para preservar a autoridade formal do cargo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O material da Enap lista dez características do líder servidor (Greenleaf): escuta, empatia, cura, conscientização, persuasão, conceitualização, previsibilidade, stewardship, compromisso com o crescimento das pessoas e construção de comunidades; ao tratar da persuasão, diz que o líder procura convencer as pessoas em vez de forçá-las. B e D são posturas autocráticas, contrárias à escuta e à construção de comunidade; C descreve a liderança transacional. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Liderança servidora",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Liderança e Comunicação (slides do curso 'O Líder Servidor'), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/3725/1/03.Slides%20Lideranc%cc%a7a%20e%20Comunicac%cc%a7a%cc%83o.pdf",
+    "regra": "Liderança servidora (Greenleaf): escuta, empatia, cura, conscientização, persuasão (procurar convencer outras pessoas em vez de forçá-las a fazer alguma coisa), conceitualização, previsibilidade, stewardship, compromisso com o crescimento das pessoas e construção de comunidades."
+   }
+  ]
+ },
+ {
+  "id": "rh03-10",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_8",
+  "tipo": "abcd",
+  "text": "Considere as afirmativas a seguir sobre clima e cultura organizacional, conforme apostila de gestão de pessoas da Enap.\nI. O clima organizacional é a percepção coletiva que as pessoas têm da organização e de sua cultura.\nII. A cultura organizacional é o conjunto de valores, princípios, práticas, comportamentos e padrões formais e informais.\nIII. O clima é mais estável que a cultura, pois a cultura se altera a cada mudança de gestão.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I e II reproduzem as definições da apostila da Enap (DGO, Módulo 5): clima é a percepção coletiva que as pessoas têm da organização e de sua cultura; cultura é o conjunto de valores, princípios, práticas, comportamentos e padrões formais e informais. III inverte a relação: o clima é construído com base na cultura e é menos estável que ela. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Clima × cultura organizacional",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Clima = percepção coletiva que as pessoas têm da organização e de sua cultura; cultura = conjunto de valores, princípios, práticas, comportamentos e padrões formais e informais; o clima é construído com base na cultura e é menos estável que ela."
+   }
+  ]
+ },
+ {
+  "id": "rh03-11",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_8",
+  "tipo": "abcd",
+  "text": "Numa Câmara Municipal, quase todas as decisões administrativas dependem de uma figura central, o presidente; as regras formais pesam pouco diante da confiança pessoal e da proximidade com essa figura, e a influência se irradia a partir do centro. Segundo a tipologia de Charles Handy, esse quadro descreve a cultura",
+  "options": [
+   "do poder.",
+   "de função (de papéis).",
+   "de tarefa.",
+   "de pessoa."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Na tipologia de Handy, a cultura do poder (simbolizada por Zeus e pela teia de aranha) gira em torno de uma figura central de quem emana a influência, com poucas regras e muita confiança pessoal. A cultura de função (Apolo) apoia-se em regras, procedimentos e descrições de cargo; a de tarefa (Atena), em projetos e na competência técnica das equipes; a de pessoa (Dionísio) existe para servir aos indivíduos que a compõem. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Cultura organizacional: tipologia de Handy",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Literatura: Charles Handy, Os deuses da administração; Reinaldo Dias, Cultura organizacional (conceito consensual); referência oficial geral do tema: Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Handy: cultura do poder = figura central da qual irradia a influência, poucas regras, confiança pessoal; cultura de função = regras e procedimentos; cultura de tarefa = projetos e competência; cultura de pessoa = organização a serviço dos indivíduos."
+   }
+  ]
+ },
+ {
+  "id": "rh03-12",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_8",
+  "tipo": "abcd",
+  "text": "A pesquisa de clima organizacional, aplicada periodicamente por muitas organizações públicas, tem como finalidade principal",
+  "options": [
+   "levantar a percepção dos servidores sobre o ambiente de trabalho, identificando pontos de insatisfação para orientar ações de melhoria.",
+   "avaliar o desempenho individual de cada servidor para fins de progressão na carreira.",
+   "medir a produtividade de cada unidade administrativa por meio de indicadores de produção.",
+   "identificar os servidores autores de reclamações, para a aplicação de medidas disciplinares."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Se o clima é a percepção coletiva que as pessoas têm da organização (Enap, DGO, Módulo 5), a pesquisa de clima é o instrumento que levanta essa percepção para diagnosticar insatisfações e orientar ações de melhoria. Avaliar desempenho individual (B) é função da avaliação de desempenho; medir produção (C) é controle de indicadores; D contraria a lógica da pesquisa, que é coletiva e normalmente anônima. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Pesquisa de clima organizacional",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap; Chiavenato, Gestão de Pessoas",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Clima organizacional = percepção coletiva das pessoas sobre a organização; a pesquisa de clima levanta essa percepção (em geral por questionário anônimo) para diagnosticar problemas e orientar melhorias."
+   }
+  ]
+ },
+ {
+  "id": "rh03-13",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_3",
+  "tipo": "abcd",
+  "text": "Sobre a negociação baseada em princípios, desenvolvida no Projeto de Negociação de Harvard e apresentada em apostila da Enap, analise as afirmativas.\nI. É apresentada como uma alternativa à barganha posicional.\nII. Opera em dois níveis: o da substância e o do processo.\nIII. Recomenda que cada parte fixe uma posição inicial firme e só faça concessões em troca de concessões equivalentes.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A apostila da Enap (DGO, Módulo 5) apresenta a negociação baseada em princípios como alternativa à barganha posicional, operando em dois níveis (substância e processo) — I e II corretas. III descreve justamente a barganha posicional (posições firmes e troca de concessões), que o método de Harvard procura substituir pela atenção aos interesses e a critérios objetivos. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Negociação baseada em princípios",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap; Fisher, Ury & Patton, Como chegar ao sim",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Negociação baseada em princípios (Harvard): alternativa à barganha posicional; opera em dois níveis (substância e processo) e quatro elementos (pessoas, interesses, opções e critérios)."
+   }
+  ]
+ },
+ {
+  "id": "rh03-14",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_3",
+  "tipo": "abcd",
+  "text": "Segundo apostila da Enap sobre gestão de pessoas, o negociador de estilo afável",
+  "options": [
+   "encara qualquer situação como uma disputa de vontades e tende a provocar reação igualmente áspera.",
+   "evita conflitos e faz concessões rapidamente, podendo sentir-se frustrado depois.",
+   "separa as pessoas do problema e concentra-se nos interesses, como propõe o método de Harvard.",
+   "recusa qualquer concessão até que a outra parte aceite integralmente a sua proposta."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A apostila (Enap, DGO, Módulo 5) descreve o negociador afável como quem evita conflitos e faz concessões rapidamente, podendo sentir-se frustrado depois. A descreve o negociador áspero; C, a negociação baseada em princípios; D, uma postura posicional rígida, oposta à afável. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Negociação: estilos de negociador",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Negociador afável: evita conflitos e faz concessões rapidamente, podendo sentir-se frustrado; negociador áspero: encara qualquer situação como disputa de vontades e tende a provocar reação igualmente áspera."
+   }
+  ]
+ },
+ {
+  "id": "rh03-15",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_3",
+  "tipo": "abcd",
+  "text": "Segundo Acuff, citado em apostila da Enap sobre gestão de pessoas, o processo de negociação passa por estágios. Assinale a alternativa que os apresenta na ordem correta.",
+  "options": [
+   "Orientação e busca dos fatos; resistência; reformulação das estratégias; barganha e tomada de decisões; acordo; acompanhamento.",
+   "Orientação e busca dos fatos; barganha e tomada de decisões; resistência; reformulação das estratégias; acordo; acompanhamento.",
+   "Resistência; orientação e busca dos fatos; reformulação das estratégias; barganha e tomada de decisões; acompanhamento; acordo.",
+   "Orientação e busca dos fatos; reformulação das estratégias; resistência; barganha e tomada de decisões; acordo; acompanhamento."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A apostila da Enap (DGO, Módulo 5), citando Acuff (1993, apud Martinelli, 2002), enumera: orientação e busca dos fatos; resistência; reformulação das estratégias; barganha e tomada de decisões; acordo; acompanhamento. B põe a barganha antes da resistência; C começa pela resistência e inverte acordo e acompanhamento; D põe a reformulação antes da resistência que a motiva. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Negociação: estágios",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Estágios da negociação (Acuff, apud Martinelli): orientação e busca dos fatos; resistência; reformulação das estratégias; barganha e tomada de decisões; acordo; acompanhamento."
+   }
+  ]
+ },
+ {
+  "id": "rh03-16",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_4",
+  "tipo": "abcd",
+  "text": "Segundo Robbins e Judge, a diversidade nas organizações pode ser de nível superficial ou de nível profundo. Numa equipe de servidores da Câmara, constituem exemplos de diversidade de nível profundo",
+  "options": [
+   "a idade e o gênero dos servidores.",
+   "a etnia e a deficiência física aparente.",
+   "os valores pessoais, a personalidade e as preferências de trabalho.",
+   "a faixa etária e a origem regional percebida pelo sotaque."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Para Robbins e Judge, a diversidade de nível superficial envolve características demográficas facilmente percebidas (idade, gênero, etnia, deficiência aparente), que podem gerar estereótipos; a de nível profundo envolve valores, personalidade e preferências de trabalho, que só se percebem com a convivência. A, B e D trazem apenas características superficiais. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Diversidade superficial × profunda",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Literatura: Robbins & Judge, Comportamento Organizacional (conceito consensual); referência oficial geral do tema: Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Diversidade de nível superficial = diferenças demográficas facilmente percebidas (idade, gênero, etnia, deficiência); de nível profundo = diferenças de valores, personalidade e preferências de trabalho."
+   }
+  ]
+ },
+ {
+  "id": "rh03-17",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_4",
+  "tipo": "abcd",
+  "text": "Segundo Robbins e Judge, à medida que os membros de uma equipe diversa passam a se conhecer melhor,",
+  "options": [
+   "as diferenças demográficas tendem a perder importância, e as diferenças de valores e de personalidade tendem a ganhar relevância.",
+   "as diferenças demográficas tornam-se cada vez mais importantes, e as de valores perdem relevância.",
+   "todas as diferenças desaparecem, e a equipe torna-se homogênea.",
+   "as diferenças de nível profundo deixam de influenciar o comportamento do grupo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Robbins e Judge observam que, com a convivência, as pessoas se preocupam menos com as diferenças demográficas (nível superficial) e mais com a semelhança ou a diferença de valores, personalidade e preferências (nível profundo). B inverte a relação; C e D negam a diversidade de nível profundo, que justamente ganha peso com o tempo. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Gestão da diversidade",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Literatura: Robbins & Judge, Comportamento Organizacional (conceito consensual); referência oficial geral do tema: Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Com a convivência, as diferenças de nível superficial (demográficas) perdem importância e as de nível profundo (valores, personalidade, preferências) passam a pesar mais nas relações da equipe."
+   }
+  ]
+ },
+ {
+  "id": "rh03-18",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_5",
+  "tipo": "abcd",
+  "text": "A gestão estratégica de pessoas, segundo a literatura da área, caracteriza-se por",
+  "options": [
+   "concentrar-se nas rotinas de folha de pagamento, frequência e registros funcionais.",
+   "restringir as decisões sobre pessoas à alta administração, sem participação dos gestores das demais unidades.",
+   "alinhar as políticas e práticas de gestão de pessoas aos objetivos e à estratégia da organização, desenvolvendo as competências de que ela precisa.",
+   "tratar a área de pessoas como órgão isolado, que define as suas metas independentemente do planejamento institucional."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Na gestão estratégica de pessoas (Chiavenato), as políticas de RH são integradas à estratégia: as pessoas e suas competências são alinhadas aos objetivos organizacionais, e a gestão de pessoas é responsabilidade compartilhada com os gestores de linha. A descreve o foco operacional do antigo departamento de pessoal; B restringe a participação à cúpula, o que contraria a responsabilidade de linha; D isola o RH do planejamento, o oposto do alinhamento estratégico. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Gestão estratégica de pessoas",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Literatura: Chiavenato, Gestão de Pessoas; Planejamento estratégico de gestão de pessoas (conceito consensual); referência oficial geral do tema: Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Gestão estratégica de pessoas: integra as políticas e práticas de RH à estratégia organizacional, alinha as competências das pessoas aos objetivos e envolve os gestores de linha (responsabilidade de linha, função de staff)."
+   }
+  ]
+ },
+ {
+  "id": "rh03-19",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_5",
+  "tipo": "abcd",
+  "text": "No mapa estratégico do Balanced Scorecard, de Kaplan e Norton, objetivos como capacitar servidores, desenvolver competências e melhorar o clima organizacional situam-se na perspectiva",
+  "options": [
+   "financeira.",
+   "do cliente.",
+   "dos processos internos.",
+   "do aprendizado e crescimento."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O Balanced Scorecard organiza os objetivos em quatro perspectivas: financeira, clientes, processos internos e aprendizado e crescimento. Esta última, base do mapa estratégico, reúne o capital humano (competências), o capital da informação e o capital organizacional (cultura, clima, liderança) — por isso capacitação e clima ficam nela. As demais perspectivas tratam de resultados financeiros, da relação com o cliente/cidadão e da eficiência dos processos. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Planejamento estratégico: mapa estratégico (BSC)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Literatura: Kaplan & Norton, Mapas estratégicos; Dessler, Administração de recursos humanos (conceito consensual); referência oficial geral do tema: Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "BSC: perspectivas financeira, do cliente, dos processos internos e do aprendizado e crescimento; esta última abrange competências das pessoas (capital humano), sistemas de informação e cultura/clima organizacional."
+   }
+  ]
+ },
+ {
+  "id": "rh03-20",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_6",
+  "tipo": "abcd",
+  "text": "Com base em material da Enap sobre liderança e comunicação, analise as afirmativas a seguir.\nI. O feedback é uma informação que permite à pessoa perceber se o seu desempenho atingiu ou não o padrão esperado.\nII. O feedback positivo serve para reforçar comportamentos desejados.\nIII. O feedback corretivo visa modificar um comportamento e inclui descrever esse comportamento e anunciar as suas consequências.\nIV. Para evitar constrangimento, o feedback corretivo deve limitar-se a apontar o erro, sem abrir espaço para sugestões ou para um acordo.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e III, apenas.",
+   "III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O material da Enap define feedback como informação que leva a pessoa a perceber se o desempenho atingiu ou não o padrão esperado (I); o positivo reforça comportamentos desejados (II); o corretivo visa modificar um comportamento e inclui descrever o comportamento, anunciar as consequências, relatar sentimentos, abrir espaço para sugestões e fechar um acordo (III). IV contraria o próprio roteiro do feedback corretivo, que prevê sugestões e acordo. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Competência interpessoal: feedback",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Liderança e Comunicação (slides do curso 'O Líder Servidor'), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/3725/1/03.Slides%20Lideranc%cc%a7a%20e%20Comunicac%cc%a7a%cc%83o.pdf",
+    "regra": "Feedback: informação que permite perceber se o desempenho atingiu o padrão esperado; positivo = reforça comportamentos desejados; corretivo = visa modificar comportamento: descrever o comportamento, anunciar consequências, relatar sentimentos, abrir espaço para sugestões e fechar acordo."
+   }
+  ]
+ },
+ {
+  "id": "rh03-21",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_6",
+  "tipo": "abcd",
+  "text": "Competência interpessoal é a habilidade de lidar eficazmente com as relações interpessoais, de forma adequada às necessidades de cada um e às exigências da situação. Entre as ações de um gestor de pessoas listadas a seguir, a que NÃO se relaciona ao desenvolvimento da competência interpessoal da equipe é",
+  "options": [
+   "promover oficinas de escuta ativa e de comunicação entre os servidores.",
+   "estimular a troca de feedback entre os membros da equipe.",
+   "oferecer curso técnico sobre as alterações da legislação previdenciária aplicável aos servidores.",
+   "realizar dinâmicas de grupo voltadas à percepção de si mesmo e dos outros."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Para Fela Moscovici, competência interpessoal é a habilidade de lidar eficazmente com relações interpessoais, e envolve percepção (de si, do outro e da situação) e habilidade de relacionamento — desenvolvida por escuta, feedback e vivências de grupo (A, B e D). O curso sobre legislação previdenciária desenvolve conhecimento técnico, não a competência interpessoal. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Competência interpessoal",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Literatura: Fela Moscovici, Desenvolvimento interpessoal (conceito consensual); referência oficial geral do tema: Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Competência interpessoal (Moscovici) = habilidade de lidar eficazmente com relações interpessoais, de forma adequada às necessidades de cada um e à situação; componentes: percepção e habilidade propriamente dita (comunicação, feedback)."
+   }
+  ]
+ },
+ {
+  "id": "rh03-22",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_6",
+  "tipo": "abcd",
+  "text": "Material da Enap sobre liderança e comunicação apresenta a Comunicação Não Violenta (CNV), de Marshall Rosenberg, como ferramenta das relações interpessoais. São componentes da CNV, EXCETO:",
+  "options": [
+   "observação.",
+   "sentimento.",
+   "necessidade.",
+   "julgamento."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O material da Enap lista os quatro componentes da CNV: observação, sentimento, necessidade e pedido. O julgamento não é componente; ao contrário, a CNV propõe observar sem avaliar ou julgar. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Competência interpessoal: comunicação não violenta",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Liderança e Comunicação (slides do curso 'O Líder Servidor'), repositório oficial da Enap; Rosenberg, Comunicação não violenta",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/3725/1/03.Slides%20Lideranc%cc%a7a%20e%20Comunicac%cc%a7a%cc%83o.pdf",
+    "regra": "CNV: quatro componentes — observação, sentimento, necessidade e pedido."
+   }
+  ]
+ },
+ {
+  "id": "rh03-23",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_1",
+  "tipo": "abcd",
+  "text": "Chiavenato organiza a gestão de pessoas em seis processos: agregar, aplicar, recompensar, desenvolver, manter e monitorar pessoas. O processo de aplicar pessoas abrange",
+  "options": [
+   "o recrutamento e a seleção.",
+   "o desenho de cargos e a avaliação do desempenho.",
+   "a remuneração, os benefícios e os incentivos.",
+   "o banco de dados e os sistemas de informações gerenciais."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Em Chiavenato, aplicar pessoas = desenhar as atividades (modelagem/desenho de cargos) e acompanhar o desempenho (avaliação do desempenho). Recrutamento e seleção (A) são agregar; remuneração, benefícios e incentivos (C) são recompensar; banco de dados e sistemas de informações gerenciais (D) são monitorar. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Processos de gestão de pessoas (Chiavenato)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Literatura: Chiavenato, Gestão de Pessoas (conceito consensual); referência oficial geral do tema: Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Seis processos de Chiavenato: agregar (recrutamento, seleção), aplicar (desenho de cargos, avaliação do desempenho), recompensar (remuneração, benefícios, incentivos), desenvolver (T&D), manter (higiene, segurança, QVT, relações) e monitorar (banco de dados, sistemas de informações gerenciais)."
+   }
+  ]
+ },
+ {
+  "id": "rh03-24",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_419",
+  "subtopicoRef": "ssub_top_419_1",
+  "tipo": "abcd",
+  "text": "Segundo apostila da Enap sobre gestão de pessoas, a gestão de pessoas é entendida como",
+  "options": [
+   "um conjunto de políticas e práticas que permitem conciliar as expectativas da organização e das pessoas, para que ambas possam realizá-las ao longo do tempo.",
+   "o setor responsável exclusivamente pelos registros funcionais e pela folha de pagamento.",
+   "uma atividade restrita ao departamento de recursos humanos, sem participação das chefias.",
+   "um sistema de controle de frequência e de aplicação de medidas disciplinares."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A apostila da Enap (DGO, Módulo 5) define gestão de pessoas como conjunto de políticas e práticas que permitem conciliar as expectativas entre a organização e as pessoas — concepção consagrada por Joel Dutra, que acrescenta: para que ambas possam realizá-las ao longo do tempo. B e D reduzem a gestão de pessoas a rotinas de departamento pessoal; C ignora que a gestão de pessoas é responsabilidade de linha, compartilhada com as chefias. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Recursos Humanos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134761/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-recursos-humanos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Conceito de gestão de pessoas",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Recursos Humanos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134761/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-recursos-humanos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Programa DGO, Módulo 5 – Gestão de Pessoas (apostila, 2014), repositório oficial da Enap; Dutra, Gestão de pessoas",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Gestão de pessoas = conjunto de políticas e práticas que permitem a conciliação de expectativas entre a organização e as pessoas, para que ambas possam realizá-las ao longo do tempo."
+   }
+  ]
+ }
+]

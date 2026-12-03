@@ -1,0 +1,37 @@
+# Revisor 1 · portugues · FASE 1 (às cegas)
+- 01: B (terr-). Sem dúvida.
+- 02: D (fal+á VT+sse DMT+mos DNP). A inverte DMT/DNP; única.
+- 03: A (INCORRETA: -s é desinência, não sufixo).
+- 04: C (vende- = radical+VT).
+- 05: C (I e II). "cafeteira" com -t- consoante de ligação é a lição escolar (Cegalla); III falsa.
+- 06: B (I, II, III).
+- 07: D (sufixo diminutivo).
+- 08: A (infeliz = prefixal; demais sufixais).
+- 09: D (lealdade = sufixal; demais prefixais).
+- 10: B (parassintética).
+- 11: C (desigualdade = prefixal e sufixal, não parassintética). Apedrejar parassintética é a lição corrente.
+- 12: A (debate, regressiva).
+- 13: C ("um não" substantivado).
+- 14: D (infelizmente = prefixal e sufixal; demais parassintéticos).
+- 15: A (I, II, III; IV falsa).
+- 16: B. Obs.: há gramáticos que tratam adv. em -mente como composição, mas nenhuma alternativa diz isso -> sem 2 defensáveis.
+- 17: A (justaposição).
+- 18: D (pernalta = aglutinação).
+- 19: B (INCORRETA: vinagre é aglutinação). C (sociologia hibridismo) correta.
+- 20: C (pernalta = aglutinação; demais justaposição). ATENÇÃO: repete a ideia da 18 (pernalta = aglutinação).
+- 21: B (I e II).
+- 22: A (onomatopeia).
+- 23: D (abreviação e sigla).
+- 24: C (prefixo e sufixo).
+
+# FASE 2 (conferência)
+- Gabarito às cegas x questoes.json: 24/24 coincidentes. Nenhuma correção em revisor.json.
+- confere_esteira.py: "24 questões · reprovadas 0 · gabarito A-D [6, 6, 6, 6]".
+- (a) Nenhuma questão com duas defensáveis ou nenhuma. Palavras da lista de evitar (embora, planalto, girassol, pontapé, boquiaberto, fidalgo) não aparecem. 05 (cafeteira -t-) e 16 (-mente) só têm leitura alternativa fora da gramática normativa / fora das alternativas.
+- (b) Regras corretas; MAS base.url = Decreto 6.583/2008 em todas, que só prova algo na 17 e 20 (Base XV). Ajuste sugerido (não veto: a ordem admite gramática citada com capítulo).
+- (c) Todas cabem em "estrutura e formação das palavras" (Quadro II). 24 (prefixo/sufixo) substituiu o molde de hífen — mais aderente ao item.
+- (d) Modelos: João Ramalho AA 2025 (caderno real listado) e Hemobrás 2025 (Estude Grátis, listado no arquivo de banca como formato). OK como formato.
+- (e) Nenhuma explanation cita "gabarito oficial" (grep = 0). Nada falso encontrado.
+- Repetição pernalta/vinagre: 18 e 20 = mesma palavra, mesma resposta (aglutinação) -> VETO da 20. 19 (vinagre) usa palavra diferente em formato INCORRETA: aceita. App já tem aglutinação (planalto/aguardente).
+- Repetição com app (5 em pt_morf): 02 (estudávamos -> falássemos), 12 (regressiva) e 13 (imprópria) seguem o que a ordem autorizou (palavra nova). 14 usa 'infelizmente', distrator da questão de parassintética do app -> ajuste sugerido. 19C repete 21-I (sociologia) -> ajuste.
+- Resultado: 23 aprovadas, 1 vetada (20).

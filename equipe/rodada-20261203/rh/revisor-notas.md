@@ -1,0 +1,33 @@
+# Revisor 4 · rh · FASE 1 (às cegas)
+- rh03-01: B (evitação). Sem dúvida.
+- rh03-02: D (2,1,3). Sem dúvida.
+- rh03-03: C (processo). Sem dúvida (Robbins).
+- rh03-04: C (integração). Sem dúvida (Follett).
+- rh03-05: D (manifesto). Sem dúvida (Chiavenato).
+- rh03-06: D (transacional). Sem dúvida.
+- rh03-07: D (recompensa contingente é transacional). Sem dúvida.
+- rh03-08: B (persuadir, M2). Sem dúvida.
+- rh03-09: A (persuasão, Greenleaf). Sem dúvida.
+- rh03-10: B (I e II; III inverte clima/cultura). Sem dúvida.
+- rh03-11: A (cultura do poder, Handy). Sem dúvida.
+- rh03-12: A. Sem dúvida.
+- rh03-13: C (I e II; III é barganha posicional). Sem dúvida.
+- rh03-14: B. Sem dúvida.
+- rh03-15: A (ordem de Acuff). Sem dúvida.
+- rh03-16: C (nível profundo). Sem dúvida.
+- rh03-17: A. Sem dúvida.
+- rh03-18: C. Sem dúvida.
+- rh03-19: D (aprendizado e crescimento). Sem dúvida.
+- rh03-20: B (I, II, III; IV falsa). Sem dúvida.
+- rh03-21: C (curso técnico previdenciário). Sem dúvida.
+- rh03-22: D (julgamento; CNV = observação, sentimento, necessidade, pedido). Sem dúvida.
+- rh03-23: B (desenho de cargos e avaliação de desempenho). Sem dúvida.
+- rh03-24: A. Sem dúvida.
+
+# FASE 2
+- confere_esteira: 24 questões · reprovadas 0 · gabarito A-D [6,6,6,6]. Acerto às cegas 24/24 (nenhuma divergência).
+- URL Enap DGO Mód. 5 aberta (WebFetch, 2 partes) + slides Enap Liderança e Comunicação.
+- Regra NA URL citada: 04 (Follett), 05 (latente/percebido/sentido/manifesto), 09 (Greenleaf, persuasão), 10 (clima/cultura, clima menos estável), 12 (pesquisa de clima), 13 (princípios × barganha posicional; substância/processo), 14 (afável), 15 (Acuff, ordem conferida), 18 (parcial), 20 (feedback, roteiro do corretivo), 22 (CNV), 24 (definição de GP).
+- Regra FORA da URL (base fraca, conceito consensual → aprovada): 01, 02, 03, 06, 07, 08, 11, 16, 17, 19, 21, 23.
+- Nenhuma questão de juízo/"mais adequada" nem classificação não consensual. Modelos: URLs de ARA 2025, COT 2024, CISBAF DP/RH 2025, todas no rh-mapa-itens.md. Nenhuma explanation cita "gabarito oficial".
+- Resultado: 24 aprovadas, 0 vetadas.

@@ -1,0 +1,33 @@
+# Revisor 4 · tp · FASE 1 (às cegas; RI conferido em equipe/fontes/regimento-interno.txt)
+- tp03-01: A (RI art. 143 caput). Sem dúvida.
+- tp03-02: B (art. 143 §1º). Sem dúvida.
+- tp03-03: A (art. 38 caput). Sem dúvida.
+- tp03-04: B (art. 180: assessoria de gabinete do Vereador). Sem dúvida.
+- tp03-05: B (art. 155: I e II certas; III errada, ausentes são cientificados por escrito em 24h). Sem dúvida.
+- tp03-06: C (art. 20 XXXV; art. 223 p.ú. "exclusivamente"). Sem dúvida.
+- tp03-07: A (art. 224 §2º e inc. I). Sem dúvida.
+- tp03-08: D (art. 224 §3º: presença obrigatória, desconto 3,33%). Sem dúvida.
+- tp03-09: C (art. 40 VIII, comunicar à Presidência). Sem dúvida.
+- tp03-10: A (art. 159). Sem dúvida (C falsa: art. 139 §1º; D falsa: p.ú. art. 159; B falsa: art. 158 §1º).
+- tp03-11: D (art. 136 §§3º-4º). Sem dúvida.
+- tp03-12: D (art. 222 §5º veda dia de reunião ordinária). Sem dúvida.
+- tp03-13: A (art. 152 §§1º-2º). Sem dúvida.
+- tp03-14: C (art. 136 §1º III-IV). Sem dúvida.
+- tp03-15: D (Lei 13.460, art. 5º II, de memória). Sem dúvida.
+- tp03-16: D (Lei 13.460, art. 5º IX). Sem dúvida.
+- tp03-17: C (art. 5º XIV: linguagem simples, evitando siglas e jargões). Sem dúvida.
+- tp03-18: B (I: art. 10 §4º; II falsa: §1º veda exigências sobre motivos; III: art. 11; IV: art. 10 §7º). Sem dúvida.
+- tp03-19: C (art. 16: 30 dias, prorrogável uma vez justificadamente). Sem dúvida.
+- tp03-20: C (SOMASE(intervalo critério; critério; intervalo soma)). Sem dúvida.
+- tp03-21: A (art. 20 IV). Sem dúvida.
+- tp03-22: B (I: art. 20 XVII; II: XXXIII; IV: art. 36 p.ú.; III falsa). Sem dúvida.
+- tp03-23: B (art. 136 §6º). Sem dúvida.
+- tp03-24: D (art. 2º §§1º-2º). Sem dúvida.
+
+# FASE 2
+- confere_esteira: 24 questões · reprovadas 0 · gabarito A-D [6,6,6,6]. Acerto às cegas 24/24.
+- confere.py (base convertida para [[lei, artigo, trecho]] + ausentes em /tmp/claude-0/-home-claude-meuconcurso/b5a61777-bdb5-53ce-898e-cdae7814d8e5/scratchpad/tp-confere.json): 18 questões de base "ri" (não 17: 01–14 e 21–24) · reprovadas 0.
+- Lei 13.460 conferida no Planalto (WebFetch): art. 5º I, II, III, V, IX, XI, XIV, XV; art. 10 §§2º, 4º, 7º; art. 11; art. 16. As 6 (tp03-15 a 19 e a regra de 17) confirmadas, numeração da base correta. Correção das minhas notas da fase 1: ordem de chegada é art. 5º III (não II); motivos é art. 10 §2º (não §1º). Respostas inalteradas.
+- Item 3: todas cabem (agenda, reuniões/audiências/eventos, atendimento, comunicação/relatórios/planilhas). Nenhuma de tramitação/votação pura. SOMASE contextualizada como planilha de controle do gabinete: cabe. 05 e 23 limítrofes, aprovadas.
+- Modelos: João Ramalho (137286, 137280, 137290) e Vermelho Novo (136766, 136760), todos no tp-rotinas-apoio-parlamentar.md; nenhuma explanation cita "gabarito oficial".
+- Resultado: 24 aprovadas, 0 vetadas.

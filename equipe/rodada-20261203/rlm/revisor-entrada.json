@@ -1,0 +1,242 @@
+[
+ {
+  "id": "rlm03-01",
+  "text": "Para uma dinâmica de integração dos novos servidores da Câmara, foram contados todos os anagramas da palavra CRISTALINA. O número de anagramas dessa palavra é",
+  "options": [
+   "453.600",
+   "907.200",
+   "1.814.400",
+   "3.628.800"
+  ]
+ },
+ {
+  "id": "rlm03-02",
+  "text": "Quantos anagramas distintos podem ser formados com as letras da palavra CAMARA?",
+  "options": [
+   "120",
+   "240",
+   "360",
+   "720"
+  ]
+ },
+ {
+  "id": "rlm03-03",
+  "text": "Considere os anagramas da palavra PAPEL que começam pela letra P. A quantidade desses anagramas é",
+  "options": [
+   "6",
+   "12",
+   "24",
+   "60"
+  ]
+ },
+ {
+  "id": "rlm03-04",
+  "text": "Quantos anagramas da palavra SENADO começam por vogal?",
+  "options": [
+   "72",
+   "120",
+   "240",
+   "360"
+  ]
+ },
+ {
+  "id": "rlm03-05",
+  "text": "Com as letras da palavra LIMPEZA, quantos anagramas podem ser formados de modo que vogais e consoantes apareçam alternadas?",
+  "options": [
+   "36",
+   "72",
+   "144",
+   "288"
+  ]
+ },
+ {
+  "id": "rlm03-06",
+  "text": "O sistema de protocolo da Câmara exige senhas numéricas de 4 dígitos, todos distintos entre si, formadas com os algarismos de 0 a 9 (o zero pode ocupar a primeira posição). O número de senhas possíveis é",
+  "options": [
+   "210",
+   "5.040",
+   "6.561",
+   "10.000"
+  ]
+ },
+ {
+  "id": "rlm03-07",
+  "text": "Os bens patrimoniais de um órgão recebem um código formado por 2 letras, escolhidas entre as 26 do alfabeto, seguidas de 3 algarismos, de 0 a 9. Letras e algarismos podem se repetir. Quantos códigos diferentes podem ser formados?",
+  "options": [
+   "67.600",
+   "468.000",
+   "676.000",
+   "6.760.000"
+  ]
+ },
+ {
+  "id": "rlm03-08",
+  "text": "Da cidade A à cidade B há 3 estradas, e da cidade B à cidade C há 4 estradas. Um motorista da Câmara irá de A até C, passando por B, e voltará de C até A, também passando por B, sem usar na volta nenhuma estrada já usada na ida. O número de trajetos possíveis (ida e volta) é",
+  "options": [
+   "12",
+   "24",
+   "36",
+   "72"
+  ]
+ },
+ {
+  "id": "rlm03-09",
+  "text": "Um servidor dispõe de 4 camisas, 3 calças e 2 pares de sapatos, todos combináveis entre si. Usando uma camisa, uma calça e um par de sapatos, quantos trajes diferentes ele pode compor?",
+  "options": [
+   "24",
+   "36",
+   "48",
+   "72"
+  ]
+ },
+ {
+  "id": "rlm03-10",
+  "text": "Utilizando apenas os algarismos 1, 2, 3, 4, 5, 6, 7, 8 e 9, quantos números pares de três algarismos distintos podem ser formados?",
+  "options": [
+   "224",
+   "252",
+   "336",
+   "504"
+  ]
+ },
+ {
+  "id": "rlm03-11",
+  "text": "Uma Câmara tem 9 vereadores, dos quais 2 são líderes de bancada. Será eleita uma Mesa com presidente, vice-presidente e secretário, cargos distintos e ocupados por pessoas diferentes. O presidente deve ser um dos 2 líderes; os outros dois cargos podem ser ocupados por quaisquer dos vereadores restantes (inclusive o outro líder). O número de composições possíveis da Mesa é",
+  "options": [
+   "56",
+   "112",
+   "168",
+   "504"
+  ]
+ },
+ {
+  "id": "rlm03-12",
+  "text": "Uma comissão de 4 membros será formada a partir de 10 servidores, e a servidora Ana deve obrigatoriamente fazer parte dela. Quantas comissões diferentes podem ser formadas?",
+  "options": [
+   "56",
+   "84",
+   "126",
+   "210"
+  ]
+ },
+ {
+  "id": "rlm03-13",
+  "text": "Um setor tem 6 servidores homens e 4 servidoras mulheres. Deseja-se formar uma comissão de 4 pessoas com pelo menos uma mulher. Quantas comissões diferentes atendem a essa condição?",
+  "options": [
+   "15",
+   "195",
+   "209",
+   "210"
+  ]
+ },
+ {
+  "id": "rlm03-14",
+  "text": "De um grupo de 5 mulheres e 7 homens, será escolhida uma comissão de 3 pessoas com exatamente 2 mulheres. O número de comissões possíveis é",
+  "options": [
+   "10",
+   "21",
+   "35",
+   "70"
+  ]
+ },
+ {
+  "id": "rlm03-15",
+  "text": "Em um torneio interno com 7 servidores participantes, considere: (1) o número de pódios possíveis com 1º, 2º e 3º lugares; e (2) o número de trios que podem ser escolhidos para representar o órgão, sem distinção de posição. A diferença entre o número de pódios e o número de trios é",
+  "options": [
+   "35",
+   "140",
+   "175",
+   "210"
+  ]
+ },
+ {
+  "id": "rlm03-16",
+  "text": "Cinco servidores, entre eles Ana e Bruno, vão se posicionar em fila para uma foto oficial. De quantas maneiras a fila pode ser organizada se Ana e Bruno devem ficar sempre lado a lado?",
+  "options": [
+   "48",
+   "96",
+   "120",
+   "240"
+  ]
+ },
+ {
+  "id": "rlm03-17",
+  "text": "Em uma pilha de 12 processos, 3 são urgentes. Retirando-se um processo ao acaso, a probabilidade de que ele seja urgente é de",
+  "options": [
+   "3%",
+   "12%",
+   "20%",
+   "25%"
+  ]
+ },
+ {
+  "id": "rlm03-18",
+  "text": "Um dado comum, honesto, de seis faces, é lançado duas vezes. A probabilidade de que o número 6 apareça pelo menos uma vez é",
+  "options": [
+   "11/36",
+   "1/3",
+   "25/36",
+   "5/6"
+  ]
+ },
+ {
+  "id": "rlm03-19",
+  "text": "Uma urna contém 10 fichas: 6 azuis e 4 brancas. Retiram-se, ao acaso e sucessivamente, 2 fichas, sem reposição. A probabilidade de que as duas fichas tenham cores diferentes é",
+  "options": [
+   "4/15",
+   "12/25",
+   "8/15",
+   "3/5"
+  ]
+ },
+ {
+  "id": "rlm03-20",
+  "text": "Em uma caixa há 12 crachás, dos quais 5 são de visitantes. Retiram-se ao acaso, sucessivamente e sem reposição, 2 crachás. A probabilidade de que ambos sejam de visitantes é",
+  "options": [
+   "5/33",
+   "25/144",
+   "5/12",
+   "5/11"
+  ]
+ },
+ {
+  "id": "rlm03-21",
+  "text": "Um setor tem 9 servidores, dos quais 4 são engenheiros. Dois deles serão sorteados para uma comissão. A probabilidade de que a comissão tenha pelo menos um engenheiro é",
+  "options": [
+   "1/6",
+   "4/9",
+   "5/9",
+   "13/18"
+  ]
+ },
+ {
+  "id": "rlm03-22",
+  "text": "Dois servidores, X e Y, faltam ao trabalho de forma independente: a probabilidade de X faltar em um dia é 10%, e a de Y faltar é 20%. A probabilidade de que, em determinado dia, nenhum dos dois falte é de",
+  "options": [
+   "70%",
+   "72%",
+   "80%",
+   "98%"
+  ]
+ },
+ {
+  "id": "rlm03-23",
+  "text": "Em um órgão com 30 servidores, 18 são mulheres e, dessas, 12 têm pós-graduação. Sorteia-se um servidor e sabe-se que foi sorteada uma mulher. A probabilidade de que ela tenha pós-graduação é",
+  "options": [
+   "1/3",
+   "2/5",
+   "2/3",
+   "9/10"
+  ]
+ },
+ {
+  "id": "rlm03-24",
+  "text": "Um gabinete tem 40 processos: 25 são de recursos humanos (RH). Entre os 40, há 10 urgentes, dos quais 6 são de RH. Sorteia-se um processo e verifica-se que ele é urgente. A probabilidade de que seja de RH é",
+  "options": [
+   "3/20",
+   "6/25",
+   "2/5",
+   "3/5"
+  ]
+ }
+]
