@@ -1,0 +1,770 @@
+[
+ {
+  "id": "rlm04-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Um carro oficial da Câmara Municipal percorreu 180 km entre a sede e a capital do Estado em 2 h 30 min, sem paradas. A velocidade média desse veículo no percurso foi de",
+  "options": [
+   "60 km/h",
+   "72 km/h",
+   "78 km/h",
+   "90 km/h"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Velocidade média = distância ÷ tempo. 2 h 30 min = 2,5 h (30 min é meia hora), logo 180 ÷ 2,5 = 72 km/h. A (60 km/h) corresponde a 3 h de viagem (180 ÷ 3). C (cerca de 78 km/h) é a pegadinha de ler 2 h 30 min como 2,30 h (180 ÷ 2,3 ≈ 78,3). D (90 km/h) corresponde a 2 h de viagem, desprezando os 30 minutos. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — velocidade média",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "180/2.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Sobre velocidade média e conversão de unidades, analise as afirmativas a seguir.\nI. 2 h 45 min correspondem a 2,75 h.\nII. Um veículo que mantém a velocidade média de 80 km/h durante 1 h 30 min percorre 100 km.\nIII. A velocidade de 25 m/s corresponde a 80 km/h.\nIV. Um motorista que vai de uma cidade a outra a 60 km/h e volta pelo mesmo caminho a 40 km/h faz o percurso total (ida e volta) com velocidade média de 50 km/h.\nQuantas afirmativas estão corretas?",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A (apenas uma: a I). I está correta: 45 min = 45/60 h = 0,75 h, então 2 h 45 min = 2,75 h. II está errada: 1 h 30 min = 1,5 h e 80 × 1,5 = 120 km, não 100 km. III está errada: para passar de m/s para km/h multiplica-se por 3,6, e 25 × 3,6 = 90 km/h. IV está errada: com trechos iguais (por exemplo, 120 km cada), o tempo total é 120/60 + 120/40 = 2 + 3 = 5 h para 240 km, ou seja, 48 km/h; a média aritmética (50 km/h) não vale porque o motorista passa mais tempo no trecho mais lento. Por isso B, C e D erram a contagem. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — velocidade média",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+0+0"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Um servidor viajou 90 km a 90 km/h e, em seguida, mais 90 km a 60 km/h. Considerando o percurso total de 180 km, a velocidade média da viagem foi de",
+  "options": [
+   "68 km/h",
+   "70 km/h",
+   "72 km/h",
+   "75 km/h"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Velocidade média = distância total ÷ tempo total. Tempo do 1º trecho: 90 ÷ 90 = 1 h; do 2º: 90 ÷ 60 = 1,5 h; total de 2,5 h. Logo 180 ÷ 2,5 = 72 km/h. D (75 km/h) é a pegadinha da média aritmética (90 + 60) ÷ 2, que não vale porque o tempo gasto em cada trecho é diferente. A (68 km/h) e B (70 km/h) não correspondem a 180 km em 2,5 h (dariam tempos de cerca de 2,65 h e 2,57 h). Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — velocidade média",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "180/(90/90+90/60)"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Um ciclista do programa municipal de mobilidade mantém velocidade constante de 10 m/s durante 30 minutos. A distância percorrida por ele nesse período é de",
+  "options": [
+   "18 km",
+   "30 km",
+   "36 km",
+   "300 km"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Converte-se m/s em km/h multiplicando por 3,6: 10 m/s = 36 km/h. Em 30 min (0,5 h), a distância é 36 × 0,5 = 18 km (ou, em metros: 10 m/s × 1.800 s = 18.000 m = 18 km). C (36 km) esquece que o tempo é meia hora e usa 1 h. B (30 km) e D (300 km) misturam unidades sem conversão (10 × 30 = 300, sem passar minutos para segundos). Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — velocidade média",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "10*3.6*0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Uma van da Prefeitura percorreu 238 km com velocidade média de 85 km/h. O tempo gasto nesse percurso, em minutos, foi de",
+  "options": [
+   "128 minutos",
+   "148 minutos",
+   "158 minutos",
+   "168 minutos"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Tempo = distância ÷ velocidade: 238 ÷ 85 = 2,8 h. Como 0,8 h = 0,8 × 60 = 48 min, o tempo é 2 h 48 min = 120 + 48 = 168 minutos. A (128 min) é a pegadinha de ler 2,8 h como 2 h 8 min. B (148 min) e C (158 min) não correspondem a 2,8 h (seriam cerca de 2,47 h e 2,63 h). Modelo de formato: na mesma prova, a banca exigiu a conversão de horas decimais em horas e minutos (2,4 h = 2 h 24 min). Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — velocidade média",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "238/85*60"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Uma equipe da Câmara percorre, de carro, 360 km até um curso de capacitação. Se a velocidade média fosse 30 km/h maior, a equipe chegaria 2 horas antes. O tempo da viagem, na velocidade original, é de",
+  "options": [
+   "6 horas",
+   "6,5 horas",
+   "7 horas",
+   "8 horas"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Com v = d/t: em 6 h, a velocidade é 360 ÷ 6 = 60 km/h; com 30 km/h a mais (90 km/h), o tempo seria 360 ÷ 90 = 4 h, isto é, 2 h a menos, como pede o enunciado. Testando as demais: em 6,5 h (≈ 55,4 km/h) a nova velocidade seria ≈ 85,4 km/h e o novo tempo ≈ 4,2 h (diferença ≈ 2,3 h); em 7 h (≈ 51,4 km/h → 81,4 km/h) o novo tempo seria ≈ 4,4 h (diferença ≈ 2,6 h); em 8 h (45 km/h → 75 km/h) o novo tempo seria 4,8 h (diferença de 3,2 h). Só 6 h satisfaz a condição. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — velocidade média",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "360/(360/6+30)+2"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Em uma viagem oficial, um veículo percorreu 360 km e consumiu 30 litros de combustível. O consumo médio desse veículo foi de",
+  "options": [
+   "0,08 km/L",
+   "12 km/L",
+   "13 km/L",
+   "14 km/L"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Consumo médio = distância ÷ combustível: 360 km ÷ 30 L = 12 km/L. A (≈ 0,08) inverte a razão (30 ÷ 360 ≈ 0,083 L/km) e ainda troca a unidade. C (13 km/L) e D (14 km/L) dariam 390 km e 420 km com 30 L, não 360 km. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — consumo médio",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "360/30"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Uma peça metálica maciça, usada na manutenção do prédio da Câmara, tem massa de 540 g e volume de 200 cm³. A densidade do material dessa peça é de",
+  "options": [
+   "0,27 g/cm³",
+   "0,37 g/cm³",
+   "1,35 g/cm³",
+   "2,7 g/cm³"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Densidade de um corpo = massa ÷ volume: 540 g ÷ 200 cm³ = 2,7 g/cm³. B (≈ 0,37) inverte a razão (200 ÷ 540, que daria cm³/g). A (0,27) desloca a vírgula. C (1,35) é a metade do valor correto (540 ÷ 400). Observação: a prova-modelo serve só de formato (caso prático com conversão e alternativas com unidade); não há questão de densidade nos cadernos levantados. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — densidade",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "540/200"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Em um mapa rodoviário, a distância real de 12 km entre dois municípios é representada por 8 cm. Sabendo que a escala do mapa é 1 : x, o valor de x é",
+  "options": [
+   "1.500",
+   "15.000",
+   "150.000",
+   "1.500.000"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Escala = distância no mapa ÷ distância real, nas mesmas unidades. 12 km = 1.200.000 cm, logo 8 cm : 1.200.000 cm = 1 : 150.000 (1.200.000 ÷ 8). A e B esquecem zeros na conversão de km para cm (1 km = 100.000 cm). D (1.500.000) dividiria 12.000.000 por 8, isto é, tomaria 12 km como 12.000.000 cm. Observação: a banca não tem questão de escala nos cadernos levantados; a prova-modelo serve só de formato (caso prático com alternativas numéricas). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — escala",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12*100000/8"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Na planta baixa do plenário de uma Câmara Municipal, desenhada na escala 1 : 200, uma das paredes mede 9 cm. O comprimento real dessa parede é de",
+  "options": [
+   "18 m",
+   "180 m",
+   "1.800 m",
+   "18.000 m"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Na escala 1 : 200, cada 1 cm da planta vale 200 cm reais. 9 × 200 = 1.800 cm = 18 m (1 m = 100 cm). C (1.800) repete o número em centímetros trocando a unidade para metros. B (180 m) e D (18.000 m) erram a conversão de cm para m por um fator de 10. Observação: a prova-modelo serve só de formato; não há questão de escala nos cadernos levantados. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — escala",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "9*200/100"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Um recipiente contém 2 litros de um produto de limpeza cuja densidade é 0,8 g/cm³. Sabendo que 1 litro corresponde a 1.000 cm³, a massa desse produto é de",
+  "options": [
+   "0,16 kg",
+   "0,4 kg",
+   "0,8 kg",
+   "1,6 kg"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Massa = densidade × volume. 2 L = 2.000 cm³; 2.000 × 0,8 = 1.600 g = 1,6 kg. A (0,16 kg) erra a conversão de gramas para quilogramas. B (0,4 kg) divide a densidade pelo volume em litros (0,8 ÷ 2). C (0,8 kg) usa a densidade como se fosse a massa de todo o conteúdo. Modelo de formato: a prova-modelo cobra a conversão g ↔ kg em caso prático. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — densidade",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2000*0.8/1000"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Um mapa do Estado foi desenhado na escala 1 : 250.000. Sobre esse mapa, assinale a afirmativa INCORRETA.",
+  "options": [
+   "4 cm no mapa correspondem a 10 km reais.",
+   "18 cm no mapa correspondem a 45 km reais.",
+   "1 cm no mapa corresponde a 25 km reais.",
+   "8 cm no mapa correspondem a 20 km reais."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Na escala 1 : 250.000, 1 cm do mapa vale 250.000 cm = 2,5 km (1 km = 100.000 cm); logo, 1 cm corresponde a 2,5 km, e não a 25 km. As demais estão corretas: 4 × 2,5 = 10 km (A); 18 × 2,5 = 45 km (B); 8 × 2,5 = 20 km (D). Observação: a prova-modelo serve só de formato; não há questão de escala nos cadernos levantados. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — escala",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2.5*100000/250000"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Em um restaurante por quilo, o churrasco custa R$ 60,00 o quilograma e os demais alimentos, R$ 40,00 o quilograma. Um servidor montou um prato de 800 g, com churrasco e outros alimentos, e pagou R$ 42,00. A quantidade de churrasco nesse prato era de",
+  "options": [
+   "300 g",
+   "500 g",
+   "600 g",
+   "700 g"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Seja x a massa de churrasco, em kg: 60x + 40(0,8 − x) = 42 → 60x + 32 − 40x = 42 → 20x = 10 → x = 0,5 kg = 500 g. Conferindo: 0,5 × 60 + 0,3 × 40 = 30 + 12 = R$ 42,00. Com 300 g, o prato custaria 18 + 20 = R$ 38,00 (A); com 600 g, 36 + 8 = R$ 44,00 (C); com 700 g, 42 + 4 = R$ 46,00 (D). A pegadinha é converter gramas em quilogramas antes de aplicar o preço por kg. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — preço por quilograma",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(42-0.8*40)/(60-40)*1000"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Um município goiano tem 60.000 habitantes e área territorial de 1.500 km². A densidade demográfica desse município é de",
+  "options": [
+   "0,025 hab/km²",
+   "4 hab/km²",
+   "40 hab/km²",
+   "400 hab/km²"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Densidade demográfica = população ÷ área: 60.000 ÷ 1.500 = 40 hab/km². A (0,025) inverte a razão (1.500 ÷ 60.000, que daria km² por habitante). B (4) e D (400) erram a divisão por um fator de 10. Observação: a prova-modelo (Câmara de GO) serve só de formato; não há questão de densidade nos cadernos levantados. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — densidade demográfica",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "60000/1500"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Sobre densidade demográfica (habitantes por km²), analise as afirmativas a seguir.\nI. Um município com área de 2.400 km² e densidade demográfica de 25 hab/km² tem 60.000 habitantes.\nII. Um município com 90.000 habitantes e área de 3.000 km² tem densidade demográfica de 300 hab/km².\nIII. Se a população de um município dobrar e a área permanecer a mesma, a densidade demográfica também dobrará.\nIV. O município A tem 50.000 habitantes em 1.000 km²; o município B tem 80.000 habitantes em 2.000 km². Assim, B tem densidade demográfica menor que a de A.\nQuantas afirmativas estão corretas?",
+  "options": [
+   "0 (nenhuma).",
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três)."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D (três: I, III e IV). I está correta: população = densidade × área = 25 × 2.400 = 60.000. II está errada: 90.000 ÷ 3.000 = 30 hab/km², não 300. III está correta: a densidade é população ÷ área; dobrando o numerador com o denominador fixo, a razão dobra. IV está correta: A tem 50.000 ÷ 1.000 = 50 hab/km² e B tem 80.000 ÷ 2.000 = 40 hab/km²; B é mais populoso, mas menos denso. Por isso A, B e C erram a contagem. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — densidade demográfica",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+1+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Duas bombas iguais, funcionando juntas, esvaziam um reservatório de 18.000 litros em 3 horas. Mantida a vazão de cada bomba, a quantidade de bombas iguais a essas necessária para esvaziar um reservatório de 24.000 litros em 2 horas é de",
+  "options": [
+   "4 bombas",
+   "5 bombas",
+   "6 bombas",
+   "8 bombas"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Vazão de cada bomba = 18.000 L ÷ 2 bombas ÷ 3 h = 3.000 L/h. Vazão necessária = 24.000 L ÷ 2 h = 12.000 L/h. Número de bombas = 12.000 ÷ 3.000 = 4. B (5), C (6) e D (8) dariam 15.000, 18.000 e 24.000 L/h, acima do necessário; o 6 é a pegadinha de tratar o tempo como grandeza diretamente proporcional (2 bombas × 3 h). Modelo: Prefeitura de Vermelho Novo/MG · Fiscal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136761/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-fiscal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — vazão",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Fiscal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136761/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-fiscal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "24000/2/(18000/2/3)"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Uma torneira com vazão constante de 15 litros por minuto vai encher uma caixa-d'água vazia de 1,8 m³ da Câmara. Sabendo que 1 m³ corresponde a 1.000 litros, o tempo necessário para encher a caixa é de",
+  "options": [
+   "12 minutos",
+   "27 minutos",
+   "120 minutos",
+   "1.200 minutos"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. 1,8 m³ = 1.800 L. Tempo = volume ÷ vazão = 1.800 ÷ 15 = 120 minutos (2 horas). A (12 min) usa 180 L, erro de conversão de m³ para litros. D (1.200 min) usa 18.000 L, o erro inverso. B (27) multiplica 1,8 por 15, em vez de dividir o volume pela vazão. Modelo: Prefeitura de Vermelho Novo/MG · Fiscal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136761/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-fiscal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — vazão",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Fiscal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136761/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-fiscal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1800/15"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "O carro de um vereador faz, em média, 12 km por litro de combustível. Em uma viagem de 540 km, com o litro de combustível a R$ 6,00, o gasto com combustível será de",
+  "options": [
+   "R$ 45,00",
+   "R$ 72,00",
+   "R$ 90,00",
+   "R$ 270,00"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Litros consumidos = 540 ÷ 12 = 45 L; gasto = 45 × 6 = R$ 270,00. A (45) é o número de litros, não o valor em reais. B (72) multiplica o consumo pelo preço (12 × 6), o que não tem significado. C (90) divide a distância pelo preço do litro (540 ÷ 6). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — consumo médio",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "540/12*6"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Sobre a conversão de velocidades entre km/h e m/s, assinale a afirmativa INCORRETA.",
+  "options": [
+   "36 km/h equivalem a 10 m/s.",
+   "54 km/h equivalem a 18 m/s.",
+   "90 km/h equivalem a 25 m/s.",
+   "108 km/h equivalem a 30 m/s."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Para passar de km/h para m/s, divide-se por 3,6 (1 km/h = 1.000 m ÷ 3.600 s). 54 ÷ 3,6 = 15 m/s (pois 15 × 3,6 = 54), e não 18 m/s. As demais estão corretas: 36 ÷ 3,6 = 10 (A); 90 ÷ 3,6 = 25 (C); 108 ÷ 3,6 = 30 (D). Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — velocidade média",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "15*3.6"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Um plano de internet móvel contratado por uma Câmara cobra R$ 40,00 fixos por mês e mais R$ 15,00 a cada 5 GB consumidos. Em um mês em que o consumo foi de 30 GB, o valor da conta foi de",
+  "options": [
+   "R$ 70,00",
+   "R$ 90,00",
+   "R$ 115,00",
+   "R$ 130,00"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. 30 GB ÷ 5 GB = 6 blocos; 6 × 15 = R$ 90,00 de consumo, mais R$ 40,00 fixos = R$ 130,00. B (90) esquece a taxa fixa. C (115) cobra só 5 blocos (40 + 75). A (70) cobra só 2 blocos (40 + 30). Cobrar R$ 15,00 por GB daria valor muito maior (R$ 490,00). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — tarifa por consumo",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "40+30/5*15"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Um órgão público tem 240 servidores. Sobre a relação entre parte e total nesse quadro de pessoal, assinale a afirmativa INCORRETA.",
+  "options": [
+   "18 servidores correspondem a 7,5% do total.",
+   "60 servidores correspondem a 25% do total.",
+   "30 servidores correspondem a 15% do total.",
+   "96 servidores correspondem a 40% do total."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Porcentagem é razão de base 100: parte ÷ total × 100. 30 ÷ 240 = 0,125 = 12,5% (30 = 12,5% de 240), e não 15% (15% de 240 = 36). As demais estão corretas: 18 ÷ 240 = 0,075 = 7,5% (A); 60 ÷ 240 = 0,25 = 25% (B); 96 ÷ 240 = 0,4 = 40% (D). Modelo: Prefeitura de João Ramalho/SP · Tesoureiro · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — porcentagem",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Tesoureiro",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "0.125*240"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Dos projetos protocolados em uma Câmara Municipal em um ano, 60% foram de autoria de vereadores e 40% do Poder Executivo. Dos projetos dos vereadores, 25% receberam emendas; dos projetos do Executivo, 50% receberam emendas. Sabendo que 130 projetos não receberam emendas, o número de projetos do Executivo que receberam emendas foi",
+  "options": [
+   "26",
+   "40",
+   "52",
+   "80"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Fração do total sem emenda: 0,60 × 0,75 + 0,40 × 0,50 = 0,45 + 0,20 = 0,65. Total = 130 ÷ 0,65 = 200 projetos. Do Executivo: 0,40 × 200 = 80, dos quais 50% (40) receberam emendas. D (80) é o total de projetos do Executivo. A (26) aplica 20% sobre os 130 e C (52) aplica 40% sobre os 130: ambos usam como base os projetos sem emenda, e não o total. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — porcentagem",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "0.4*0.5*(130/0.65)"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Dois servidores, Ana e Bruno, recebem juntos R$ 2.250,00 por um serviço extraordinário. Ana recebeu 25% a mais que Bruno. A diferença entre os valores recebidos pelos dois foi de",
+  "options": [
+   "R$ 250,00",
+   "R$ 450,00",
+   "R$ 562,50",
+   "R$ 1.000,00"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Se Bruno recebeu x, Ana recebeu 1,25x: x + 1,25x = 2.250 → 2,25x = 2.250 → x = 1.000. Ana recebeu 1.250 e a diferença é 250 (25% de 1.000). C (562,50) aplica 25% sobre o total de 2.250, base errada. D (1.000) é o valor de Bruno, não a diferença. B (450) aplica 20% sobre o total. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — porcentagem",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2250/2.25*0.25"
+   }
+  ]
+ },
+ {
+  "id": "rlm04-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "As despesas de um mês de quatro setores de uma Câmara (protocolo, compras, comunicação e patrimônio) somaram certo valor total. Sabe-se que 6% desse total correspondem a 30% da despesa do setor de patrimônio. A soma das despesas dos outros três setores é quantas vezes a despesa do setor de patrimônio?",
+  "options": [
+   "3 vezes",
+   "4 vezes",
+   "5 vezes",
+   "6 vezes"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Seja T o total e P a despesa do patrimônio: 0,06T = 0,30P → T = 5P. Os outros três setores somam T − P = 4P, ou seja, 4 vezes a despesa do patrimônio. C (5) é a pegadinha de responder a razão total ÷ patrimônio, que inclui o próprio patrimônio. A (3) e D (6) não saem da relação 6% do total = 30% do patrimônio. Modelo: Prefeitura de João Ramalho/SP · Tesoureiro · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais — porcentagem",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Tesoureiro",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "30/6-1"
+   }
+  ]
+ }
+]

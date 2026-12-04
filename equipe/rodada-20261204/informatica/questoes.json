@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "informatica04-01",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Na Cartilha de Segurança para Internet, o código malicioso que se propaga inserindo cópias de si mesmo e se tornando parte de outros programas e arquivos, e que depende da execução do programa ou arquivo hospedeiro para se tornar ativo, é denominado",
+  "options": [
+   "worm.",
+   "vírus.",
+   "bot.",
+   "adware."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Segundo a Cartilha do CERT.br, o vírus se propaga inserindo cópias de si mesmo em outros programas e arquivos e depende da execução do hospedeiro. A erra: o worm se propaga automaticamente pelas redes, enviando cópias de si mesmo, sem precisar se anexar a um hospedeiro. C erra: o bot se caracteriza pela comunicação com o invasor, que o controla remotamente. D erra: o adware é projetado para apresentar propagandas. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Malware — vírus",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4 (Códigos maliciosos), 4.1 Vírus",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Vírus se propaga inserindo cópias de si mesmo e se tornando parte de outros programas e arquivos; depende da execução do programa ou arquivo hospedeiro para se tornar ativo."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.2 Worm",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Worm é um programa capaz de se propagar automaticamente pelas redes, enviando cópias de si mesmo de computador para computador."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-02",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Um servidor da recepção instalou no computador do setor um \"protetor de tela gratuito\" recebido por e-mail. O programa funciona normalmente, exibindo as imagens prometidas, mas, sem o conhecimento do servidor, também executa funções maliciosas no computador. Segundo a Cartilha de Segurança para Internet, esse tipo de código malicioso é o",
+  "options": [
+   "worm.",
+   "rootkit.",
+   "adware.",
+   "cavalo de troia."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O cavalo de troia executa as funções para as quais foi aparentemente projetado (aqui, o protetor de tela) e também outras funções, normalmente maliciosas, sem o conhecimento do usuário; precisa ser explicitamente executado para ser instalado, como fez o servidor. A erra: o worm se propaga automaticamente pela rede, sem depender de o usuário instalar um programa \"presente\". B erra: o rootkit é um conjunto de técnicas para esconder e assegurar a presença do invasor. C erra: o adware tem a função específica de apresentar propagandas. Modelo: Prefeitura de João Ramalho/SP · Tesoureiro · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Malware — cavalo de troia",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Tesoureiro",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.6 Cavalo de troia",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Cavalo de troia, além de executar as funções para as quais foi aparentemente projetado, também executa outras funções, normalmente maliciosas, e sem o conhecimento do usuário; precisa ser explicitamente executado para ser instalado."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-03",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "O tipo de spyware capaz de armazenar a posição do cursor e a tela apresentada no monitor, usado, por exemplo, para capturar o que o usuário clica em teclados virtuais de sites de bancos, é o",
+  "options": [
+   "screenlogger.",
+   "keylogger.",
+   "adware.",
+   "backdoor."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pela Cartilha do CERT.br, o screenlogger é similar ao keylogger, mas armazena a posição do cursor e a tela apresentada no monitor. B erra: o keylogger captura e armazena as teclas digitadas no teclado físico. C erra: o adware é projetado para apresentar propagandas. D erra: o backdoor permite o retorno do invasor a um computador comprometido e não é um tipo de spyware. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Malware — spyware (screenlogger)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.4 Spyware",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Spyware é projetado para monitorar as atividades de um sistema e enviar as informações coletadas para terceiros; keylogger captura e armazena as teclas digitadas; screenlogger armazena a posição do cursor e a tela apresentada no monitor; adware é projetado especificamente para apresentar propagandas."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.5 Backdoor",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Backdoor é um programa que permite o retorno de um invasor a um computador comprometido."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-04",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Segundo a Cartilha de Segurança para Internet, o tipo de spyware projetado especificamente para apresentar propagandas ao usuário é o",
+  "options": [
+   "keylogger.",
+   "backdoor.",
+   "adware.",
+   "bot."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A Cartilha define o adware como o spyware projetado especificamente para apresentar propagandas. A erra: o keylogger captura as teclas digitadas. B erra: o backdoor permite o retorno do invasor a um computador comprometido. D erra: o bot se comunica com o invasor e permite que o computador seja controlado remotamente. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Malware — spyware (adware)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.4 Spyware",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Spyware é projetado para monitorar as atividades de um sistema e enviar as informações coletadas para terceiros; keylogger captura e armazena as teclas digitadas; screenlogger armazena a posição do cursor e a tela apresentada no monitor; adware é projetado especificamente para apresentar propagandas."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.5 Backdoor",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Backdoor é um programa que permite o retorno de um invasor a um computador comprometido."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.3 Bot e botnet",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Bot dispõe de mecanismos de comunicação com o invasor que permitem que ele seja controlado remotamente; botnet é uma rede formada por centenas ou milhares de computadores zumbis."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-05",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Depois de invadir o computador de um setor, um atacante deixou instalado nele um programa que lhe permite voltar a acessar a máquina sempre que quiser, sem precisar repetir a invasão. Segundo a Cartilha de Segurança para Internet, esse programa é um",
+  "options": [
+   "adware.",
+   "bot.",
+   "screenlogger.",
+   "backdoor."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Backdoor é o programa que permite o retorno de um invasor a um computador comprometido. A erra: o adware apresenta propagandas. B erra: o bot se caracteriza pela comunicação com o invasor para controle remoto e pela propagação automática, não por ser deixado após a invasão para garantir o retorno. C erra: o screenlogger grava a tela e a posição do cursor. Modelo: Prefeitura de João Ramalho/SP · Tesoureiro · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Malware — backdoor",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Tesoureiro",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.5 Backdoor",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Backdoor é um programa que permite o retorno de um invasor a um computador comprometido."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.4 Spyware",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Spyware é projetado para monitorar as atividades de um sistema e enviar as informações coletadas para terceiros; keylogger captura e armazena as teclas digitadas; screenlogger armazena a posição do cursor e a tela apresentada no monitor; adware é projetado especificamente para apresentar propagandas."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.3 Bot e botnet",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Bot dispõe de mecanismos de comunicação com o invasor que permitem que ele seja controlado remotamente; botnet é uma rede formada por centenas ou milhares de computadores zumbis."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-06",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "O conjunto de programas e técnicas que permite esconder e assegurar a presença de um invasor ou de outro código malicioso em um computador comprometido é denominado",
+  "options": [
+   "rootkit.",
+   "worm.",
+   "adware.",
+   "keylogger."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A Cartilha do CERT.br define rootkit exatamente como o conjunto de programas e técnicas que permite esconder e assegurar a presença de um invasor ou de outro código malicioso. B erra: o worm se propaga automaticamente pelas redes. C erra: o adware apresenta propagandas. D erra: o keylogger captura as teclas digitadas. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Malware — rootkit",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.7 Rootkit",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Rootkit é um conjunto de programas e técnicas que permite esconder e assegurar a presença de um invasor ou de outro código malicioso em um computador comprometido."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.2 Worm",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Worm é um programa capaz de se propagar automaticamente pelas redes, enviando cópias de si mesmo de computador para computador."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.4 Spyware",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Spyware é projetado para monitorar as atividades de um sistema e enviar as informações coletadas para terceiros; keylogger captura e armazena as teclas digitadas; screenlogger armazena a posição do cursor e a tela apresentada no monitor; adware é projetado especificamente para apresentar propagandas."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-07",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Uma rede formada por centenas ou milhares de computadores infectados por bots, que podem ser controlados remotamente pelo invasor sem o conhecimento de seus donos, é chamada de",
+  "options": [
+   "backdoor.",
+   "spyware.",
+   "botnet.",
+   "screenlogger."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Pela Cartilha, botnet é uma rede formada por centenas ou milhares de computadores zumbis (computadores infectados por bot, que podem ser controlados remotamente). A erra: backdoor é o programa que permite o retorno do invasor a um computador comprometido, não uma rede de máquinas. B erra: spyware monitora as atividades de um sistema e envia as informações a terceiros. D erra: screenlogger é um tipo de spyware que grava a tela. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Malware — bot e botnet",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.3 Bot e botnet",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Bot dispõe de mecanismos de comunicação com o invasor que permitem que ele seja controlado remotamente; botnet é uma rede formada por centenas ou milhares de computadores zumbis."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.5 Backdoor",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Backdoor é um programa que permite o retorno de um invasor a um computador comprometido."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.4 Spyware",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Spyware é projetado para monitorar as atividades de um sistema e enviar as informações coletadas para terceiros; keylogger captura e armazena as teclas digitadas; screenlogger armazena a posição do cursor e a tela apresentada no monitor; adware é projetado especificamente para apresentar propagandas."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-08",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Sobre os códigos maliciosos descritos na Cartilha de Segurança para Internet, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O spyware é projetado para monitorar as atividades de um sistema e enviar as informações coletadas para terceiros.",
+   "O spyware é o código malicioso que se propaga automaticamente pelas redes, enviando cópias de si mesmo de computador para computador.",
+   "O keylogger é capaz de capturar e armazenar as teclas digitadas pelo usuário no teclado do computador.",
+   "O adware é projetado especificamente para apresentar propagandas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A afirmativa B atribui ao spyware a característica do worm: é o worm que se propaga automaticamente pelas redes, enviando cópias de si mesmo. O spyware monitora atividades e envia as informações a terceiros (A, correta). C está correta: é a definição de keylogger. D está correta: é a definição de adware. Troca de função entre códigos maliciosos é a pegadinha do formato da prova-modelo. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Malware — spyware",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.4 Spyware",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Spyware é projetado para monitorar as atividades de um sistema e enviar as informações coletadas para terceiros; keylogger captura e armazena as teclas digitadas; screenlogger armazena a posição do cursor e a tela apresentada no monitor; adware é projetado especificamente para apresentar propagandas."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.2 Worm",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Worm é um programa capaz de se propagar automaticamente pelas redes, enviando cópias de si mesmo de computador para computador."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-09",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre códigos maliciosos, segundo a Cartilha de Segurança para Internet.\nI. O vírus depende da execução do programa ou arquivo hospedeiro para se tornar ativo.\nII. O worm é capaz de se propagar automaticamente pelas redes.\nIII. O cavalo de troia precisa ser explicitamente executado para ser instalado no computador.\nIV. O bot não dispõe de mecanismos de comunicação com o invasor, por isso não pode ser controlado remotamente.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "II e IV, apenas.",
+   "I, II e III, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I, II e III reproduzem a Cartilha: o vírus depende da execução do hospedeiro; o worm se propaga automaticamente pelas redes; o cavalo de troia precisa ser explicitamente executado para ser instalado. IV está errada: o bot é justamente o código que dispõe de mecanismos de comunicação com o invasor, permitindo que ele seja controlado remotamente. A omite a III; B inclui a IV e omite I e III; D inclui a IV. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Malware — comparação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4 (Códigos maliciosos), 4.1 Vírus",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Vírus se propaga inserindo cópias de si mesmo e se tornando parte de outros programas e arquivos; depende da execução do programa ou arquivo hospedeiro para se tornar ativo."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.2 Worm",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Worm é um programa capaz de se propagar automaticamente pelas redes, enviando cópias de si mesmo de computador para computador."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.6 Cavalo de troia",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Cavalo de troia, além de executar as funções para as quais foi aparentemente projetado, também executa outras funções, normalmente maliciosas, e sem o conhecimento do usuário; precisa ser explicitamente executado para ser instalado."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.3 Bot e botnet",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Bot dispõe de mecanismos de comunicação com o invasor que permitem que ele seja controlado remotamente; botnet é uma rede formada por centenas ou milhares de computadores zumbis."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-10",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Um servidor abriu uma planilha recebida de fora do órgão e, sem saber, ativou um código malicioso escrito na linguagem usada para automatizar tarefas em aplicativos de escritório, que tenta infectar outros arquivos manipulados por esses aplicativos. Segundo a Cartilha de Segurança para Internet, trata-se de um",
+  "options": [
+   "vírus de macro.",
+   "worm.",
+   "rootkit.",
+   "adware."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pela Cartilha, o vírus de macro é um tipo específico de vírus de script, escrito em linguagem de macro, que tenta infectar arquivos manipulados por aplicativos que usam essa linguagem, como os do Microsoft Office; como todo vírus, depende de o arquivo hospedeiro ser aberto. B erra: o worm se propaga sozinho pela rede, sem depender da abertura de um arquivo. C erra: o rootkit esconde e assegura a presença do invasor. D erra: o adware apresenta propagandas. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Malware — vírus de macro",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.1 Vírus",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Vírus de macro é um tipo específico de vírus de script, escrito em linguagem de macro, que tenta infectar arquivos manipulados por aplicativos que utilizam essa linguagem, como os que compõem o Microsoft Office (Excel, Word e PowerPoint, entre outros)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.2 Worm",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Worm é um programa capaz de se propagar automaticamente pelas redes, enviando cópias de si mesmo de computador para computador."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.7 Rootkit",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Rootkit é um conjunto de programas e técnicas que permite esconder e assegurar a presença de um invasor ou de outro código malicioso em um computador comprometido."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-11",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Uma servidora recebeu um e-mail que imitava a comunicação de um banco e pedia que ela clicasse em um link e informasse seus dados pessoais e o número do cartão para \"evitar o bloqueio da conta\". Segundo a Cartilha de Segurança para Internet, esse golpe, em que se tenta obter dados pessoais e financeiros do usuário pela combinação de meios técnicos e engenharia social, é o",
+  "options": [
+   "spam.",
+   "adware.",
+   "rootkit.",
+   "phishing."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Phishing é a fraude por meio da qual o golpista tenta obter dados pessoais e financeiros do usuário, combinando meios técnicos e engenharia social; a mensagem que imita o banco é o exemplo típico. A erra: spam é o e-mail não solicitado, geralmente enviado em massa; o golpe descrito vai além do envio em massa, pois busca obter os dados. B erra: adware é código que apresenta propagandas. C erra: rootkit esconde e assegura a presença de um invasor no computador. Modelo: Prefeitura de João Ramalho/SP · Tesoureiro · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Golpes — phishing",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Tesoureiro",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 2 (Golpes na Internet), 2.3 Phishing, e Glossário",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Phishing é o tipo de fraude por meio da qual um golpista tenta obter dados pessoais e financeiros de um usuário, pela utilização combinada de meios técnicos e engenharia social."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 5 (Spam) e Glossário",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Spam é o termo usado para se referir aos e-mails não solicitados, que geralmente são enviados para um grande número de pessoas."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.7 Rootkit",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Rootkit é um conjunto de programas e técnicas que permite esconder e assegurar a presença de um invasor ou de outro código malicioso em um computador comprometido."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-12",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Um servidor digitou corretamente, no navegador, o endereço do site do seu banco, mas foi levado a uma página falsa, muito parecida com a verdadeira, que pedia sua senha. Segundo a Cartilha de Segurança para Internet, o golpe que envolve essa redireção da navegação do usuário para sites falsos é o",
+  "options": [
+   "spam.",
+   "pharming.",
+   "worm.",
+   "keylogger."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pharming é o tipo específico de phishing que envolve a redireção da navegação do usuário para sites falsos; por isso o usuário cai na página falsa mesmo digitando o endereço certo. A erra: spam é o e-mail não solicitado enviado em massa. C erra: worm é código que se propaga automaticamente pelas redes. D erra: keylogger captura as teclas digitadas, mas não redireciona a navegação. Modelo: Prefeitura de João Ramalho/SP · Tesoureiro · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Golpes — pharming",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Tesoureiro",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 2, 2.3.1 Pharming",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Pharming é um tipo específico de phishing que envolve a redireção da navegação do usuário para sites falsos."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 5 (Spam) e Glossário",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Spam é o termo usado para se referir aos e-mails não solicitados, que geralmente são enviados para um grande número de pessoas."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.2 Worm",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Worm é um programa capaz de se propagar automaticamente pelas redes, enviando cópias de si mesmo de computador para computador."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.4 Spyware",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Spyware é projetado para monitorar as atividades de um sistema e enviar as informações coletadas para terceiros; keylogger captura e armazena as teclas digitadas; screenlogger armazena a posição do cursor e a tela apresentada no monitor; adware é projetado especificamente para apresentar propagandas."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-13",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Uma servidora recebeu uma ligação de alguém que se apresentou como \"técnico do suporte de informática da Câmara\" e, com conversa convincente, a persuadiu a informar sua senha de acesso ao sistema. Segundo a Cartilha de Segurança para Internet, a técnica usada pelo golpista é a",
+  "options": [
+   "instalação de rootkit.",
+   "engenharia social.",
+   "redireção por pharming.",
+   "instalação de backdoor."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Engenharia social é a técnica por meio da qual uma pessoa procura persuadir outra a executar determinadas ações, como entregar a senha por telefone. A e D erram: rootkit e backdoor são programas instalados em um computador comprometido, e o golpe descrito não usou nenhum programa. C erra: pharming redireciona a navegação para sites falsos, o que não ocorreu em uma ligação telefônica. Modelo: Prefeitura de João Ramalho/SP · Tesoureiro · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Golpes — engenharia social",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Tesoureiro",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), Glossário, verbete Engenharia social",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Engenharia social é a técnica por meio da qual uma pessoa procura persuadir outra a executar determinadas ações."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.7 Rootkit",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Rootkit é um conjunto de programas e técnicas que permite esconder e assegurar a presença de um invasor ou de outro código malicioso em um computador comprometido."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 2, 2.3.1 Pharming",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Pharming é um tipo específico de phishing que envolve a redireção da navegação do usuário para sites falsos."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 4, 4.5 Backdoor",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Backdoor é um programa que permite o retorno de um invasor a um computador comprometido."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-14",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Sobre golpes e mensagens indesejadas na Internet, segundo a Cartilha de Segurança para Internet, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Spam é o termo usado para se referir aos e-mails não solicitados, que geralmente são enviados para um grande número de pessoas.",
+   "No phishing, o golpista tenta obter dados pessoais e financeiros de um usuário.",
+   "O pharming é um tipo específico de phishing que envolve a redireção da navegação do usuário para sites falsos.",
+   "Pharming é o nome dado ao envio em massa de e-mails não solicitados com propaganda de produtos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A afirmativa D troca as definições: o envio de e-mails não solicitados, geralmente para muitas pessoas, é o spam (A, correta); o pharming é o tipo específico de phishing que redireciona a navegação para sites falsos (C, correta). B está correta: no phishing o golpista tenta obter dados pessoais e financeiros. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Golpes — phishing, pharming e spam",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 5 (Spam) e Glossário",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Spam é o termo usado para se referir aos e-mails não solicitados, que geralmente são enviados para um grande número de pessoas."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 2 (Golpes na Internet), 2.3 Phishing, e Glossário",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Phishing é o tipo de fraude por meio da qual um golpista tenta obter dados pessoais e financeiros de um usuário, pela utilização combinada de meios técnicos e engenharia social."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 2, 2.3.1 Pharming",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Pharming é um tipo específico de phishing que envolve a redireção da navegação do usuário para sites falsos."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-15",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Segundo a Cartilha de Segurança para Internet, as ferramentas que procuram detectar e, então, anular ou remover os códigos maliciosos de um computador, das quais antivírus, antispyware, antirootkit e antitrojan são exemplos, são chamadas de",
+  "options": [
+   "firewall pessoal.",
+   "nobreak.",
+   "antimalware.",
+   "roteador."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A Cartilha chama de antimalware as ferramentas que detectam e anulam ou removem códigos maliciosos, e cita antivírus, antispyware, antirootkit e antitrojan como exemplos. A erra: o firewall pessoal protege contra acessos não autorizados vindos da Internet, sem a função de remover códigos maliciosos. B erra: o nobreak é um equipamento de energia, e não um aplicativo de segurança (é a troca de função explorada na prova-modelo). D erra: o roteador é equipamento de rede, não ferramenta de detecção de malware. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Aplicativos de segurança — antimalware",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 7 (Mecanismos de segurança), 7.7 Ferramentas antimalware, e Glossário",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Ferramentas antimalware procuram detectar e, então, anular ou remover os códigos maliciosos de um computador; antivírus, antispyware, antirootkit e antitrojan são exemplos; recomenda-se manter o antimalware atualizado e evitar executar simultaneamente diferentes programas antimalware, pois eles podem entrar em conflito."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 7, 7.8 Firewall pessoal, e Glossário",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Firewall pessoal é usado para proteger um computador contra acessos não autorizados vindos da Internet; pode bloquear tentativas de invasão e de exploração de vulnerabilidades e evitar que um código malicioso já instalado se propague; os antimalware não impedem que um atacante tente explorar, via rede, uma vulnerabilidade do computador."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-16",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Sobre o firewall pessoal, segundo a Cartilha de Segurança para Internet, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O firewall pessoal dispensa o uso de antimalware, pois detecta e remove os vírus dos arquivos infectados.",
+   "É usado para proteger um computador contra acessos não autorizados vindos da Internet.",
+   "Pode bloquear tentativas de invasão e de exploração de vulnerabilidades do computador.",
+   "Pode evitar que um código malicioso já instalado no computador seja capaz de se propagar."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Quem detecta e anula ou remove códigos maliciosos é o antimalware, não o firewall; e a Cartilha recomenda ter firewall pessoal instalado e ativo e também manter o antimalware atualizado, porque um não faz o papel do outro (os antimalware não impedem a exploração de vulnerabilidades via rede, que é o campo do firewall). B, C e D reproduzem o que a Cartilha diz sobre o firewall pessoal: protege contra acessos não autorizados vindos da Internet, bloqueia tentativas de invasão e exploração de vulnerabilidades e evita a propagação de código malicioso já instalado. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Aplicativos de segurança — firewall pessoal",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 7, 7.8 Firewall pessoal, e Glossário",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Firewall pessoal é usado para proteger um computador contra acessos não autorizados vindos da Internet; pode bloquear tentativas de invasão e de exploração de vulnerabilidades e evitar que um código malicioso já instalado se propague; os antimalware não impedem que um atacante tente explorar, via rede, uma vulnerabilidade do computador."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 7 (Mecanismos de segurança), 7.7 Ferramentas antimalware, e Glossário",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Ferramentas antimalware procuram detectar e, então, anular ou remover os códigos maliciosos de um computador; antivírus, antispyware, antirootkit e antitrojan são exemplos; recomenda-se manter o antimalware atualizado e evitar executar simultaneamente diferentes programas antimalware, pois eles podem entrar em conflito."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 12 (Segurança de computadores)",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Recomenda-se configurar os programas para serem atualizados automaticamente, quando possível; ter um firewall pessoal instalado e ativo; e manter o antimalware atualizado, incluindo o arquivo de assinaturas."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-17",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Para \"reforçar a proteção\", um servidor pretende instalar um segundo programa antivírus no computador do setor, mantendo o atual também em funcionamento. Segundo a Cartilha de Segurança para Internet, a orientação adequada é",
+  "options": [
+   "manter os dois programas executando ao mesmo tempo, pois a proteção dobra.",
+   "evitar executar ao mesmo tempo diferentes antimalware, pois eles podem entrar em conflito.",
+   "desativar o firewall pessoal, já que dois antivírus substituem sua função.",
+   "desativar as atualizações do antivírus atual, para não haver conflito com o novo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A Cartilha recomenda evitar executar simultaneamente diferentes programas antimalware, pois eles podem entrar em conflito. A erra pela mesma razão: dois antimalware simultâneos não \"dobram\" a proteção (é o distrator da prova-modelo). C erra: a Cartilha recomenda ter firewall pessoal instalado e ativo, pois o antimalware não impede a exploração de vulnerabilidades via rede. D erra: a recomendação é manter o antimalware atualizado, incluindo o arquivo de assinaturas. Modelo: Prefeitura de João Ramalho/SP · Tesoureiro · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Aplicativos de segurança — antivírus",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Tesoureiro",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 7 (Mecanismos de segurança), 7.7 Ferramentas antimalware, e Glossário",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Ferramentas antimalware procuram detectar e, então, anular ou remover os códigos maliciosos de um computador; antivírus, antispyware, antirootkit e antitrojan são exemplos; recomenda-se manter o antimalware atualizado e evitar executar simultaneamente diferentes programas antimalware, pois eles podem entrar em conflito."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 12 (Segurança de computadores)",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Recomenda-se configurar os programas para serem atualizados automaticamente, quando possível; ter um firewall pessoal instalado e ativo; e manter o antimalware atualizado, incluindo o arquivo de assinaturas."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-18",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "No Windows, o aplicativo Segurança do Windows inclui o Microsoft Defender Antivírus. Segundo a documentação da Microsoft, quando outro programa antivírus é instalado e ativado no computador, o Microsoft Defender Antivírus",
+  "options": [
+   "continua funcionando ao mesmo tempo, em conjunto com o outro antivírus.",
+   "é desinstalado definitivamente do Windows e não pode mais ser reativado.",
+   "passa a funcionar apenas como firewall do computador.",
+   "é desativado automaticamente e reativado se o outro antivírus for desinstalado."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A página da Microsoft sobre o aplicativo Segurança do Windows informa que o Microsoft Defender Antivírus é desativado automaticamente quando outro antivírus é instalado e ativado, e é reativado automaticamente se esse outro for desinstalado. A erra: os dois não funcionam ao mesmo tempo como antivírus ativos. B erra: o Defender não é desinstalado, apenas desativado, e volta sozinho. C erra: o firewall é outra área do aplicativo (Firewall e proteção de rede); o antivírus não se transforma em firewall. Modelo: Prefeitura de João Ramalho/SP · Tesoureiro · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Aplicativos de segurança — Microsoft Defender",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Tesoureiro",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Microsoft Suporte (pt-BR), \"Visão geral do aplicativo Segurança do Windows\"",
+    "url": "https://support.microsoft.com/pt-br/Windows/Security/windows-security/windows-security-app-overview",
+    "regra": "O Microsoft Defender Antivírus é desativado automaticamente quando outro antivírus é instalado e ativado, e é reativado automaticamente quando esse outro antivírus é desinstalado."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-19",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "O aplicativo Segurança do Windows reúne diferentes áreas de proteção do computador. São áreas desse aplicativo, EXCETO:",
+  "options": [
+   "Proteção contra vírus e ameaças.",
+   "Firewall e proteção de rede.",
+   "Limpeza de disco.",
+   "Controle de aplicativos e do navegador."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Limpeza de disco não é área do aplicativo Segurança do Windows. Segundo a Microsoft, o aplicativo reúne Proteção contra vírus e ameaças (A), Proteção de conta, Firewall e proteção de rede (B), Controle de aplicativos e do navegador (D), Segurança do dispositivo, Desempenho e integridade do dispositivo e Opções da família. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Aplicativos de segurança — Segurança do Windows",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Microsoft Suporte (pt-BR), \"Visão geral do aplicativo Segurança do Windows\"",
+    "url": "https://support.microsoft.com/pt-br/Windows/Security/windows-security/windows-security-app-overview",
+    "regra": "As áreas de proteção do aplicativo Segurança do Windows são: Proteção contra vírus e ameaças; Proteção de conta; Firewall e proteção de rede; Controle de aplicativos e do navegador; Segurança do dispositivo; Desempenho e integridade do dispositivo; Opções da família; além do Histórico de proteção."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-20",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Um servidor percebeu que um aplicativo de videoconferência autorizado pelo órgão não conseguia se conectar porque estava sendo bloqueado pelo Microsoft Defender Firewall. Segundo a documentação da Microsoft, a providência recomendada é",
+  "options": [
+   "permitir que o aplicativo funcione através do firewall, em vez de desativar o firewall.",
+   "desativar o firewall em todos os perfis de rede, pois ele não é necessário quando há antivírus.",
+   "desinstalar o Microsoft Defender Antivírus, que é o responsável pelo bloqueio de conexões.",
+   "trocar o perfil da rede para \"rede pública\", que é o perfil com menos restrições."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A Microsoft orienta que, se um aplicativo estiver bloqueado, deve-se permitir que ele funcione através do firewall (opção \"Permitir um aplicativo através do firewall\"), em vez de desativar o firewall. B erra: desativar o firewall pode tornar o dispositivo mais vulnerável a acessos não autorizados. C erra: o bloqueio de conexões é feito pelo firewall, que filtra o tráfego de rede, e não pelo antivírus. D erra: a rede pública tem controles de segurança mais rígidos, não menos. Modelo: Prefeitura de João Ramalho/SP · Tesoureiro · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Aplicativos de segurança — Firewall do Windows",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Tesoureiro",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Microsoft Suporte (pt-BR), \"Firewall e proteção de rede na aplicação Segurança do Windows\"",
+    "url": "https://support.microsoft.com/pt-br/help/4028544/windows-10-turn-windows-defender-firewall-on-or-off",
+    "regra": "Se um aplicativo estiver bloqueado, deve-se permitir que ele funcione através do firewall (\"Permitir um aplicativo através do firewall\"), em vez de desativar o firewall; desativar o firewall pode tornar o dispositivo mais vulnerável a acessos não autorizados; a rede pública é tratada com controles de segurança mais rígidos que a rede privada."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-21",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Um servidor conectou o notebook do órgão à rede Wi-Fi aberta de uma cafeteria. Na área Firewall e proteção de rede do aplicativo Segurança do Windows, o perfil de rede indicado pela Microsoft para esse tipo de rede, não confiável, é o de",
+  "options": [
+   "rede de domínio.",
+   "rede corporativa.",
+   "rede privada.",
+   "rede pública."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A Microsoft descreve a rede pública como não confiável, como o Wi-Fi de uma cafeteria, com controles de segurança mais rígidos. A erra: a rede de domínio é a do local de trabalho. C erra: a rede privada é a confiável, como a de casa. B erra: \"rede corporativa\" não é um dos três perfis do firewall (domínio, privada e pública). Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Aplicativos de segurança — Firewall do Windows",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Microsoft Suporte (pt-BR), \"Firewall e proteção de rede na aplicação Segurança do Windows\"",
+    "url": "https://support.microsoft.com/pt-br/help/4028544/windows-10-turn-windows-defender-firewall-on-or-off",
+    "regra": "O firewall tem três perfis: rede de domínio (local de trabalho), rede privada (confiável, como a de casa) e rede pública (não confiável, como o Wi-Fi de uma cafeteria), com controles de segurança mais rígidos na rede pública do que na privada."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-22",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Na área Proteção contra vírus e ameaças do aplicativo Segurança do Windows, o usuário encontra, além das configurações de proteção em tempo real, opções de verificações",
+  "options": [
+   "de domínio, privada e pública.",
+   "diária, semanal e mensal.",
+   "rápida, completa e personalizada.",
+   "de impressora, de energia e de som."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo a Microsoft, a Proteção contra vírus e ameaças oferece verificações rápidas, completas e personalizadas, além da proteção em tempo real. A erra: domínio, privada e pública são os perfis de rede do firewall, não tipos de verificação. B erra: diária, semanal e mensal não são os tipos de verificação descritos. D erra: impressora, energia e som são configurações de dispositivos, alheias ao antivírus. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Aplicativos de segurança — Segurança do Windows",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Microsoft Suporte (pt-BR), \"Visão geral do aplicativo Segurança do Windows\"",
+    "url": "https://support.microsoft.com/pt-br/Windows/Security/windows-security/windows-security-app-overview",
+    "regra": "A área Proteção contra vírus e ameaças oferece opções de verificações rápidas, completas e personalizadas e configurações de proteção em tempo real."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Microsoft Suporte (pt-BR), \"Firewall e proteção de rede na aplicação Segurança do Windows\"",
+    "url": "https://support.microsoft.com/pt-br/help/4028544/windows-10-turn-windows-defender-firewall-on-or-off",
+    "regra": "Domínio, privada e pública são perfis de rede do firewall."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-23",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Para reduzir o risco de perder os documentos do setor por ação de códigos maliciosos, falha do disco ou furto do equipamento, a medida recomendada pela Cartilha de Segurança para Internet é",
+  "options": [
+   "manter uma única cópia de segurança, gravada em outra pasta do mesmo disco do computador do setor.",
+   "manter backups redundantes (várias cópias) em locais diferentes, como o escritório e um repositório remoto.",
+   "dispensar as cópias de segurança, desde que o antivírus do computador esteja sempre atualizado.",
+   "substituir as cópias de segurança por um firewall pessoal ativo e configurado corretamente."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A Cartilha recomenda manter backups redundantes (várias cópias), em pelo menos dois locais (casa, escritório, repositório remoto), em locais seguros. A erra: uma cópia no mesmo disco se perde junto com ele em caso de falha ou furto. C erra: o backup é que protege os dados contra a ação de códigos maliciosos; antivírus atualizado não recupera arquivos perdidos. D erra: o firewall protege contra acessos não autorizados, mas não guarda cópias dos dados. Modelo: Prefeitura de João Ramalho/SP · Tesoureiro · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Aplicativos de segurança — backup",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Tesoureiro",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137287/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-tesoureiro-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 7, 7.5 Cópias de segurança (Backups)",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Backups protegem contra perda de dados por falha de disco, ação de códigos maliciosos/atacantes e furto/perda de dispositivos; recomenda-se manter backups redundantes (várias cópias), em pelo menos dois locais (casa, escritório, repositório remoto), em locais seguros, e testar periodicamente a recuperação."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 7, 7.8 Firewall pessoal, e Glossário",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Firewall pessoal é usado para proteger um computador contra acessos não autorizados vindos da Internet; pode bloquear tentativas de invasão e de exploração de vulnerabilidades e evitar que um código malicioso já instalado se propague; os antimalware não impedem que um atacante tente explorar, via rede, uma vulnerabilidade do computador."
+   }
+  ]
+ },
+ {
+  "id": "informatica04-24",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Analise as medidas a seguir quanto à segurança de um computador.\nI. Configurar, quando possível, os programas para serem atualizados automaticamente.\nII. Manter o antimalware atualizado, incluindo o arquivo de assinaturas.\nIII. Desativar o firewall pessoal sempre que houver antimalware atualizado, para evitar lentidão.\nIV. Instalar um nobreak, pois ele dispensa o antimalware na proteção contra vírus e cavalos de troia.\nEstão de acordo com as recomendações da Cartilha de Segurança para Internet apenas as medidas",
+  "options": [
+   "I e II.",
+   "I e IV.",
+   "II, III e IV.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I e II reproduzem recomendações da Cartilha (atualização automática dos programas e antimalware atualizado com o arquivo de assinaturas). III erra: a Cartilha recomenda ter firewall pessoal instalado e ativo, pois o antimalware não impede a exploração de vulnerabilidades via rede. IV erra: quem detecta e remove códigos maliciosos é o antimalware; o nobreak é equipamento de energia (é a troca de função explorada na prova-modelo). B e C incluem a IV; C e D incluem a III. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança da informação — Aplicativos de segurança — prevenção",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 12 (Segurança de computadores)",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Recomenda-se configurar os programas para serem atualizados automaticamente, quando possível; ter um firewall pessoal instalado e ativo; e manter o antimalware atualizado, incluindo o arquivo de assinaturas."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 7, 7.8 Firewall pessoal, e Glossário",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Firewall pessoal é usado para proteger um computador contra acessos não autorizados vindos da Internet; pode bloquear tentativas de invasão e de exploração de vulnerabilidades e evitar que um código malicioso já instalado se propague; os antimalware não impedem que um atacante tente explorar, via rede, uma vulnerabilidade do computador."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet 4.0 (CERT.br/NIC.br/CGI.br), cap. 7 (Mecanismos de segurança), 7.7 Ferramentas antimalware, e Glossário",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Ferramentas antimalware procuram detectar e, então, anular ou remover os códigos maliciosos de um computador; antivírus, antispyware, antirootkit e antitrojan são exemplos; recomenda-se manter o antimalware atualizado e evitar executar simultaneamente diferentes programas antimalware, pois eles podem entrar em conflito."
+   }
+  ]
+ }
+]

@@ -1,0 +1,938 @@
+[
+ {
+  "id": "portugues04-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Considere o período: \"Os vereadores assistiram à audiência pública, e a equipe técnica da Câmara assistiu os moradores que se inscreveram para falar.\" Analise as afirmativas a seguir.\nI. Na primeira oração, \"assistir\" tem o sentido de \"presenciar\" e rege complemento introduzido pela preposição \"a\".\nII. Na segunda oração, \"assistir\" tem o sentido de \"auxiliar\", e \"os moradores\" é objeto direto.\nIII. Para seguir a norma-padrão, a segunda oração deveria ser reescrita como \"assistiu aos moradores\", pois o verbo tem a mesma regência nos dois sentidos.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. No sentido de \"estar presente, presenciar\", assistir é transitivo indireto (assistiram à audiência); no sentido de \"auxiliar, ajudar, acompanhar\", é transitivo direto (assistiu os moradores). I e II estão corretas. III erra: a regência muda conforme o sentido, e \"assistiu os moradores\" (ajudou-os) já está na norma-padrão. Por isso A (omite II), C (inclui III e omite II) e D (inclui III e omite I) erram. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência verbal: assistir",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Assistir\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/assistir",
+    "regra": "Assistir é transitivo indireto (com a) no sentido de estar presente/presenciar e transitivo direto no sentido de auxiliar, ajudar, socorrer, acompanhar."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "No trecho de um comunicado interno, \"A comissão informa que o novo regulamento, que todos os setores devem obedecer, entra em vigor em março e não implica aumento de despesa.\", há um desvio de regência verbal em relação à norma-padrão. A reescrita que corrige o desvio, sem alterar o sentido, é:",
+  "options": [
+   "\"...o novo regulamento, de que todos os setores devem obedecer, entra em vigor em março e não implica aumento de despesa.\"",
+   "\"...o novo regulamento, em que todos os setores devem obedecer, entra em vigor em março e não implica aumento de despesa.\"",
+   "\"...o novo regulamento, que todos os setores devem obedecê-lo, entra em vigor em março e não implica aumento de despesa.\"",
+   "\"...o novo regulamento, a que todos os setores devem obedecer, entra em vigor em março e não implica aumento de despesa.\""
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Obedecer é transitivo indireto e rege a preposição \"a\" (obedecer ao regulamento); quando o complemento é o pronome relativo, a preposição vem antes dele: \"a que todos devem obedecer\". \"Implica aumento\" já está correto, pois implicar (acarretar) é transitivo direto. A usa a preposição errada (de); B usa \"em\", que obedecer não rege; C mantém o verbo sem preposição e ainda repete o complemento com o pronome \"-lo\". Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência verbal: obedecer + relativo",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Item 52 (Regência verbal): obedecer a (\"Obedeceu aos critérios estabelecidos\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Quando o termo regente exige preposição, ela antecede o pronome relativo (\"O doce de que mais gosto\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal (PDF integral)",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/manual_comunicacao.pdf",
+    "regra": "Verbete \"Implicar\": no sentido de acarretar é transitivo direto; não se usa \"implica em\" (\"A medida não implica aumento de despesa\")."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas do texto: \"O projeto, apresentado ___ dois meses, torna o prédio da Câmara, situado ___ poucos metros da praça central, acessível ___ população e é favorável ___ uma reforma gradual do plenário.\"",
+  "options": [
+   "há – a – à – a",
+   "a – há – à – à",
+   "há – à – a – à",
+   "à – a – a – a"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. 1ª lacuna: tempo decorrido = \"há\" (verbo haver). 2ª: distância = preposição \"a\" (a poucos metros; \"metros\" é masculino). 3ª: \"acessível\" rege \"a\" e \"população\" pede artigo: \"à população\". 4ª: \"favorável\" rege \"a\", mas antes do artigo indefinido \"uma\" não há artigo definido \"a\", logo não há crase: \"a uma reforma\". B troca \"há\" por \"a\" no tempo decorrido e põe crase antes de \"uma\"; C põe crase antes de \"poucos metros\" e de \"uma\" e a tira de \"população\"; D põe crase no tempo decorrido e a tira de \"população\". Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128246/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência nominal e crase (lacunas a/à/há)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128246/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"acessível a\"; \"favorável a\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Crase é a fusão da preposição a com o artigo definido feminino a; só ocorre antes de palavra feminina que admite artigo e não ocorre antes de palavra masculina."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Assembleia Legislativa do Estado do Maranhão",
+    "url": "https://site.al.ma.leg.br/sitealema/wp-content/uploads/2024/02/manual-redacao.pdf",
+    "regra": "Para distância no espaço ou no tempo futuro usa-se a preposição a (\"daqui a duas semanas\"); para tempo decorrido usa-se o verbo haver."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Em relação à regência do verbo \"preferir\" e do adjetivo \"preferível\", assinale a afirmativa correta.",
+  "options": [
+   "Em \"A assessoria prefere o envio digital do que o impresso\", a regência está adequada, pois \"preferir\" admite \"do que\" para introduzir o segundo termo.",
+   "Em \"É preferível adiar a votação do que aprová-la sem parecer\", a regência nominal segue a norma-padrão.",
+   "Em \"Os servidores preferem o atendimento presencial ao remoto\", o verbo é transitivo direto e indireto, e o segundo termo é introduzido pela preposição \"a\".",
+   "Em \"Prefiro mais a sessão ordinária à extraordinária\", o advérbio \"mais\" é exigido pela regência do verbo."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Preferir rege objeto direto (o que se prefere) e objeto indireto com \"a\" (aquilo a que se prefere): \"preferem o atendimento presencial ao remoto\". A erra: a norma-padrão não admite \"preferir... do que\". B erra: \"preferível\" rege \"a\" (e não \"do que\"): \"É preferível adiar a votação a aprová-la...\". D erra: \"mais\" não é exigido; ao contrário, é redundante com \"preferir\". Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência verbal: preferir",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Item 52 (Regência verbal): preferir a, sem \"do que\" (\"Prefiro café a chocolate\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"preferível a (e não do que)\"."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que o verbo destacado é transitivo direto e indireto.",
+  "options": [
+   "O município NECESSITA de novos servidores.",
+   "Aquelas salas PERTENCEM ao arquivo legislativo.",
+   "O tesoureiro PAGOU as diárias aos servidores convocados.",
+   "O parecer IMPLICA novos custos para o município."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Pagar tem como objeto direto a coisa paga e como objeto indireto (com \"a\") a pessoa a quem se paga: pagou as diárias (OD) aos servidores (OI) = VTDI. A: necessitar rege \"de\" e tem só objeto indireto (VTI). B: pertencer rege \"a\" e tem só objeto indireto (VTI). D: implicar, no sentido de acarretar, é transitivo direto (implica novos custos); \"para o município\" é adjunto, não objeto. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Transitividade verbal",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Item 52 (Regência verbal): pagar a (pessoa) (\"Pagou ao médico\"); necessitar de; pertencer a; implicar sem preposição no sentido de acarretar."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Na redação de um ofício, um servidor precisa comunicar ao presidente de uma comissão que o prazo de emendas foi prorrogado. Assinale a alternativa que está de acordo com a regência do verbo \"informar\" na norma-padrão.",
+  "options": [
+   "Informo-lhe que o prazo de emendas foi prorrogado.",
+   "Informo-o o prazo de emendas, que foi prorrogado.",
+   "Informo-lhe do prazo de emendas, que foi prorrogado.",
+   "Informo-lhe de que o prazo de emendas foi prorrogado."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Informar admite duas construções: pessoa como objeto direto e coisa como objeto indireto (informá-lo de que...) ou coisa como objeto direto e pessoa como objeto indireto (informar-lhe que...). Em A, \"lhe\" é OI (pessoa) e a oração \"que o prazo...\" é OD (coisa). B tem dois objetos diretos (o + o prazo). C e D têm dois objetos indiretos (lhe + do prazo / lhe + de que...). Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência verbal: informar",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Item 47 (\"Informá-lo ou informar-lhe?\"): em informar, avisar, comunicar, lembrar, se a pessoa é objeto direto, a coisa é objeto indireto, e vice-versa (\"Venho informá-lo de que...\" / \"Venho informar-lhe que...\")."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-07",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Em um relatório de viagem, um servidor escreveu: \"A comitiva chegou ___ Brasília na terça-feira e seguiu direto ___ sede do Senado; ___ partir de então, as reuniões ocorreram ___ convite da presidência.\" De acordo com a norma-padrão, as lacunas são preenchidas, respectivamente, por",
+  "options": [
+   "à – à – a – a",
+   "em – à – à – a",
+   "a – a – a – à",
+   "a – à – a – a"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Chegar rege a preposição \"a\" com indicação de lugar (e não \"em\"); \"Brasília\" não admite artigo (vim de Brasília), então: \"chegou a Brasília\". \"Seguir\" (ir) + \"a\" + artigo de \"sede\" = \"à sede\". Antes de verbo (partir) e de palavra masculina (convite) não há crase. A põe crase antes de \"Brasília\"; B usa \"chegou em\" e põe crase antes do verbo; C tira a crase de \"sede\" e a põe antes de \"convite\", masculino. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128246/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência verbal: chegar + crase",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128246/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Assembleia Legislativa do Estado do Maranhão",
+    "url": "https://site.al.ma.leg.br/sitealema/wp-content/uploads/2024/02/manual-redacao.pdf",
+    "regra": "Verbete \"chegar\": nunca escreva \"chegar em\"; o correto é \"chegar a\" algum lugar."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Crase = preposição a + artigo a; não ocorre antes de verbo nem de palavra masculina."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-08",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que a regência nominal está INCORRETA, de acordo com a norma-padrão.",
+  "options": [
+   "O novo horário é compatível com a rotina dos servidores.",
+   "O assessor mostrou-se incapaz em resolver o impasse.",
+   "O relatório fez alusão a votações anteriores.",
+   "A vereadora sempre foi fiel a seus princípios."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. \"Incapaz\" rege \"de\" ou \"para\" (incapaz de resolver), e não \"em\". As demais estão corretas: compatível com (A), alusão a (C; sem crase, pois \"votações\" está no plural sem artigo) e fiel a (D). Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência nominal",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"incapacidade/incapaz de, para (e não incapaz em)\"; \"compatível com\"; \"alusão a\"; \"fiel a\"."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-09",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Em \"O estacionamento da Câmara é contíguo à praça municipal\", o emprego do acento grave justifica-se porque",
+  "options": [
+   "o adjetivo \"contíguo\" exige a preposição \"a\", que se funde ao artigo definido feminino que acompanha \"praça\".",
+   "o verbo \"ser\" exige a preposição \"a\" diante de substantivo feminino.",
+   "a crase é facultativa antes de substantivos femininos que indicam lugar, e o autor optou por usá-la.",
+   "trata-se de locução adverbial feminina de lugar, que sempre recebe acento grave."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O termo regente é o adjetivo \"contíguo\", que rege \"a\"; somada ao artigo de \"a praça\", resulta \"à praça\" (crase obrigatória). B erra ao atribuir a regência ao verbo \"ser\", que é de ligação. C erra: não se trata de caso facultativo (facultativa é a crase antes de possessivo ou nome próprio feminino). D erra: \"à praça municipal\" é complemento do adjetivo, não locução adverbial. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência nominal e crase",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"contíguo a\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Crase = preposição a + artigo definido a; é facultativa só antes de possessivos e de nomes próprios femininos."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-10",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre a regência do verbo \"aspirar\".\nI. Em \"Muitos servidores aspiram ao cargo de diretor legislativo\", o verbo significa \"desejar, almejar\" e exige a preposição \"a\".\nII. Em \"Os técnicos aspiraram o pó acumulado nas estantes do arquivo\", o verbo significa \"sorver, sugar\" e é transitivo direto.\nIII. Substituindo-se o complemento por pronome em \"aspiram ao cargo\", a forma adequada é \"aspiram a ele\", e não \"aspiram-lhe\".\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I: aspirar no sentido de desejar é transitivo indireto com \"a\" (aspirava ao cargo). II: no sentido de sorver/inspirar é transitivo direto, sem preposição (aspiro o perfume; aspiraram o pó). III: aspirar (desejar) não admite \"lhe\" como complemento; usa-se \"a ele\". As três estão corretas, por isso A, B e C, que omitem alguma, erram. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência verbal: aspirar",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Item 52 (Regência verbal): aspirar a no sentido de desejar (\"Aspirava ao cargo\"); sem preposição no sentido de inspirar (\"Aspiro o perfume\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Padronização de Textos do STJ, 3ª ed., 2024",
+    "url": "https://bdjur.stj.jus.br/jspui/bitstream/2011/192484/Manual_padronizacao_textos_2024.pdf",
+    "regra": "Aspirar (desejar) não admite \"lhe\" como complemento; usa-se \"a + termo\" (\"Aspirava a ele (ao cargo)\")."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-11",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que o pronome relativo está empregado de acordo com a regência exigida pelo verbo, segundo a norma-padrão.",
+  "options": [
+   "Este é o cargo que a candidata aspira desde a posse.",
+   "Estes são os recursos de que a secretaria necessita para o próximo ano.",
+   "As normas que o servidor deve obedecer constam do regimento.",
+   "O arquivo que os documentos pertencem foi transferido de prédio."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Quando o verbo da oração adjetiva exige preposição, ela vem antes do relativo: necessitar de → \"os recursos de que a secretaria necessita\". A deveria ser \"o cargo a que a candidata aspira\" (aspirar a, desejar); C, \"as normas a que o servidor deve obedecer\" (obedecer a); D, \"o arquivo a que os documentos pertencem\" (pertencer a). Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Pronome relativo e regência",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Item 52 (Regência verbal): necessitar de; aspirar a (desejar); obedecer a; pertencer a."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Quando o termo regente exige preposição, ela antecede o pronome relativo (\"O doce de que mais gosto\")."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-12",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que completa corretamente a lacuna, de acordo com a norma-padrão: \"O servidor ______ processo foi arquivado apresentou recurso contra a decisão.\"",
+  "options": [
+   "cujo o",
+   "que o",
+   "cujo",
+   "do qual o seu"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. \"Cujo\" liga o possuidor (o servidor) à coisa possuída (processo), concorda com esta e não admite artigo depois dele: \"o servidor cujo processo foi arquivado\". A erra pelo artigo após \"cujo\". B usa \"que\" sem função na oração (\"que o processo foi arquivado\" não se liga a \"servidor\"). D acumula relativo e possessivo de forma redundante e mal construída. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128246/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Pronome relativo cujo",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128246/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Padronização de Textos do STJ, 3ª ed., 2024",
+    "url": "https://bdjur.stj.jus.br/jspui/bitstream/2011/192484/Manual_padronizacao_textos_2024.pdf",
+    "regra": "Cujo exige antecedente (possuidor) e consequente (coisa possuída), equivale a \"do qual\" e não admite artigo depois dele (\"Os réus cujos processos foram julgados\", e não \"cujos os processos\")."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-13",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa INCORRETA quanto ao emprego do pronome relativo, de acordo com a norma-padrão.",
+  "options": [
+   "A lei em que o parecer se fundou foi revogada no mês passado.",
+   "O dia em que a sessão foi suspensa ficou marcado na história da Câmara.",
+   "O vereador de cujo gabinete saiu a denúncia pediu sigilo à Mesa.",
+   "A reunião onde foi tomada a decisão durou mais de três horas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. \"Onde\" só se emprega para lugar físico; para reunião, fase, situação, usa-se \"em que\", \"na qual\": \"A reunião na qual (em que) foi tomada a decisão\". A está correta (fundar-se em → em que). B está correta (\"no dia em que\", com a preposição antes do relativo). C está correta: a preposição exigida pelo verbo da oração adjetiva (sair de) vem antes de \"cujo\". Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Pronome relativo e regência",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal (PDF integral)",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/manual_comunicacao.pdf",
+    "regra": "Verbete \"Onde/em que\": onde indica lugar físico; nos demais casos use em que, no qual, na qual. Verbete \"No dia em que\": antes do relativo que, use a preposição em."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Item 52 (Regência verbal): fundar(-se) em (\"A decisão fundou-se no parecer\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Padronização de Textos do STJ, 3ª ed., 2024",
+    "url": "https://bdjur.stj.jus.br/jspui/bitstream/2011/192484/Manual_padronizacao_textos_2024.pdf",
+    "regra": "Cujo equivale a \"do qual\"; a preposição exigida pela regência vem antes dele quando necessária."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-14",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "No trecho \"O novo sistema de protocolo não é compatível a todos os navegadores, e os servidores que preferem o papel do que o arquivo digital terão um período de adaptação.\" [sic], identificam-se dois desvios em relação à norma-padrão. Trata-se de desvios de",
+  "options": [
+   "regência nominal (\"compatível a\") e regência verbal (\"preferem... do que\").",
+   "concordância verbal (\"preferem\") e regência nominal (\"compatível a\").",
+   "regência verbal (\"preferem... do que\") e ortografia (\"protocolo\").",
+   "concordância nominal (\"todos os navegadores\") e regência verbal (\"preferem... do que\")."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. \"Compatível\" rege \"com\" (compatível com todos os navegadores), e \"preferir\" rege \"a\", sem \"do que\" (preferem o papel ao arquivo digital). B erra: \"preferem\" concorda com \"que\" (= os servidores), no plural. C erra: \"protocolo\" está grafado corretamente. D erra: \"todos os navegadores\" está bem concordado. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Desvio de regência em trecho",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"compatível com\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Item 52 (Regência verbal): preferir a, sem \"do que\" (\"Prefiro café a chocolate\")."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-15",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Em \"A população tem aversão à burocracia\", o acento grave é",
+  "options": [
+   "facultativo, pois antecede substantivo abstrato.",
+   "obrigatório, por exigência da regência do verbo \"ter\".",
+   "obrigatório, pois o substantivo \"aversão\" rege a preposição \"a\", que se funde ao artigo que acompanha \"burocracia\".",
+   "proibido, pois \"aversão\" rege apenas a preposição \"por\"."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O termo regente é o substantivo \"aversão\" (aversão a, por); com a preposição \"a\" e o artigo de \"a burocracia\", a crase é obrigatória. A erra: ser abstrato não torna a crase facultativa. B erra: \"ter\" é transitivo direto (tem aversão); quem pede a preposição é o nome. D erra: \"aversão\" admite \"a\" e \"por\". Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência nominal e crase",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"aversão a, por\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Crase = preposição a + artigo definido a; facultativa só antes de possessivos e de nomes próprios femininos."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-16",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que a regência nominal está de acordo com a norma-padrão.",
+  "options": [
+   "A medida é incompatível ao orçamento aprovado.",
+   "Os servidores estão ansiosos pelo resultado da avaliação.",
+   "O imóvel novo é preferível do que o antigo.",
+   "O vereador fez alusão sobre o caso em plenário."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. \"Ansioso\" rege \"de\", \"para\" ou \"por\": \"ansiosos pelo resultado\" (por + o). A erra: incompatível com o orçamento. C erra: preferível ao antigo (e não \"do que\"). D erra: alusão ao caso. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência nominal",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"ansioso de, para, por\"; \"incompatível com\"; \"preferível a (e não do que)\"; \"alusão a\"."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-17",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "O verbo \"visar\" muda de regência conforme o sentido. Assinale a alternativa em que ele é transitivo direto e significa \"pôr o visto, rubricar\".",
+  "options": [
+   "O programa visa à capacitação dos servidores.",
+   "O tesoureiro visou o cheque antes de enviá-lo ao banco.",
+   "A reforma visa reduzir o tempo de tramitação dos projetos.",
+   "O atirador visou o centro do alvo durante o treino."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. No sentido de olhar, mirar ou carimbar (dar visto), visar é transitivo direto: \"visou o cheque\" (rubricou-o). A e C têm o sentido de \"ter por objetivo\": com nome, usa-se preferencialmente a preposição \"a\" (visa à capacitação); antes de infinitivo, sem preposição (visa reduzir). D é transitivo direto, mas no sentido de \"mirar\", não de \"pôr o visto\". Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência verbal: visar",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Visar\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/visar",
+    "regra": "No sentido de ter por fim, visar é preferencialmente transitivo indireto (com a) e dispensa preposição antes de infinitivo; no sentido de olhar, mirar, carimbar, é transitivo direto (\"visar um alvo\", \"visar um cheque\")."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-18",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa INCORRETA quanto à regência do verbo \"pagar\", segundo a norma-padrão.",
+  "options": [
+   "A Câmara pagou as diárias aos motoristas.",
+   "A prefeitura já pagou ao fornecedor.",
+   "O contribuinte pagou o imposto em dia.",
+   "A tesouraria pagou os servidores terceirizados na sexta-feira."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Na norma-padrão, pagar tem a coisa como objeto direto e a pessoa como objeto indireto, com \"a\": \"pagou aos servidores terceirizados\". A está correta (coisa = OD, pessoa = OI). B está correta (pessoa com \"a\"). C está correta (coisa como OD). Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência verbal: pagar",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Item 52 (Regência verbal): pagar a, para pessoa (\"Pagou ao médico\"); a coisa paga é objeto direto."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-19",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Considere os trechos a seguir.\nI. \"O servidor obedeceu à ordem de serviço.\"\nII. \"A comissão emitiu parecer favorável à emenda.\"\nIII. \"Os técnicos assistiram à apresentação do novo sistema.\"\nSobre o acento grave nos três trechos, pode-se afirmar que",
+  "options": [
+   "em todos decorre da preposição exigida por um termo regente somada ao artigo feminino; em I e III, o regente é verbo e, em II, é nome.",
+   "em todos o termo regente é um verbo, que exige a preposição \"a\".",
+   "em II, o acento é facultativo, por anteceder palavra feminina.",
+   "em I, o acento é indevido, porque \"obedecer\" é transitivo direto."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Nos três casos há preposição \"a\" + artigo \"a\": em I, exigida pelo verbo obedecer (obedecer a); em III, pelo verbo assistir no sentido de presenciar (assistir a); em II, pelo adjetivo \"favorável\" (favorável a) — regência nominal. B erra ao dizer que em II o regente é verbo. C erra: o caso não é facultativo. D erra: obedecer é transitivo indireto. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência verbal × nominal e crase",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Item 52 (Regência verbal): obedecer a (\"Obedeceu aos critérios estabelecidos\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Assistir\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/assistir",
+    "regra": "Assistir, no sentido de presenciar, é transitivo indireto (\"assistiram à votação\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"favorável a\"."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-20",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Considere o período: \"A Mesa Diretora informou os vereadores da mudança de pauta e lembrou-lhes que a sessão começaria às 9h.\" Analise as afirmativas.\nI. \"Os vereadores\" é objeto direto de \"informou\", e \"da mudança de pauta\" é objeto indireto.\nII. \"Lhes\" é objeto indireto de \"lembrou\", e a oração \"que a sessão começaria às 9h\" funciona como objeto direto.\nIII. Para seguir a norma-padrão, seria obrigatório trocar \"os vereadores\" por \"aos vereadores\".\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Em informar e lembrar, se a pessoa é objeto direto, a coisa é objeto indireto (informou os vereadores da mudança), e, se a pessoa é objeto indireto, a coisa é objeto direto (lembrou-lhes que...). I e II estão corretas. III erra: \"informou aos vereadores da mudança\" teria dois objetos indiretos. Por isso A e B (incompletas) e D (inclui III) erram. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Transitividade: informar e lembrar",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Item 47 (\"Informá-lo ou informar-lhe?\"): em informar, avisar, lembrar, se a pessoa é objeto direto, a coisa é objeto indireto, e vice-versa (\"lembrá-lo de que...\" / \"lembrar-lhe que...\")."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-21",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Em \"A aprovação da emenda implica novos gastos para o Legislativo\", o verbo \"implicar\"",
+  "options": [
+   "significa \"acarretar\" e é transitivo direto, de modo que o complemento dispensa preposição.",
+   "significa \"acarretar\" e é transitivo indireto, exigindo a preposição \"em\" diante do complemento.",
+   "significa \"antipatizar\" e é transitivo indireto, com a preposição \"com\".",
+   "é intransitivo, e \"novos gastos\" funciona como adjunto adverbial."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Implicar, no sentido de acarretar, é transitivo direto: \"implica novos gastos\" (não \"implica em\"). B erra ao exigir \"em\". C descreve outro sentido (implicar com alguém = antipatizar), que não é o da frase. D erra: \"novos gastos\" é objeto direto, não adjunto. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência verbal: implicar",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal (PDF integral)",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/manual_comunicacao.pdf",
+    "regra": "Verbete \"Implicar\": é verbo transitivo direto no sentido de acarretar; não se usa \"implica em\" (\"A medida não implica aumento de despesa\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Item 52 (Regência verbal): implicar sem preposição (acarretar); implicar com (antipatizar)."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-22",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Leia o trecho: \"Os servidores foram convocados a uma reunião, na qual a diretora fez alusão à reforma administrativa e se mostrou favorável a toda iniciativa de capacitação.\" Assinale a afirmativa correta.",
+  "options": [
+   "Em \"a uma reunião\", falta o acento grave, pois \"convocados\" exige a preposição \"a\".",
+   "Em \"alusão à reforma\", o acento grave decorre da regência do substantivo \"alusão\" somada ao artigo definido.",
+   "Em \"favorável a toda iniciativa\", deveria haver acento grave, pois \"favorável\" rege \"a\" e \"iniciativa\" é palavra feminina.",
+   "Em \"na qual\", a preposição \"em\" é exigida pela regência do verbo \"fazer\"."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. \"Alusão\" rege \"a\" (alusão a); com o artigo de \"a reforma\", forma-se \"à reforma\". A erra: antes do artigo indefinido \"uma\" não há artigo definido, logo não há crase. C erra: antes de \"toda\" (sentido indefinido) não se usa crase. D erra: \"na qual\" indica circunstância (onde ocorreu a alusão); \"fazer alusão\" rege \"a\", não \"em\". Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência nominal e crase",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"alusão a\"; \"favorável a\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Não ocorre crase antes de palavras de sentido indefinido, como \"a qualquer pessoa\" e \"a toda criança\"; crase exige artigo definido feminino."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-23",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas: \"A pauta, ___ qual o relator é favorável, será votada daqui ___ duas semanas; o prazo de emendas terminou ___ três dias, e a votação começará ___ partir das 14h.\"",
+  "options": [
+   "a – há – há – à",
+   "à – há – a – a",
+   "a – a – há – à",
+   "à – a – há – a"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. 1ª: \"favorável\" rege \"a\"; com o relativo \"a qual\", resulta \"à qual\". 2ª: tempo futuro = preposição \"a\" (daqui a duas semanas). 3ª: tempo decorrido = \"há\". 4ª: antes de verbo (partir), \"a\" sem crase. A tira a crase de \"à qual\", troca os tempos e põe crase antes de verbo; B troca \"a\" e \"há\" nos tempos; C tira a crase de \"à qual\" e a põe antes de verbo. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128246/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Relativo, regência nominal e a/à/há",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128246/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"favorável a\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Assembleia Legislativa do Estado do Maranhão",
+    "url": "https://site.al.ma.leg.br/sitealema/wp-content/uploads/2024/02/manual-redacao.pdf",
+    "regra": "Para distância no tempo futuro usa-se a preposição a, não há (\"daqui a duas semanas\"); para tempo passado, o verbo haver."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Crase = preposição a + artigo a; não ocorre antes de verbo no infinitivo."
+   }
+  ]
+ },
+ {
+  "id": "portugues04-24",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Todas as frases a seguir estão de acordo com a regência da norma-padrão, EXCETO:",
+  "options": [
+   "A secretaria preferiu adiar a licitação a cancelá-la.",
+   "O relator mostrou-se propenso a aceitar a emenda.",
+   "Os moradores do bairro aspiram uma praça mais iluminada.",
+   "Os técnicos estão aptos a operar o novo sistema."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Aspirar, no sentido de desejar, rege \"a\": \"aspiram a uma praça mais iluminada\" (sem crase, pelo artigo indefinido). A está correta (preferir X a Y). B está correta (propenso a, para). D está correta (apto a, para). Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência verbal: aspirar",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., 2003",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Item 52 (Regência verbal): aspirar a no sentido de desejar (\"Aspirava ao cargo\"); preferir a, sem \"do que\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Comunicação do Senado Federal, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"propenso a, para\"; \"apto a, para\"."
+   }
+  ]
+ }
+]

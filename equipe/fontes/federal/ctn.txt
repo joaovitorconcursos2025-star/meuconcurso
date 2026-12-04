@@ -1,0 +1,11 @@
+CÓDIGO TRIBUTÁRIO NACIONAL — LEI Nº 5.172, DE 25 DE OUTUBRO DE 1966 — texto compilado (vigente)
+Fonte: https://www.planalto.gov.br/ccivil_03/leis/L5172compilado.htm
+Data de captura: 04/12/2026
+Dispositivos gravados: art. 78 (caput com redação do Ato Complementar nº 31/1966; parágrafo único original).
+Método: o WebFetch não transcreve a página inteira (limite de citação). Conferido em duas leituras: (1) Planalto, comparação palavra por palavra
+com lista de divergências e citação literal de início e fim de cada dispositivo; (2) Câmara dos Deputados, norma atualizada, sem divergência de palavras.
+AVISO de grafia: o Planalto usa grafia antiga ("interêsse", "tranqüilidade") e, na 2ª ocorrência, grafa "intêresse público" (assim confirmado em citação literal);
+a Câmara grafa "interesse". Não usar trechos que contenham essa palavra.
+
+Art. 78. Considera-se poder de polícia atividade da administração pública que, limitando ou disciplinando direito, interêsse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de intêresse público concernente à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder Público, à tranqüilidade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos. (Redação dada pelo Ato Complementar nº 31, de 1966)
+Parágrafo único. Considera-se regular o exercício do poder de polícia quando desempenhado pelo órgão competente nos limites da lei aplicável, com observância do processo legal e, tratando-se de atividade que a lei tenha como discricionária, sem abuso ou desvio de poder.

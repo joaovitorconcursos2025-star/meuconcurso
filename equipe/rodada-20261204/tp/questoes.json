@@ -1,0 +1,1006 @@
+[
+ {
+  "id": "tp04-01",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_1",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 9.784/1999, para os fins dessa lei, considera-se entidade",
+  "options": [
+   "a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta.",
+   "o servidor ou agente público dotado de poder de decisão.",
+   "a unidade de atuação dotada de personalidade jurídica.",
+   "o conjunto de órgãos subordinados a um mesmo Ministério, sem personalidade jurídica própria."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 1º, § 2º, II, da Lei 9.784/1999 define entidade como 'a unidade de atuação dotada de personalidade jurídica'. A reproduz a definição de órgão (inciso I); B, a de autoridade (inciso III); D descreve algo sem personalidade, o oposto do que caracteriza a entidade. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Órgão, entidade e autoridade (Lei 9.784/1999)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "trecho": "II - entidade - a unidade de atuação dotada de personalidade jurídica;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "termo": "subordinados"
+   }
+  ]
+ },
+ {
+  "id": "tp04-02",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_1",
+  "tipo": "abcd",
+  "text": "Sobre o âmbito de aplicação da Lei nº 9.784/1999, assinale a afirmativa INCORRETA.",
+  "options": [
+   "A lei estabelece normas básicas sobre o processo administrativo no âmbito da Administração Federal direta e indireta.",
+   "A lei visa, em especial, à proteção dos direitos dos administrados e ao melhor cumprimento dos fins da Administração.",
+   "Os preceitos da lei aplicam-se aos órgãos dos Poderes Legislativo e Judiciário da União, quando no desempenho de função administrativa.",
+   "A lei não alcança as entidades da Administração indireta, que se regem exclusivamente por seus estatutos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O caput do art. 1º diz que a lei 'estabelece normas básicas sobre o processo administrativo no âmbito da Administração Federal direta e indireta' (A), 'visando, em especial, à proteção dos direitos dos administrados e ao melhor cumprimento dos fins da Administração' (B); o § 1º estende seus preceitos aos órgãos dos Poderes Legislativo e Judiciário da União no desempenho de função administrativa (C). D é incorreta porque exclui a Administração indireta, expressamente abrangida. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Âmbito da Lei 9.784/1999: direta e indireta",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "trecho": "Esta Lei estabelece normas básicas sobre o processo administrativo no âmbito da Administração Federal direta e indireta"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "trecho": "Os preceitos desta Lei também se aplicam aos órgãos dos Poderes Legislativo e Judiciário da União, quando no desempenho de função administrativa."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "termo": "exclusivamente"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "termo": "estatutos"
+   }
+  ]
+ },
+ {
+  "id": "tp04-03",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_1",
+  "tipo": "abcd",
+  "text": "O Município X adotou duas medidas: (1) criou, por lei específica, uma autarquia, com personalidade jurídica própria, para prestar o serviço de água e esgoto; (2) criou, dentro da estrutura da Prefeitura, uma nova Secretaria Municipal de Meio Ambiente, sem personalidade jurídica. Essas medidas configuram, respectivamente,",
+  "options": [
+   "desconcentração e descentralização.",
+   "descentralização e desconcentração.",
+   "descentralização, em ambos os casos.",
+   "desconcentração, em ambos os casos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Na descentralização (por serviços), a atividade passa a ente dotado de personalidade jurídica própria, como a autarquia, que só pode ser criada por lei específica (CF, art. 37, XIX). Na desconcentração, a competência é distribuída dentro da mesma pessoa jurídica, sem criar outra, como ocorre com a nova Secretaria, que é órgão sem personalidade. A inverte os conceitos; C e D tratam os dois casos como se fossem iguais. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Descentralização × desconcentração",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Revista do Serviço Público (Enap) — Lyrio, E. F. M., Considerações em torno da Administração Direta e Indireta do Distrito Federal, RSP 108(3), 1973",
+    "url": "https://revista.enap.gov.br/index.php/RSP/article/download/2383/1280/6788",
+    "regra": "Descentralização por serviços: surgem 'entes dotados de personalidade jurídica própria' (autarquias, empresas, fundações); desconcentração: distribuição de competência dentro da própria Administração central, sem criar nova pessoa jurídica."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Constituição Federal de 1988 (Planalto, texto compilado)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "regra": "Art. 37, XIX: 'somente por lei específica poderá ser criada autarquia'."
+   }
+  ]
+ },
+ {
+  "id": "tp04-04",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_1",
+  "tipo": "abcd",
+  "text": "Segundo o Decreto-Lei nº 200/1967, a Administração Federal indireta compreende entidades dotadas de personalidade jurídica própria. São categorias dessas entidades, EXCETO:",
+  "options": [
+   "as autarquias.",
+   "as empresas públicas.",
+   "os serviços integrados na estrutura dos Ministérios.",
+   "as fundações públicas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 4º do Decreto-Lei 200/1967 divide a Administração Federal em direta, formada pelos serviços integrados na estrutura administrativa da Presidência da República e dos Ministérios, e indireta, formada por entidades com personalidade jurídica própria: autarquias, empresas públicas, sociedades de economia mista e fundações públicas. Os serviços integrados nos Ministérios pertencem à Administração direta. A, B e D são entidades da indireta. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Composição da Administração indireta",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto-Lei nº 200/1967 (Planalto)",
+    "url": "https://planalto.gov.br/ccivil_03/decreto-lei/Del0200.htm",
+    "regra": "Art. 4º: Administração direta = serviços integrados na estrutura administrativa da Presidência da República e dos Ministérios; indireta = entidades dotadas de personalidade jurídica própria: autarquias, empresas públicas, sociedades de economia mista e fundações públicas."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Enap (2019) · Estruturas Organizacionais do Poder Executivo Federal (Siorg), Módulo 2 – Conceitos Fundamentais e Aplicações",
+    "url": "https://repositorio.enap.gov.br/bitstream/1/5190/2/M%C3%B3dulo%202%20-%20Conceitos%20Fundamentais%20e%20Aplica%C3%A7%C3%B5es.pdf",
+    "regra": "Administração direta: 'Constitui-se dos serviços integrados na estrutura administrativa da Presidência da República e dos Ministérios.'"
+   }
+  ]
+ },
+ {
+  "id": "tp04-05",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_1",
+  "tipo": "abcd",
+  "text": "Segundo a Constituição Federal, quanto à criação das entidades da Administração indireta, é correto afirmar que",
+  "options": [
+   "a autarquia somente pode ser criada por lei específica, ao passo que a empresa pública tem sua instituição autorizada por lei específica.",
+   "a autarquia e a empresa pública são criadas diretamente por decreto do Chefe do Poder Executivo, dispensada a lei.",
+   "a empresa pública é criada diretamente por lei específica, ao passo que a autarquia depende apenas de autorização legislativa.",
+   "a autarquia pode ser criada por lei ou por decreto, conforme a conveniência da Administração no caso concreto."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 37, XIX, da CF dispõe que somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação. B dispensa a lei; C inverte o regime (é a autarquia que é criada pela lei, e a empresa pública que tem a instituição autorizada); D admite decreto para criar autarquia. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Criação de entidades da Administração indireta",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Constituição Federal de 1988 (Planalto, texto compilado)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "regra": "Art. 37, XIX: 'somente por lei específica poderá ser criada autarquia' e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação."
+   }
+  ]
+ },
+ {
+  "id": "tp04-06",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_1",
+  "tipo": "abcd",
+  "text": "Uma autarquia municipal está vinculada à Secretaria Municipal de Saúde. Sobre a relação entre essa entidade e a Secretaria, é correto afirmar que há",
+  "options": [
+   "vínculo para fins de coordenação e supervisão, sem subordinação hierárquica, preservada a autonomia da entidade.",
+   "subordinação hierárquica, podendo o Secretário dar ordens diretas aos servidores da autarquia e rever todos os seus atos.",
+   "ausência de qualquer controle, já que a autarquia tem personalidade jurídica própria.",
+   "relação de hierarquia, por ser a autarquia órgão integrante da estrutura da Secretaria."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A entidade da Administração indireta mantém vínculo com o órgão da Administração direta para fins de coordenação e supervisão, 'sem subordinação'; a supervisão deve assegurar, entre outros pontos, a autonomia administrativa, operacional e financeira da entidade (Decreto-Lei 200/1967, art. 26). B e D supõem hierarquia, que não existe entre pessoas jurídicas distintas; C nega a supervisão (controle finalístico), que existe. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vinculação sem subordinação",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap (2019) · Estruturas Organizacionais do Poder Executivo Federal (Siorg), Módulo 1 – Estruturas Organizacionais e o Estado",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/5190/1/M%c3%b3dulo%201%20-%20Estruturas%20Organizacionais%20e%20o%20Estad%20.pdf",
+    "regra": "A entidade mantém vínculo com o órgão da administração direta para coordenação e supervisão ministerial, 'porém sem subordinação'."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Decreto-Lei nº 200/1967 (Planalto)",
+    "url": "https://planalto.gov.br/ccivil_03/decreto-lei/Del0200.htm",
+    "regra": "Art. 26: a supervisão ministerial sobre a Administração indireta visa assegurar, entre outros, os objetivos da entidade, a harmonia com a política do Governo, a eficiência administrativa e 'a autonomia administrativa, operacional e financeira da entidade'."
+   }
+  ]
+ },
+ {
+  "id": "tp04-07",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_1",
+  "tipo": "abcd",
+  "text": "Quanto à forma de tomada de decisão, os órgãos públicos classificam-se em singulares e colegiados. Assinale a alternativa que apresenta corretamente essa distinção.",
+  "options": [
+   "Singulares são os órgãos sem chefia definida; colegiados, os que possuem uma única autoridade.",
+   "Colegiados são os órgãos com personalidade jurídica própria; singulares, os que dela não dispõem.",
+   "Singulares são os órgãos da Administração indireta; colegiados, os da Administração direta.",
+   "Nos singulares, a decisão cabe a uma única autoridade; nos colegiados, é tomada coletivamente."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Órgãos singulares são aqueles em que o comando e a decisão, em cada nível hierárquico, cabem a uma única autoridade; colegiados são integrados por mais de uma autoridade, e a decisão é tomada de forma coletiva. A inverte os conceitos; B confunde a classificação com personalidade jurídica (órgão não a tem); C confunde com a divisão direta/indireta. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Órgãos singulares e colegiados",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap (2019) · Estruturas Organizacionais do Poder Executivo Federal (Siorg), Módulo 2 – Conceitos Fundamentais e Aplicações",
+    "url": "https://repositorio.enap.gov.br/bitstream/1/5190/2/M%C3%B3dulo%202%20-%20Conceitos%20Fundamentais%20e%20Aplica%C3%A7%C3%B5es.pdf",
+    "regra": "Órgãos singulares: 'o comando e a decisão, em cada nível hierárquico, é atribuição de uma única autoridade pública'; colegiados: 'integrados por mais de uma autoridade, nos quais a decisão é tomada de forma coletiva'."
+   }
+  ]
+ },
+ {
+  "id": "tp04-08",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_1",
+  "tipo": "abcd",
+  "text": "Um servidor lotado na Secretaria Municipal de Obras, no exercício de suas atribuições, assinou um ato administrativo. Considerando que os órgãos públicos não têm personalidade jurídica, a atuação desse órgão é atribuída",
+  "options": [
+   "à própria Secretaria, que atua em nome próprio como pessoa jurídica.",
+   "ao Município, pessoa jurídica a que a Secretaria pertence.",
+   "exclusivamente ao servidor que assinou o ato, como pessoa física.",
+   "à Câmara Municipal, a quem compete fiscalizar o Executivo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O órgão público é centro de competências sem personalidade jurídica, e sua atuação é atribuída à pessoa jurídica a que pertence — no caso, o Município. A atribui personalidade à Secretaria, que é órgão; C ignora que o servidor age em nome do órgão e, por ele, da pessoa jurídica; D confunde imputação com controle externo. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Imputação da atuação do órgão",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap (2019) · Estruturas Organizacionais do Poder Executivo Federal (Siorg), Módulo 1 – Estruturas Organizacionais e o Estado",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/5190/1/M%c3%b3dulo%201%20-%20Estruturas%20Organizacionais%20e%20o%20Estad%20.pdf",
+    "regra": "Órgão: 'centro de competências, unidade de ação, instituído para o desempenho das funções estatais'; não tem personalidade jurídica, e sua atuação é atribuída à pessoa jurídica a que pertence."
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "trecho": "I - órgão - a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta;"
+   }
+  ]
+ },
+ {
+  "id": "tp04-09",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_2",
+  "tipo": "abcd",
+  "text": "Segundo o Código Tributário Nacional, considera-se poder de polícia a atividade da administração pública que",
+  "options": [
+   "limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de interesse público.",
+   "distribui competências entre os órgãos de uma mesma pessoa jurídica, organizando-os em escalonamento hierárquico.",
+   "apura infrações e aplica penalidades aos servidores e às demais pessoas sujeitas à disciplina interna da Administração.",
+   "expede decretos e regulamentos para a fiel execução das leis, sem criar obrigações nelas não previstas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pelo art. 78 do CTN, poder de polícia é a atividade da administração pública que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de interesse público (segurança, higiene, ordem, costumes etc.). B descreve o poder hierárquico; C, o disciplinar; D, o regulamentar (CF, art. 84, IV). Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Poder de polícia: conceito (CTN, art. 78)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ctn",
+    "artigo": "Art. 78",
+    "trecho": "Considera-se poder de polícia atividade da administração pública que, limitando ou disciplinando direito"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ctn",
+    "artigo": "Art. 78",
+    "trecho": "regula a prática de ato ou abstenção de fato"
+   }
+  ]
+ },
+ {
+  "id": "tp04-10",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_2",
+  "tipo": "abcd",
+  "text": "Fiscais da Prefeitura interditaram um estabelecimento comercial. Segundo o Código Tributário Nacional, o exercício desse poder de polícia será considerado regular quando desempenhado",
+  "options": [
+   "por qualquer servidor municipal, desde que haja denúncia formal de terceiro, dispensado o processo legal.",
+   "com prévia autorização judicial, por se tratar de restrição à liberdade do particular.",
+   "pelo órgão competente, nos limites da lei aplicável, com observância do processo legal e, se discricionária a atividade, sem abuso ou desvio de poder.",
+   "pelo órgão competente, admitindo-se, nas atividades discricionárias, o desvio de poder justificado pelo interesse público."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O parágrafo único do art. 78 do CTN considera regular o exercício do poder de polícia 'quando desempenhado pelo órgão competente nos limites da lei aplicável, com observância do processo legal e, tratando-se de atividade que a lei tenha como discricionária, sem abuso ou desvio de poder'. A dispensa a competência e o processo legal; B cria exigência de autorização judicial que a lei não faz; D admite o desvio de poder, que a lei veda. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Exercício regular do poder de polícia",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ctn",
+    "artigo": "Art. 78",
+    "trecho": "Considera-se regular o exercício do poder de polícia quando desempenhado pelo órgão competente nos limites da lei aplicável"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ctn",
+    "artigo": "Art. 78",
+    "trecho": "tratando-se de atividade que a lei tenha como discricionária, sem abuso ou desvio de poder"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ctn",
+    "artigo": "Art. 78",
+    "termo": "autorização judicial"
+   },
+   {
+    "lei": "ctn",
+    "artigo": "Art. 78",
+    "termo": "denúncia"
+   }
+  ]
+ },
+ {
+  "id": "tp04-11",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_2",
+  "tipo": "abcd",
+  "text": "Relacione cada situação ao poder administrativo nela exercido.\n1. O Presidente da República expede decreto para a fiel execução de uma lei.\n2. Após processo disciplinar, um servidor é punido com suspensão.\n3. A vigilância sanitária restringe o funcionamento de um restaurante, por razões de higiene pública.\n4. O chefe de um setor revê ato praticado por seu subordinado.\n( ) Poder de polícia.\n( ) Poder hierárquico.\n( ) Poder regulamentar.\n( ) Poder disciplinar.\nA sequência está correta em",
+  "options": [
+   "3, 4, 1, 2.",
+   "4, 3, 1, 2.",
+   "3, 4, 2, 1.",
+   "1, 4, 3, 2."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Poder de polícia (3): limitar direito ou liberdade em razão de interesse público concernente à higiene (CTN, art. 78). Poder hierárquico (4): a chefia superior controla e revê os atos dos subordinados. Poder regulamentar (1): expedir decretos e regulamentos para a fiel execução das leis (CF, art. 84, IV). Poder disciplinar (2): punir infrações de quem integra o corpo funcional. B troca polícia e hierárquico; C troca regulamentar e disciplinar; D troca polícia e regulamentar. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Poderes administrativos × situações",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ctn",
+    "artigo": "Art. 78",
+    "trecho": "à segurança, à higiene, à ordem, aos costumes"
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Constituição Federal de 1988 (Planalto, texto compilado)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "regra": "Art. 84, IV: compete ao Presidente da República 'expedir decretos e regulamentos para sua fiel execução'."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Enap (2019) · Estruturas Organizacionais do Poder Executivo Federal (Siorg), Módulo 1 – Estruturas Organizacionais e o Estado",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/5190/1/M%c3%b3dulo%201%20-%20Estruturas%20Organizacionais%20e%20o%20Estad%20.pdf",
+    "regra": "Órgãos e unidades estão sujeitos ao controle hierárquico de uma chefia mais alta."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "CGU · Manual de Processo Administrativo Disciplinar (2016)",
+    "url": "https://www.gov.br/cgu/pt-br/centrais-de-conteudo/publicacoes/atividade-disciplinar/arquivos/manual-pad.pdf/@@download/file",
+    "regra": "O Direito Administrativo Disciplinar regula a relação da Administração com seu corpo funcional; a competência para julgamento disciplinar vincula-se ao poder hierárquico."
+   }
+  ]
+ },
+ {
+  "id": "tp04-12",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_2",
+  "tipo": "abcd",
+  "text": "O chefe de uma seção, sem ter essa atribuição prevista em lei, aplicou a um servidor penalidade cuja aplicação a lei reserva ao Prefeito. Esse ato caracteriza abuso de poder na modalidade",
+  "options": [
+   "desvio de finalidade, pois o agente buscou fim diverso do previsto na regra de competência.",
+   "excesso de poder, pois o agente atuou além dos limites de sua competência legal.",
+   "exercício regular do poder disciplinar, que pode ser exercido por qualquer chefia.",
+   "exercício regular do poder hierárquico, que dispensa previsão legal de competência."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Há excesso de poder quando o agente vai além da competência que a lei lhe atribui: o ato não se inclui nas atribuições legais de quem o praticou (incompetência, Lei 4.717/1965, art. 2º, parágrafo único, a). O desvio de finalidade (A) supõe agente competente que persegue fim diverso do previsto. C e D estão erradas porque nenhum poder administrativo dispensa a competência legal (CTN, art. 78, parágrafo único: exercício pelo órgão competente nos limites da lei). Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Abuso de poder: excesso",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Lei nº 4.717/1965 – Lei da Ação Popular (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm",
+    "regra": "Art. 2º, parágrafo único, a: 'a incompetência fica caracterizada quando o ato não se incluir nas atribuições legais do agente que o praticou'; e: desvio de finalidade quando o agente visa a fim diverso do previsto na regra de competência."
+   },
+   {
+    "tipo": "lei",
+    "lei": "ctn",
+    "artigo": "Art. 78",
+    "trecho": "quando desempenhado pelo órgão competente nos limites da lei aplicável"
+   }
+  ]
+ },
+ {
+  "id": "tp04-13",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_2",
+  "tipo": "abcd",
+  "text": "Sobre o abuso de poder e os vícios correlatos, analise as afirmativas a seguir.\nI. O desvio de finalidade se verifica quando o agente pratica o ato visando a fim diverso daquele previsto, explícita ou implicitamente, na regra de competência.\nII. O excesso de poder ocorre quando o agente, embora competente, pratica o ato visando a fim diverso do interesse público.\nIII. A incompetência fica caracterizada quando o ato não se incluir nas atribuições legais do agente que o praticou.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I reproduz o art. 2º, parágrafo único, e, da Lei 4.717/1965 (desvio de finalidade); III reproduz a alínea a do mesmo dispositivo (incompetência, base do excesso de poder). II está errada: agente competente que persegue fim diverso do interesse público pratica desvio de finalidade, não excesso de poder; o excesso é a atuação além da competência. A omite a III; C e D incluem a II. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Abuso de poder: desvio de finalidade",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Lei nº 4.717/1965 – Lei da Ação Popular (Planalto)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm",
+    "regra": "Art. 2º, parágrafo único: a) incompetência quando o ato não se incluir nas atribuições legais do agente; e) 'o desvio de finalidade se verifica quando o agente pratica o ato visando a fim diverso' daquele previsto, explícita ou implicitamente, na regra de competência."
+   }
+  ]
+ },
+ {
+  "id": "tp04-14",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_2",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre os poderes administrativos.\nI. O poder regulamentar compreende a expedição de decretos e regulamentos para a fiel execução das leis.\nII. O poder disciplinar tem caráter de poder-dever: no regime da Lei nº 8.112/1990, a autoridade que tiver ciência de irregularidade no serviço público é obrigada a promover sua apuração imediata.\nIII. O poder de polícia restringe-se aos servidores públicos, não alcançando direitos e liberdades dos particulares.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I: a CF (art. 84, IV) atribui ao Chefe do Executivo federal expedir decretos e regulamentos para a fiel execução das leis. II: o Manual de PAD da CGU, citando o art. 143 da Lei 8.112/1990, afirma que a autoridade que tiver ciência de irregularidade é obrigada a promover a apuração imediata, sem poder esquivar-se. III é falsa: o poder de polícia limita ou disciplina direito, interesse ou liberdade (dos particulares em geral) em razão de interesse público (CTN, art. 78); quem se restringe ao corpo funcional é o poder disciplinar. A e B omitem uma verdadeira; D inclui a III. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Poderes regulamentar, disciplinar e de polícia",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Constituição Federal de 1988 (Planalto, texto compilado)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "regra": "Art. 84, IV: 'expedir decretos e regulamentos para sua fiel execução'."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "CGU · Manual de Processo Administrativo Disciplinar (2016)",
+    "url": "https://www.gov.br/cgu/pt-br/centrais-de-conteudo/publicacoes/atividade-disciplinar/arquivos/manual-pad.pdf/@@download/file",
+    "regra": "Art. 143 da Lei 8.112/1990, citado no manual: a autoridade que tiver ciência de irregularidade 'é obrigada a promover a sua apuração imediata'; poder-dever do qual a autoridade não pode esquivar-se."
+   },
+   {
+    "tipo": "lei",
+    "lei": "ctn",
+    "artigo": "Art. 78",
+    "trecho": "Considera-se poder de polícia atividade da administração pública que, limitando ou disciplinando direito"
+   }
+  ]
+ },
+ {
+  "id": "tp04-15",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_2",
+  "tipo": "abcd",
+  "text": "Segundo o Código Tributário Nacional, o poder de polícia regula a prática de ato ou abstenção de fato em razão de interesse público concernente, entre outros, aos seguintes aspectos, EXCETO:",
+  "options": [
+   "à segurança e à higiene.",
+   "à ordem e aos costumes.",
+   "à tranquilidade pública.",
+   "ao aumento da arrecadação de receitas patrimoniais."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 78 do CTN lista, como interesses públicos que justificam o poder de polícia, a segurança, a higiene, a ordem, os costumes, a disciplina da produção e do mercado, o exercício de atividades econômicas dependentes de concessão ou autorização, a tranquilidade pública e o respeito à propriedade e aos direitos individuais ou coletivos. Aumentar a arrecadação não está no rol. A, B e C estão no artigo. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Poder de polícia: interesses protegidos",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "ctn",
+    "artigo": "Art. 78",
+    "trecho": "à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado"
+   },
+   {
+    "tipo": "lei",
+    "lei": "ctn",
+    "artigo": "Art. 78",
+    "trecho": "à tranqüilidade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "ctn",
+    "artigo": "Art. 78",
+    "termo": "arrecadação"
+   },
+   {
+    "lei": "ctn",
+    "artigo": "Art. 78",
+    "termo": "receitas"
+   }
+  ]
+ },
+ {
+  "id": "tp04-16",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_5",
+  "tipo": "abcd",
+  "text": "Um servidor do Município, dirigindo veículo oficial em serviço, causou danos a um particular, e o Município foi condenado a indenizá-lo. Segundo o art. 43 do Código Civil, o Município",
+  "options": [
+   "não poderá cobrar o valor do servidor em nenhuma hipótese, por se tratar de responsabilidade objetiva.",
+   "poderá cobrar o valor do servidor em qualquer caso, independentemente de culpa ou dolo dele.",
+   "terá direito regressivo contra o servidor, se houver, por parte deste, culpa ou dolo.",
+   "poderá cobrar o valor do servidor somente se ele tiver agido com dolo, excluída a culpa."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 43 do CC torna as pessoas jurídicas de direito público interno civilmente responsáveis pelos atos dos seus agentes que, nessa qualidade, causem danos a terceiros, 'ressalvado direito regressivo contra os causadores do dano, se houver, por parte destes, culpa ou dolo'. A nega o regresso que a lei ressalva; B dispensa a culpa ou o dolo do agente; D exclui a culpa, que também autoriza o regresso. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Direito de regresso (CC, art. 43)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cc",
+    "artigo": "Art. 43",
+    "trecho": "ressalvado direito regressivo contra os causadores do dano, se houver, por parte destes, culpa ou dolo"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cc",
+    "artigo": "Art. 43",
+    "termo": "somente"
+   },
+   {
+    "lei": "cc",
+    "artigo": "Art. 43",
+    "termo": "independentemente"
+   }
+  ]
+ },
+ {
+  "id": "tp04-17",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_5",
+  "tipo": "abcd",
+  "text": "Durante as férias, um servidor municipal, dirigindo seu carro particular em viagem de lazer, causou acidente que danificou o veículo de um particular. À luz do art. 43 do Código Civil, é correto afirmar que",
+  "options": [
+   "o Município responde pelo dano, pois a responsabilidade do Estado alcança todos os atos de seus servidores.",
+   "o Município responde pelo dano, desde que o particular prove a culpa do servidor.",
+   "o Município responde solidariamente com o servidor, por ser este agente público.",
+   "a regra do art. 43 não se aplica, pois o dano não foi causado pelo agente nessa qualidade."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 43 do CC alcança os atos dos agentes 'que nessa qualidade causem danos a terceiros'. Em viagem particular de férias, com carro próprio, o servidor não age como agente público, e a regra não incide. A estende a responsabilidade a qualquer ato do servidor; B e C criam responsabilidade do Município sem o requisito de o agente atuar nessa qualidade. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Dano causado fora da qualidade de agente",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cc",
+    "artigo": "Art. 43",
+    "trecho": "por atos dos seus agentes que nessa qualidade causem danos a terceiros"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cc",
+    "artigo": "Art. 43",
+    "termo": "solidariamente"
+   }
+  ]
+ },
+ {
+  "id": "tp04-18",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_5",
+  "tipo": "abcd",
+  "text": "O art. 43 do Código Civil atribui responsabilidade civil às pessoas jurídicas de direito público interno pelos atos de seus agentes. Segundo o próprio Código Civil, são pessoas jurídicas de direito público interno, EXCETO:",
+  "options": [
+   "os Municípios.",
+   "as autarquias, inclusive as associações públicas.",
+   "os Estados e o Distrito Federal.",
+   "as sociedades de economia mista."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 41 do CC enumera como pessoas jurídicas de direito público interno a União, os Estados, o Distrito Federal e os Territórios, os Municípios, as autarquias (inclusive as associações públicas) e as demais entidades de caráter público criadas por lei. A sociedade de economia mista é entidade de direito privado (Decreto-Lei 200/1967, art. 5º, III), não abrangida pelo art. 43. A, B e C constam do art. 41. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Pessoas jurídicas de direito público interno",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cc",
+    "artigo": "Art. 43",
+    "trecho": "As pessoas jurídicas de direito público interno são civilmente responsáveis por atos dos seus agentes"
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Código Civil – Lei nº 10.406/2002 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/leis/2002/L10406compilada.htm",
+    "regra": "Art. 41: são pessoas jurídicas de direito público interno: I a União; II os Estados, o Distrito Federal e os Territórios; III os Municípios; IV as autarquias, inclusive as associações públicas; V as demais entidades de caráter público criadas por lei."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Decreto-Lei nº 200/1967 (Planalto)",
+    "url": "https://planalto.gov.br/ccivil_03/decreto-lei/Del0200.htm",
+    "regra": "Art. 5º, III: sociedade de economia mista é entidade dotada de personalidade jurídica de direito privado."
+   }
+  ]
+ },
+ {
+  "id": "tp04-19",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_4",
+  "tipo": "abcd",
+  "text": "Decreto do Poder Executivo federal, a pretexto de regulamentar uma lei, criou obrigação nela não prevista, exorbitando do poder regulamentar. Segundo a Constituição Federal, compete ao Congresso Nacional, nesse caso,",
+  "options": [
+   "revogar a lei regulamentada, por meio de resolução de qualquer de suas Casas.",
+   "anular o decreto por decisão judicial proferida por suas comissões permanentes.",
+   "apenas recomendar ao Presidente da República a revisão do decreto, sem efeito vinculante.",
+   "sustar o ato normativo do Poder Executivo que exorbitou do poder regulamentar."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 49, V, da CF dá ao Congresso Nacional competência exclusiva para 'sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar' — típico controle legislativo. A atinge a lei, e não o decreto; B atribui função jurisdicional a comissões do Legislativo; C nega o efeito da sustação, que a Constituição prevê. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Controle legislativo: sustação de ato normativo",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Constituição Federal de 1988 (Planalto, texto compilado)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "regra": "Art. 49, V: compete exclusivamente ao Congresso Nacional 'sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar' ou dos limites de delegação legislativa."
+   }
+  ]
+ },
+ {
+  "id": "tp04-20",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_4",
+  "tipo": "abcd",
+  "text": "Relacione cada situação ao tipo de controle da Administração Pública.\n1. A própria Administração anula, de ofício, um ato eivado de vício de legalidade.\n2. Em ação popular proposta por um cidadão, o juiz anula ato lesivo ao patrimônio público.\n3. O Congresso Nacional, com o auxílio do Tribunal de Contas da União, fiscaliza a aplicação dos recursos da União.\n( ) Controle legislativo.\n( ) Controle administrativo.\n( ) Controle judicial.\nA sequência está correta em",
+  "options": [
+   "3, 1, 2.",
+   "1, 3, 2.",
+   "3, 2, 1.",
+   "2, 1, 3."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Controle legislativo (3): o Congresso exerce o controle externo com o auxílio do TCU (CF, arts. 70 e 71). Controle administrativo (1): a Administração 'deve anular seus próprios atos, quando eivados de vício de legalidade' (Lei 9.784/1999, art. 53). Controle judicial (2): a ação popular, proposta por qualquer cidadão, leva ao Judiciário a anulação de ato lesivo ao patrimônio público (CF, art. 5º, LXXIII). As demais sequências trocam os tipos. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Tipos de controle: administrativo, judicial, legislativo",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 53",
+    "trecho": "A Administração deve anular seus próprios atos, quando eivados de vício de legalidade"
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Constituição Federal de 1988 (Planalto, texto compilado)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "regra": "Art. 5º, LXXIII: qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público; arts. 70 e 71: o controle externo é exercido pelo Congresso Nacional com o auxílio do Tribunal de Contas da União."
+   }
+  ]
+ },
+ {
+  "id": "tp04-21",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_4",
+  "tipo": "abcd",
+  "text": "Segundo a Constituição Federal, a ação popular, instrumento de controle judicial dos atos da Administração,",
+  "options": [
+   "pode ser proposta por qualquer cidadão para anular ato lesivo ao patrimônio público ou à moralidade administrativa.",
+   "somente pode ser proposta pelo Ministério Público, após o esgotamento da via administrativa.",
+   "pode ser proposta por qualquer pessoa jurídica, ficando o autor sempre sujeito ao pagamento de custas.",
+   "destina-se apenas a anular atos lesivos ao meio ambiente e cabe exclusivamente a associações."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 5º, LXXIII, da CF: 'qualquer cidadão é parte legítima para propor ação popular' que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural; o autor fica, salvo comprovada má-fé, isento de custas e do ônus da sucumbência. B restringe a legitimidade e exige esgotamento da via administrativa (afastado pelo art. 5º, XXXV); C troca cidadão por pessoa jurídica e contraria a isenção; D restringe o objeto e a legitimidade. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Controle judicial: ação popular",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Constituição Federal de 1988 (Planalto, texto compilado)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "regra": "Art. 5º, LXXIII: 'qualquer cidadão é parte legítima para propor ação popular' que vise a anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural; autor isento de custas e sucumbência, salvo má-fé. Art. 5º, XXXV: a lei não excluirá da apreciação do Judiciário lesão ou ameaça a direito."
+   }
+  ]
+ },
+ {
+  "id": "tp04-22",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_4",
+  "tipo": "abcd",
+  "text": "Segundo a Constituição Federal, as comissões parlamentares de inquérito, instrumento do controle legislativo,",
+  "options": [
+   "são criadas a requerimento da maioria absoluta dos membros da Casa, para apurar quaisquer fatos, por prazo indeterminado.",
+   "têm poderes de investigação próprios das autoridades judiciais e são criadas a requerimento de um terço dos membros, para apurar fato determinado e por prazo certo.",
+   "podem aplicar diretamente sanções penais aos responsáveis pelos fatos apurados, sem encaminhar suas conclusões ao Ministério Público.",
+   "só podem ser criadas pelo Senado Federal, a requerimento de dois terços de seus membros, para apurar fato determinado."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 58, § 3º, da CF: as CPIs têm poderes de investigação próprios das autoridades judiciais, são criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, e suas conclusões, se for o caso, são encaminhadas ao Ministério Público. A troca o quórum e dispensa fato determinado e prazo certo; C atribui à CPI o poder de punir, que ela não tem; D restringe a criação ao Senado e troca o quórum. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Controle legislativo: CPI",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Constituição Federal de 1988 (Planalto, texto compilado)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "regra": "Art. 58, § 3º: CPIs com poderes de investigação próprios das autoridades judiciais 'serão criadas pela Câmara dos Deputados e pelo Senado Federal', em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para apuração de fato determinado e por prazo certo; conclusões encaminhadas ao Ministério Público."
+   }
+  ]
+ },
+ {
+  "id": "tp04-23",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_4",
+  "tipo": "abcd",
+  "text": "Um cidadão tomou conhecimento de irregularidades na aplicação de recursos federais. Segundo a Constituição Federal, ele",
+  "options": [
+   "não pode denunciar as irregularidades, pois a fiscalização cabe apenas aos órgãos de controle interno.",
+   "só pode denunciar as irregularidades por intermédio de partido político ou de sindicato.",
+   "é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas da União.",
+   "deve obter autorização prévia do Congresso Nacional para apresentar denúncia ao Tribunal de Contas da União."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 74, § 2º, da CF dispõe que qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas da União. A nega a legitimidade do cidadão; B exige intermediário que a Constituição não exige; D cria autorização prévia inexistente. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Controle social: denúncia ao TCU",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Constituição Federal de 1988 (Planalto, texto compilado)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "regra": "Art. 74, § 2º: qualquer cidadão, partido político, associação ou sindicato 'é parte legítima para, na forma da lei, denunciar irregularidades' ou ilegalidades perante o Tribunal de Contas da União."
+   }
+  ]
+ },
+ {
+  "id": "tp04-24",
+  "materiaRef": "mTP",
+  "topicoRef": "tp1",
+  "subtopicoRef": "tp1_4",
+  "tipo": "abcd",
+  "text": "Sobre o controle da Administração Pública federal, segundo a Constituição Federal, analise as afirmativas a seguir.\nI. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União é exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder.\nII. O controle externo, a cargo do Congresso Nacional, é exercido com o auxílio do Tribunal de Contas da União.\nIII. Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno.\nIV. O sistema de controle interno é exclusivo do Poder Executivo, não sendo mantido pelos demais Poderes.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I: art. 70 da CF (fiscalização exercida pelo Congresso, mediante controle externo, e pelo sistema de controle interno de cada Poder). II: art. 71 (controle externo exercido com o auxílio do TCU). III: art. 74 (os três Poderes manterão, de forma integrada, sistema de controle interno). IV é falsa, pois contraria o art. 74: o controle interno existe em cada Poder. A omite a III; C e D incluem a IV. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Controle externo e controle interno",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Constituição Federal de 1988 (Planalto, texto compilado)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "regra": "Art. 70: fiscalização 'exercida pelo Congresso Nacional, mediante controle externo', e pelo sistema de controle interno de cada Poder; art. 71: controle externo 'exercido com o auxílio do Tribunal de Contas da União'; art. 74: Legislativo, Executivo e Judiciário 'manterão, de forma integrada, sistema de controle interno'."
+   }
+  ]
+ }
+]

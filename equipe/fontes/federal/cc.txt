@@ -1,0 +1,8 @@
+CÓDIGO CIVIL — LEI Nº 10.406, DE 10 DE JANEIRO DE 2002 — texto compilado (vigente)
+Fonte: https://planalto.gov.br/ccivil_03/leis/2002/L10406compilada.htm
+Data de captura: 04/12/2026
+Dispositivos gravados: art. 43 (sem alteração de redação).
+Método: o WebFetch não transcreve a página inteira (limite de citação). Conferido em duas leituras: (1) Planalto, citação literal do artigo em três trechos;
+(2) Câmara dos Deputados, republicação atualizada (www2.camara.leg.br), comparação palavra por palavra do rascunho, sem divergências.
+
+Art. 43. As pessoas jurídicas de direito público interno são civilmente responsáveis por atos dos seus agentes que nessa qualidade causem danos a terceiros, ressalvado direito regressivo contra os causadores do dano, se houver, por parte destes, culpa ou dolo.

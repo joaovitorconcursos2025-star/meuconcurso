@@ -1,0 +1,1248 @@
+[
+ {
+  "id": "legislacao04-01",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Sobre os símbolos e a data magna do Município de Cristalina, segundo a Lei Orgânica, analise as afirmativas a seguir.\nI. São símbolos do Município a Bandeira, o Hino e o Brasão, representativos de sua cultura e história.\nII. O dia 18 de julho é a data magna municipal.\nIII. O Selo Municipal integra os símbolos oficiais do Município, ao lado da Bandeira e do Hino.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I reproduz o art. 2º ('São símbolos do Município: a Bandeira, o Hino e o Brasão, representativos de sua cultura e história') e II reproduz o art. 3º ('O dia 18 de julho é a data magna municipal'). III é falsa: o art. 2º não inclui selo entre os símbolos. A omite II; C e D incluem III. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: símbolos e data magna (arts. 2º e 3º)",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 2º",
+    "trecho": "São símbolos do Município: a Bandeira, o Hino e o Brasão"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 3º",
+    "trecho": "O dia 18 de julho é a data magna municipal"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 2º",
+    "termo": "Selo"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-02",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Moradores da povoação de Vila Serrana pedem a criação de um distrito. A povoação tem 1.700 habitantes, dos quais 750 eleitores; sua arrecadação corresponde a 18% da arrecadação geral do Município; e possui 220 moradias, uma escola, um posto de saúde, um posto policial e uma cadeia pública. Segundo a Lei Orgânica de Cristalina, a povoação",
+  "options": [
+   "atende a todos os requisitos para a criação do distrito.",
+   "não atende aos requisitos, pois a arrecadação mínima exigida é de 20% da arrecadação geral do Município.",
+   "não atende aos requisitos, pois, entre os 1.500 habitantes exigidos, devem estar 800 eleitores.",
+   "não atende aos requisitos, pois o assentamento mínimo exigido é de 250 moradias."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 6º exige 'contingente populacional de 1.500 (mil e quinhentos) habitantes dentre os quais 800 (oitocentos) eleitores', arrecadação 'não inferior a 15% (quinze por cento)' e '200 (duzentas) moradias', além de escola, posto de saúde, posto policial e cadeia pública. Vila Serrana cumpre a população, a arrecadação (18%) e as construções, mas tem só 750 eleitores. A erra por isso; B e D trocam os números (20% e 250 moradias não estão na lei). Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: criação de distrito (art. 6º)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 6º",
+    "trecho": "contingente populacional de 1.500 (mil e quinhentos) habitantes dentre os quais 800 (oitocentos) eleitores"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 6º",
+    "trecho": "arrecadação não inferior a 15% (quinze por cento) da arrecadação geral do município"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 6º",
+    "trecho": "200 (duzentas) moradias"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 6º",
+    "termo": "20%"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 6º",
+    "termo": "250"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-03",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Quanto às divisas e à área dos distritos, conforme a Lei Orgânica de Cristalina, assinale a afirmativa INCORRETA.",
+  "options": [
+   "A área do distrito terá as divisas descritas com precisão.",
+   "As divisas seguirão linhas geodésicas entre pontos bem identificados, evitando-se, tanto quanto possível, forma assimétrica, estrangulamento e alongamento exagerado.",
+   "Na inexistência de linhas naturais, utilizar-se-á linha reta cujos extremos sejam facilmente identificáveis e tenham condições de fixidez.",
+   "Os distritos poderão ter áreas descontínuas, desde que preservada a unidade histórico-cultural do ambiente urbano."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O parágrafo único do art. 7º determina que 'Os distritos terão áreas contíguas e serão preservadas a continuidade territorial e a unidade histórico-cultural do ambiente urbano'; logo, D é a incorreta ao admitir áreas descontínuas. A reproduz o caput; B, o inciso I; C, o inciso II. Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: divisas do distrito (art. 7º)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 7º",
+    "trecho": "Os distritos terão áreas contíguas e serão preservadas a continuidade territorial"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 7º",
+    "trecho": "A área do distrito terá as divisas descritas com precisão"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 7º",
+    "trecho": "na hipótese de inexistência de linhas naturais, utilizar-se-á linha reta"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 7º",
+    "termo": "descontínua"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-04",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Segundo a Lei Orgânica de Cristalina, a administração do distrito se fará com o auxílio de um Subprefeito",
+  "options": [
+   "eleito diretamente pelos eleitores do distrito, para mandato coincidente com o do Prefeito.",
+   "nomeado pelo Prefeito, a partir de lista tríplice assinada por, no mínimo, 5% do eleitorado do distrito.",
+   "nomeado pela Câmara Municipal dentre os nomes de lista tríplice encaminhada pelo Prefeito.",
+   "nomeado livremente pelo Prefeito, em cargo criado por decreto do Executivo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 8º: o Subprefeito é 'nomeado pelo prefeito, dentre os nomes integrantes de lista tríplice assinada por, pelo menos, 5% (cinco por cento) do eleitorado da nova unidade administrativa', e o cargo 'será criado por lei municipal' (§ 1º). A inventa eleição direta; C transfere a nomeação à Câmara; D dispensa a lista e troca a lei por decreto. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: Subprefeito (art. 8º)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 8º",
+    "trecho": "nomeado pelo prefeito, dentre os nomes integrantes de lista tríplice assinada por, pelo menos, 5% (cinco por cento) do eleitorado da nova unidade administrativa"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 8º",
+    "trecho": "O cargo de Subprefeito será criado por lei municipal"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 8º",
+    "termo": "decreto"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 8º",
+    "termo": "eleito diretamente"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-05",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Aprovada a criação de um novo distrito em Cristalina, discute-se quem marca a data da instalação e qual o prazo para realizá-la. De acordo com a Lei Orgânica, o distrito será instalado em data designada pelo",
+  "options": [
+   "Prefeito, em solenidade por ele presidida, dentro do prazo de 180 dias contados da aprovação.",
+   "Presidente da Câmara, em solenidade por ele presidida, dentro do prazo de 90 dias contados da aprovação.",
+   "Prefeito, em solenidade presidida pelo Subprefeito, dentro do prazo de 120 dias contados da aprovação.",
+   "Presidente da Câmara, em solenidade presidida pelo Prefeito, dentro do prazo de 180 dias contados da publicação."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 9º: 'O distrito será instalado em data a ser designada pelo Prefeito, em solenidade por este presidida dentro do prazo de 180 dias, contados a partir da data da aprovação'. B e D dão a designação ao Presidente da Câmara; B e C trocam o prazo (90 e 120 dias); C passa a presidência ao Subprefeito; D troca o termo inicial (publicação). Modelo: Câmara de Itumbiara/GO · Procurador do Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144656/instituto-consulplan-2025-camara-de-itumbiara-go-procurador-do-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: instalação do distrito (art. 9º)",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Procurador do Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144656/instituto-consulplan-2025-camara-de-itumbiara-go-procurador-do-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 9º",
+    "trecho": "O distrito será instalado em data a ser designada pelo Prefeito, em solenidade por este presidida dentro do prazo de 180 dias, contados a partir da data da aprovação"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 9º",
+    "termo": "Presidente da Câmara"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 9º",
+    "termo": "90 dias"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 9º",
+    "termo": "120"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 9º",
+    "termo": "Subprefeito"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-06",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Sobre a extinção de distrito, segundo a Lei Orgânica de Cristalina, marque V para as afirmativas verdadeiras e F para as falsas.\n( ) A extinção se fará mediante consulta à população do distrito ou por determinação expressa de lei municipal.\n( ) Basta a perda de um dos requisitos exigidos para a criação de distrito para que ele seja extinto.\n( ) A destruição da sede, com total impossibilidade de sua transferência para outro ponto do território municipal, é hipótese de extinção.\nA sequência está correta em",
+  "options": [
+   "V, V, F.",
+   "F, F, V.",
+   "V, F, V.",
+   "F, V, V."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 11: 'A extinção do distrito se fará mediante consulta à população do mesmo, ou por determinação expressa de lei municipal' (1ª verdadeira), verificando-se a 'perda de pelo menos 03 (três) dos requisitos do art. 6º' (2ª falsa: um só requisito não basta) ou a 'destruição da sede e total impossibilidade da transferência da mesma para outro ponto do território municipal' (3ª verdadeira). Sequência: V, F, V. Modelo: Câmara de Itumbiara/GO · Procurador do Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144656/instituto-consulplan-2025-camara-de-itumbiara-go-procurador-do-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: extinção de distrito (art. 11)",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Procurador do Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144656/instituto-consulplan-2025-camara-de-itumbiara-go-procurador-do-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 11",
+    "trecho": "A extinção do distrito se fará mediante consulta à população do mesmo, ou por determinação expressa de lei municipal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 11",
+    "trecho": "perda de pelo menos 03 (três) dos requisitos do art. 6º"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 11",
+    "trecho": "destruição da sede e total impossibilidade da transferência da mesma para outro ponto do território municipal"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-07",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Mesmo após adotar as medidas de redução de despesas com cargos em comissão, funções de confiança e servidores não estáveis, o Município não conseguiu cumprir os limites da despesa com pessoal. Considerando a Lei Orgânica de Cristalina, é correto afirmar que",
+  "options": [
+   "o servidor estável não pode perder o cargo por esse motivo, pois a estabilidade só cede a sentença judicial ou processo administrativo.",
+   "o servidor estável pode perder o cargo sem indenização, e o cargo pode ser recriado assim que a despesa voltar ao limite.",
+   "o servidor estável pode perder o cargo, com indenização de meio mês de remuneração por ano de serviço, vedada a recriação do cargo por dois anos.",
+   "o servidor estável pode perder o cargo, por ato normativo motivado, com indenização de um mês de remuneração por ano de serviço."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 137-D: se as medidas do art. 137-C não bastarem, 'o servidor estável poderá perder o cargo, desde que ato normativo motivado especifique a atividade funcional, o órgão ou unidade administrativa objeto da redução de pessoal'; ele 'fará jus a indenização correspondente a um mês de remuneração por ano de serviço' (§ 1º), e o cargo é extinto, vedada a criação de cargo com atribuições iguais ou assemelhadas 'pelo prazo de quatro anos' (§ 2º). A nega a hipótese prevista; B nega a indenização e permite recriar o cargo; C troca a indenização (meio mês) e o prazo (dois anos). Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: perda do cargo por excesso de despesa (art. 137-D)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 137-D",
+    "trecho": "o servidor estável poderá perder o cargo, desde que ato normativo motivado especifique a atividade funcional"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 137-D",
+    "trecho": "fará jus a indenização correspondente a um mês de remuneração por ano de serviço"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 137-D",
+    "trecho": "pelo prazo de quatro anos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 137-D",
+    "termo": "meio mês"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 137-D",
+    "termo": "dois anos"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-08",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Sobre consórcios públicos e convênios de cooperação, de acordo com a Lei Orgânica de Cristalina, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Os consórcios públicos e os convênios de cooperação dependem de prévia autorização da Assembleia Legislativa do Estado.",
+   "O Município disciplinará por meio de lei os consórcios públicos e os convênios de cooperação entre os entes federados.",
+   "A lei poderá autorizar a gestão associada de serviços públicos e a transferência total ou parcial de encargos, serviços, pessoal e bens essenciais.",
+   "Por meio de consórcios aprovados por lei municipal, o Município pode criar autarquias ou entidades intermunicipais para obras, atividades ou serviços de interesse comum."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 14 diz que 'O Município disciplinará por meio de lei os consórcios públicos e os convênios de cooperação entre os entes federados, autorizando a gestão associada de serviços públicos, bem como a transferência total ou parcial de encargos, serviços, pessoal e bens essenciais' (B e C), e o parágrafo único permite 'através de consórcios aprovados por lei municipal, criar autarquias ou entidades intermunicipais' (D). A é a incorreta: a LO exige lei municipal, não autorização da Assembleia Legislativa. Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: consórcios e convênios (art. 14)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 14",
+    "trecho": "O Município disciplinará por meio de lei os consórcios públicos e os convênios de cooperação entre os entes federados"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 14",
+    "trecho": "transferência total ou parcial de encargos, serviços, pessoal e bens essenciais"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 14",
+    "trecho": "através de consórcios aprovados por lei municipal, criar autarquias ou entidades intermunicipais"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 14",
+    "termo": "Assembleia"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-09",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Um produtor rural pede à Prefeitura de Cristalina a cessão de uma pá carregadeira, com operador, para um serviço de dois dias em sua propriedade. Segundo a Lei Orgânica, o pedido",
+  "options": [
+   "deve ser indeferido, pois é vedada a cessão de máquinas e operadores da Prefeitura a particulares.",
+   "pode ser atendido gratuitamente, por se tratar de apoio à produção rural, bastando o termo de responsabilidade.",
+   "pode ser atendido, sem prejuízo aos trabalhos do Município, com remuneração arbitrada recolhida previamente e termo de responsabilidade.",
+   "pode ser atendido, desde que o interessado pague a remuneração ao final do serviço e o Prefeito obtenha autorização da Câmara."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 101: 'Poderão ser cedidos a particulares, para serviços transitórios, máquinas e operadores da Prefeitura, desde que não haja prejuízos para os trabalhos do Município e o interessado recolha, previamente, a remuneração arbitrada e assine termo de responsabilidade pela conservação e devolução dos bens cedidos'. A nega a possibilidade; B dispensa a remuneração; D troca o pagamento prévio por pagamento ao final e cria exigência de autorização da Câmara. Modelo: Câmara de Itumbiara/GO · Procurador do Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144656/instituto-consulplan-2025-camara-de-itumbiara-go-procurador-do-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: cessão de máquinas (art. 101)",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Procurador do Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144656/instituto-consulplan-2025-camara-de-itumbiara-go-procurador-do-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 101",
+    "trecho": "Poderão ser cedidos a particulares, para serviços transitórios, máquinas e operadores da Prefeitura"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 101",
+    "trecho": "o interessado recolha, previamente, a remuneração arbitrada e assine termo de responsabilidade"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 101",
+    "termo": "gratuit"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 101",
+    "termo": "Câmara"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-10",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Segundo a Lei Orgânica de Cristalina, nenhum empreendimento de obras e serviços do Município poderá ter início sem prévia elaboração do plano respectivo, no qual obrigatoriamente conste o seguinte, EXCETO:",
+  "options": [
+   "a viabilidade do empreendimento, sua conveniência e oportunidade para o interesse comum.",
+   "os recursos para o atendimento das respectivas despesas.",
+   "os prazos para seu início e conclusão, acompanhados da respectiva justificação.",
+   "a aprovação prévia do plano pelo Tribunal de Contas dos Municípios."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 104 lista, no plano obrigatório, a viabilidade, conveniência e oportunidade (I), os pormenores para a execução (II), os recursos para as despesas (III) e os prazos de início e conclusão com justificação (IV). A, B e C estão no artigo; a aprovação prévia pelo Tribunal de Contas (D) não consta. Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: plano de obras e serviços (art. 104)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 104",
+    "trecho": "a viabilidade do empreendimento, sua conveniência e oportunidade para o interesse comum"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 104",
+    "trecho": "os recursos para o atendimento das respectivas despesas"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 104",
+    "trecho": "os prazos para seu início e conclusão, acompanhados da respectiva justificação"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 104",
+    "termo": "Tribunal de Contas"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-11",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "O Prefeito de Cristalina pretende transferir a uma empresa privada, por dez anos, a exploração do transporte coletivo urbano, por meio de concessão outorgada por decreto, sem ouvir a Câmara. Segundo a Lei Orgânica, essa concessão",
+  "options": [
+   "é válida, pois a outorga de serviço público por decreto é ato privativo do Prefeito.",
+   "só pode ser feita com autorização legislativa, mediante contrato precedido de concorrência pública.",
+   "é válida se precedida de edital de chamamento de interessados para escolha do melhor pretendente.",
+   "só pode ser feita por portaria do Secretário responsável, após aprovação do Conselho Municipal de Transporte."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 105: 'A permissão de serviço público a título precário, será outorgada por decreto do Prefeito, após edital de chamamento de interessados para escolha do melhor pretendente, sendo que a concessão só será feita com autorização legislativa, mediante contrato, precedido de concorrência pública'; e o § 1º declara 'nulas de pleno direito' as concessões em desacordo. A e C aplicam à concessão as regras da permissão (decreto e chamamento); D inventa portaria e conselho. Modelo: Câmara de Itumbiara/GO · Procurador do Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144656/instituto-consulplan-2025-camara-de-itumbiara-go-procurador-do-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: concessão e permissão de serviço público (art. 105)",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Procurador do Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144656/instituto-consulplan-2025-camara-de-itumbiara-go-procurador-do-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 105",
+    "trecho": "a concessão só será feita com autorização legislativa, mediante contrato, precedido de concorrência pública"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 105",
+    "trecho": "Serão nulas de pleno direito as permissões, as concessões"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 105",
+    "termo": "portaria"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 105",
+    "termo": "Conselho"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-12",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "De acordo com a Lei Orgânica de Cristalina, a faixa de domínio das estradas municipais, considerada patrimônio do Município, deve obedecer a uma largura mínima de",
+  "options": [
+   "10 (dez) metros.",
+   "12 (doze) metros.",
+   "15 (quinze) metros.",
+   "20 (vinte) metros."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 106: 'A faixa de domínio das estradas municipais deve obedecer a uma largura mínima de 15 (quinze) metros, sendo considerada patrimônio do município'. As demais medidas (10, 12 e 20 metros) não estão na lei. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: estradas municipais (art. 106)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 106",
+    "trecho": "deve obedecer a uma largura mínima de 15 (quinze) metros, sendo considerada patrimônio do município"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 106",
+    "termo": "10 (dez)"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 106",
+    "termo": "12 (doze)"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 106",
+    "termo": "20 (vinte)"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-13",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Sobre as águas pluviais e as estradas municipais, segundo a Lei Orgânica de Cristalina, analise as afirmativas a seguir.\nI. As águas pluviais não poderão ser desviadas pelos proprietários limítrofes para a faixa de domínio das estradas municipais.\nII. Toda estrada municipal deverá contar com bacias de contenção para que sejam escoadas as águas das chuvas.\nIII. O poder público estabelecerá e fomentará Plano Integrado de Micro-Bacias na zona urbana do Município.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I reproduz o caput do art. 107 e II reproduz o § 2º. III é falsa: o § 1º prevê o Plano Integrado de Micro-Bacias 'na zona rural do Município', não na zona urbana. B, C e D incluem III. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: águas pluviais e estradas (art. 107)",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 107",
+    "trecho": "As águas pluviais não poderão ser desviadas pelos proprietários limítrofes, para a faixa de domínio das estradas municipais"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 107",
+    "trecho": "Toda estrada municipal deverá contar com bacias de contenção"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 107",
+    "trecho": "Plano Integrado de Micro-Bacias na zona rural do Município"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 107",
+    "termo": "zona urbana"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-14",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Segundo a Lei Orgânica de Cristalina, o Poder Executivo demonstrará e avaliará o cumprimento das metas fiscais de cada quadrimestre, em audiência pública na comissão de Orçamento da Câmara Municipal, até o final dos meses de",
+  "options": [
+   "março, julho e novembro.",
+   "abril, agosto e dezembro.",
+   "janeiro, maio e setembro.",
+   "maio, setembro e fevereiro."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 136-A: 'Até o final dos meses de maio, setembro e fevereiro, o Poder Executivo demonstrará e avaliará o cumprimento das metas fiscais de cada quadrimestre, em audiência pública na comissão de Orçamento na Câmara Municipal'. As outras trincas de meses não constam do artigo. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: audiência das metas fiscais (art. 136-A)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 136-A",
+    "trecho": "Até o final dos meses de maio, setembro e fevereiro, o Poder Executivo demonstrará e avaliará o cumprimento das metas fiscais de cada quadrimestre"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 136-A",
+    "termo": "março"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 136-A",
+    "termo": "abril"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 136-A",
+    "termo": "janeiro"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-15",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Segundo a Lei Orgânica de Cristalina, a fixação dos preços públicos devidos pela utilização de bens, serviços e atividades municipais será feita",
+  "options": [
+   "pelo Prefeito, mediante edição de decreto.",
+   "por lei de iniciativa privativa da Câmara Municipal.",
+   "por resolução da Câmara Municipal, sem sanção do Prefeito.",
+   "pelo Secretário de Finanças, mediante portaria."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 120: 'A fixação dos preços públicos devidos pela utilização de bens, serviços e atividades municipais será feita pelo Prefeito, mediante edição de decreto'. B e C entregam a fixação à Câmara; D, ao Secretário por portaria — nenhuma dessas hipóteses está no artigo. Modelo: Câmara de Itumbiara/GO · Procurador do Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144656/instituto-consulplan-2025-camara-de-itumbiara-go-procurador-do-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: preços públicos (art. 120)",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Procurador do Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144656/instituto-consulplan-2025-camara-de-itumbiara-go-procurador-do-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 120",
+    "trecho": "será feita pelo Prefeito, mediante edição de decreto"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 120",
+    "termo": "resolução"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 120",
+    "termo": "portaria"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 120",
+    "termo": "Secretário"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-16",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "O Município pavimentou uma avenida, e o imóvel de Joana, que fica nela, teve acréscimo de valor estimado em R$ 6.000,00. Ao ratear o custo da obra, a Prefeitura calculou para esse imóvel a cota de R$ 9.000,00 a título de contribuição de melhoria. Segundo a Lei Orgânica de Cristalina, a cobrança",
+  "options": [
+   "é válida, pois a contribuição de melhoria tem como limite individual o custo total da obra.",
+   "deve respeitar o limite de R$ 6.000,00, pois o limite individual é o acréscimo de valor que da obra resultar para o imóvel.",
+   "é indevida em qualquer valor, pois a contribuição de melhoria só pode ser cobrada de imóveis rurais.",
+   "deve respeitar o limite de R$ 3.000,00, correspondente à metade do acréscimo de valor do imóvel."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 115: a contribuição de melhoria pode ser cobrada dos proprietários de imóveis valorizados por obras públicas municipais, 'tendo como limite individual o acréscimo de valor que da obra resultar para cada imóvel beneficiado'. Se o imóvel valorizou R$ 6.000,00, esse é o teto. A usa o custo da obra como limite individual; C restringe a cobrança a imóveis rurais; D inventa o limite de metade. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: contribuição de melhoria (art. 115)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 115",
+    "trecho": "tendo como limite individual o acréscimo de valor que da obra resultar para cada imóvel beneficiado"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 115",
+    "termo": "metade"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 115",
+    "termo": "rura"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-17",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Sobre os impostos e as taxas, de acordo com a Lei Orgânica de Cristalina, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Sempre que possível, os impostos terão caráter pessoal.",
+   "Os impostos serão graduados segundo a capacidade econômica do contribuinte.",
+   "A administração poderá identificar o patrimônio, os rendimentos e as atividades econômicas do contribuinte, respeitados os direitos individuais e nos termos da lei.",
+   "As taxas poderão ter base de cálculo própria de imposto, desde que haja autorização em lei municipal."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O parágrafo único do art. 116 é taxativo: 'As taxas não poderão ter base de cálculo própria de imposto'; D é a incorreta. A, B e C reproduzem o caput do art. 116 (caráter pessoal, graduação pela capacidade econômica e faculdade de identificar patrimônio, rendimentos e atividades, respeitados os direitos individuais e nos termos da lei). Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: impostos e taxas (art. 116)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 116",
+    "trecho": "As taxas não poderão ter base de cálculo própria de imposto"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 116",
+    "trecho": "Sempre que possível os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-18",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Segundo a Lei Orgânica de Cristalina, pertencem ao Município, respectivamente, do produto da arrecadação do imposto da União sobre a propriedade territorial rural (imóveis situados no Município), do imposto do Estado sobre a propriedade de veículos automotores (licenciados no território municipal) e do imposto do Estado sobre a circulação de mercadorias e serviços de transporte e comunicação, os percentuais de",
+  "options": [
+   "50%, 50% e 25%.",
+   "50%, 25% e 25%.",
+   "25%, 50% e 50%.",
+   "100%, 50% e 20%."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 119: pertencem ao Município 'cinqüenta por cento (50%)' do imposto territorial rural (II), 'cinqüenta por cento (50%)' do imposto sobre veículos automotores (III) e 'vinte e cinco por cento (25%)' do imposto sobre circulação de mercadorias e serviços (IV). B troca o percentual dos veículos; C inverte a ordem; D troca o territorial rural por 100% e a circulação de mercadorias por 20%. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: receitas transferidas (art. 119)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 119",
+    "trecho": "cinqüenta por cento (50%) do produto da arrecadação do imposto da União sobre a propriedade territorial rural"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 119",
+    "trecho": "cinqüenta por cento (50%) do produto da arrecadação do imposto do Estado sobre a propriedade de veículos automotores"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 119",
+    "trecho": "vinte e cinco por cento (25%) do produto da arrecadação do imposto do Estado sobre operação relativa à circulação de mercadorias"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 119",
+    "termo": "100%"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 119",
+    "termo": "20%"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-19",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Paulo recebeu em seu domicílio fiscal o aviso de lançamento de um tributo municipal e discorda do valor. Segundo a Lei Orgânica de Cristalina, do lançamento cabe recurso",
+  "options": [
+   "à Câmara Municipal, no prazo de 15 (quinze) dias, contados da notificação.",
+   "ao Prefeito, no prazo de 30 (trinta) dias, contados do vencimento do tributo.",
+   "ao Prefeito, no prazo de 15 (quinze) dias, contados da notificação.",
+   "ao Secretário de Finanças, no prazo de 10 (dez) dias, contados da notificação."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 121, § 2º: 'Do lançamento do tributo cabe recurso ao Prefeito, assegurado para sua interposição o prazo de (15) quinze dias, contados da notificação'; e o § 1º considera notificação a entrega do aviso de lançamento no domicílio fiscal. A troca a autoridade (Câmara); B troca o prazo e o termo inicial; D troca a autoridade e o prazo. Modelo: Câmara de Itumbiara/GO · Procurador do Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144656/instituto-consulplan-2025-camara-de-itumbiara-go-procurador-do-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: recurso contra lançamento (art. 121)",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Procurador do Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144656/instituto-consulplan-2025-camara-de-itumbiara-go-procurador-do-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 121",
+    "trecho": "Do lançamento do tributo cabe recurso ao Prefeito, assegurado para sua interposição o prazo de (15) quinze dias, contados da notificação"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 121",
+    "termo": "Câmara"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 121",
+    "termo": "trinta"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 121",
+    "termo": "Secretário"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 121",
+    "termo": "dez"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-20",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "O Secretário de Finanças propõe aplicar todas as disponibilidades de caixa do Município e de sua autarquia de água e esgoto em um banco privado que oferece rendimento maior. Segundo a Lei Orgânica de Cristalina, a proposta",
+  "options": [
+   "é válida, pois a escolha da instituição financeira é livre, prevalecendo o critério do maior rendimento.",
+   "esbarra na regra de que essas disponibilidades serão depositadas em instituições financeiras oficiais, salvo os casos previstos em lei.",
+   "é válida apenas para as disponibilidades da autarquia, pois a regra do depósito em banco oficial alcança só a administração direta.",
+   "depende apenas de autorização do Tribunal de Contas, que pode liberar o depósito em banco privado."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 125: 'As disponibilidades de caixa do município, suas autarquias e fundações e das empresas por ele controladas, serão depositadas em instituições financeiras oficiais, salvo os casos previstos em lei'. A ignora a regra; C exclui a autarquia, que o artigo inclui; D troca a ressalva legal por autorização do Tribunal de Contas. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: disponibilidades de caixa (art. 125)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 125",
+    "trecho": "serão depositadas em instituições financeiras oficiais, salvo os casos previstos em lei"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 125",
+    "trecho": "As disponibilidades de caixa do município, suas autarquias e fundações"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 125",
+    "termo": "Tribunal de Contas"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-21",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "De acordo com a Lei Orgânica de Cristalina, o Poder Executivo publicará relatório resumido da execução orçamentária até ______ após o encerramento de cada ______, e o Município divulgará os montantes de cada um dos tributos arrecadados até ______.\nAssinale a alternativa que completa correta e sequencialmente as lacunas.",
+  "options": [
+   "quinze dias · mês · o décimo dia do mês subsequente ao da arrecadação",
+   "trinta dias · trimestre · o último dia do mês subsequente ao da arrecadação",
+   "sessenta dias · semestre · o último dia do bimestre seguinte",
+   "trinta dias · bimestre · o último dia do mês subsequente ao da arrecadação"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 126, § 1º: 'O Poder Executivo publicará, até trinta dias após o encerramento de cada bimestre, relatório resumido da execução orçamentária'; § 2º: os montantes dos tributos arrecadados são divulgados 'até o último dia do mês subseqüente ao da arrecadação'. A troca o prazo e o período; B troca bimestre por trimestre; C troca os três termos. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: publicidade da execução orçamentária (art. 126)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 126",
+    "trecho": "O Poder Executivo publicará, até trinta dias após o encerramento de cada bimestre, relatório resumido da execução orçamentária"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 126",
+    "trecho": "até o último dia do mês subseqüente ao da arrecadação"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 126",
+    "termo": "trimestre"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 126",
+    "termo": "quinze"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 126",
+    "termo": "sessenta"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-22",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Segundo a Lei Orgânica de Cristalina, a lei orçamentária anual compreenderá os seguintes orçamentos, EXCETO:",
+  "options": [
+   "o orçamento fiscal referente aos poderes do Município, seus fundos, órgãos e entidades da administração direta ou indireta.",
+   "o orçamento de investimento das empresas em que o Município, direta ou indiretamente, detenha a maioria do capital social com direito a voto.",
+   "o orçamento de pessoal, que fixará o quadro de cargos e o número de servidores de cada Poder para o exercício.",
+   "o orçamento da seguridade social, abrangendo todas as entidades e órgãos a ela vinculados."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 128 compõe a lei orçamentária anual com o orçamento fiscal (I), o orçamento de investimento das empresas em que o Município detenha a maioria do capital social com direito a voto (II) e o orçamento da seguridade social (III). Não há 'orçamento de pessoal' (C) entre eles. Modelo: Câmara de Cotia/SP · Procurador Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: lei orçamentária anual (art. 128)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Procurador Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123193/instituto-consulplan-2024-camara-de-cotia-sp-procurador-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 128",
+    "trecho": "o orçamento fiscal referente aos poderes do município, seus fundos, órgãos e entidades da Administração direta ou indireta"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 128",
+    "trecho": "o orçamento de investimento das empresas em que o Município, direta ou indiretamente detenha a maioria do capital social com direito a voto"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 128",
+    "trecho": "o orçamento da seguridade social"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 128",
+    "termo": "pessoal"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-23",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "Segundo a Lei Orgânica de Cristalina, os recursos correspondentes às dotações orçamentárias destinados ao Poder Legislativo, compreendidos os créditos suplementares e especiais, ser-lhe-ão entregues",
+  "options": [
+   "até o dia 20 de cada mês, em duodécimos.",
+   "até o dia 10 de cada mês, em duodécimos.",
+   "até o dia 20 de cada mês, em parcelas trimestrais.",
+   "até o último dia útil de cada mês, em parcela única anual."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 137: os recursos destinados ao Poder Legislativo 'ser-lhes-ão entregues até o dia 20 de cada mês, em duodécimos'. B troca o dia; C troca a forma (duodécimos por parcelas trimestrais); D troca o dia e a forma. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: repasse à Câmara (art. 137)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 137",
+    "trecho": "ser-lhes-ão entregues até o dia 20 de cada mês, em duodécimos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "lo",
+    "artigo": "Art. 137",
+    "termo": "dia 10"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 137",
+    "termo": "trimestra"
+   },
+   {
+    "lei": "lo",
+    "artigo": "Art. 137",
+    "termo": "último dia"
+   }
+  ]
+ },
+ {
+  "id": "legislacao04-24",
+  "materiaRef": "mmat_37",
+  "topicoRef": "ttop_416",
+  "tipo": "abcd",
+  "text": "A despesa total com pessoal da Câmara Municipal ultrapassou 95% do limite legal. Enquanto perdurar essa situação, considerando a Lei Orgânica de Cristalina, a Câmara poderá",
+  "options": [
+   "criar novos cargos de assessoria, desde que o provimento só ocorra no exercício seguinte.",
+   "conceder a revisão geral anual da remuneração prevista no inciso X do art. 37 da Constituição Federal.",
+   "contratar horas extras para os servidores administrativos sempre que houver acúmulo de serviço.",
+   "alterar a estrutura de carreira dos servidores, ainda que implique aumento de despesa."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 137-B: excedidos 95% do limite, são vedadas ao Poder a 'concessão de vantagem, aumento, reajuste ou adequação de remuneração a qualquer título' (ressalvada a revisão prevista no inciso X do art. 37 da Constituição Federal), a 'criação de cargo, emprego ou função' (A), a 'alteração de estrutura de carreira que implique aumento de despesa' (D) e a 'contratação de hora extra', salvo as exceções do inciso V (C). A revisão geral anual (B) é justamente a ressalva do inciso I. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LO: limite prudencial de pessoal (art. 137-B)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 137-B",
+    "trecho": "ressalvada a revisão prevista no inciso X do art. 37 da Constituição Federal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 137-B",
+    "trecho": "criação de cargo, emprego ou função"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 137-B",
+    "trecho": "alteração de estrutura de carreira que implique aumento de despesa"
+   },
+   {
+    "tipo": "lei",
+    "lei": "lo",
+    "artigo": "Art. 137-B",
+    "trecho": "contratação de hora extra"
+   }
+  ]
+ }
+]

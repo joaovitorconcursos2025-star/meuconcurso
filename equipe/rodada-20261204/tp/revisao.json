@@ -1,0 +1,36 @@
+{
+ "aprovadas": [
+  "tp04-01",
+  "tp04-02",
+  "tp04-04",
+  "tp04-05",
+  "tp04-06",
+  "tp04-07",
+  "tp04-08",
+  "tp04-09",
+  "tp04-10",
+  "tp04-11",
+  "tp04-13",
+  "tp04-14",
+  "tp04-15",
+  "tp04-16",
+  "tp04-17",
+  "tp04-18",
+  "tp04-19",
+  "tp04-20",
+  "tp04-21",
+  "tp04-22",
+  "tp04-23",
+  "tp04-24"
+ ],
+ "vetadas": {
+  "tp04-03": "Base fraca: o artigo da RSP (1973, Lyrio) não define desconcentração × descentralização; usa 'descentralização burocrática' para o mesmo fenômeno e não traz a frase citada na regra ('entes dotados de personalidade jurídica própria'). A CF 37, XIX só prova a criação da autarquia. Trocar por fonte oficial que defina os dois conceitos (desconcentração = distribuição interna de competências na mesma pessoa jurídica; descentralização = transferência a outra pessoa jurídica) e reapresentar; o gabarito B está certo.",
+  "tp04-12": "Base não prova o gabarito: nem a Lei 4.717/65, art. 2º, par. ún. (incompetência e desvio de finalidade), nem o CTN 78 (abuso ou desvio de poder) usam ou definem 'excesso de poder', que é a alternativa correta. Acrescentar fonte oficial que defina excesso de poder como atuação além dos limites da competência legal; o gabarito B está certo."
+ },
+ "ajustes_sugeridos": {
+  "tp04-02": "Trata do âmbito da Lei 9.784 (processo administrativo, que está no item 1 do edital), mas foi posta em tp1_1 (órgãos e agentes). Avaliar o subtópico; o gabarito está certo.",
+  "tp04-06": "O Siorg (Enap, Módulo 1) diz 'sem subordinação', não 'sem subordinação hierárquica'. A regra transcreve corretamente; nada a mudar no gabarito.",
+  "tp04-11": "A regra da CGU ('competência para julgamento disciplinar vincula-se ao poder hierárquico') pode confundir disciplinar com hierárquico. Preferir o art. 143 da Lei 8.112 ou o art. 116/127 como base do poder disciplinar. Não conferi a URL da CGU.",
+  "tp04-14": "Não conferi a URL do Manual de PAD da CGU. O art. 143 da Lei 8.112 é notório; a coordenação pode conferir se quiser."
+ }
+}

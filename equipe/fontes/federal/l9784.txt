@@ -1,14 +1,22 @@
 LEI Nº 9.784, DE 29 DE JANEIRO DE 1999 (Processo administrativo no âmbito da Administração Pública Federal) — texto compilado (vigente)
 Fonte: https://www.planalto.gov.br/ccivil_03/leis/l9784.htm
 Data de captura: 26/11/2026
-Dispositivos gravados: arts. 2º, 11, 12, 13, 14, 15, 17, 18, 19, 20, 50, 53, 54, 55, 56, 57, 59, 63 e 64 (só redação vigente; notas de redação no fim da linha).
+Dispositivos gravados: arts. 1º, 2º, 11, 12, 13, 14, 15, 17, 18, 19, 20, 50, 53, 54, 55, 56, 57, 59, 63 e 64 (só redação vigente; notas de redação no fim da linha).
 Não gravados: arts. 64-A e 64-B (não pedidos). Nenhum dispositivo pedido ficou sem conferência.
 Método: o WebFetch não transcreve a página e o proxy recusa o download do Planalto. Cada artigo foi redigido e conferido contra o Planalto
 em duas leituras: (1) comparação dispositivo a dispositivo com lista de divergências, contagem de incisos e parágrafos e citação literal
 do início (~80 caracteres) de cada inciso/parágrafo; (2) citação literal do final (~70 caracteres) dos principais dispositivos, pedida sem
 fornecer o rascunho. Correções aplicadas: travessão "–" no inciso VIII do art. 2º; nota "(Vigência)" no § 3º do art. 56.
 Ordinais: o Planalto usa "o" ("Art. 2o", "§ 1o"); aqui mantido "o" nos parágrafos e "Art. 2º" no art. 2º (o conferidor aceita ambos).
+Acréscimo de 04/12/2026: art. 1º (caput, §§ 1º e 2º, I a III) conferido em duas leituras (Planalto, comparação linha a linha sem divergências + Câmara normaatualizada, sem divergências).
 O próprio Planalto avisa que o texto não substitui o publicado no DOU de 1.2.1999, retificado em 11.3.1999.
+
+Art. 1º Esta Lei estabelece normas básicas sobre o processo administrativo no âmbito da Administração Federal direta e indireta, visando, em especial, à proteção dos direitos dos administrados e ao melhor cumprimento dos fins da Administração.
+§ 1o Os preceitos desta Lei também se aplicam aos órgãos dos Poderes Legislativo e Judiciário da União, quando no desempenho de função administrativa.
+§ 2o Para os fins desta Lei, consideram-se:
+I - órgão - a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta;
+II - entidade - a unidade de atuação dotada de personalidade jurídica;
+III - autoridade - o servidor ou agente público dotado de poder de decisão.
 
 Art. 2º A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.
 Parágrafo único. Nos processos administrativos serão observados, entre outros, os critérios de:

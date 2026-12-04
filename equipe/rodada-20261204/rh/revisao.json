@@ -1,0 +1,35 @@
+{
+ "aprovadas": [
+  "rh04-01",
+  "rh04-02",
+  "rh04-03",
+  "rh04-04",
+  "rh04-05",
+  "rh04-06",
+  "rh04-07",
+  "rh04-08",
+  "rh04-09",
+  "rh04-10",
+  "rh04-11",
+  "rh04-12",
+  "rh04-13",
+  "rh04-14",
+  "rh04-15",
+  "rh04-16",
+  "rh04-17",
+  "rh04-18",
+  "rh04-19",
+  "rh04-20",
+  "rh04-21",
+  "rh04-22",
+  "rh04-23",
+  "rh04-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rh04-05": "Base (monografia Tavares/Enap 2003) NÃO conferida pelo Revisor 4: a URL foi bloqueada no WebFetch. Coordenação deve abrir e confirmar o trecho 'empresa treina para competir × setor público melhora a gestão e gera valor social' antes de aplicar; se não constar, vira veto por base fraca.",
+  "rh04-19": "Mesma ressalva da rh04-05: quadro T&D tradicional × educação corporativa (horas de treinamento × resultados/estratégia) não conferido (URL Enap 2227 bloqueada). Confirmar antes de aplicar.",
+  "rh04-14": "A fonte (ledum.ufc.br) define intrapessoal como 'acesso aos próprios sentimentos, sonhos e idéias' para solucionar problemas pessoais; não confirmei a expressão 'imagem precisa de si mesmo' citada na regra. Ajustar a regra ao texto literal (o gabarito não muda).",
+  "rh04-08": "A fonte (TCC UFC 2007) usa o rótulo 'aprendizagem em grupo'; a regra pode registrar isso (gabarito não muda)."
+ }
+}

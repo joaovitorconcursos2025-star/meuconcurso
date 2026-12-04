@@ -1,0 +1,242 @@
+[
+ {
+  "id": "informatica04-01",
+  "text": "Na Cartilha de Segurança para Internet, o código malicioso que se propaga inserindo cópias de si mesmo e se tornando parte de outros programas e arquivos, e que depende da execução do programa ou arquivo hospedeiro para se tornar ativo, é denominado",
+  "options": [
+   "worm.",
+   "vírus.",
+   "bot.",
+   "adware."
+  ]
+ },
+ {
+  "id": "informatica04-02",
+  "text": "Um servidor da recepção instalou no computador do setor um \"protetor de tela gratuito\" recebido por e-mail. O programa funciona normalmente, exibindo as imagens prometidas, mas, sem o conhecimento do servidor, também executa funções maliciosas no computador. Segundo a Cartilha de Segurança para Internet, esse tipo de código malicioso é o",
+  "options": [
+   "worm.",
+   "rootkit.",
+   "adware.",
+   "cavalo de troia."
+  ]
+ },
+ {
+  "id": "informatica04-03",
+  "text": "O tipo de spyware capaz de armazenar a posição do cursor e a tela apresentada no monitor, usado, por exemplo, para capturar o que o usuário clica em teclados virtuais de sites de bancos, é o",
+  "options": [
+   "screenlogger.",
+   "keylogger.",
+   "adware.",
+   "backdoor."
+  ]
+ },
+ {
+  "id": "informatica04-04",
+  "text": "Segundo a Cartilha de Segurança para Internet, o tipo de spyware projetado especificamente para apresentar propagandas ao usuário é o",
+  "options": [
+   "keylogger.",
+   "backdoor.",
+   "adware.",
+   "bot."
+  ]
+ },
+ {
+  "id": "informatica04-05",
+  "text": "Depois de invadir o computador de um setor, um atacante deixou instalado nele um programa que lhe permite voltar a acessar a máquina sempre que quiser, sem precisar repetir a invasão. Segundo a Cartilha de Segurança para Internet, esse programa é um",
+  "options": [
+   "adware.",
+   "bot.",
+   "screenlogger.",
+   "backdoor."
+  ]
+ },
+ {
+  "id": "informatica04-06",
+  "text": "O conjunto de programas e técnicas que permite esconder e assegurar a presença de um invasor ou de outro código malicioso em um computador comprometido é denominado",
+  "options": [
+   "rootkit.",
+   "worm.",
+   "adware.",
+   "keylogger."
+  ]
+ },
+ {
+  "id": "informatica04-07",
+  "text": "Uma rede formada por centenas ou milhares de computadores infectados por bots, que podem ser controlados remotamente pelo invasor sem o conhecimento de seus donos, é chamada de",
+  "options": [
+   "backdoor.",
+   "spyware.",
+   "botnet.",
+   "screenlogger."
+  ]
+ },
+ {
+  "id": "informatica04-08",
+  "text": "Sobre os códigos maliciosos descritos na Cartilha de Segurança para Internet, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O spyware é projetado para monitorar as atividades de um sistema e enviar as informações coletadas para terceiros.",
+   "O spyware é o código malicioso que se propaga automaticamente pelas redes, enviando cópias de si mesmo de computador para computador.",
+   "O keylogger é capaz de capturar e armazenar as teclas digitadas pelo usuário no teclado do computador.",
+   "O adware é projetado especificamente para apresentar propagandas."
+  ]
+ },
+ {
+  "id": "informatica04-09",
+  "text": "Analise as afirmativas sobre códigos maliciosos, segundo a Cartilha de Segurança para Internet.\nI. O vírus depende da execução do programa ou arquivo hospedeiro para se tornar ativo.\nII. O worm é capaz de se propagar automaticamente pelas redes.\nIII. O cavalo de troia precisa ser explicitamente executado para ser instalado no computador.\nIV. O bot não dispõe de mecanismos de comunicação com o invasor, por isso não pode ser controlado remotamente.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "II e IV, apenas.",
+   "I, II e III, apenas.",
+   "I, II, III e IV."
+  ]
+ },
+ {
+  "id": "informatica04-10",
+  "text": "Um servidor abriu uma planilha recebida de fora do órgão e, sem saber, ativou um código malicioso escrito na linguagem usada para automatizar tarefas em aplicativos de escritório, que tenta infectar outros arquivos manipulados por esses aplicativos. Segundo a Cartilha de Segurança para Internet, trata-se de um",
+  "options": [
+   "vírus de macro.",
+   "worm.",
+   "rootkit.",
+   "adware."
+  ]
+ },
+ {
+  "id": "informatica04-11",
+  "text": "Uma servidora recebeu um e-mail que imitava a comunicação de um banco e pedia que ela clicasse em um link e informasse seus dados pessoais e o número do cartão para \"evitar o bloqueio da conta\". Segundo a Cartilha de Segurança para Internet, esse golpe, em que se tenta obter dados pessoais e financeiros do usuário pela combinação de meios técnicos e engenharia social, é o",
+  "options": [
+   "spam.",
+   "adware.",
+   "rootkit.",
+   "phishing."
+  ]
+ },
+ {
+  "id": "informatica04-12",
+  "text": "Um servidor digitou corretamente, no navegador, o endereço do site do seu banco, mas foi levado a uma página falsa, muito parecida com a verdadeira, que pedia sua senha. Segundo a Cartilha de Segurança para Internet, o golpe que envolve essa redireção da navegação do usuário para sites falsos é o",
+  "options": [
+   "spam.",
+   "pharming.",
+   "worm.",
+   "keylogger."
+  ]
+ },
+ {
+  "id": "informatica04-13",
+  "text": "Uma servidora recebeu uma ligação de alguém que se apresentou como \"técnico do suporte de informática da Câmara\" e, com conversa convincente, a persuadiu a informar sua senha de acesso ao sistema. Segundo a Cartilha de Segurança para Internet, a técnica usada pelo golpista é a",
+  "options": [
+   "instalação de rootkit.",
+   "engenharia social.",
+   "redireção por pharming.",
+   "instalação de backdoor."
+  ]
+ },
+ {
+  "id": "informatica04-14",
+  "text": "Sobre golpes e mensagens indesejadas na Internet, segundo a Cartilha de Segurança para Internet, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Spam é o termo usado para se referir aos e-mails não solicitados, que geralmente são enviados para um grande número de pessoas.",
+   "No phishing, o golpista tenta obter dados pessoais e financeiros de um usuário.",
+   "O pharming é um tipo específico de phishing que envolve a redireção da navegação do usuário para sites falsos.",
+   "Pharming é o nome dado ao envio em massa de e-mails não solicitados com propaganda de produtos."
+  ]
+ },
+ {
+  "id": "informatica04-15",
+  "text": "Segundo a Cartilha de Segurança para Internet, as ferramentas que procuram detectar e, então, anular ou remover os códigos maliciosos de um computador, das quais antivírus, antispyware, antirootkit e antitrojan são exemplos, são chamadas de",
+  "options": [
+   "firewall pessoal.",
+   "nobreak.",
+   "antimalware.",
+   "roteador."
+  ]
+ },
+ {
+  "id": "informatica04-16",
+  "text": "Sobre o firewall pessoal, segundo a Cartilha de Segurança para Internet, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O firewall pessoal dispensa o uso de antimalware, pois detecta e remove os vírus dos arquivos infectados.",
+   "É usado para proteger um computador contra acessos não autorizados vindos da Internet.",
+   "Pode bloquear tentativas de invasão e de exploração de vulnerabilidades do computador.",
+   "Pode evitar que um código malicioso já instalado no computador seja capaz de se propagar."
+  ]
+ },
+ {
+  "id": "informatica04-17",
+  "text": "Para \"reforçar a proteção\", um servidor pretende instalar um segundo programa antivírus no computador do setor, mantendo o atual também em funcionamento. Segundo a Cartilha de Segurança para Internet, a orientação adequada é",
+  "options": [
+   "manter os dois programas executando ao mesmo tempo, pois a proteção dobra.",
+   "evitar executar ao mesmo tempo diferentes antimalware, pois eles podem entrar em conflito.",
+   "desativar o firewall pessoal, já que dois antivírus substituem sua função.",
+   "desativar as atualizações do antivírus atual, para não haver conflito com o novo."
+  ]
+ },
+ {
+  "id": "informatica04-18",
+  "text": "No Windows, o aplicativo Segurança do Windows inclui o Microsoft Defender Antivírus. Segundo a documentação da Microsoft, quando outro programa antivírus é instalado e ativado no computador, o Microsoft Defender Antivírus",
+  "options": [
+   "continua funcionando ao mesmo tempo, em conjunto com o outro antivírus.",
+   "é desinstalado definitivamente do Windows e não pode mais ser reativado.",
+   "passa a funcionar apenas como firewall do computador.",
+   "é desativado automaticamente e reativado se o outro antivírus for desinstalado."
+  ]
+ },
+ {
+  "id": "informatica04-19",
+  "text": "O aplicativo Segurança do Windows reúne diferentes áreas de proteção do computador. São áreas desse aplicativo, EXCETO:",
+  "options": [
+   "Proteção contra vírus e ameaças.",
+   "Firewall e proteção de rede.",
+   "Limpeza de disco.",
+   "Controle de aplicativos e do navegador."
+  ]
+ },
+ {
+  "id": "informatica04-20",
+  "text": "Um servidor percebeu que um aplicativo de videoconferência autorizado pelo órgão não conseguia se conectar porque estava sendo bloqueado pelo Microsoft Defender Firewall. Segundo a documentação da Microsoft, a providência recomendada é",
+  "options": [
+   "permitir que o aplicativo funcione através do firewall, em vez de desativar o firewall.",
+   "desativar o firewall em todos os perfis de rede, pois ele não é necessário quando há antivírus.",
+   "desinstalar o Microsoft Defender Antivírus, que é o responsável pelo bloqueio de conexões.",
+   "trocar o perfil da rede para \"rede pública\", que é o perfil com menos restrições."
+  ]
+ },
+ {
+  "id": "informatica04-21",
+  "text": "Um servidor conectou o notebook do órgão à rede Wi-Fi aberta de uma cafeteria. Na área Firewall e proteção de rede do aplicativo Segurança do Windows, o perfil de rede indicado pela Microsoft para esse tipo de rede, não confiável, é o de",
+  "options": [
+   "rede de domínio.",
+   "rede corporativa.",
+   "rede privada.",
+   "rede pública."
+  ]
+ },
+ {
+  "id": "informatica04-22",
+  "text": "Na área Proteção contra vírus e ameaças do aplicativo Segurança do Windows, o usuário encontra, além das configurações de proteção em tempo real, opções de verificações",
+  "options": [
+   "de domínio, privada e pública.",
+   "diária, semanal e mensal.",
+   "rápida, completa e personalizada.",
+   "de impressora, de energia e de som."
+  ]
+ },
+ {
+  "id": "informatica04-23",
+  "text": "Para reduzir o risco de perder os documentos do setor por ação de códigos maliciosos, falha do disco ou furto do equipamento, a medida recomendada pela Cartilha de Segurança para Internet é",
+  "options": [
+   "manter uma única cópia de segurança, gravada em outra pasta do mesmo disco do computador do setor.",
+   "manter backups redundantes (várias cópias) em locais diferentes, como o escritório e um repositório remoto.",
+   "dispensar as cópias de segurança, desde que o antivírus do computador esteja sempre atualizado.",
+   "substituir as cópias de segurança por um firewall pessoal ativo e configurado corretamente."
+  ]
+ },
+ {
+  "id": "informatica04-24",
+  "text": "Analise as medidas a seguir quanto à segurança de um computador.\nI. Configurar, quando possível, os programas para serem atualizados automaticamente.\nII. Manter o antimalware atualizado, incluindo o arquivo de assinaturas.\nIII. Desativar o firewall pessoal sempre que houver antimalware atualizado, para evitar lentidão.\nIV. Instalar um nobreak, pois ele dispensa o antimalware na proteção contra vírus e cavalos de troia.\nEstão de acordo com as recomendações da Cartilha de Segurança para Internet apenas as medidas",
+  "options": [
+   "I e II.",
+   "I e IV.",
+   "II, III e IV.",
+   "I, II e III."
+  ]
+ }
+]

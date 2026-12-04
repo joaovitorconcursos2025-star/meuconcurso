@@ -1,0 +1,848 @@
+[
+ {
+  "id": "rh04-01",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_1",
+  "tipo": "abcd",
+  "text": "Sobre o Desenvolvimento Organizacional (DO), analise as afirmativas a seguir.\nI. Apoia-se em conceitos e métodos das ciências do comportamento.\nII. Encara a organização como um sistema total e busca melhorar sua eficácia a longo prazo.\nIII. Pressupõe a participação ativa das pessoas envolvidas no processo de mudança.\nIV. Limita-se a alterações no organograma, sem interferir na cultura da organização.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e III, apenas.",
+   "I, III e IV, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O DO é um processo planejado de modificações culturais e estruturais, baseado nos conceitos e métodos das ciências do comportamento (I), que vê a organização como sistema total e busca melhorar sua eficácia a longo prazo (II), e exige participação ativa das pessoas (III). A IV é falsa: o DO não se restringe ao organograma; a mudança da cultura é justamente um de seus focos. A omite a III; C e D incluem a IV. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Desenvolvimento organizacional",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório institucional da UFC (universidade pública) — Abreu, H. L., Desenvolvimento Organizacional: uma realidade nas empresas (monografia, 1991)",
+    "url": "https://repositorio.ufc.br/bitstream/riufc/70111/1/1991_tcc_hlabreu.pdf",
+    "regra": "O DO é 'toda mudança planejada', 'um processo planejado de modificações culturais e estruturais', baseado nas ciências do comportamento, que vê a organização como sistema total, busca a eficácia a longo prazo e exige participação ativa."
+   }
+  ]
+ },
+ {
+  "id": "rh04-02",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_1",
+  "tipo": "abcd",
+  "text": "São técnicas de intervenção empregadas em programas de Desenvolvimento Organizacional, EXCETO:",
+  "options": [
+   "reunião de confrontação.",
+   "desenvolvimento de equipes.",
+   "laboratório de sensitividade.",
+   "avaliação de cargos pelo método de pontos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Entre as técnicas de intervenção do DO estão o desenvolvimento de equipes, o suprimento de informações ('feedback' de dados), a análise transacional, a reunião de confrontação, o treinamento de conflito intergrupal e o laboratório de sensitividade. A avaliação de cargos pelo método de pontos é técnica de administração de salários (valoração de cargos), não de intervenção comportamental de DO. A, B e C são técnicas de DO. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Técnicas de DO",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório institucional da UFC (universidade pública) — Abreu, H. L., Desenvolvimento Organizacional: uma realidade nas empresas (monografia, 1991)",
+    "url": "https://repositorio.ufc.br/bitstream/riufc/70111/1/1991_tcc_hlabreu.pdf",
+    "regra": "Técnicas de intervenção de DO: desenvolvimento de equipes, feedback de dados, análise transacional, reunião de confrontação, treinamento de conflito intergrupal e laboratório de sensitividade."
+   }
+  ]
+ },
+ {
+  "id": "rh04-03",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_1",
+  "tipo": "abcd",
+  "text": "Uma Câmara Municipal contratou consultoria para conduzir um programa de Desenvolvimento Organizacional. Considerando as etapas básicas do processo de DO, a sequência adequada é:",
+  "options": [
+   "colheita de dados, diagnóstico organizacional e ação de intervenção.",
+   "ação de intervenção, colheita de dados e diagnóstico organizacional.",
+   "diagnóstico organizacional, ação de intervenção e colheita de dados.",
+   "colheita de dados, ação de intervenção e diagnóstico organizacional."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O processo de DO desenvolve-se em três etapas: colheita de dados, diagnóstico organizacional (a partir dos dados levantados) e ação de intervenção (com base no diagnóstico). B começa intervindo sem dados; C diagnostica antes de colher dados e só os colhe no fim; D intervém antes de diagnosticar. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Etapas do DO",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório institucional da UFC (universidade pública) — Abreu, H. L., Desenvolvimento Organizacional: uma realidade nas empresas (monografia, 1991)",
+    "url": "https://repositorio.ufc.br/bitstream/riufc/70111/1/1991_tcc_hlabreu.pdf",
+    "regra": "O processo de DO tem três etapas: colheita de dados, diagnóstico organizacional e ação de intervenção."
+   }
+  ]
+ },
+ {
+  "id": "rh04-04",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_2",
+  "tipo": "abcd",
+  "text": "A educação continuada, entendida como educação ao longo de toda a vida, apoia-se, segundo o Relatório Jacques Delors (UNESCO), em quatro pilares. NÃO é um desses pilares:",
+  "options": [
+   "aprender a conhecer.",
+   "aprender a conviver.",
+   "aprender a competir.",
+   "aprender a ser."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Os quatro pilares da educação ao longo da vida, segundo o Relatório Delors, são aprender a conhecer, aprender a fazer, aprender a conviver e aprender a ser. 'Aprender a competir' não integra o rol. A, B e D são pilares. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Educação continuada (pilares de Delors)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Didática para Facilitadores de Aprendizagem: apostila (Brasília, 2017), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/3027/1/1%20Apostila%20Didatica.pdf",
+    "regra": "A educação ao longo da vida apoia-se em quatro pilares (Relatório Jacques Delors): aprender a conhecer, aprender a fazer, aprender a conviver e aprender a ser."
+   }
+  ]
+ },
+ {
+  "id": "rh04-05",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_2",
+  "tipo": "abcd",
+  "text": "Publicação da Enap sobre educação corporativa no serviço público aponta diferença de finalidade entre o desenvolvimento de pessoas na empresa privada e no setor público. Segundo essa abordagem, no setor público o desenvolvimento de pessoas visa principalmente",
+  "options": [
+   "ampliar a participação da organização no mercado frente aos concorrentes.",
+   "reduzir o quadro de pessoal por meio da substituição gradual de servidores.",
+   "padronizar condutas, dispensando a avaliação dos resultados alcançados.",
+   "melhorar a gestão pública e gerar valor social para os cidadãos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A publicação contrapõe as finalidades: a empresa treina para competir no mercado; o setor público desenvolve seus servidores para melhorar a gestão e gerar valor social. A é a finalidade típica da empresa privada; B e C não correspondem à finalidade apontada (e C contraria a avaliação por resultados defendida no mesmo texto). Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Finalidade do desenvolvimento no setor público",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório Enap — Tavares, C. A., Educação corporativa e serviço público: a ENAP em perspectiva (monografia, Enap, 2003)",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2227/1/Educa%c3%a7%c3%a3o%20corporativa%20e%20servi%c3%a7o%20p%c3%bablico_a%20Enap%20em%20perspectiva.pdf",
+    "regra": "Diferença de finalidade: a empresa treina para competir; o setor público treina para melhorar a gestão e gerar valor social."
+   }
+  ]
+ },
+ {
+  "id": "rh04-06",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_2",
+  "tipo": "abcd",
+  "text": "Segundo o Decreto nº 9.991/2019 (art. 13, § 2º), aplicável à administração pública federal, as diretrizes ali previstas para o desenvolvimento dos servidores contemplam, entre outras, as seguintes atividades, EXCETO:",
+  "options": [
+   "desenvolvimento continuado dos servidores.",
+   "pós-graduação lato sensu e stricto sensu.",
+   "fomento à pesquisa e à inovação.",
+   "concessão de gratificação por desempenho individual."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 13, § 2º, do Decreto 9.991/2019 prevê que as diretrizes contemplem, entre outras atividades, o desenvolvimento continuado de servidores, a pós-graduação lato e stricto sensu, o fomento à pesquisa e inovação, a prospecção e difusão de conhecimento e o desenvolvimento de empreendedorismo e liderança. Gratificação por desempenho é tema remuneratório, não atividade de desenvolvimento listada. A, B e C constam do dispositivo. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Desenvolvimento continuado na PNDP",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Art. 13, § 2º: as diretrizes contemplam, entre outras, desenvolvimento continuado de servidores; pós-graduação lato e stricto sensu; fomento à pesquisa e inovação; prospecção e difusão de conhecimento; empreendedorismo e liderança."
+   }
+  ]
+ },
+ {
+  "id": "rh04-07",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_3",
+  "tipo": "abcd",
+  "text": "Em um programa para tornar a Câmara Municipal uma organização que aprende, cada servidor foi estimulado a, por meio do autoconhecimento, esclarecer e aprofundar os próprios objetivos. Segundo Peter Senge, essa prática corresponde à disciplina",
+  "options": [
+   "dos modelos mentais.",
+   "do domínio pessoal.",
+   "do pensamento sistêmico.",
+   "da aprendizagem em equipe."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Em Senge, o domínio pessoal é a disciplina pela qual, por meio do autoconhecimento, o indivíduo aprofunda seus objetivos. Modelos mentais (A) são ideias e imagens que influenciam o modo de ver o mundo; pensamento sistêmico (C) é a análise do todo, e não das partes; aprendizagem em equipe (D) ocorre pelo diálogo entre os membros. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Senge: domínio pessoal",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório institucional da UFC (universidade pública) — TCC 2007, seção 2.2.1, 'As cinco disciplinas' de Senge (citando Fleury & Fleury) e seção 4.10",
+    "url": "https://repositorio.ufc.br/bitstream/riufc/74551/1/2007_tcc_fzassun%c3%a7%c3%a3o.pdf",
+    "regra": "Domínio pessoal: por meio do autoconhecimento o indivíduo tem condição de aprofundar seus objetivos; modelos mentais: ideias e imagens que influenciam o modo de ver o mundo; pensamento sistêmico: análise do todo; aprendizagem em equipe: pelo diálogo."
+   }
+  ]
+ },
+ {
+  "id": "rh04-08",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_3",
+  "tipo": "abcd",
+  "text": "Segundo Peter Senge, na disciplina da aprendizagem em equipe, o aprendizado coletivo ocorre principalmente por meio",
+  "options": [
+   "do diálogo entre os membros da equipe.",
+   "da competição entre os membros da equipe.",
+   "da imposição de metas pela chefia imediata.",
+   "do estudo individual, isolado do grupo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Na aprendizagem em equipe, 'a aprendizagem dá-se pelo diálogo' entre os membros. B (competição), C (imposição) e D (estudo isolado) contrariam a ideia de aprendizado coletivo construído em conjunto. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Senge: aprendizagem em equipe",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório institucional da UFC (universidade pública) — TCC 2007, seção 2.2.1, 'As cinco disciplinas' de Senge (citando Fleury & Fleury) e seção 4.10",
+    "url": "https://repositorio.ufc.br/bitstream/riufc/74551/1/2007_tcc_fzassun%c3%a7%c3%a3o.pdf",
+    "regra": "Aprendizagem em equipe: 'Nesse ponto a aprendizagem dá-se pelo diálogo.'"
+   }
+  ]
+ },
+ {
+  "id": "rh04-09",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_3",
+  "tipo": "abcd",
+  "text": "Na obra de Peter Senge sobre as organizações que aprendem, a disciplina chamada de 'quinta disciplina', que propõe analisar o todo e não as partes isoladamente, é",
+  "options": [
+   "a visão compartilhada.",
+   "o domínio pessoal.",
+   "o pensamento sistêmico.",
+   "a aprendizagem em equipe."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O pensamento sistêmico é a 'quinta disciplina', que contribui para que se faça uma análise do todo e não das partes individualmente. Visão compartilhada (A) é a percepção de um objetivo comum como concreto e real; domínio pessoal (B) é o aprofundamento dos objetivos pelo autoconhecimento; aprendizagem em equipe (D) se dá pelo diálogo. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Senge: pensamento sistêmico",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório institucional da UFC (universidade pública) — TCC 2007, seção 2.2.1, 'As cinco disciplinas' de Senge (citando Fleury & Fleury) e seção 4.10",
+    "url": "https://repositorio.ufc.br/bitstream/riufc/74551/1/2007_tcc_fzassun%c3%a7%c3%a3o.pdf",
+    "regra": "'A Quinta Disciplina: O Pensamento Sistêmico'; essa disciplina 'contribui para que se faça uma análise do todo e não das partes individualmente'."
+   }
+  ]
+ },
+ {
+  "id": "rh04-10",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_4",
+  "tipo": "abcd",
+  "text": "Segundo o ciclo de aprendizagem experiencial de David Kolb, adotado em material da Enap para facilitadores de aprendizagem, a sequência de fases que parte da experiência concreta é:",
+  "options": [
+   "experiência concreta, conceitualização abstrata, experimentação ativa e observação reflexiva.",
+   "experiência concreta, experimentação ativa, observação reflexiva e conceitualização abstrata.",
+   "experiência concreta, observação reflexiva, conceitualização abstrata e experimentação ativa.",
+   "experiência concreta, observação reflexiva, experimentação ativa e conceitualização abstrata."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. No ciclo de Kolb, à experiência concreta seguem-se a observação reflexiva (reflexões sobre a experiência), a conceitualização abstrata (conceitos que integram as observações em teorias) e a experimentação ativa (teste das teorias em situações novas), que leva a nova experiência. A, B e D trocam a ordem das fases: não se testa (experimentação) antes de refletir e conceituar. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Ciclo de Kolb",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Didática para Facilitadores de Aprendizagem: apostila (Brasília, 2017), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/3027/1/1%20Apostila%20Didatica.pdf",
+    "regra": "Kolb: Experiência Concreta → Observação Reflexiva → Conceitualização Abstrata → Experimentação Ativa (teste das teorias em situações novas), seguida de nova experiência."
+   }
+  ]
+ },
+ {
+  "id": "rh04-11",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_4",
+  "tipo": "abcd",
+  "text": "Após participar de uma oficina sobre atendimento ao público, um servidor refletiu sobre o que viveu, formulou princípios gerais sobre o tema e, em seguida, passou a testá-los em situações novas no balcão de atendimento da Câmara. No ciclo de Kolb, essa última etapa corresponde à",
+  "options": [
+   "experiência concreta.",
+   "observação reflexiva.",
+   "conceitualização abstrata.",
+   "experimentação ativa."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Experimentação ativa é a 'utilização de testes dessas teorias em situações novas, para tomada de decisões e solução de problemas'. A experiência concreta (A) foi a oficina; a observação reflexiva (B), a reflexão sobre ela; a conceitualização abstrata (C), a formulação dos princípios gerais. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Kolb: experimentação ativa",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Didática para Facilitadores de Aprendizagem: apostila (Brasília, 2017), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/3027/1/1%20Apostila%20Didatica.pdf",
+    "regra": "Experimentação Ativa: 'utilização de testes dessas teorias em situações novas, para tomada de decisões e solução de problemas'."
+   }
+  ]
+ },
+ {
+  "id": "rh04-12",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_4",
+  "tipo": "abcd",
+  "text": "Ao planejar um curso para servidores experientes, a equipe de RH permitiu que os participantes escolhessem os casos a estudar e definissem parte do próprio percurso, por entender que os adultos se veem como responsáveis por suas decisões e por sua vida. Esse cuidado atende ao princípio andragógico de Knowles denominado",
+  "options": [
+   "autoconceito do aprendiz.",
+   "prontidão para aprender.",
+   "papel das experiências.",
+   "necessidade de saber."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pelo princípio do autoconceito do aprendiz, os adultos se veem como responsáveis por suas decisões e por sua vida, o que exige autonomia na aprendizagem. Prontidão para aprender (B) liga-se a aprender o que resolve problemas reais e papéis sociais; papel das experiências (C), ao volume de experiências que serve de base; necessidade de saber (D), a entender por que se deve aprender algo. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Andragogia: autoconceito",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Didática para Facilitadores de Aprendizagem: apostila (Brasília, 2017), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/3027/1/1%20Apostila%20Didatica.pdf",
+    "regra": "Princípios da andragogia (Knowles): necessidade de saber; autoconceito do aprendiz (adultos responsáveis por suas decisões e vida, autonomia); papel das experiências; prontidão para aprender; orientação para a aprendizagem; motivação."
+   }
+  ]
+ },
+ {
+  "id": "rh04-13",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_5",
+  "tipo": "abcd",
+  "text": "Segundo a teoria das inteligências múltiplas de Howard Gardner, são tipos de inteligência, EXCETO a:",
+  "options": [
+   "linguística.",
+   "musical.",
+   "inovadora.",
+   "corporal-cinestésica."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Gardner descreve, entre outras, as inteligências linguística, lógico-matemática, espacial, musical, corporal-cinestésica, interpessoal e intrapessoal. 'Inovadora' não é uma das inteligências da teoria. A, B e D constam do rol. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Inteligências múltiplas",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFC (ledum.ufc.br, universidade pública) — Gama, M. C. S. S., A Teoria das Inteligências Múltiplas e suas implicações para Educação",
+    "url": "https://ledum.ufc.br/arquivos/didatica/1/Teoria_Inteligencias_Multiplas_Implicacoes_Educacao.pdf",
+    "regra": "Inteligências de Gardner: linguística, lógico-matemática, espacial, musical, cinestésica (corporal), interpessoal e intrapessoal."
+   }
+  ]
+ },
+ {
+  "id": "rh04-14",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_5",
+  "tipo": "abcd",
+  "text": "Uma servidora reconhece com precisão os próprios sentimentos, limites e motivações e usa essa imagem realista de si mesma para planejar seu desenvolvimento profissional. Segundo Howard Gardner, ela demonstra, sobretudo, a inteligência",
+  "options": [
+   "interpessoal.",
+   "intrapessoal.",
+   "lógico-matemática.",
+   "espacial."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A inteligência intrapessoal é o acesso aos próprios sentimentos e a capacidade de formar uma imagem precisa de si mesmo. A interpessoal (A) volta-se a entender humores, motivações e desejos de outras pessoas; a lógico-matemática (C), a padrões e raciocínios; a espacial (D), à percepção e manipulação de formas. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Inteligência intrapessoal",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFC (ledum.ufc.br, universidade pública) — Gama, M. C. S. S., A Teoria das Inteligências Múltiplas e suas implicações para Educação",
+    "url": "https://ledum.ufc.br/arquivos/didatica/1/Teoria_Inteligencias_Multiplas_Implicacoes_Educacao.pdf",
+    "regra": "Intrapessoal: acesso aos próprios sentimentos e formação de uma imagem precisa de si mesmo; interpessoal: entender e responder a humores, motivações e desejos de outras pessoas."
+   }
+  ]
+ },
+ {
+  "id": "rh04-15",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_5",
+  "tipo": "abcd",
+  "text": "Relacione as descrições às inteligências de Howard Gardner.\n1. Perceber com precisão o mundo visual e espacial e manipular mentalmente formas e objetos.\n2. Resolver problemas ou criar produtos usando parte do corpo ou o corpo inteiro.\n3. Entender e responder adequadamente a humores, motivações e desejos de outras pessoas.\n( ) Corporal-cinestésica.\n( ) Interpessoal.\n( ) Espacial.\nA sequência está correta em",
+  "options": [
+   "1, 2, 3.",
+   "2, 3, 1.",
+   "3, 1, 2.",
+   "2, 1, 3."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A corporal-cinestésica é a habilidade de resolver problemas ou criar produtos com parte ou todo o corpo (2); a interpessoal, a de entender e responder a humores, motivações e desejos dos outros (3); a espacial, a de perceber o mundo visual e espacial e manipular formas mentalmente (1). Logo, 2, 3, 1. As demais sequências trocam as definições. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Inteligências de Gardner: relacionar",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFC (ledum.ufc.br, universidade pública) — Gama, M. C. S. S., A Teoria das Inteligências Múltiplas e suas implicações para Educação",
+    "url": "https://ledum.ufc.br/arquivos/didatica/1/Teoria_Inteligencias_Multiplas_Implicacoes_Educacao.pdf",
+    "regra": "Espacial: perceber o mundo visual e espacial e manipular formas mentalmente; cinestésica: resolver problemas ou criar produtos com parte ou todo o corpo; interpessoal: entender e responder a humores, motivações e desejos de outras pessoas."
+   }
+  ]
+ },
+ {
+  "id": "rh04-16",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_5",
+  "tipo": "abcd",
+  "text": "Segundo o Decreto nº 9.991/2019, aplicável à administração pública federal, o diagnóstico de competências que deve preceder, preferencialmente, a elaboração do Plano de Desenvolvimento de Pessoas identifica o conjunto de",
+  "options": [
+   "conhecimentos, habilidades e condutas necessários ao exercício do cargo ou da função.",
+   "cargos vagos e de servidores aptos à aposentadoria no exercício seguinte.",
+   "metas financeiras e de despesas com pessoal do órgão no exercício.",
+   "títulos acadêmicos exigidos para a progressão na carreira do servidor."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 3º, § 3º, do Decreto 9.991/2019 define que o diagnóstico de competências identifica o conjunto de conhecimentos, habilidades e condutas necessários ao exercício do cargo ou da função — a noção de competência como combinação de múltiplos elementos. B trata de planejamento de vagas; C, de orçamento; D, de requisitos de carreira — nenhum é o objeto do diagnóstico. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Competências: conhecimentos, habilidades e condutas",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Art. 3º, § 3º: o diagnóstico de competências identifica 'o conjunto de conhecimentos, habilidades e condutas necessários ao exercício do cargo ou da função'."
+   }
+  ]
+ },
+ {
+  "id": "rh04-17",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_6",
+  "tipo": "abcd",
+  "text": "Em órgão da administração pública federal, a seleção de servidores para afastamento em programa de pós-graduação stricto sensu observa o Decreto nº 9.991/2019. Segundo o decreto, esse processo seletivo, com critérios de elegibilidade isonômicos e transparentes, considerará, quando houver,",
+  "options": [
+   "a idade do servidor e o tempo que lhe resta para a aposentadoria.",
+   "a indicação pessoal da autoridade máxima, dispensada justificativa.",
+   "a nota na avaliação de desempenho individual e o alcance das metas de desempenho individual.",
+   "o número de dependentes do servidor e o valor de sua remuneração."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 22 do Decreto 9.991/2019 exige processo seletivo com critérios isonômicos e transparentes e, no § 1º, manda considerar, quando houver, a nota da avaliação de desempenho individual e o alcance das metas de desempenho individual — exemplo da interação entre desenvolvimento e avaliação de desempenho. A e D usam critérios estranhos ao decreto; B contraria a exigência de critérios isonômicos e transparentes. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Desenvolvimento × avaliação de desempenho",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Art. 22: afastamento para stricto sensu precedido de processo seletivo com critérios de elegibilidade isonômicos e transparentes; § 1º considera, quando houver, a nota da avaliação de desempenho individual e o alcance das metas de desempenho individual."
+   }
+  ]
+ },
+ {
+  "id": "rh04-18",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_6",
+  "tipo": "abcd",
+  "text": "Tratando o desenvolvimento de pessoas como estratégia de gestão, o Decreto nº 9.991/2019, aplicável à administração pública federal, inclui entre os objetivos do Plano de Desenvolvimento de Pessoas (PDP):",
+  "options": [
+   "alinhar as necessidades de desenvolvimento com a estratégia do órgão ou da entidade.",
+   "substituir a avaliação de desempenho pelos certificados de cursos concluídos.",
+   "atender somente às demandas individuais manifestadas pelos servidores.",
+   "concentrar as ações de desenvolvimento nos servidores recém-ingressos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 3º, § 1º, I, do Decreto 9.991/2019 prevê, como objetivo do PDP, alinhar as necessidades de desenvolvimento com a estratégia do órgão ou da entidade (e o inciso II manda tomar objetivos e metas institucionais como referência). B não tem previsão; C contraria o alinhamento institucional; D contraria a oferta equânime (inciso VII) e o acompanhamento do servidor durante toda a vida funcional (inciso VIII). Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Desenvolvimento alinhado à estratégia",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto, compilado)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "Art. 3º, § 1º: objetivos do PDP — I alinhar as necessidades de desenvolvimento com a estratégia do órgão; II objetivos e metas institucionais como referência; VII oferta equânime; VIII acompanhar o desenvolvimento do servidor durante sua vida funcional."
+   }
+  ]
+ },
+ {
+  "id": "rh04-19",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_6",
+  "tipo": "abcd",
+  "text": "Segundo publicação da Enap que compara o treinamento e desenvolvimento tradicional com a educação corporativa, nesta última a avaliação das ações educacionais se orienta",
+  "options": [
+   "pela contagem de horas de treinamento oferecidas no ano.",
+   "exclusivamente pela satisfação dos participantes ao fim do evento.",
+   "pelos resultados e pela contribuição para a estratégia da organização.",
+   "pelo número de instrutores externos contratados no período."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Na comparação apresentada pela publicação da Enap, o T&D tradicional é avaliado por horas de treinamento, enquanto a educação corporativa é avaliada por resultados e pela contribuição para a estratégia — o desenvolvimento ligado à missão, à visão e à estratégia. A é o critério do modelo tradicional; B reduz a avaliação à reação; D nada mede de resultado (e a educação corporativa valoriza líderes internos como facilitadores). Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Educação corporativa: avaliação por resultados",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório Enap — Tavares, C. A., Educação corporativa e serviço público: a ENAP em perspectiva (monografia, Enap, 2003)",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2227/1/Educa%c3%a7%c3%a3o%20corporativa%20e%20servi%c3%a7o%20p%c3%bablico_a%20Enap%20em%20perspectiva.pdf",
+    "regra": "Contraste T&D tradicional × educação corporativa: avaliação por horas de treinamento × por resultados e contribuição para a estratégia; facilitadores: instrutores externos × também líderes internos."
+   }
+  ]
+ },
+ {
+  "id": "rh04-20",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_7",
+  "tipo": "abcd",
+  "text": "Ao diagnosticar a queda de desempenho de um setor da Câmara Municipal, a equipe de RH verificou que os servidores dominavam as tarefas, mas faltavam equipamentos adequados. Segundo material da Enap sobre o modelo ADDIE, na fase de análise, essa constatação indica que",
+  "options": [
+   "a capacitação é sempre a solução para qualquer problema de desempenho.",
+   "a avaliação de reação deve ser aplicada antes do diagnóstico.",
+   "o curso deve ser ofertado mesmo sem lacuna de conhecimento identificada.",
+   "o problema de desempenho não demanda, necessariamente, uma capacitação."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A fase de análise começa pelo diagnóstico de problemas de desempenho, que 'poderão demandar, ou não, uma intervenção de capacitação'; busca-se a causa para escolher a solução adequada. Se os servidores dominam a tarefa e falta equipamento, a causa não é de conhecimento. A contraria o texto; B inverte a lógica (reação é avaliação posterior à ação); C ignora que a necessidade de capacitação é a lacuna entre o que se sabe e o que se deveria saber. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Diagnóstico: nem todo problema exige capacitação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Desenho de Cursos: introdução ao modelo ADDIE, Módulo 1 – Análise (2015), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2889/1/Introdu%c3%a7%c3%a3o%20ao%20modelo%20ADDIE_M%c3%b3dulo%201.pdf",
+    "regra": "Análise: diagnóstico de problemas de desempenho, que 'poderão demandar, ou não, uma intervenção de capacitação'; necessidade de capacitação = lacuna entre o que as pessoas sabem/fazem e o que deveriam saber/fazer."
+   }
+  ]
+ },
+ {
+  "id": "rh04-21",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_7",
+  "tipo": "abcd",
+  "text": "No levantamento de necessidades de capacitação, material da Enap sobre o modelo ADDIE cita diversos métodos de coleta de dados. São exemplos desses métodos, EXCETO:",
+  "options": [
+   "entrevistas.",
+   "grupos focais.",
+   "técnica do incidente crítico.",
+   "sorteio aleatório dos cursos a ofertar."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O material cita, entre outros, entrevistas, observação direta do trabalho, medidas de produtividade, questionários, análise de tarefas, grupos focais, Técnica de Grupo Nominal, método Delphi, incidente crítico, centro de avaliação e entrevista de saída. Sortear cursos não coleta dado algum sobre lacunas de desempenho. A, B e C são métodos citados. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Levantamento de necessidades: métodos",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Desenho de Cursos: introdução ao modelo ADDIE, Módulo 1 – Análise (2015), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2889/1/Introdu%c3%a7%c3%a3o%20ao%20modelo%20ADDIE_M%c3%b3dulo%201.pdf",
+    "regra": "Métodos de coleta citados: entrevistas, observação direta, medidas de produtividade, questionários, análise de tarefas, grupos focais, Técnica de Grupo Nominal, Delphi, incidente crítico, centro de avaliação, entrevista de saída."
+   }
+  ]
+ },
+ {
+  "id": "rh04-22",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_7",
+  "tipo": "abcd",
+  "text": "Para verificar se os servidores efetivamente adquiriram conhecimentos em um curso de redação oficial, a unidade de RH aplicou um teste antes do início e outro ao final da capacitação. No modelo de Kirkpatrick, essa avaliação situa-se no nível de",
+  "options": [
+   "reação.",
+   "aprendizagem.",
+   "transferência (comportamento).",
+   "resultados."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O nível 2 (aprendizagem) avalia a evolução de conhecimentos, habilidades ou atitudes e usa testes antes (pré-teste) e depois (pós-teste) da capacitação. Reação (A) é a pesquisa de satisfação; transferência (C) verifica a aplicação no trabalho, após o curso; resultados (D) mede efeitos para a organização, como produtividade e custos. Modelo: Câmara de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Kirkpatrick: nível de aprendizagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Desenho de Cursos: introdução ao modelo ADDIE, Módulo 5 – Avaliação (2015), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2892/1/Introdu%c3%a7%c3%a3o%20ao%20modelo%20ADDIE_M%c3%b3dulo%205.pdf",
+    "regra": "Nível 2 (Aprendizagem): evolução de habilidades, conhecimentos ou atitudes, com pré-teste e pós-teste; nível 1: pesquisa de satisfação; nível 3: transferência ao trabalho; nível 4: resultados organizacionais."
+   }
+  ]
+ },
+ {
+  "id": "rh04-23",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_7",
+  "tipo": "abcd",
+  "text": "Sobre a avaliação de ações de capacitação pelo modelo de Kirkpatrick, conforme material da Enap, analise as afirmativas a seguir.\nI. A avaliação deve começar pelo nível 1 e avançar sequencialmente, conforme o tempo e o orçamento disponíveis.\nII. Uma reação negativa dos participantes tende a reduzir a possibilidade de aprendizagem.\nIII. O nível de resultados é o mais simples e barato de medir, por isso costuma ser aferido em todos os cursos.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Segundo o material da Enap, a avaliação começa pelo nível 1 e avança em sequência conforme tempo e orçamento (I), e uma reação negativa 'quase certamente reduz' a possibilidade de aprendizagem (II). A III é falsa: cada nível é mais trabalhoso que o anterior, e os resultados (nível 4) geralmente não são aferidos, pela dificuldade de medi-los e de associá-los à capacitação. A omite a II; C e D incluem a III. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Kirkpatrick: aplicação dos níveis",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Desenho de Cursos: introdução ao modelo ADDIE, Módulo 5 – Avaliação (2015), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2892/1/Introdu%c3%a7%c3%a3o%20ao%20modelo%20ADDIE_M%c3%b3dulo%205.pdf",
+    "regra": "Avaliar a partir do nível 1, avançando sequencialmente conforme tempo e orçamento; reação negativa 'quase certamente reduz' a aprendizagem; resultados (nível 4) geralmente não são aferidos por serem difíceis de medir e associar à capacitação."
+   }
+  ]
+ },
+ {
+  "id": "rh04-24",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_420",
+  "subtopicoRef": "ssub_top_420_7",
+  "tipo": "abcd",
+  "text": "No modelo ADDIE de desenho instrucional, apresentado pela Enap para a elaboração de cursos, a primeira e a última fases são, respectivamente,",
+  "options": [
+   "análise e avaliação.",
+   "desenho e implementação.",
+   "análise e desenvolvimento.",
+   "implementação e avaliação."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. No material da Enap, a análise é a 1ª fase do Desenho de Sistema Instrucional (diagnóstico e levantamento de necessidades) e a avaliação é a 5ª e última fase. B e D começam por fases intermediárias; C encerra o ciclo no desenvolvimento, sem a avaliação. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Modelo ADDIE: fases",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Desenho de Cursos: introdução ao modelo ADDIE, Módulo 1 – Análise (2015), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2889/1/Introdu%c3%a7%c3%a3o%20ao%20modelo%20ADDIE_M%c3%b3dulo%201.pdf",
+    "regra": "Módulo 1: a Análise é a 1ª fase do DSI (modelo ADDIE)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Enap · Desenho de Cursos: introdução ao modelo ADDIE, Módulo 5 – Avaliação (2015), repositório oficial da Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2892/1/Introdu%c3%a7%c3%a3o%20ao%20modelo%20ADDIE_M%c3%b3dulo%205.pdf",
+    "regra": "Módulo 5: a avaliação é a '5ª Fase do DSI', última do modelo ADDIE."
+   }
+  ]
+ }
+]
