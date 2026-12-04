@@ -1,0 +1,36 @@
+{
+ "aprovadas": [
+  "portugues04-01",
+  "portugues04-03",
+  "portugues04-04",
+  "portugues04-05",
+  "portugues04-06",
+  "portugues04-07",
+  "portugues04-08",
+  "portugues04-09",
+  "portugues04-10",
+  "portugues04-13",
+  "portugues04-14",
+  "portugues04-15",
+  "portugues04-16",
+  "portugues04-17",
+  "portugues04-18",
+  "portugues04-19",
+  "portugues04-20",
+  "portugues04-21",
+  "portugues04-22",
+  "portugues04-23",
+  "portugues04-24"
+ ],
+ "vetadas": {
+  "portugues04-02": "base[1] (ALESP ManualRA, 'preposição antecede o relativo: O doce de que mais gosto') não está no PDF: varri o documento inteiro (0–355 mil caracteres) e não há essa regra nem o exemplo. É justamente a regra que decide a questão (a que obedecer). Trocar por fonte oficial aberta que traga a regra ou retirar a entrada e reescrever a explanation apoiada só no que a URL mostra.",
+  "portugues04-11": "Mesma base fantasma de 04-02 (ALESP 'O doce de que mais gosto' não consta no ManualRA). A regra da preposição antes do relativo é o eixo da questão. Substituir por base verificada que contenha a regra.",
+  "portugues04-12": "Fora do item da ordem (ttop_375 regência): 'cujo o' x 'cujo' é emprego do pronome relativo e não regência; nenhuma alternativa exige decidir preposição regida. Refazer com regência antes do cujo (ex.: 'o servidor ___ processo a Mesa se referiu' → 'a cujo'), base STJ (cujo) + regência do verbo."
+ },
+ "ajustes_sugeridos": {
+  "portugues04-13": "Base de 'onde' confirmada no PDF do Senado (pp. 261–262); pode citar também ALESP item 79, que traz literalmente 'A reunião na qual foi tomada a decisão'.",
+  "portugues04-18": "Gabarito sustentado pelo ALESP ('pagar, a, por: ... Pagou ao médico'). Como Luft registra o uso 'pagar alguém' como corrente, sugerir explanation 'na norma-padrão tradicional' (já diz 'norma-padrão'); sem veto.",
+  "portugues04-05": "Base ALESP 'implicar': o verbete está como 'implicar, com: Tal opção implica abrir mão...; O chefe implicava com...'; o TD vem do exemplo e da lista ERRADO/CERTO ('implica no pagamento' → 'implica o pagamento'). Ajustar a paráfrase da base para refletir isso.",
+  "portugues04-21": "Mesmo ajuste de paráfrase do ALESP em 'implicar'; Senado (PDF) confirma TD e condena 'implica em'."
+ }
+}

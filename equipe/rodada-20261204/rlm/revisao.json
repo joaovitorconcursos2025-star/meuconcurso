@@ -1,0 +1,36 @@
+{
+ "aprovadas": [
+  "rlm04-01",
+  "rlm04-02",
+  "rlm04-03",
+  "rlm04-04",
+  "rlm04-05",
+  "rlm04-06",
+  "rlm04-07",
+  "rlm04-08",
+  "rlm04-09",
+  "rlm04-11",
+  "rlm04-12",
+  "rlm04-13",
+  "rlm04-14",
+  "rlm04-15",
+  "rlm04-16",
+  "rlm04-17",
+  "rlm04-18",
+  "rlm04-19",
+  "rlm04-20",
+  "rlm04-21",
+  "rlm04-22",
+  "rlm04-23",
+  "rlm04-24"
+ ],
+ "vetadas": {
+  "rlm04-10": "Explanation afirma algo falso: diz que B (180 m) e D (18.000 m) 'erram a conversão de cm para m por um fator de 10'; D difere de 18 m por fator 1.000. Gabarito A está certo. Para voltar: 'B (180 m) erra por fator 10 e D (18.000 m) por fator 1.000 (multiplica em vez de dividir por 100, por exemplo)' ou texto equivalente verdadeiro."
+ },
+ "ajustes_sugeridos": {
+  "rlm04-04": "B (30 km) fica sem justificativa própria (o texto explica só o 300 de D); sugerir 'B (30 km) usa os 30 minutos como se fossem km/h × 1 h' ou similar.",
+  "rlm04-16": "A justificativa do distrator C (6 = '2 bombas × 3 h') é artificial; melhor: 'C (6) mantém as 2 bombas × 3 h como se fosse a resposta' ou apenas dizer que daria 18.000 L/h.",
+  "rlm04-12": "Mesma ideia da questão já existente no app (escala 1:200.000, 7 cm → km). Formato diferente (INCORRETA), então não vetei, mas convém confirmar que não é repetição de ideia.",
+  "geral": "Bases conferidas à mão: toda expr dá o primeiro número da correta e de nenhuma errada. Modelos (123195, 123201, 136760, 136761, 144657, 137287) estão no arquivo de banca; escala/densidade avisam que o modelo é só formato; nenhuma cita 'gabarito oficial'. Gabarito 6/6/6/6."
+ }
+}

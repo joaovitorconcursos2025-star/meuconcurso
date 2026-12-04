@@ -1,0 +1,36 @@
+{
+ "aprovadas": [
+  "informatica04-01",
+  "informatica04-02",
+  "informatica04-03",
+  "informatica04-04",
+  "informatica04-05",
+  "informatica04-06",
+  "informatica04-07",
+  "informatica04-08",
+  "informatica04-09",
+  "informatica04-10",
+  "informatica04-11",
+  "informatica04-12",
+  "informatica04-13",
+  "informatica04-14",
+  "informatica04-15",
+  "informatica04-16",
+  "informatica04-17",
+  "informatica04-18",
+  "informatica04-19",
+  "informatica04-20",
+  "informatica04-21",
+  "informatica04-22",
+  "informatica04-23",
+  "informatica04-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "informatica04-15": "Nobreak não aparece na Cartilha nem nas páginas da Microsoft (conferido no PDF inteiro). Como é só distrator e a correta (antimalware) está literal na Cartilha 7.7, não vetei; sugerir explanation: 'B erra: nobreak não é ferramenta antimalware (a Cartilha não o lista entre as ferramentas de segurança); é equipamento de alimentação elétrica — troca de função vista na prova-modelo'.",
+  "informatica04-24": "IV é falsa porque não é recomendação da Cartilha (que manda manter o antimalware atualizado sem exceção, cap. 12 p. 95); a frase 'o nobreak é equipamento de energia' é conhecimento geral, não da fonte. Sugerir explicitar isso na explanation.",
+  "informatica04-10": "Conferido: Cartilha 4.0, 4.1 (p. 24) define vírus de macro como 'tipo específico de vírus de script, escrito em linguagem de macro' e cita o Microsoft Office. Enunciado genérico ('aplicativos de escritório', 'planilha'), sem LibreOffice. OK.",
+  "informatica04-18": "Microsoft confirma desativação/reativação automática. Opcional: a Microsoft tem a 'verificação periódica limitada' (desligada por padrão); se quiser blindar a A, acrescentar 'por padrão' no enunciado.",
+  "geral": "Golpes (11–14: phishing, pharming, engenharia social, spam) não são 'malware' em sentido estrito; aprovei porque a ordem os pede (~4) e o item começa por 'Segurança da informação'. Se o coordenador ler o item de forma estrita (só malware e aplicativos), essas 4 caem (restariam 20 = mínimo). Todas as definições conferidas literalmente na Cartilha 4.0 (PDF) e nas 2 páginas da Microsoft; modelos 137290 e 137287 estão no arquivo de banca; nenhuma cita 'gabarito oficial'; nada de Linux/LibreOffice/outro navegador."
+ }
+}

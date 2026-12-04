@@ -1,0 +1,32 @@
+{
+ "aprovadas": [
+  "legislacao04-01",
+  "legislacao04-02",
+  "legislacao04-03",
+  "legislacao04-04",
+  "legislacao04-05",
+  "legislacao04-06",
+  "legislacao04-07",
+  "legislacao04-08",
+  "legislacao04-09",
+  "legislacao04-10",
+  "legislacao04-11",
+  "legislacao04-12",
+  "legislacao04-13",
+  "legislacao04-14",
+  "legislacao04-15",
+  "legislacao04-16",
+  "legislacao04-17",
+  "legislacao04-18",
+  "legislacao04-19",
+  "legislacao04-20",
+  "legislacao04-21",
+  "legislacao04-22",
+  "legislacao04-23",
+  "legislacao04-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "legislacao04-21": "Explanation diz que A 'troca o prazo e o período', mas A também troca o terceiro termo (décimo dia); completar para 'troca os três termos'."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "aprovadas": [
+  "direito04-01",
+  "direito04-02",
+  "direito04-03",
+  "direito04-04",
+  "direito04-05",
+  "direito04-06",
+  "direito04-07",
+  "direito04-08",
+  "direito04-09",
+  "direito04-10",
+  "direito04-11",
+  "direito04-12",
+  "direito04-13",
+  "direito04-14",
+  "direito04-15",
+  "direito04-16",
+  "direito04-17",
+  "direito04-18",
+  "direito04-19",
+  "direito04-20",
+  "direito04-21",
+  "direito04-22",
+  "direito04-24"
+ ],
+ "vetadas": {
+  "direito04-23": "Forma entrega o gabarito: a alternativa correta (A) tem 152 caracteres contra 107/113/96 das demais (~45% acima da média dos distratores), e é a única que reproduz a cauda literal do § 2º. Conteúdo e base estão corretos (conferidos no Planalto). Para aprovar: encurtar A (ex.: 'Carlos será reintegrado, e Marta, reconduzida ao cargo de origem, sem direito a indenização.') ou alongar os distratores até ficarem na mesma faixa."
+ },
+ "ajustes_sugeridos": {
+  "direito04-02": "A base (caput: legalidade/moralidade) sustenta o gabarito só por inferência; aceitável para caso de conduta, mas a explanation poderia dizer explicitamente que o dever de recusar decorre da legalidade (a Administração só faz o que a lei autoriza).",
+  "direito04-03": "Alternativa correta (127) é a mais longa por pouco (111/107/100); se for mexer, equilibrar."
+ }
+}
