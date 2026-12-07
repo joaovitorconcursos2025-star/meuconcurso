@@ -1,0 +1,52 @@
+[
+ {
+  "id": "pt-conc-01",
+  "text": "Assinale a frase em que a concordância verbal está INCORRETA, de acordo com a norma-padrão.",
+  "options": [
+   "Trinta por cento do eleitorado consideram a gestão regular.",
+   "Cerca de cem servidores aderiram ao novo plano de saúde.",
+   "Sessenta por cento dos moradores aprovou a reforma da praça.",
+   "Um oitavo da frota municipal está em manutenção."
+  ]
+ },
+ {
+  "id": "pt-conc-02",
+  "text": "Sobre a frase \"A maioria dos vereadores votaram a favor do parecer.\", é correto afirmar que",
+  "options": [
+   "há erro de concordância, pois o núcleo do sujeito é \"maioria\", e o verbo deveria obrigatoriamente ficar no singular.",
+   "está correta, pois, com \"a maioria de\" + substantivo plural, o verbo pode ir ao singular ou ao plural.",
+   "há erro de concordância, pois o verbo deveria concordar com \"parecer\", termo singular mais próximo dele.",
+   "está correta, pois o sujeito é composto, e o plural seria obrigatório."
+  ]
+ },
+ {
+  "id": "pt-conc-03",
+  "text": "Em \"Dois terços da frota municipal estão parados por falta de peças.\", a forma verbal \"estão\" está no plural porque",
+  "options": [
+   "concorda com \"frota\", núcleo do sujeito, que é um substantivo coletivo.",
+   "concorda com o numerador da fração, \"dois\", que está no plural.",
+   "o sujeito é composto, formado por \"dois terços\" e \"frota municipal\".",
+   "o verbo \"estar\" é impessoal e, por isso, pode variar livremente."
+  ]
+ },
+ {
+  "id": "pt-conc-04",
+  "text": "Assinale a alternativa que preenche corretamente a lacuna, de acordo com a norma-padrão: \"O parecer e a emenda foram ___ pela comissão na reunião de ontem.\"",
+  "options": [
+   "aprovadas",
+   "aprovada",
+   "aprovado",
+   "aprovados"
+  ]
+ },
+ {
+  "id": "pt-conc-05",
+  "text": "Analise as frases a seguir quanto à concordância verbal.\nI. Compareceu à audiência o prefeito e a vice-prefeita.\nII. As mesas, as cadeiras e o armário do plenário estava fora do lugar.\nIII. Cerca de cem crianças não obteve vaga na creche municipal.\nEstá de acordo com a norma-padrão o que se apresenta em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas."
+  ]
+ }
+]

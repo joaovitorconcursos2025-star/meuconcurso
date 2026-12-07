@@ -1,0 +1,42 @@
+[
+ {
+  "id": "pt-morf-01",
+  "text": "Assinale a palavra que NÃO pertence à mesma família de \"pedra\", por não ter o mesmo radical.",
+  "options": [
+   "pedreiro",
+   "pedregulho",
+   "apedrejar",
+   "pedido"
+  ]
+ },
+ {
+  "id": "pt-morf-02",
+  "text": "Sobre a estrutura do verbo \"partir\", assinale a afirmativa correta.",
+  "options": [
+   "A vogal temática é \"-i-\", que liga o radical às desinências e indica a 3ª conjugação.",
+   "A vogal temática é \"-r\", que liga o radical às desinências e indica a 3ª conjugação.",
+   "O elemento \"-ir\" é um sufixo, que forma o verbo a partir do substantivo \"parte\".",
+   "A vogal temática é \"-i-\", que liga o radical às desinências e indica o modo indicativo."
+  ]
+ },
+ {
+  "id": "pt-morf-03",
+  "text": "Nas palavras \"ilegal\", \"incapaz\" e \"irregular\", o prefixo acrescentado ao radical expressa ideia de",
+  "options": [
+   "repetição.",
+   "negação.",
+   "anterioridade.",
+   "intensidade."
+  ]
+ },
+ {
+  "id": "pt-morf-04",
+  "text": "Assinale a palavra formada por derivação sufixal a partir de um verbo.",
+  "options": [
+   "venda",
+   "infeliz",
+   "pagamento",
+   "o amanhã"
+  ]
+ }
+]

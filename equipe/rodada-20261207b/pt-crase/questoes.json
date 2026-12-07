@@ -1,0 +1,224 @@
+[
+ {
+  "id": "pt-crase-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Em uma resenha, lê-se: \"O jovem cronista escreve à Rubem Braga, com frases curtas e cheias de lirismo.\" O acento grave diante de um nome masculino justifica-se porque",
+  "options": [
+   "nomes próprios masculinos admitem crase facultativa, assim como os femininos.",
+   "o verbo \"escrever\" exige a preposição \"a\", que se funde ao artigo masculino.",
+   "está subentendida a palavra feminina \"moda\" ou \"maneira\": \"à moda de Rubem Braga\".",
+   "não se justifica: o acento grave nunca ocorre antes de palavra masculina."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O Manual de Comunicação do Senado admite a crase antes de nome masculino quando há palavra feminina subentendida, como \"moda\" ou \"maneira\" (\"escrita à Camões\", isto é, à maneira de Camões). A erra: a crase facultativa vale para nomes próprios femininos, não para masculinos. B erra: a preposição não se funde com artigo masculino (isso daria \"ao\"). D erra porque ignora a exceção da palavra feminina subentendida. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase com \"moda/maneira\" subentendida",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Há crase antes de palavra masculina quando a palavra feminina \"moda\" ou \"maneira\" está subentendida: \"salto à Luís XV\", \"escrita à Camões\" (à maneira de Camões)."
+   }
+  ]
+ },
+ {
+  "id": "pt-crase-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Assinale a frase que apresenta emprego INCORRETO do acento grave.",
+  "options": [
+   "Os técnicos ficaram à espera do parecer jurídico.",
+   "Depois da discussão, os dois assessores voltaram às boas.",
+   "A comissão sempre trabalhou às claras, sem nada esconder.",
+   "O plenário aprovou à proposta de reajuste dos servidores."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A crase é a fusão da preposição \"a\" com o artigo \"a\". \"Aprovar\" é transitivo direto e não pede preposição; pelo teste da troca por palavra masculina, diz-se \"aprovou o projeto\", e não \"ao projeto\". Logo, o correto é \"aprovou a proposta\". A (\"à espera de\"), B (\"voltar às boas\") e C (\"às claras\") trazem locuções e expressões femininas que o Manual do Senado registra com crase. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase indevida depois de verbo transitivo direto",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Crase é a contração da preposição \"a\" com o artigo \"a\"; teste: trocar a palavra feminina por uma masculina (se aparecer \"ao\", há crase)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Locuções em que ocorre crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/verbetes-acessorio/locucoes-em-que-ocorre-crase",
+    "regra": "Locuções e expressões com crase: \"à espera (de)\", \"às claras\", \"voltar às boas\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-crase-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas: \"Na sexta-feira, os estagiários foram ___ compras de material de escritório; na segunda, o chefe disse 'mãos ___ obra', e todos começaram ___ organizar o arquivo.\"",
+  "options": [
+   "às – à – a",
+   "as – à – à",
+   "às – a – à",
+   "as – a – a"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O Manual de Comunicação do Senado lista \"ir às compras\" e \"mãos à obra\" entre as expressões com crase. Antes do infinitivo \"organizar\" não há crase, porque verbo não admite artigo. B e D erram ao tirar o acento de \"às compras\" (\"ir\" pede \"a\", e \"compras\" aceita artigo). C e D erram em \"mãos a obra\", e B e C ainda põem acento antes de verbo. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lacunas: expressões com crase e infinitivo",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Locuções em que ocorre crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/verbetes-acessorio/locucoes-em-que-ocorre-crase",
+    "regra": "Expressões com crase: \"ir às compras\", \"mãos à obra\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Não se usa crase antes de verbo no infinitivo."
+   }
+  ]
+ },
+ {
+  "id": "pt-crase-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Considere as frases a seguir.\nI. A comissão fez alusão à Helena, autora do requerimento.\nII. Encaminho a Vossa Senhoria o parecer da Procuradoria.\nIII. No mês passado, a comitiva da Câmara foi à Bahia.\nQuanto ao acento grave, é correto afirmar que",
+  "options": [
+   "é obrigatório em I e III, e em II deveria ser empregado.",
+   "é facultativo em I, não pode ser usado em II e é obrigatório em III.",
+   "é facultativo em I e em III, e não pode ser usado em II.",
+   "é obrigatório em I, facultativo em II e proibido em III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Em I, antes de nome próprio feminino de pessoa, a crase é facultativa (\"alusão a/à Helena\"). Em II, não se usa crase antes de pronome de tratamento (\"a Vossa Senhoria\"). Em III, \"Bahia\" aceita artigo (teste: \"foi para a Bahia\"), e \"ir\" pede \"a\": a crase é obrigatória. A erra em I e em II; C erra em III; D erra nas três classificações. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Obrigatória, facultativa ou proibida",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Crase facultativa antes de nome próprio feminino (\"fez alusão à/a Eunice Michelis\"); não se usa antes de pronomes de tratamento (\"Peço a Vossa Excelência...\"); teste do \"para\": \"foi para a Bahia\" indica crase."
+   }
+  ]
+ },
+ {
+  "id": "pt-crase-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Em \"A audiência pública à qual os vereadores assistiram durou três horas\", o acento grave se justifica porque",
+  "options": [
+   "\"assistir\" (presenciar) exige a preposição \"a\", que se funde ao artigo de \"a qual\" (no masculino: \"ao qual\").",
+   "o pronome \"qual\" recebe acento grave sempre que seu antecedente é feminino.",
+   "o substantivo \"audiência\" rege a preposição \"a\", e o acento é facultativo.",
+   "antes de pronome relativo, o acento é facultativo, como ocorre antes de \"cuja\"."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. \"Assistir\", no sentido de presenciar, é transitivo indireto e pede \"a\" (assistir à audiência). No relativo, a preposição se junta ao artigo de \"a qual\": \"à qual\". Pelo teste da troca por masculino, \"o debate ao qual assistiram\" confirma a crase. B erra: sem preposição exigida pelo verbo, não há crase, ainda que o antecedente seja feminino. C erra: quem rege a preposição é o verbo, e o acento é obrigatório. D erra: antes de \"cuja\" a crase não ocorre. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase em \"à qual\"",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Assistir\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/assistir",
+    "regra": "\"Assistir\" é transitivo indireto (com \"a\") no sentido de estar presente, presenciar."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Teste: trocar por palavra masculina (aparecendo \"ao\", há crase); não se usa crase antes de \"que\", \"quem\" e \"cuja\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-crase-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_376",
+  "tipo": "abcd",
+  "text": "Assinale a frase que está de acordo com a norma-padrão quanto ao acento grave em enumerações.",
+  "options": [
+   "O plano de metas dá prioridade à saúde, a educação e à cultura.",
+   "O plano de metas dá prioridade a saúde, à educação e a cultura.",
+   "O plano de metas dá prioridade à saúde, à educação e à cultura.",
+   "O plano de metas dá prioridade à saúde, à educação e à esporte."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. \"Prioridade\" rege \"a\", e \"saúde\", \"educação\" e \"cultura\" aceitam artigo; numa enumeração de termos com a mesma função, se um item leva crase, os demais que aceitam artigo mantêm a simetria. A e B quebram o paralelismo, alternando \"à\" e \"a\" em itens iguais. D erra ao pôr acento grave antes de \"esporte\", palavra masculina. Modelo: Prefeitura de Miracema/RJ · Cuidador Social · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/103164/instituto-consulplan-2024-prefeitura-de-miracema-rj-cuidador-social-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Crase e paralelismo em enumerações",
+  "modelo": {
+   "orgao": "Prefeitura de Miracema/RJ",
+   "cargo": "Cuidador Social",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/103164/instituto-consulplan-2024-prefeitura-de-miracema-rj-cuidador-social-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Em enumerações, itens com a mesma função que aceitam artigo mantêm estrutura equivalente: \"referiu-se à educação, à infraestrutura e à saúde\"; não se usa crase antes de palavra masculina."
+   }
+  ]
+ }
+]

@@ -1,0 +1,332 @@
+[
+ {
+  "id": "pt-reg-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que o verbo destacado é transitivo indireto.",
+  "options": [
+   "O diretor ADIOU a reunião da comissão.",
+   "A secretária ENTREGOU o ofício ao vereador.",
+   "A comissão PRECISA de mais prazo para analisar o veto.",
+   "O plenário FICOU lotado durante a votação."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O verbo \"precisar\", no sentido de \"ter necessidade\", rege complemento com a preposição \"de\" (\"precisa de mais prazo\"), o que o torna transitivo indireto. A erra: \"adiar\" liga-se sem preposição ao complemento \"a reunião\" (transitivo direto). B erra: \"entregar\" tem objeto direto (\"o ofício\") e indireto (\"ao vereador\"), sendo transitivo direto e indireto. D erra: \"ficar\", aí, é verbo de ligação, que une o sujeito ao predicativo \"lotado\". Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência verbal: transitividade",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Assembleia Legislativa do Estado de Goiás, Manual de Redação, seção \"Regência verbal\" (pp. 50–52)",
+    "url": "https://portal.al.go.leg.br/documentos/manual/manual_de_redacao.pdf",
+    "regra": "O verbo \"precisar\" pede a preposição \"de\" (\"A CCJ precisa de mais tempo para analisar\"), ou seja, rege objeto indireto."
+   }
+  ]
+ },
+ {
+  "id": "pt-reg-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Um servidor quer reescrever a frase \"Tive muita dificuldade para aceitar a mudança de horário\", empregando o verbo \"custar\" no sentido de \"ser difícil, ser custoso\". Assinale a versão que está de acordo com a norma-padrão.",
+  "options": [
+   "Custei muito a aceitar a mudança de horário.",
+   "Custou-me muito aceitar a mudança de horário.",
+   "Eu custei muito aceitar a mudança de horário.",
+   "Custei-me muito a aceitar a mudança de horário."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. No sentido de \"ser difícil\", a norma-padrão constrói \"custar\" com a coisa difícil como sujeito (aqui, a oração \"aceitar a mudança de horário\") e a pessoa como objeto indireto (\"me\"): \"Custou-me aceitar\". O manual da ALESP registra \"Custei a conseguir isto\" como erro e \"Custou-me conseguir isto\" como forma correta. A e C erram ao pôr a pessoa como sujeito (\"custei\"). D, além disso, junta um pronome reflexivo sem função (\"custei-me\"). Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência do verbo custar",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., cap. 16 (\"Erros frequentes\")",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Na lista de erros frequentes: \"Custei a conseguir isto\" (errado) → \"Custou-me conseguir isto\" (certo); com o sentido de ser difícil, a pessoa é objeto indireto."
+   }
+  ]
+ },
+ {
+  "id": "pt-reg-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho: \"Leal ___ instituição, o servidor mostrou-se sempre atento ___ prazos regimentais e hábil ___ conduzir negociações difíceis.\"",
+  "options": [
+   "à – aos – em",
+   "pela – aos – em",
+   "à – aos – sobre",
+   "a – aos – em"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pelo Manual de Comunicação do Senado, \"leal\" rege \"a\", \"atento\" rege \"a\" (ou \"em\") e \"hábil\" rege \"em\". Em \"leal ___ instituição\", a preposição \"a\" se funde ao artigo de \"instituição\": \"à\". Depois vêm \"atento aos prazos\" e \"hábil em conduzir\". B erra em \"leal pela\", preposição que o adjetivo não rege. C erra em \"hábil sobre\". D omite o acento grave em \"leal a instituição\", embora haja preposição e artigo feminino. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128246/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência nominal (leal, atento, hábil)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128246/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"leal: a\"; \"atento: a, em\"; \"hábil: em\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Crase\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "regra": "Usa-se crase antes de palavra feminina que aceita artigo definido, quando o termo regente pede a preposição \"a\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-reg-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Quanto à regência nominal, está de acordo com a norma-padrão a frase:",
+  "options": [
+   "O cheiro de mofo do arquivo é nocivo com a saúde dos servidores.",
+   "O novo chefe parecia alheio sobre as rotinas do setor.",
+   "A população está ávida em mudanças no transporte coletivo.",
+   "O assessor contratado é versado em direito tributário."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O Manual de Comunicação do Senado registra \"versado em\", como na alternativa D. A erra: \"nocivo\" rege \"a\" (\"nocivo à saúde\"), e não \"com\". B erra: \"alheio\" rege \"a\" ou \"de\" (\"alheio às rotinas\"), e não \"sobre\". C erra: \"ávido\" rege \"de\" ou \"por\" (\"ávida de/por mudanças\"), e não \"em\". Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência nominal (versado, nocivo, alheio, ávido)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"versado: em\"; \"nocivo: a\"; \"alheio: a, de\"; \"ávido: de, por\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-reg-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre a regência do verbo \"lembrar\".\nI. Em \"O relator lembrou-se da audiência marcada para sexta-feira\", o verbo é pronominal e rege complemento introduzido pela preposição \"de\".\nII. Em \"O relator lembrou a audiência aos colegas\", \"a audiência\" é objeto direto, e \"aos colegas\", objeto indireto.\nIII. Em \"O relator lembrou-se a audiência\", a regência está adequada, pois o pronome \"se\" dispensa a preposição.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta: na forma pronominal, \"lembrar-se\" pede \"de\" (\"lembrou-se da reunião\", exemplo do manual da Assembleia de Goiás). II está correta: em \"lembrar algo a alguém\", a coisa é objeto direto e a pessoa, objeto indireto (manual da ALESP, item 47: se a pessoa é objeto indireto, a coisa é objeto direto). III está errada: a forma pronominal exige a preposição (\"lembrou-se da audiência\"). Por isso A omite II, e C e D incluem III. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência do verbo lembrar",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Assembleia Legislativa do Estado de Goiás, Manual de Redação, seção \"Regência verbal\" (pp. 50–52)",
+    "url": "https://portal.al.go.leg.br/documentos/manual/manual_de_redacao.pdf",
+    "regra": "\"Lembrar\", pronominal, rege \"de\": \"O deputado lembrou-se da reunião de comissão.\""
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., item 47 (\"Informá-lo ou informar-lhe?\")",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Em informar, avisar, lembrar: se a pessoa é objeto direto, a coisa é objeto indireto, e vice-versa (\"lembrá-lo de que...\" / \"lembrar-lhe que...\")."
+   }
+  ]
+ },
+ {
+  "id": "pt-reg-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Considere o trecho a seguir, reproduzido com os desvios originais [sic]: \"Os servidores, sempre atentos às normas, não simpatizam a ideia de trabalhar aos sábados, mas obedecem a escala definida pela chefia e mostram-se aptos a novas rotinas.\" As duas infrações à norma-padrão presentes no trecho são de",
+  "options": [
+   "regência verbal ('simpatizam a ideia') e ausência do acento grave ('obedecem a escala').",
+   "concordância nominal ('atentos') e regência nominal ('aptos a').",
+   "regência nominal ('atentos às') e concordância verbal ('obedecem').",
+   "ortografia ('escala') e regência verbal ('simpatizam a ideia')."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O verbo \"simpatizar\" rege \"com\" (\"simpatizam com a ideia\"), e \"obedecer\" rege \"a\"; diante de \"a escala\", a preposição se funde ao artigo: \"obedecem à escala\". B erra: \"atentos\" concorda com \"servidores\", e \"aptos a\" é regência registrada. C erra: \"atentos às normas\" está correto, e \"obedecem\" concorda com \"Os servidores\". D acerta um desvio, mas \"escala\" está grafada corretamente. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Desvios de regência em trecho",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Assembleia Legislativa do Estado de Goiás, Manual de Redação, seção \"Regência verbal\" (pp. 50–52)",
+    "url": "https://portal.al.go.leg.br/documentos/manual/manual_de_redacao.pdf",
+    "regra": "\"Simpatizar\" pede \"com\" (\"Simpatizo com você\"); \"obedecer\" pede \"a\" (\"Obedecemos às regras\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"atento: a, em\"; \"apto: a, para\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-reg-07",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Em qual alternativa a preposição destacada pode ser substituída pela indicada entre parênteses sem desrespeitar a regência nominal da norma-padrão?",
+  "options": [
+   "O servidor é versado EM legislação municipal. (de)",
+   "A fumaça é nociva À saúde dos moradores. (com a)",
+   "O protocolo fica próximo DA praça central. (à)",
+   "O analista é hábil EM negociações difíceis. (sobre)"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O Manual de Comunicação do Senado registra \"próximo a, de\"; por isso \"próximo da praça\" pode virar \"próximo à praça\" (preposição \"a\" + artigo de \"praça\"). A erra: \"versado\" rege \"em\", não \"de\". B erra: \"nocivo\" rege \"a\", não \"com\". D erra: \"hábil\" rege \"em\", não \"sobre\". Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regência nominal com dupla preposição",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal, Secom, Manual de Comunicação, verbete \"Regência nominal\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+    "regra": "Regência nominal: \"próximo: a, de\"; \"versado: em\"; \"nocivo: a\"; \"hábil: em\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-reg-08",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que o emprego de \"aonde\" está de acordo com a norma-padrão.",
+  "options": [
+   "Aonde fica a sala das comissões?",
+   "Não sei aonde guardei a cópia do ofício.",
+   "O prédio aonde funciona o arquivo será reformado.",
+   "Aonde a comitiva irá depois da audiência?"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. \"Aonde\" (a + onde) só se usa com verbos de movimento regidos pela preposição \"a\", como \"ir\" e \"chegar\": quem vai, vai a algum lugar, por isso \"Aonde a comitiva irá?\". Em A (\"ficar\"), B (\"guardar\") e C (\"funcionar\") não há verbo de movimento que peça a preposição \"a\"; o correto é \"onde\". Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Aonde × onde (verbos de movimento)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Assembleia Legislativa do Estado do Maranhão",
+    "url": "https://site.al.ma.leg.br/sitealema/wp-content/uploads/2024/02/manual-redacao.pdf",
+    "regra": "Verbete \"aonde\": só se usa com verbos de movimento regidos pela preposição \"a\", como \"ir\" e \"chegar\"; não é sinônimo de \"onde\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-reg-09",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_375",
+  "tipo": "abcd",
+  "text": "Na frase \"Os servidores obedecem ao diretor\", o complemento verbal foi substituído por um pronome oblíquo. Assinale a versão de acordo com a norma-padrão.",
+  "options": [
+   "Os servidores obedecem-lhe.",
+   "Os servidores obedecem-no.",
+   "Os servidores o obedecem.",
+   "Os servidores obedecem-lo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O verbo \"obedecer\" é transitivo indireto, com a preposição \"a\" (\"obedecem ao diretor\"); o complemento é objeto indireto e, sendo pessoa, é substituído por \"lhe\": \"obedecem-lhe\". B e C usam \"o\"/\"no\", pronomes de objeto direto, incompatíveis com a regência do verbo. D traz a forma \"-lo\", que só ocorre depois de verbo terminado em r, s ou z, e, ainda assim, seria objeto direto. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Obedecer: substituição por pronome oblíquo",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Assembleia Legislativa do Estado de Goiás, Manual de Redação, seção \"Regência verbal\" (pp. 50–52)",
+    "url": "https://portal.al.go.leg.br/documentos/manual/manual_de_redacao.pdf",
+    "regra": "\"Obedecer\" pede \"a\": \"Obedecemos às regras\" (erro: \"as regras\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., item 47 (\"Informá-lo ou informar-lhe?\")",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Quando a pessoa é objeto indireto, usa-se \"lhe\" (\"Venho informar-lhe que...\"); quando é objeto direto, \"o\" (\"Venho informá-lo de que...\")."
+   }
+  ]
+ }
+]

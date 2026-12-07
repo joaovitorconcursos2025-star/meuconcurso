@@ -1,0 +1,172 @@
+[
+ {
+  "id": "pt-sint-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Considere a oração: \"Os vereadores deixaram o plenário satisfeitos com o resultado.\"\nI. O predicado é verbo-nominal, pois tem dois núcleos: um verbo significativo e um predicativo.\nII. \"Satisfeitos\" é predicativo do sujeito e indica o estado de \"Os vereadores\".\nIII. \"Satisfeitos\" é adjunto adnominal de \"plenário\".\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O predicado verbo-nominal tem dois núcleos significativos, um verbo e um predicativo. \"Deixaram\" é verbo significativo (com o objeto direto \"o plenário\"), e \"satisfeitos\" indica o estado do sujeito \"Os vereadores\": é predicativo do sujeito (I e II corretas). III está errada: \"satisfeitos\" não se refere a \"plenário\" (nem concorda com ele), mas ao sujeito. Por isso A omite II, e C e D incluem III. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Predicado verbo-nominal e predicativo",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Iva Svobodová, Sintaxe da língua portuguesa, Masarykova univerzita (Brno, 2014), cap. 4 \"Período simples\"",
+    "url": "https://digilib.phil.muni.cz/sites/default/files/pdf/131325.pdf",
+    "regra": "Predicado verbo-nominal: dois núcleos significativos, um verbo e um predicativo; o predicativo do sujeito indica o estado do sujeito (\"Os alunos saíram da aula alegres\")."
+   }
+  ]
+ },
+ {
+  "id": "pt-sint-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Em \"Senhores vereadores, a sessão de ontem, quarta-feira, terminou depois da meia-noite.\", os termos \"Senhores vereadores\" e \"quarta-feira\" exercem, respectivamente, a função de",
+  "options": [
+   "aposto e vocativo.",
+   "vocativo e aposto.",
+   "sujeito e aposto.",
+   "vocativo e predicativo do sujeito."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. \"Senhores vereadores\" serve para chamar os interlocutores e não se liga sintaticamente a outro termo: é vocativo. \"Quarta-feira\" se junta a \"ontem\" para especificá-lo: é aposto (como em \"Ontem, segunda-feira, assistimos ao concerto\"). A inverte os rótulos. C erra: o sujeito de \"terminou\" é \"a sessão de ontem\". D erra: \"quarta-feira\" não atribui qualidade ou estado ao sujeito por meio do verbo. Modelo: Câmara de Mariana/MG · Técnico em Segurança do Trabalho · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vocativo × aposto",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico em Segurança do Trabalho",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Iva Svobodová, Sintaxe da língua portuguesa, Masarykova univerzita (Brno, 2014), cap. 4 \"Período simples\"",
+    "url": "https://digilib.phil.muni.cz/sites/default/files/pdf/131325.pdf",
+    "regra": "Aposto: termo que se junta a outro de valor substantivo para explicá-lo ou especificá-lo (\"Ontem, segunda-feira, assistimos ao concerto\"); vocativo: termo de chamamento, sem relação sintática com os constituintes da frase (\"Buda, senta!\")."
+   }
+  ]
+ },
+ {
+  "id": "pt-sint-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Em \"A Câmara autorizou a construção da nova sede do arquivo.\", o termo \"da nova sede do arquivo\" exerce a função de",
+  "options": [
+   "complemento nominal de \"construção\".",
+   "adjunto adnominal de \"Câmara\".",
+   "objeto indireto de \"autorizou\".",
+   "agente da passiva."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. \"Construção\" é substantivo derivado de verbo (construir), e \"da nova sede do arquivo\" completa seu sentido, indicando o que é construído (construir a nova sede): é complemento nominal, termo sempre preposicionado. B erra: o termo não se refere a \"Câmara\". C erra: o complemento de \"autorizou\" é \"a construção...\", sem preposição (objeto direto). D erra: não há voz passiva na oração. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Complemento nominal",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Iva Svobodová, Sintaxe da língua portuguesa, Masarykova univerzita (Brno, 2014), cap. 4 \"Período simples\"",
+    "url": "https://digilib.phil.muni.cz/sites/default/files/pdf/131325.pdf",
+    "regra": "Complemento nominal: deriva de um nome deverbativo e é sempre um sintagma preposicionado (\"a nossa visita à cidade\"); o adjunto adnominal acompanha o substantivo e pode ser omitido sem prejuízo."
+   }
+  ]
+ },
+ {
+  "id": "pt-sint-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "No período \"O projeto de lei foi aprovado pelos vereadores na sessão de terça-feira.\", o termo \"pelos vereadores\"",
+  "options": [
+   "é adjunto adverbial de lugar, pois indica onde o projeto foi aprovado.",
+   "é objeto indireto de \"aprovado\", pois vem introduzido por preposição.",
+   "é agente da passiva e seria o sujeito da oração na voz ativa.",
+   "é complemento nominal de \"projeto de lei\", pois completa seu sentido."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Na voz passiva analítica (\"foi aprovado\"), o termo introduzido por \"por\" que pratica a ação é o agente da passiva; na voz ativa, ele passa a sujeito: \"Os vereadores aprovaram o projeto de lei\". A erra: o lugar/tempo é dado por \"na sessão de terça-feira\". B erra: particípio da passiva não tem objeto indireto; a preposição \"por\" introduz o agente. D erra: o termo se liga ao verbo, não a \"projeto de lei\". Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Agente da passiva",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Iva Svobodová, Sintaxe da língua portuguesa, Masarykova univerzita (Brno, 2014), cap. 4 \"Período simples\"",
+    "url": "https://digilib.phil.muni.cz/sites/default/files/pdf/131325.pdf",
+    "regra": "Agente da passiva: corresponde, na voz ativa, ao sujeito e costuma vir introduzido por \"por\" (\"A corda foi roída pelo rato\")."
+   }
+  ]
+ },
+ {
+  "id": "pt-sint-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Em \"Arrombaram a porta do almoxarifado durante o fim de semana, e ninguém sabe quem foi.\", o sujeito de \"Arrombaram\" é classificado como",
+  "options": [
+   "simples.",
+   "oculto (desinencial).",
+   "inexistente (oração sem sujeito).",
+   "indeterminado."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O verbo na 3ª pessoa do plural, sem referente no texto e sem que se possa identificar quem praticou a ação (\"ninguém sabe quem foi\"), indica sujeito indeterminado, como em \"Roubaram-me o carro\". A erra: não há núcleo expresso. B erra: o sujeito oculto é identificável pela desinência e pelo contexto, o que não ocorre aqui. C erra: \"arrombar\" não é verbo impessoal; há um agente, apenas não determinado. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sujeito indeterminado",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Iva Svobodová, Sintaxe da língua portuguesa, Masarykova univerzita (Brno, 2014), cap. 4 \"Período simples\"",
+    "url": "https://digilib.phil.muni.cz/sites/default/files/pdf/131325.pdf",
+    "regra": "Sujeito indeterminado: o verbo não se refere a uma pessoa determinada; exemplo com 3ª pessoa do plural sem agente expresso: \"Roubaram-me o carro\"."
+   }
+  ]
+ }
+]

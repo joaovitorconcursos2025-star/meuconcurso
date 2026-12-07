@@ -1,0 +1,138 @@
+[
+ {
+  "id": "pt-morf-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Assinale a palavra que NÃO pertence à mesma família de \"pedra\", por não ter o mesmo radical.",
+  "options": [
+   "pedreiro",
+   "pedregulho",
+   "apedrejar",
+   "pedido"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O radical é a base de significação da palavra; palavras da mesma família compartilham o radical \"pedr-\" e o sentido de \"pedra\": \"pedreiro\" (quem trabalha com pedra), \"pedregulho\" (pedra pequena) e \"apedrejar\" (atirar pedras). \"Pedido\" vem do verbo \"pedir\" (radical \"ped-\", sentido de solicitar) e não tem relação de sentido com \"pedra\"; a semelhança é só de som. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Radical e família de palavras",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Rafaela Vicência Pereira, O estudo da formação de palavras e as práticas em sala de aula, monografia de especialização, Faculdade de Letras da UFMG, 2022",
+    "url": "https://repositorio.ufmg.br/bitstream/1843/58251/1/O%20ESTUDO%20DA%20FORMA%c3%87%c3%83O%20DE%20PALAVRAS%20PRATICAS%20EM%20SALA%20DE%20AULA.pdf",
+    "regra": "O radical é o elemento que apresenta a base de significação da palavra; afixos se juntam ao radical para formar novas palavras (pp. 27–28)."
+   }
+  ]
+ },
+ {
+  "id": "pt-morf-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Sobre a estrutura do verbo \"partir\", assinale a afirmativa correta.",
+  "options": [
+   "A vogal temática é \"-i-\", que liga o radical às desinências e indica a 3ª conjugação.",
+   "A vogal temática é \"-r\", que liga o radical às desinências e indica a 3ª conjugação.",
+   "O elemento \"-ir\" é um sufixo, que forma o verbo a partir do substantivo \"parte\".",
+   "A vogal temática é \"-i-\", que liga o radical às desinências e indica o modo indicativo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Em \"partir\", o radical é \"part-\", a vogal temática é \"-i-\" e o \"-r\" é a desinência do infinitivo. A vogal temática liga o radical aos demais elementos e, nos verbos, indica a conjugação: \"-a-\" (1ª), \"-e-\" (2ª), \"-i-\" (3ª). B erra: \"-r\" é desinência, não vogal temática. C erra: \"-ir\" não é sufixo, e \"partir\" não deriva de \"parte\" nessa análise. D erra: a vogal temática indica a conjugação, não o modo verbal. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vogal temática e conjugação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Rafaela Vicência Pereira, O estudo da formação de palavras e as práticas em sala de aula, monografia de especialização, Faculdade de Letras da UFMG, 2022",
+    "url": "https://repositorio.ufmg.br/bitstream/1843/58251/1/O%20ESTUDO%20DA%20FORMA%c3%87%c3%83O%20DE%20PALAVRAS%20PRATICAS%20EM%20SALA%20DE%20AULA.pdf",
+    "regra": "A vogal temática liga-se ao radical para receber outros elementos (morfemas); nos verbos, indica a qual conjugação pertencem (p. 27)."
+   }
+  ]
+ },
+ {
+  "id": "pt-morf-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Nas palavras \"ilegal\", \"incapaz\" e \"irregular\", o prefixo acrescentado ao radical expressa ideia de",
+  "options": [
+   "repetição.",
+   "negação.",
+   "anterioridade.",
+   "intensidade."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. \"In-\" (e suas variantes \"i-\" e \"ir-\", conforme o som seguinte) é prefixo de negação: ilegal = não legal; incapaz = não capaz; irregular = não regular. A erra: repetição é o sentido de \"re-\" (reler). C erra: anterioridade é o de \"pré-\" (pré-estreia). D erra: intensidade é o de \"super-\" ou \"hiper-\". Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sentido do prefixo in-",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Rafaela Vicência Pereira, O estudo da formação de palavras e as práticas em sala de aula, monografia de especialização, Faculdade de Letras da UFMG, 2022",
+    "url": "https://repositorio.ufmg.br/bitstream/1843/58251/1/O%20ESTUDO%20DA%20FORMA%c3%87%c3%83O%20DE%20PALAVRAS%20PRATICAS%20EM%20SALA%20DE%20AULA.pdf",
+    "regra": "Prefixos são afixos colocados antes do radical; o prefixo \"in-\" expressa negação (pp. 21 e 28)."
+   }
+  ]
+ },
+ {
+  "id": "pt-morf-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_morf",
+  "tipo": "abcd",
+  "text": "Assinale a palavra formada por derivação sufixal a partir de um verbo.",
+  "options": [
+   "venda",
+   "infeliz",
+   "pagamento",
+   "o amanhã"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. \"Pagamento\" forma-se do verbo \"pagar\" com o sufixo \"-mento\", colocado depois do radical. A erra: \"venda\" vem de \"vender\" por derivação regressiva (redução da palavra primitiva, sem sufixo). B erra: \"infeliz\" é derivação prefixal (\"in-\" + \"feliz\"), e a base é adjetivo. D erra: \"o amanhã\" é derivação imprópria, pois o advérbio muda de classe sem receber afixo. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Derivação sufixal a partir de verbo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Rafaela Vicência Pereira, O estudo da formação de palavras e as práticas em sala de aula, monografia de especialização, Faculdade de Letras da UFMG, 2022",
+    "url": "https://repositorio.ufmg.br/bitstream/1843/58251/1/O%20ESTUDO%20DA%20FORMA%c3%87%c3%83O%20DE%20PALAVRAS%20PRATICAS%20EM%20SALA%20DE%20AULA.pdf",
+    "regra": "Sufixos são afixos colocados após o radical para formar novas palavras; \"venda\" é derivação regressiva do verbo \"vender\"; a derivação imprópria envolve palavras que mudam de classe gramatical (pp. 22 e 27–28)."
+   }
+  ]
+ }
+]

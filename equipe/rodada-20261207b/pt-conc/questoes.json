@@ -1,0 +1,184 @@
+[
+ {
+  "id": "pt-conc-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_374",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que a concordância verbal está INCORRETA, de acordo com a norma-padrão.",
+  "options": [
+   "Trinta por cento do eleitorado consideram a gestão regular.",
+   "Cerca de cem servidores aderiram ao novo plano de saúde.",
+   "Sessenta por cento dos moradores aprovou a reforma da praça.",
+   "Um oitavo da frota municipal está em manutenção."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Com porcentagem seguida de substantivo no plural, o verbo vai ao plural (\"50% dos eleitores aprovam o governo\", manual da ALESP): o certo é \"Sessenta por cento dos moradores aprovaram\". A está correta: com porcentagem + coletivo, o verbo pode ficar no singular ou no plural (\"30% do eleitorado considera/consideram\"). B está correta: \"cerca de\" + numeral plural leva o verbo ao plural. D está correta: com fração, o verbo concorda com o numerador (\"1/8 da frota está\"). Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Concordância com porcentagem e números",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., cap. 13, item 62 (\"Concordância verbal\")",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Porcentagem + substantivo plural: verbo no plural (\"50% dos eleitores aprovam o governo\"); + coletivo: singular ou plural (\"30% do eleitorado considera (ou consideram)\"); fração: concorda com o numerador (\"1/8 da frota está...\"); \"cerca de\" + número: plural."
+   }
+  ]
+ },
+ {
+  "id": "pt-conc-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_374",
+  "tipo": "abcd",
+  "text": "Sobre a frase \"A maioria dos vereadores votaram a favor do parecer.\", é correto afirmar que",
+  "options": [
+   "há erro de concordância, pois o núcleo do sujeito é \"maioria\", e o verbo deveria obrigatoriamente ficar no singular.",
+   "está correta, pois, com \"a maioria de\" + substantivo plural, o verbo pode ir ao singular ou ao plural.",
+   "há erro de concordância, pois o verbo deveria concordar com \"parecer\", termo singular mais próximo dele.",
+   "está correta, pois o sujeito é composto, e o plural seria obrigatório."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Com expressão partitiva (\"a maioria de\") seguida de substantivo no plural, o verbo pode concordar com o núcleo (\"votou\") ou com o substantivo (\"votaram\"); os manuais das Assembleias de Goiás e do Maranhão registram as duas concordâncias. A erra ao dizer que o singular é obrigatório. C erra: \"parecer\" não é sujeito, mas complemento de \"a favor de\". D erra: o sujeito é simples (núcleo \"maioria\"). Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "\"A maioria de\" + plural",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Assembleia Legislativa do Estado de Goiás, Manual de Redação, seção \"Concordância verbal\" (pp. 41–44)",
+    "url": "https://portal.al.go.leg.br/documentos/manual/manual_de_redacao.pdf",
+    "regra": "\"A maioria de\": o verbo concorda com o termo partitivo ou com o substantivo seguinte (\"A maioria dos deputados desenvolve projetos de lei\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Assembleia Legislativa do Estado do Maranhão",
+    "url": "https://site.al.ma.leg.br/sitealema/wp-content/uploads/2024/02/manual-redacao.pdf",
+    "regra": "Verbete \"a maioria\": o verbo pode ir para o singular (concordância gramatical) ou para o plural (concordância lógica)."
+   }
+  ]
+ },
+ {
+  "id": "pt-conc-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_374",
+  "tipo": "abcd",
+  "text": "Em \"Dois terços da frota municipal estão parados por falta de peças.\", a forma verbal \"estão\" está no plural porque",
+  "options": [
+   "concorda com \"frota\", núcleo do sujeito, que é um substantivo coletivo.",
+   "concorda com o numerador da fração, \"dois\", que está no plural.",
+   "o sujeito é composto, formado por \"dois terços\" e \"frota municipal\".",
+   "o verbo \"estar\" é impessoal e, por isso, pode variar livremente."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Com sujeito formado por fração, o verbo concorda com o numerador: \"1/8 da frota está\", \"dois terços da frota estão\". A erra: \"frota\" está no singular e não explicaria o plural. C erra: o sujeito é simples, com núcleo \"terços\". D erra: \"estar\", aí, não é impessoal; tem sujeito. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Concordância com fração",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., cap. 13, item 62 (\"Concordância verbal\")",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Com fração, o verbo concorda com o numerador (\"1/8 da frota está em péssimo estado\")."
+   }
+  ]
+ },
+ {
+  "id": "pt-conc-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_374",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que preenche corretamente a lacuna, de acordo com a norma-padrão: \"O parecer e a emenda foram ___ pela comissão na reunião de ontem.\"",
+  "options": [
+   "aprovadas",
+   "aprovada",
+   "aprovado",
+   "aprovados"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Quando o adjetivo (ou particípio) se refere a substantivos de gêneros diferentes, vai para o masculino plural (\"Comércio e navegação costeiros\", manual da ALESP). Como predicativo de um sujeito composto (\"O parecer e a emenda\"), o particípio concorda com os dois núcleos: \"foram aprovados\". A erra ao usar o feminino, que não abrange \"parecer\". B e C erram ao usar o singular com sujeito composto. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Predicativo com sujeito de gêneros diferentes",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., cap. 13, item 63 (\"Concordância nominal\")",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Adjetivo referente a substantivos de gêneros diferentes vai para o masculino plural (\"Comércio e navegação costeiros\")."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação da Assembleia Legislativa do Estado do Maranhão",
+    "url": "https://site.al.ma.leg.br/sitealema/wp-content/uploads/2024/02/manual-redacao.pdf",
+    "regra": "Concordância nominal: em adjetivos que qualificam mais de um substantivo, o masculino prevalece sobre o feminino."
+   }
+  ]
+ },
+ {
+  "id": "pt-conc-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_374",
+  "tipo": "abcd",
+  "text": "Analise as frases a seguir quanto à concordância verbal.\nI. Compareceu à audiência o prefeito e a vice-prefeita.\nII. As mesas, as cadeiras e o armário do plenário estava fora do lugar.\nIII. Cerca de cem crianças não obteve vaga na creche municipal.\nEstá de acordo com a norma-padrão o que se apresenta em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta: com sujeito composto posposto ao verbo, o verbo pode concordar com todo o sujeito ou só com o núcleo mais próximo (\"Dá-lhe (ou dão-lhe) de comer o dono...\", manual da ALESP). II está errada: com sujeito composto em enumeração anteposta, o verbo vai ao plural (\"As mesas, as cadeiras e os armários estavam fora de lugar\"). III está errada: com \"cerca de\" + número, o verbo vai ao plural (\"Cerca de 100 crianças não obtiveram vaga\"). Por isso B, C e D incluem frases incorretas. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sujeito composto posposto e enumeração",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Manual de Redação Administrativa da Assembleia Legislativa do Estado de São Paulo, 2ª ed., cap. 13, item 62 (\"Concordância verbal\")",
+    "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf",
+    "regra": "Sujeito composto posposto: o verbo pode concordar com o conjunto ou com o mais próximo; enumeração: plural (\"As mesas, as cadeiras e os armários estavam fora de lugar\"); \"cerca de\" + número: plural (\"Cerca de 100 crianças não obtiveram vaga\")."
+   }
+  ]
+ }
+]
