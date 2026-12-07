@@ -1,0 +1,33 @@
+{
+ "aprovadas": [
+  "rlm07-01",
+  "rlm07-02",
+  "rlm07-03",
+  "rlm07-04",
+  "rlm07-05",
+  "rlm07-06",
+  "rlm07-07",
+  "rlm07-08",
+  "rlm07-09",
+  "rlm07-10",
+  "rlm07-11",
+  "rlm07-12",
+  "rlm07-13",
+  "rlm07-14",
+  "rlm07-15",
+  "rlm07-16",
+  "rlm07-17",
+  "rlm07-18",
+  "rlm07-19",
+  "rlm07-20",
+  "rlm07-21",
+  "rlm07-22",
+  "rlm07-23",
+  "rlm07-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rlm07-15": "Explicação do distrator A: '15 blocos e 3 termos' daria 90+6=96, não 93. Reescrever (ex.: '93 = 15 blocos (90) + 3, contando errado o resto').",
+  "rlm07-04": "Distrator B (13): a justificativa '18 − 5' é frágil; opcional reescrever como 'subtrai 5 do 7º termo'."
+ }
+}

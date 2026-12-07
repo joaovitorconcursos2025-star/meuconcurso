@@ -1,0 +1,34 @@
+{
+ "aprovadas": [
+  "portugues07-01",
+  "portugues07-02",
+  "portugues07-03",
+  "portugues07-04",
+  "portugues07-05",
+  "portugues07-06",
+  "portugues07-07",
+  "portugues07-08",
+  "portugues07-09",
+  "portugues07-10",
+  "portugues07-11",
+  "portugues07-12",
+  "portugues07-13",
+  "portugues07-14",
+  "portugues07-15",
+  "portugues07-16",
+  "portugues07-17",
+  "portugues07-18",
+  "portugues07-19",
+  "portugues07-20",
+  "portugues07-21",
+  "portugues07-22",
+  "portugues07-23",
+  "portugues07-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "portugues07-01": "Opcional: alguns gramáticos leem 'não X, mas Y' como coordenação de termos (objetos), não de orações; o enunciado já explicita a elipse de 'apontou' na alternativa C, o que sustenta a leitura oracional. Sem outra alternativa defensável.",
+  "portugues07-05": "A URL 705520 cita 'não só, mas também' apenas em lista de conectivos aditivos (sem explicar a correlação); suficiente, mas pode-se reforçar com Cunha & Cintra (cap. Conjunções, aditivas).",
+  "_lote": "Distribuição diverge da ordem: 10 coordenação (pedido ~5), 9 adverbiais + 5 adjetivas, 0 termos da oração (pedido ~13) e 0 substantivas. Todas cabem no item do edital ('período composto; classificação das orações'), por isso não há veto, mas a próxima leva do tópico deve cobrir sujeito/predicado, termos integrantes/acessórios e substantivas."
+ }
+}

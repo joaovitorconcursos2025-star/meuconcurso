@@ -1,0 +1,37 @@
+{
+ "aprovadas": [
+  "informatica07-01",
+  "informatica07-02",
+  "informatica07-03",
+  "informatica07-04",
+  "informatica07-05",
+  "informatica07-06",
+  "informatica07-07",
+  "informatica07-08",
+  "informatica07-10",
+  "informatica07-11",
+  "informatica07-12",
+  "informatica07-13",
+  "informatica07-14",
+  "informatica07-15",
+  "informatica07-16",
+  "informatica07-17",
+  "informatica07-18",
+  "informatica07-19",
+  "informatica07-20",
+  "informatica07-21",
+  "informatica07-22",
+  "informatica07-23",
+  "informatica07-24"
+ ],
+ "vetadas": {
+  "informatica07-09": "A alternativa correta usa o rótulo 'Extensões de nome de arquivo' (grafia da página de suporte), mas no Explorador do Windows 10/11 em pt-BR a caixa aparece como 'Extensões de nomes de arquivos'; a página de suporte pt-BR (pt-PT 'Extensões de nome de ficheiro') diverge da interface, então há dúvida real sobre o rótulo. Para reaprovar: trocar para 'Exibir > Mostrar > Extensões de nomes de arquivos' e anotar na explanation que a página de suporte grafa 'extensões de nome de arquivo'."
+ },
+ "ajustes_sugeridos": {
+  "informatica07-15": "Distratores: usar os rótulos da interface pt-BR 'Caixas de seleção de item' (não 'de itens'). Correta (Itens ocultos) OK.",
+  "informatica07-23": "Distrator D: alinhar o rótulo a 'Extensões de nomes de arquivos' (mesmo motivo do veto da 09).",
+  "informatica07-24": "A URL da base redireciona para a página 'Libere espaço em disco no Windows'; usar a canônica https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/free-up-drive-space-in-windows.",
+  "informatica07-20": "Na interface, o botão é o de três pontos ('...'/Mais opções); opcional escrever 'selecionar Mais opções (…) e, depois, Desinstalar'.",
+  "informatica07-07": "A página diz que a extensão informa 'qual aplicativo pode abrir o arquivo' e qual ícone usar; 'criou ou' é aceitável, mas pode ser enxugado."
+ }
+}
