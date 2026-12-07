@@ -1,0 +1,242 @@
+[
+ {
+  "id": "tp07-01",
+  "text": "Segundo o Guia de gestão de documentos do Arquivo Nacional, as atividades de protocolo compreendem as tarefas a seguir, EXCETO:",
+  "options": [
+   "o recebimento e o registro dos documentos.",
+   "a distribuição e o controle da tramitação dos documentos.",
+   "a elaboração da listagem de eliminação de documentos.",
+   "a classificação e a expedição dos documentos."
+  ]
+ },
+ {
+  "id": "tp07-02",
+  "text": "Os livros de atas das sessões de uma Câmara Municipal têm guarda permanente prevista na tabela de temporalidade. Concluídos os prazos no arquivo corrente, a Câmara decidiu levá-los diretamente ao arquivo permanente, sem passar pelo intermediário. Segundo o Guia de gestão de documentos do Arquivo Nacional, essa passagem de guarda denomina-se",
+  "options": [
+   "recolhimento.",
+   "transferência.",
+   "eliminação.",
+   "desarquivamento."
+  ]
+ },
+ {
+  "id": "tp07-03",
+  "text": "Segundo o Glossário de Documentos Arquivísticos Digitais do Conselho Nacional de Arquivos (Conarq), documento digital é a",
+  "options": [
+   "cópia em papel de um documento produzido em computador, autenticada pelo servidor que a imprimiu.",
+   "informação registrada em microfilme, legível somente com o uso de equipamento leitor apropriado.",
+   "informação registrada em qualquer suporte, desde que conste de um sistema de protocolo informatizado.",
+   "informação registrada, codificada em dígitos binários, acessível e interpretável por meio de sistema computacional."
+  ]
+ },
+ {
+  "id": "tp07-04",
+  "text": "Sobre as passagens de guarda de documentos entre as fases de arquivo, segundo o Guia de gestão de documentos do Arquivo Nacional, analise as afirmativas a seguir.\nI. O recolhimento é a passagem de guarda dos documentos para o arquivo permanente, e pode partir do arquivo corrente ou do intermediário.\nII. A transferência é a passagem de guarda dos documentos do arquivo intermediário para o arquivo permanente.\nIII. A transferência é a passagem de guarda dos documentos do arquivo corrente para o arquivo intermediário.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ },
+ {
+  "id": "tp07-05",
+  "text": "Uma Câmara Municipal vai digitalizar livros de atas manuscritos de valor permanente. Segundo as Recomendações para digitalização de documentos arquivísticos permanentes, do Conarq, a resolução indicada para a captura da maioria dos textos e manuscritos é de",
+  "options": [
+   "72 dpi, em escala reduzida, para economizar espaço de armazenamento.",
+   "150 dpi, em escala livre, definida pelo operador do equipamento.",
+   "3000 dpi, a mesma exigida para negativos e diapositivos.",
+   "300 dpi, em escala 1:1."
+  ]
+ },
+ {
+  "id": "tp07-06",
+  "text": "Ao registrar a entrada de um requerimento, o servidor do Protocolo Geral de uma Câmara Municipal atribui a ele um código que indica a função e a atividade a que o documento se refere. Segundo o Guia de gestão de documentos do Arquivo Nacional, o instrumento técnico usado para essa tarefa é",
+  "options": [
+   "a tabela de temporalidade e destinação de documentos.",
+   "o código de classificação de documentos.",
+   "a listagem de eliminação de documentos.",
+   "o termo de transferência de documentos."
+  ]
+ },
+ {
+  "id": "tp07-07",
+  "text": "Segundo o Guia de gestão de documentos do Arquivo Nacional, o processo de análise dos documentos arquivísticos que tem como objetivo determinar a sua destinação denomina-se",
+  "options": [
+   "avaliação.",
+   "classificação.",
+   "descrição.",
+   "tramitação."
+  ]
+ },
+ {
+  "id": "tp07-08",
+  "text": "No sistema de gestão de documentos de uma Câmara Municipal, cada documento recebe dados como identificador, data de produção e código de classificação, que permitem encontrá-lo, gerenciá-lo e preservá-lo ao longo do tempo. Segundo o Glossário de Documentos Arquivísticos Digitais do Conarq, esses dados são denominados",
+  "options": [
+   "cópias de segurança.",
+   "formatos de arquivo.",
+   "metadados.",
+   "representantes digitais."
+  ]
+ },
+ {
+  "id": "tp07-09",
+  "text": "Uma Câmara Municipal precisa de um instrumento que indique, para cada tipo de documento, por quanto tempo ele deve ser guardado e qual será sua destinação final. Segundo o Guia de gestão de documentos do Arquivo Nacional, esse instrumento é",
+  "options": [
+   "o código de classificação de documentos.",
+   "a tabela de temporalidade e destinação de documentos.",
+   "o livro de registro de protocolo.",
+   "o termo de recolhimento de documentos."
+  ]
+ },
+ {
+  "id": "tp07-10",
+  "text": "Uma Câmara Municipal digitalizou seus livros de atas históricos e guardou a matriz digital e uma única cópia no mesmo servidor, na mesma sala. Segundo o Conarq, a providência adequada para proteger esses arquivos é",
+  "options": [
+   "apagar a matriz digital e manter só a cópia, pois guardar duas versões iguais gera risco de divergência.",
+   "transferir os arquivos para mídias regraváveis guardadas na própria sala, que dispensam outras cópias.",
+   "eliminar os livros originais, pois a digitalização substitui os documentos em papel.",
+   "manter cópias de segurança da matriz digital em locais diferentes, para restaurar as informações em caso de perda."
+  ]
+ },
+ {
+  "id": "tp07-11",
+  "text": "A Câmara Municipal pretende eliminar processos administrativos cujo prazo de guarda já se esgotou. Considerando o Guia de gestão de documentos do Arquivo Nacional e a Lei nº 8.159/1991, analise as afirmativas a seguir.\nI. A Comissão Permanente de Avaliação de Documentos (CPAD) orienta e realiza a análise, a avaliação e a seleção dos documentos produzidos e acumulados.\nII. Cabe à CPAD analisar e elaborar a listagem de eliminação de documentos.\nIII. Aprovada a listagem pela CPAD, a eliminação pode ser feita de imediato, sem aprovação do titular do órgão ou de outra instância.\nIV. A eliminação de documentos produzidos por instituições públicas depende de autorização da instituição arquivística pública, na sua esfera de competência.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e IV, apenas.",
+   "I e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ]
+ },
+ {
+  "id": "tp07-12",
+  "text": "Segundo o Glossário de Documentos Arquivísticos Digitais do Conarq, o estado dos documentos que se encontram completos e que não sofreram nenhum tipo de corrupção ou alteração não autorizada corresponde à",
+  "options": [
+   "autenticidade.",
+   "confidencialidade.",
+   "integridade.",
+   "temporalidade."
+  ]
+ },
+ {
+  "id": "tp07-13",
+  "text": "O Guia de gestão de documentos do Arquivo Nacional recomenda que os documentos digitais sejam produzidos, preferencialmente, em formatos abertos e não proprietários. Segundo o Glossário de Documentos Arquivísticos Digitais do Conarq, formato aberto de arquivo é aquele",
+  "options": [
+   "cujas especificações são públicas.",
+   "que pode ser obtido gratuitamente pelo usuário.",
+   "que não é protegido por senha de acesso.",
+   "que pode ser editado por qualquer servidor do órgão."
+  ]
+ },
+ {
+  "id": "tp07-14",
+  "text": "Sobre o Sistema Informatizado de Gestão Arquivística de Documentos (SIGAD) e o Gerenciamento Eletrônico de Documentos (GED), segundo o Guia de gestão de documentos do Arquivo Nacional, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O GED é um conjunto de tecnologias utilizadas para a organização da informação não estruturada.",
+   "O SIGAD é característico do sistema de gestão arquivística e controla o ciclo de vida dos documentos.",
+   "No caso de documentos digitais, o SIGAD inclui os próprios documentos.",
+   "O SIGAD só pode gerenciar documentos digitais, sem registrar nenhuma informação sobre documentos em papel."
+  ]
+ },
+ {
+  "id": "tp07-15",
+  "text": "Um contrato de prestação de serviços interessa à Câmara Municipal que o assinou enquanto durar e enquanto puder ser usado como prova perante o contratado. Segundo o Guia de gestão de documentos do Arquivo Nacional, o valor atribuído a um documento em função do interesse que ele tem para o órgão que o produziu é o valor",
+  "options": [
+   "secundário.",
+   "permanente.",
+   "primário.",
+   "informativo."
+  ]
+ },
+ {
+  "id": "tp07-16",
+  "text": "Ao planejar a digitalização do seu acervo permanente, uma Câmara Municipal consultou as Recomendações do Conarq. Segundo esse documento, é correto afirmar que",
+  "options": [
+   "a matriz digital deve ser gerada em baixa resolução, para facilitar a consulta, e a versão de acesso em alta resolução.",
+   "a matriz digital é o representante de alta qualidade, capturado em alta resolução e com armazenamento altamente protegido.",
+   "o representante digital é a versão em papel de um documento que nasceu digital.",
+   "os formatos JPEG e PNG são os indicados para a matriz digital, e o TIFF não é recomendado."
+  ]
+ },
+ {
+  "id": "tp07-17",
+  "text": "Uma autarquia municipal foi extinta, e as suas atividades não foram assumidas por outro órgão. Segundo a Lei nº 8.159/1991, a cessação de atividades de instituições públicas e de caráter público implica",
+  "options": [
+   "a eliminação integral da documentação depois de cinco anos, por falta de órgão produtor.",
+   "a entrega da documentação aos antigos dirigentes da entidade, que passam a responder por ela.",
+   "o recolhimento de sua documentação à instituição arquivística pública ou a sua transferência à instituição sucessora.",
+   "a doação da documentação a uma entidade privada de interesse cultural, escolhida pelo Prefeito."
+  ]
+ },
+ {
+  "id": "tp07-18",
+  "text": "Um processo de licitação da Câmara Municipal foi concluído, mas continua a ser consultado quase todos os dias pelo setor de contratos, que acompanha a execução. Segundo a Lei nº 8.159/1991, esse documento é classificado como",
+  "options": [
+   "corrente.",
+   "intermediário.",
+   "permanente.",
+   "privado de interesse público."
+  ]
+ },
+ {
+  "id": "tp07-19",
+  "text": "Segundo as Recomendações para digitalização de documentos arquivísticos permanentes, do Conarq, é correto afirmar que a digitalização",
+  "options": [
+   "substitui o documento original, que pode ser descartado assim que o arquivo digital é conferido.",
+   "dispensa o registro de metadados técnicos, pois a própria imagem identifica o documento.",
+   "deve ser feita com o menor tamanho de arquivo possível, independentemente da resolução de captura.",
+   "amplia o acesso e restringe o manuseio dos originais, que continuam devendo ser preservados."
+  ]
+ },
+ {
+  "id": "tp07-20",
+  "text": "Sobre a preservação digital, considerando o Guia de gestão de documentos do Arquivo Nacional e o Glossário de Documentos Arquivísticos Digitais do Conarq, é correto afirmar que ela",
+  "options": [
+   "começa somente quando o documento é recolhido ao arquivo permanente, pois antes disso basta guardá-lo no sistema de origem.",
+   "envolve ações gerenciais e técnicas para superar as mudanças tecnológicas e a fragilidade dos suportes, e se inicia desde a produção.",
+   "se resume a manter uma cópia de segurança de cada documento em mídia externa, renovada quando o suporte apresentar defeito.",
+   "dispensa a definição de formatos de arquivo na produção, pois qualquer formato poderá ser lido pelos sistemas do futuro."
+  ]
+ },
+ {
+  "id": "tp07-21",
+  "text": "Uma Câmara Municipal precisa de um ambiente para a preservação de longo prazo dos seus documentos digitais de valor permanente. Segundo o Guia de gestão de documentos do Arquivo Nacional, o ambiente mais apropriado é o",
+  "options": [
+   "repositório arquivístico digital confiável (RDC-Arq), que não se resume a uma solução de armazenamento (storage).",
+   "disco rígido externo guardado no cofre da Presidência, que, por estar em local seguro, dispensa outros controles.",
+   "sistema de negócio do setor que produziu os documentos, mantido sem alteração para não comprometer os arquivos.",
+   "serviço de correio eletrônico institucional, que guarda as mensagens e seus anexos por tempo indeterminado."
+  ]
+ },
+ {
+  "id": "tp07-22",
+  "text": "O Protocolo Geral de uma Câmara Municipal adotou um SIGAD. Ao dar entrada em um ofício recebido em papel, o servidor questionou o que o sistema guarda nesse caso. Segundo o Guia de gestão de documentos do Arquivo Nacional, para documentos não digitais o SIGAD",
+  "options": [
+   "guarda obrigatoriamente o próprio documento em papel, dentro de um depósito ligado ao sistema.",
+   "não pode ser usado, pois só controla documentos que nasceram digitais.",
+   "substitui o papel por uma imagem, e o original deve ser devolvido ao remetente.",
+   "registra os metadados do documento, enquanto, para os digitais, inclui os próprios documentos."
+  ]
+ },
+ {
+  "id": "tp07-23",
+  "text": "O servidor do protocolo de uma Câmara Municipal recebe, por sistema, requerimentos que nasceram em meio digital. Ele sugeriu apagá-los quando quisesse, já que 'documento digital não segue tabela de temporalidade'. Segundo o Guia de gestão de documentos do Arquivo Nacional, a sugestão é",
+  "options": [
+   "correta, pois os documentos natos digitais podem ser eliminados a critério do setor que os recebeu, sem outras formalidades.",
+   "incorreta, pois os natos digitais têm o mesmo tratamento: só são eliminados se classificados e conforme a destinação prevista.",
+   "correta, desde que o servidor imprima os requerimentos antes de apagá-los e arquive as cópias em papel no próprio setor.",
+   "incorreta, pois os documentos natos digitais nunca podem ser eliminados, qualquer que seja o seu conteúdo."
+  ]
+ },
+ {
+  "id": "tp07-24",
+  "text": "Relacione cada estratégia de preservação digital à sua descrição, segundo o Glossário de Documentos Arquivísticos Digitais do Conarq.\n1. Migração.\n2. Emulação.\n3. Atualização de suporte (refrescamento).\n( ) Técnica que consiste em copiar os dados de um suporte para outro, sem mudar sua codificação.\n( ) Estratégia baseada na utilização de recursos computacionais que reproduzem o ambiente tecnológico em que o objeto digital foi criado.\n( ) Conjunto de procedimentos e técnicas para assegurar que os objetos digitais continuem acessíveis diante das mudanças tecnológicas.\nA sequência está correta em",
+  "options": [
+   "1, 2, 3.",
+   "2, 3, 1.",
+   "3, 2, 1.",
+   "3, 1, 2."
+  ]
+ }
+]

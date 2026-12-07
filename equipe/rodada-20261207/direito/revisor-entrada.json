@@ -1,0 +1,242 @@
+[
+ {
+  "id": "direito07-01",
+  "text": "Um cidadão pediu à Câmara Municipal de Cristalina cópia dos contratos de prestação de serviços firmados pela Casa. O servidor responsável respondeu que a Lei nº 12.527/2011 (Lei de Acesso à Informação) alcança apenas o Poder Executivo e, por isso, não se aplica à Câmara. Sobre essa resposta, é correto afirmar que",
+  "options": [
+   "está correta, pois as Câmaras Municipais regem o acesso às suas informações exclusivamente pelo seu Regimento Interno.",
+   "está correta, pois a Lei de Acesso à Informação disciplina apenas os órgãos e as entidades da União.",
+   "está errada, pois se subordinam à lei os órgãos públicos da administração direta do Poder Legislativo, incluindo as Cortes de Contas.",
+   "está errada apenas porque a Câmara recebe repasses do Executivo, equiparando-se às entidades privadas que recebem recursos públicos."
+  ]
+ },
+ {
+  "id": "direito07-02",
+  "text": "Uma associação privada sem fins lucrativos recebe recursos públicos, por meio de convênio com o Município, para realizar ações de interesse público. Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), a publicidade a que essa associação está submetida refere-se",
+  "options": [
+   "à parcela dos recursos públicos recebidos e à sua destinação, sem prejuízo das prestações de contas a que esteja legalmente obrigada.",
+   "a toda a sua movimentação financeira, inclusive aos recursos privados arrecadados de seus associados e doadores.",
+   "a nenhuma informação, pois a lei se aplica somente a órgãos públicos e a entidades controladas pelo poder público.",
+   "apenas aos contratos que celebrar com terceiros, ficando dispensada de prestar contas dos recursos recebidos."
+  ]
+ },
+ {
+  "id": "direito07-03",
+  "text": "Os procedimentos previstos na Lei nº 12.527/2011 (Lei de Acesso à Informação) destinam-se a assegurar o direito fundamental de acesso à informação e devem observar determinadas diretrizes. São diretrizes expressamente previstas na lei as listadas a seguir, EXCETO:",
+  "options": [
+   "observância da publicidade como preceito geral e do sigilo como exceção.",
+   "utilização de meios de comunicação viabilizados pela tecnologia da informação.",
+   "desenvolvimento do controle social da administração pública.",
+   "divulgação de informações de interesse público condicionada à solicitação do interessado."
+  ]
+ },
+ {
+  "id": "direito07-04",
+  "text": "Para os efeitos da Lei nº 12.527/2011 (Lei de Acesso à Informação), considera-se informação sigilosa aquela",
+  "options": [
+   "relacionada à pessoa natural identificada ou identificável.",
+   "submetida temporariamente à restrição de acesso público em razão de sua imprescindibilidade para a segurança da sociedade e do Estado.",
+   "submetida permanentemente à restrição de acesso público, por decisão discricionária da autoridade que a produziu ou custodiou.",
+   "coletada na fonte, com o máximo de detalhamento possível, sem modificações."
+  ]
+ },
+ {
+  "id": "direito07-05",
+  "text": "Relacione as qualidades da informação, conforme definidas na Lei nº 12.527/2011 (Lei de Acesso à Informação), às suas descrições.\n1. Disponibilidade.\n2. Autenticidade.\n3. Integridade.\n4. Primariedade.\n( ) Qualidade da informação não modificada, inclusive quanto à origem, trânsito e destino.\n( ) Qualidade da informação coletada na fonte, com o máximo de detalhamento possível, sem modificações.\n( ) Qualidade da informação que pode ser conhecida e utilizada por indivíduos, equipamentos ou sistemas autorizados.\n( ) Qualidade da informação que tenha sido produzida, expedida, recebida ou modificada por determinado indivíduo, equipamento ou sistema.\nA sequência correta, de cima para baixo, é",
+  "options": [
+   "3, 4, 2, 1.",
+   "4, 3, 1, 2.",
+   "3, 4, 1, 2.",
+   "1, 4, 3, 2."
+  ]
+ },
+ {
+  "id": "direito07-06",
+  "text": "Analise as afirmativas a seguir, segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação).\nI. É dever do Estado garantir o direito de acesso à informação, que será franqueada mediante procedimentos objetivos e ágeis, de forma transparente, clara e em linguagem de fácil compreensão.\nII. Cabe aos órgãos e entidades do poder público assegurar a proteção da informação, garantindo-se sua disponibilidade, autenticidade e integridade.\nIII. Cabe aos órgãos e entidades do poder público assegurar a gestão sigilosa da informação, cuja divulgação depende sempre de requerimento do interessado.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ },
+ {
+  "id": "direito07-07",
+  "text": "Ana pediu à Prefeitura cópia de um processo administrativo. Apenas algumas folhas do processo contêm informação classificada como sigilosa; as demais não têm restrição. Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), nesse caso,",
+  "options": [
+   "o pedido deve ser integralmente negado, pois basta que parte do processo seja sigilosa para restringir o acesso ao todo.",
+   "deve ser concedido acesso integral ao processo, inclusive à parte sigilosa, mediante assinatura de termo de responsabilidade.",
+   "o órgão deve aguardar o término do prazo de sigilo para, então, fornecer a cópia integral do processo.",
+   "deve ser assegurado o acesso à parte não sigilosa, por meio de certidão, extrato ou cópia com ocultação da parte sob sigilo."
+  ]
+ },
+ {
+  "id": "direito07-08",
+  "text": "Sobre o direito de acesso à informação, analise as afirmativas a seguir, segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação).\nI. O direito de acesso aos documentos utilizados como fundamento da tomada de decisão e do ato administrativo será assegurado com a edição do ato decisório respectivo.\nII. Informado do extravio da informação solicitada, poderá o interessado requerer à autoridade competente a imediata abertura de sindicância para apurar o desaparecimento da documentação.\nIII. Verificado o extravio, o responsável pela guarda da informação extraviada terá o prazo de 30 (trinta) dias para justificar o fato e indicar testemunhas.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ },
+ {
+  "id": "direito07-09",
+  "text": "Sobre a divulgação de informações pelos órgãos e entidades públicas (transparência ativa), assinale a afirmativa correta, segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação).",
+  "options": [
+   "É dever dos órgãos e entidades públicas promover, independentemente de requerimentos, a divulgação em local de fácil acesso de informações de interesse coletivo ou geral por eles produzidas ou custodiadas.",
+   "A divulgação de informações de interesse coletivo depende de requerimento de qualquer interessado, após o qual o órgão deve publicá-las em seu sítio oficial no prazo legal.",
+   "A divulgação em sítios oficiais da rede mundial de computadores é facultativa, cabendo a cada órgão escolher livremente o meio que julgar adequado.",
+   "O dever de divulgação abrange apenas as informações produzidas pelo próprio órgão, excluídas aquelas que ele somente custodia."
+  ]
+ },
+ {
+  "id": "direito07-10",
+  "text": "Na divulgação de informações de interesse coletivo ou geral pelos órgãos e entidades públicas, a Lei nº 12.527/2011 (Lei de Acesso à Informação) exige que constem, no mínimo, os itens a seguir, EXCETO:",
+  "options": [
+   "registros de quaisquer repasses ou transferências de recursos financeiros.",
+   "registros das despesas.",
+   "relação nominal dos cidadãos que apresentaram pedidos de acesso à informação.",
+   "respostas a perguntas mais frequentes da sociedade."
+  ]
+ },
+ {
+  "id": "direito07-11",
+  "text": "Um Município com população de 8.000 habitantes não mantém sítio oficial na internet. Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), esse Município",
+  "options": [
+   "está dispensado de toda forma de transparência ativa, cabendo-lhe apenas responder aos pedidos de acesso que receber.",
+   "está dispensado da divulgação obrigatória na internet, mantida a obrigação de divulgar, em tempo real, informações relativas à execução orçamentária e financeira.",
+   "não tem dispensa alguma, pois a dispensa de divulgação na internet alcança apenas Municípios de até 5.000 habitantes.",
+   "não tem dispensa alguma, pois a lei obriga todos os Municípios, sem exceção, a divulgar suas informações em sítio oficial na internet."
+  ]
+ },
+ {
+  "id": "direito07-12",
+  "text": "Os sítios oficiais em que os órgãos e entidades públicas divulgam informações devem atender, na forma de regulamento, a requisitos previstos na Lei nº 12.527/2011 (Lei de Acesso à Informação). Sobre esses requisitos, analise as afirmativas a seguir.\nI. Conter ferramenta de pesquisa de conteúdo que permita o acesso à informação de forma objetiva, transparente, clara e em linguagem de fácil compreensão.\nII. Possibilitar a gravação de relatórios em diversos formatos eletrônicos, inclusive abertos e não proprietários.\nIII. Adotar as medidas necessárias para garantir a acessibilidade de conteúdo para pessoas com deficiência.\nIV. Impedir o acesso automatizado por sistemas externos, para garantir a integridade das informações disponíveis.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "I, II e III, apenas."
+  ]
+ },
+ {
+  "id": "direito07-13",
+  "text": "Quanto à forma do pedido de acesso a informações, a Lei nº 12.527/2011 (Lei de Acesso à Informação) estabelece que o pedido",
+  "options": [
+   "dispensa a identificação do requerente, bastando a especificação da informação requerida.",
+   "deve ser apresentado pessoalmente, em formulário próprio do órgão, sob pena de não ser conhecido.",
+   "pode ser apresentado por qualquer meio legítimo e deve conter a identificação do requerente e a especificação da informação requerida.",
+   "deve ser instruído com cópia autenticada de documento de identidade e comprovante de residência do requerente."
+  ]
+ },
+ {
+  "id": "direito07-14",
+  "text": "Carlos apresentou à Câmara Municipal pedido de acesso a uma informação que não estava disponível para acesso imediato. Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), o órgão deverá responder",
+  "options": [
+   "em prazo não superior a 20 dias, prorrogável por mais 10 dias mediante justificativa expressa, da qual Carlos será cientificado.",
+   "em prazo não superior a 30 dias, prorrogável por igual período mediante justificativa expressa, da qual Carlos será cientificado.",
+   "em prazo não superior a 20 dias, prorrogável sucessivamente enquanto houver justificativa expressa para a demora.",
+   "em prazo não superior a 15 dias úteis, improrrogável, sob pena de responsabilização do agente público."
+  ]
+ },
+ {
+  "id": "direito07-15",
+  "text": "Uma Secretaria Municipal recebeu pedido de acesso a uma informação que não possui, mas sabe que ela está em poder de outro órgão do Município. Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), a Secretaria deverá",
+  "options": [
+   "arquivar o pedido, pois o órgão só responde por informações que ele próprio produziu.",
+   "devolver o pedido ao requerente, que deverá apresentar nova solicitação ao órgão competente, sendo vedada a remessa.",
+   "considerar o pedido indeferido e abrir ao requerente o prazo de recurso à autoridade hierarquicamente superior.",
+   "comunicar que não possui a informação e indicar o órgão que a detém, ou remeter-lhe o requerimento, cientificando o interessado."
+  ]
+ },
+ {
+  "id": "direito07-16",
+  "text": "A Câmara Municipal negou a um cidadão o acesso a uma informação por se tratar de informação parcialmente sigilosa. Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), nesse caso,",
+  "options": [
+   "a negativa dispensa fundamentação, pois a natureza sigilosa da informação já justifica, por si só, a recusa.",
+   "o requerente deverá ser informado sobre a possibilidade de recurso, prazos e condições para sua interposição, e ser-lhe indicada a autoridade competente.",
+   "a decisão é irrecorrível na esfera administrativa, pois a classificação de sigilo não pode ser revista a pedido do interessado.",
+   "o requerente somente poderá impugnar a negativa perante o Poder Judiciário, já que a lei não prevê recurso administrativo."
+  ]
+ },
+ {
+  "id": "direito07-17",
+  "text": "Sobre os custos do atendimento a pedidos de acesso à informação, assinale a afirmativa correta, segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação).",
+  "options": [
+   "O serviço de busca e de fornecimento é remunerado por taxa fixada pelo órgão, conforme o volume de documentos pesquisados.",
+   "O serviço de busca e de fornecimento é gratuito, podendo ser cobrado exclusivamente o valor necessário ao ressarcimento dos custos quando houver reprodução de documentos.",
+   "O serviço é sempre gratuito, inclusive a reprodução de documentos, cujo custo não pode ser cobrado do requerente em nenhuma hipótese.",
+   "O órgão pode cobrar o ressarcimento dos custos de reprodução, e a isenção alcança apenas os servidores públicos do próprio órgão."
+  ]
+ },
+ {
+  "id": "direito07-18",
+  "text": "No âmbito do Poder Executivo Federal, sobre o recurso contra a negativa de acesso à informação, analise as afirmativas a seguir, segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação).\nI. Negado o acesso a informação não classificada como sigilosa, o requerente poderá recorrer à Controladoria-Geral da União, que deliberará no prazo de 5 (cinco) dias.\nII. O recurso à Controladoria-Geral da União somente poderá ser dirigido depois de submetido à apreciação de pelo menos uma autoridade hierarquicamente superior àquela que exarou a decisão impugnada.\nIII. Negado o acesso pela Controladoria-Geral da União, poderá ser interposto recurso ao Tribunal de Contas da União.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ]
+ },
+ {
+  "id": "direito07-19",
+  "text": "Acerca das restrições de acesso à informação, assinale a afirmativa correta, segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação).",
+  "options": [
+   "Pode ser negado o acesso à informação necessária à tutela judicial de direitos fundamentais, desde que ela esteja classificada como reservada.",
+   "As informações sobre condutas que impliquem violação dos direitos humanos praticada por agentes públicos podem ser classificadas como ultrassecretas.",
+   "A Lei de Acesso à Informação revogou as demais hipóteses legais de sigilo e de segredo de justiça previstas na legislação.",
+   "Não poderá ser negado acesso à informação necessária à tutela judicial ou administrativa de direitos fundamentais."
+  ]
+ },
+ {
+  "id": "direito07-20",
+  "text": "Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), a informação em poder dos órgãos e entidades públicas, observado o seu teor e em razão de sua imprescindibilidade à segurança da sociedade ou do Estado, poderá ser classificada nos graus a seguir, com os respectivos prazos máximos de restrição de acesso, EXCETO:",
+  "options": [
+   "sigilosa, por até 10 anos.",
+   "ultrassecreta, por até 25 anos.",
+   "secreta, por até 15 anos.",
+   "reservada, por até 5 anos."
+  ]
+ },
+ {
+  "id": "direito07-21",
+  "text": "Sobre a classificação de informações quanto ao grau de sigilo, analise as afirmativas a seguir, segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação).\nI. As informações que puderem colocar em risco a segurança do Presidente e do Vice-Presidente da República e respectivos cônjuges e filhos(as) serão classificadas como reservadas e ficarão sob sigilo até o término do mandato em exercício ou do último mandato, em caso de reeleição.\nII. Os prazos máximos de restrição de acesso vigoram a partir da data de classificação da informação.\nIII. Transcorrido o prazo de classificação ou consumado o evento que defina o seu termo final, a informação tornar-se-á, automaticamente, de acesso público.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas."
+  ]
+ },
+ {
+  "id": "direito07-22",
+  "text": "No arquivo da Câmara Municipal há informações pessoais de um ex-servidor relativas à sua intimidade e vida privada, que não foram objeto de classificação de sigilo. Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), essas informações",
+  "options": [
+   "são de acesso público, pois não foram classificadas em nenhum grau de sigilo pela autoridade competente.",
+   "só terão acesso restrito se forem classificadas como reservadas, caso em que a restrição durará até 5 anos.",
+   "terão acesso restrito pelo prazo máximo de 25 anos, equiparando-se às informações classificadas como ultrassecretas.",
+   "terão acesso restrito, independentemente de classificação de sigilo, pelo prazo máximo de 100 anos a contar da sua data de produção."
+  ]
+ },
+ {
+  "id": "direito07-23",
+  "text": "Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), constituem condutas ilícitas que ensejam responsabilidade do agente público ou militar as listadas a seguir, EXCETO:",
+  "options": [
+   "prorrogar por mais 10 dias, mediante justificativa expressa e com ciência do requerente, o prazo de resposta ao pedido.",
+   "retardar deliberadamente o fornecimento de informação requerida nos termos da lei.",
+   "impor sigilo à informação para obter proveito pessoal ou de terceiro.",
+   "agir com dolo ou má-fé na análise das solicitações de acesso à informação."
+  ]
+ },
+ {
+  "id": "direito07-24",
+  "text": "Acerca da responsabilização pelas condutas ilícitas previstas na Lei nº 12.527/2011 (Lei de Acesso à Informação), assinale a afirmativa INCORRETA.",
+  "options": [
+   "Atendidos o contraditório, a ampla defesa e o devido processo legal, as condutas serão consideradas infrações administrativas para fins da Lei nº 8.112/1990.",
+   "As infrações administrativas decorrentes dessas condutas serão apenadas, no máximo, com advertência, segundo os critérios da Lei nº 8.112/1990.",
+   "Pelas condutas ilícitas, o agente público ou o militar poderá responder também por improbidade administrativa.",
+   "Para fins dos regulamentos disciplinares das Forças Armadas, as condutas serão transgressões militares médias ou graves, desde que não tipificadas como crime ou contravenção."
+  ]
+ }
+]

@@ -1,0 +1,901 @@
+[
+ {
+  "id": "tp07-01",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "Segundo o Guia de gestão de documentos do Arquivo Nacional, as atividades de protocolo compreendem as tarefas a seguir, EXCETO:",
+  "options": [
+   "o recebimento e o registro dos documentos.",
+   "a distribuição e o controle da tramitação dos documentos.",
+   "a elaboração da listagem de eliminação de documentos.",
+   "a classificação e a expedição dos documentos."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O Guia (p. 39) diz que as atividades de protocolo são o recebimento, a classificação, o registro, a distribuição, o controle da tramitação e a expedição de documentos. A listagem de eliminação de documentos (LED) não é tarefa do protocolo: quem a analisa e elabora é a Comissão Permanente de Avaliação de Documentos (CPAD) do órgão (p. 31). A, B e D trazem atividades de protocolo. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo: atividades",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, p. 39 e p. 31",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "Atividades de protocolo: recebimento, classificação, registro, distribuição, controle da tramitação e expedição; a listagem de eliminação de documentos é analisada e elaborada pela CPAD do órgão."
+   }
+  ]
+ },
+ {
+  "id": "tp07-02",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Os livros de atas das sessões de uma Câmara Municipal têm guarda permanente prevista na tabela de temporalidade. Concluídos os prazos no arquivo corrente, a Câmara decidiu levá-los diretamente ao arquivo permanente, sem passar pelo intermediário. Segundo o Guia de gestão de documentos do Arquivo Nacional, essa passagem de guarda denomina-se",
+  "options": [
+   "recolhimento.",
+   "transferência.",
+   "eliminação.",
+   "desarquivamento."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O Guia (p. 19) define recolhimento como a passagem de guarda dos documentos do arquivo corrente ou intermediário para a guarda no arquivo permanente. Por isso a passagem direta do corrente ao permanente também é recolhimento. B erra porque a transferência é a passagem do arquivo corrente para o intermediário. C é a destinação oposta à guarda permanente. D não é passagem de guarda entre as fases do arquivo. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Recolhimento × transferência",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, p. 19",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "Recolhimento: passagem de guarda dos documentos do arquivo corrente ou intermediário para o arquivo permanente. Transferência: passagem do arquivo corrente para o intermediário."
+   }
+  ]
+ },
+ {
+  "id": "tp07-03",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_3",
+  "tipo": "abcd",
+  "text": "Segundo o Glossário de Documentos Arquivísticos Digitais do Conselho Nacional de Arquivos (Conarq), documento digital é a",
+  "options": [
+   "cópia em papel de um documento produzido em computador, autenticada pelo servidor que a imprimiu.",
+   "informação registrada em microfilme, legível somente com o uso de equipamento leitor apropriado.",
+   "informação registrada em qualquer suporte, desde que conste de um sistema de protocolo informatizado.",
+   "informação registrada, codificada em dígitos binários, acessível e interpretável por meio de sistema computacional."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O Glossário do Conarq define documento digital como a informação registrada, codificada em dígitos binários, acessível e interpretável por meio de sistema computacional. A descreve um documento em papel. B descreve um microfilme, que é suporte analógico. C confunde o documento com o seu registro no protocolo: o papel cadastrado em sistema continua sendo papel. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Documento digital: conceito",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Conarq, Câmara Técnica de Documentos Eletrônicos, Glossário de Documentos Arquivísticos Digitais, v. 7 (2016), verbete 'documento digital'",
+    "url": "https://www.gov.br/conarq/pt-br/assuntos/camaras-tecnicas-setoriais-inativas/camara-tecnica-de-documentos-eletronicos-ctde/2016_CTDE_Glossario_V7.pdf",
+    "regra": "Documento digital: informação registrada, codificada em dígitos binários, acessível e interpretável por meio de sistema computacional."
+   }
+  ]
+ },
+ {
+  "id": "tp07-04",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Sobre as passagens de guarda de documentos entre as fases de arquivo, segundo o Guia de gestão de documentos do Arquivo Nacional, analise as afirmativas a seguir.\nI. O recolhimento é a passagem de guarda dos documentos para o arquivo permanente, e pode partir do arquivo corrente ou do intermediário.\nII. A transferência é a passagem de guarda dos documentos do arquivo intermediário para o arquivo permanente.\nIII. A transferência é a passagem de guarda dos documentos do arquivo corrente para o arquivo intermediário.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta (Guia, p. 19: recolhimento é a passagem de guarda do arquivo corrente ou intermediário para o permanente). III está correta (p. 19: transferência é a passagem do arquivo corrente para o intermediário). II está errada, porque a entrada no permanente é recolhimento, e não transferência. A omite III. C e D incluem II. Modelo: Câmara Municipal de Mariana/MG · Arquivista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Transferência × recolhimento",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Arquivista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, p. 19",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "Transferência: passagem de guarda do arquivo corrente para o intermediário. Recolhimento: passagem de guarda do arquivo corrente ou intermediário para o permanente."
+   }
+  ]
+ },
+ {
+  "id": "tp07-05",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_3",
+  "tipo": "abcd",
+  "text": "Uma Câmara Municipal vai digitalizar livros de atas manuscritos de valor permanente. Segundo as Recomendações para digitalização de documentos arquivísticos permanentes, do Conarq, a resolução indicada para a captura da maioria dos textos e manuscritos é de",
+  "options": [
+   "72 dpi, em escala reduzida, para economizar espaço de armazenamento.",
+   "150 dpi, em escala livre, definida pelo operador do equipamento.",
+   "3000 dpi, a mesma exigida para negativos e diapositivos.",
+   "300 dpi, em escala 1:1."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Na Tabela 1 das Recomendações (p. 17), a maioria dos textos e manuscritos deve ser capturada a 300 dpi, em escala 1:1. As plantas exigem 600 dpi, e os negativos e diapositivos, 3000 dpi. A e B trazem resoluções menores que a recomendada e abrem mão da escala 1:1. C aplica ao texto a resolução prevista para negativos e diapositivos. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Digitalização: resolução de captura",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Conarq, Recomendações para digitalização de documentos arquivísticos permanentes (2010), p. 17 (Tabela 1)",
+    "url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/Recomendacoes_digitalizacao_completa.pdf",
+    "regra": "Para a maioria dos textos e manuscritos, 300 dpi em escala 1:1; plantas, 600 dpi; negativos e diapositivos, 3000 dpi."
+   }
+  ]
+ },
+ {
+  "id": "tp07-06",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "Ao registrar a entrada de um requerimento, o servidor do Protocolo Geral de uma Câmara Municipal atribui a ele um código que indica a função e a atividade a que o documento se refere. Segundo o Guia de gestão de documentos do Arquivo Nacional, o instrumento técnico usado para essa tarefa é",
+  "options": [
+   "a tabela de temporalidade e destinação de documentos.",
+   "o código de classificação de documentos.",
+   "a listagem de eliminação de documentos.",
+   "o termo de transferência de documentos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O Guia (p. 29) define o código de classificação como o instrumento técnico de gestão de documentos usado para classificar todo e qualquer documento produzido ou recebido, de modo a refletir as funções e atividades do órgão. A tabela de temporalidade (A) define os prazos de guarda e a destinação. A listagem de eliminação (C) relaciona os documentos a eliminar, e quem a elabora é a CPAD. O termo de transferência (D) acompanha a passagem dos documentos ao arquivo intermediário e não classifica nada. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo: classificação",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, p. 29",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "Código de classificação: instrumento técnico de gestão de documentos usado para classificar todo e qualquer documento produzido ou recebido, refletindo as funções e atividades desenvolvidas; a tabela de temporalidade define prazos de guarda e destinação."
+   }
+  ]
+ },
+ {
+  "id": "tp07-07",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Segundo o Guia de gestão de documentos do Arquivo Nacional, o processo de análise dos documentos arquivísticos que tem como objetivo determinar a sua destinação denomina-se",
+  "options": [
+   "avaliação.",
+   "classificação.",
+   "descrição.",
+   "tramitação."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O Guia (p. 27) diz que a avaliação é o processo de análise dos documentos arquivísticos que tem como objetivo determinar a sua destinação, isto é, a guarda permanente ou a eliminação. A classificação (B) organiza os documentos segundo as funções e atividades, pelo código de classificação. A descrição (C) não define destinação. A tramitação (D) é o curso do documento entre as unidades. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Avaliação de documentos",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, p. 27",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "A avaliação é o processo de análise dos documentos arquivísticos que tem como objetivo determinar a sua destinação; destinação é a decisão quanto à guarda permanente ou à eliminação."
+   }
+  ]
+ },
+ {
+  "id": "tp07-08",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_3",
+  "tipo": "abcd",
+  "text": "No sistema de gestão de documentos de uma Câmara Municipal, cada documento recebe dados como identificador, data de produção e código de classificação, que permitem encontrá-lo, gerenciá-lo e preservá-lo ao longo do tempo. Segundo o Glossário de Documentos Arquivísticos Digitais do Conarq, esses dados são denominados",
+  "options": [
+   "cópias de segurança.",
+   "formatos de arquivo.",
+   "metadados.",
+   "representantes digitais."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O Glossário do Conarq define metadados como dados estruturados que descrevem e permitem encontrar, gerenciar, compreender e/ou preservar documentos arquivísticos ao longo do tempo. O Guia de gestão de documentos do Arquivo Nacional (p. 46) cita como metadados o identificador do documento, a data de produção e o código de classificação. A erra porque cópia de segurança é uma cópia para restaurar informações perdidas. B erra porque formato de arquivo é a especificação para interpretar os bits. D erra porque representante digital é a versão digital de um documento não digital. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Metadados",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Conarq, Câmara Técnica de Documentos Eletrônicos, Glossário de Documentos Arquivísticos Digitais, v. 7 (2016), verbete 'metadados'",
+    "url": "https://www.gov.br/conarq/pt-br/assuntos/camaras-tecnicas-setoriais-inativas/camara-tecnica-de-documentos-eletronicos-ctde/2016_CTDE_Glossario_V7.pdf",
+    "regra": "Metadados: dados estruturados que descrevem e permitem encontrar, gerenciar, compreender e/ou preservar documentos arquivísticos ao longo do tempo."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, p. 46",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "Metadados de identidade: identificador do documento, data de produção, código de classificação, entre outros."
+   }
+  ]
+ },
+ {
+  "id": "tp07-09",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Uma Câmara Municipal precisa de um instrumento que indique, para cada tipo de documento, por quanto tempo ele deve ser guardado e qual será sua destinação final. Segundo o Guia de gestão de documentos do Arquivo Nacional, esse instrumento é",
+  "options": [
+   "o código de classificação de documentos.",
+   "a tabela de temporalidade e destinação de documentos.",
+   "o livro de registro de protocolo.",
+   "o termo de recolhimento de documentos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O Guia (p. 29) apresenta a tabela de temporalidade e destinação de documentos de arquivo como o instrumento técnico de gestão que define os prazos de guarda e a destinação dos documentos. A erra porque o código de classificação organiza os documentos por funções e atividades e não fixa prazos. C erra porque o registro de protocolo controla a entrada e a tramitação. D erra porque o termo de recolhimento documenta uma passagem de guarda já decidida. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Tabela de temporalidade",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, p. 29",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "Tabela de temporalidade e destinação de documentos de arquivo: instrumento técnico de gestão que define prazos de guarda e destinação dos documentos."
+   }
+  ]
+ },
+ {
+  "id": "tp07-10",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_3",
+  "tipo": "abcd",
+  "text": "Uma Câmara Municipal digitalizou seus livros de atas históricos e guardou a matriz digital e uma única cópia no mesmo servidor, na mesma sala. Segundo o Conarq, a providência adequada para proteger esses arquivos é",
+  "options": [
+   "apagar a matriz digital e manter só a cópia, pois guardar duas versões iguais gera risco de divergência.",
+   "transferir os arquivos para mídias regraváveis guardadas na própria sala, que dispensam outras cópias.",
+   "eliminar os livros originais, pois a digitalização substitui os documentos em papel.",
+   "manter cópias de segurança da matriz digital em locais diferentes, para restaurar as informações em caso de perda."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O Glossário do Conarq define cópia de segurança como a cópia feita para restaurar as informações em caso de perda ou destruição do original. As Recomendações para digitalização (pp. 14-15 e 22) pedem duas cópias de segurança da matriz digital, além da própria matriz, guardadas em locais diferentes, e recomendam que uma fique fora do local (off-site). A elimina a matriz. B mantém tudo no mesmo lugar, com o mesmo risco. C contraria as Recomendações (p. 6), segundo as quais o produto da digitalização não substitui o original, que deve ser preservado. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Cópia de segurança (backup)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Conarq, Câmara Técnica de Documentos Eletrônicos, Glossário de Documentos Arquivísticos Digitais, v. 7 (2016), verbete 'cópia de segurança'",
+    "url": "https://www.gov.br/conarq/pt-br/assuntos/camaras-tecnicas-setoriais-inativas/camara-tecnica-de-documentos-eletronicos-ctde/2016_CTDE_Glossario_V7.pdf",
+    "regra": "Cópia de segurança (backup): cópia feita com vistas a restaurar as informações no caso de perda ou destruição do original."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Conarq, Recomendações para digitalização de documentos arquivísticos permanentes (2010), pp. 6, 14-15 e 22",
+    "url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/Recomendacoes_digitalizacao_completa.pdf",
+    "regra": "Criar duas cópias de segurança da matriz digital, além da própria matriz, em locais diferentes (uma off-site); o representante digital não substitui o original, que deve ser preservado."
+   }
+  ]
+ },
+ {
+  "id": "tp07-11",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "A Câmara Municipal pretende eliminar processos administrativos cujo prazo de guarda já se esgotou. Considerando o Guia de gestão de documentos do Arquivo Nacional e a Lei nº 8.159/1991, analise as afirmativas a seguir.\nI. A Comissão Permanente de Avaliação de Documentos (CPAD) orienta e realiza a análise, a avaliação e a seleção dos documentos produzidos e acumulados.\nII. Cabe à CPAD analisar e elaborar a listagem de eliminação de documentos.\nIII. Aprovada a listagem pela CPAD, a eliminação pode ser feita de imediato, sem aprovação do titular do órgão ou de outra instância.\nIV. A eliminação de documentos produzidos por instituições públicas depende de autorização da instituição arquivística pública, na sua esfera de competência.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e IV, apenas.",
+   "I e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta (Guia, p. 28). II está correta (Guia, p. 31: a CPAD analisa e elabora a listagem de eliminação de documentos). IV está correta (Lei 8.159/1991, art. 9º). III está errada: a CPAD submete a listagem ao titular do órgão para aprovação (Guia, p. 28), e a lei ainda exige a autorização da instituição arquivística pública. B, C e D incluem III, e B ainda omite II e IV. Modelo: Câmara Municipal de Mariana/MG · Arquivista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Eliminação: CPAD e autorização",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Arquivista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, pp. 28 e 31",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "A CPAD orienta e realiza o processo de análise, avaliação e seleção dos documentos; analisa e elabora a listagem de eliminação de documentos (LED) e a submete ao titular do órgão para aprovação."
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 9º",
+    "trecho": "A eliminação de documentos produzidos por instituições públicas e de caráter público será realizada mediante autorização da instituição arquivística pública"
+   }
+  ]
+ },
+ {
+  "id": "tp07-12",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_3",
+  "tipo": "abcd",
+  "text": "Segundo o Glossário de Documentos Arquivísticos Digitais do Conarq, o estado dos documentos que se encontram completos e que não sofreram nenhum tipo de corrupção ou alteração não autorizada corresponde à",
+  "options": [
+   "autenticidade.",
+   "confidencialidade.",
+   "integridade.",
+   "temporalidade."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O Glossário do Conarq define integridade como o estado dos documentos que se encontram completos e que não sofreram nenhum tipo de corrupção ou alteração não autorizada nem documentada. A autenticidade (A) é a credibilidade de um documento enquanto documento, isto é, a qualidade de ele ser o que diz ser. A confidencialidade (B) trata da restrição de acesso. A temporalidade (D) se refere aos prazos de guarda. Modelo: Câmara Municipal de Mariana/MG · Arquivista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Integridade × autenticidade",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Arquivista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Conarq, Câmara Técnica de Documentos Eletrônicos, Glossário de Documentos Arquivísticos Digitais, v. 7 (2016), verbetes 'integridade' e 'autenticidade'",
+    "url": "https://www.gov.br/conarq/pt-br/assuntos/camaras-tecnicas-setoriais-inativas/camara-tecnica-de-documentos-eletronicos-ctde/2016_CTDE_Glossario_V7.pdf",
+    "regra": "Integridade: estado dos documentos que se encontram completos e que não sofreram nenhum tipo de corrupção. Autenticidade: qualidade de um documento ser o que diz ser."
+   }
+  ]
+ },
+ {
+  "id": "tp07-13",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_3",
+  "tipo": "abcd",
+  "text": "O Guia de gestão de documentos do Arquivo Nacional recomenda que os documentos digitais sejam produzidos, preferencialmente, em formatos abertos e não proprietários. Segundo o Glossário de Documentos Arquivísticos Digitais do Conarq, formato aberto de arquivo é aquele",
+  "options": [
+   "cujas especificações são públicas.",
+   "que pode ser obtido gratuitamente pelo usuário.",
+   "que não é protegido por senha de acesso.",
+   "que pode ser editado por qualquer servidor do órgão."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O Glossário do Conarq diz que o formato de arquivo é aberto quando as suas especificações são públicas, e dá como exemplos XML, HTML, ODF, RTF, TXT e PNG. O Guia (p. 51) recomenda formatos preferencialmente abertos e não proprietários. B confunde formato aberto com gratuidade. C confunde com ausência de senha. D confunde com permissão de edição: nenhuma dessas características define o formato aberto. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Formatos abertos",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Conarq, Câmara Técnica de Documentos Eletrônicos, Glossário de Documentos Arquivísticos Digitais, v. 7 (2016), verbete 'formato aberto de arquivo'",
+    "url": "https://www.gov.br/conarq/pt-br/assuntos/camaras-tecnicas-setoriais-inativas/camara-tecnica-de-documentos-eletronicos-ctde/2016_CTDE_Glossario_V7.pdf",
+    "regra": "Formato aberto de arquivo: quando as especificações do formato de arquivo são públicas (exemplos: XML, HTML, ODF, RTF, TXT e PNG)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, p. 51",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "Os formatos digitais devem ser preferencialmente abertos e não proprietários."
+   }
+  ]
+ },
+ {
+  "id": "tp07-14",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_3",
+  "tipo": "abcd",
+  "text": "Sobre o Sistema Informatizado de Gestão Arquivística de Documentos (SIGAD) e o Gerenciamento Eletrônico de Documentos (GED), segundo o Guia de gestão de documentos do Arquivo Nacional, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O GED é um conjunto de tecnologias utilizadas para a organização da informação não estruturada.",
+   "O SIGAD é característico do sistema de gestão arquivística e controla o ciclo de vida dos documentos.",
+   "No caso de documentos digitais, o SIGAD inclui os próprios documentos.",
+   "O SIGAD só pode gerenciar documentos digitais, sem registrar nenhuma informação sobre documentos em papel."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A afirmativa incorreta é a D. Segundo o Guia (p. 35), para os documentos não digitais o SIGAD registra os metadados, e para os digitais inclui os próprios documentos. Logo, ele também gerencia documentos em papel. A está correta (p. 34: GED é o conjunto de tecnologias para organizar informação não estruturada). B está correta (pp. 33 e 35). C está correta (p. 35). Modelo: Câmara Municipal de Mariana/MG · Arquivista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "SIGAD × GED",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Arquivista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, pp. 33-35",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "SIGAD: conjunto de procedimentos e operações técnicas característico do sistema de gestão arquivística; controla o ciclo de vida; para não digitais registra metadados, para digitais inclui os próprios documentos. GED: tecnologias para organização da informação não estruturada."
+   }
+  ]
+ },
+ {
+  "id": "tp07-15",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Um contrato de prestação de serviços interessa à Câmara Municipal que o assinou enquanto durar e enquanto puder ser usado como prova perante o contratado. Segundo o Guia de gestão de documentos do Arquivo Nacional, o valor atribuído a um documento em função do interesse que ele tem para o órgão que o produziu é o valor",
+  "options": [
+   "secundário.",
+   "permanente.",
+   "primário.",
+   "informativo."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O Guia (p. 27) define valor primário como o valor atribuído a um documento em função do interesse que possa ter para o órgão ou entidade que o produziu. O valor secundário (A) está ligado ao uso por outros usuários, para fins diferentes daqueles para os quais o documento foi criado. 'Permanente' (B) não é valor, e sim a fase do arquivo ligada à guarda definitiva. 'Informativo' (D) não é a categoria que o Guia usa para o interesse do órgão produtor. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Valor primário × secundário",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, p. 27",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "Valor primário: valor atribuído a um documento em função do interesse que possa ter para o órgão ou entidade que o produziu; valor secundário: uso por outros usuários, para fins diferentes daqueles para os quais o documento foi criado."
+   }
+  ]
+ },
+ {
+  "id": "tp07-16",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_3",
+  "tipo": "abcd",
+  "text": "Ao planejar a digitalização do seu acervo permanente, uma Câmara Municipal consultou as Recomendações do Conarq. Segundo esse documento, é correto afirmar que",
+  "options": [
+   "a matriz digital deve ser gerada em baixa resolução, para facilitar a consulta, e a versão de acesso em alta resolução.",
+   "a matriz digital é o representante de alta qualidade, capturado em alta resolução e com armazenamento altamente protegido.",
+   "o representante digital é a versão em papel de um documento que nasceu digital.",
+   "os formatos JPEG e PNG são os indicados para a matriz digital, e o TIFF não é recomendado."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Segundo as Recomendações do Conarq, o representante digital é a representação, em arquivo digital, de um documento originalmente não digital (p. 4). A matriz digital é o representante de alta qualidade, capturado em alta resolução e guardado com armazenamento altamente protegido (p. 14). A inverte as funções da matriz e da versão de acesso. C inverte o conceito de representante digital. D erra porque o TIFF é o formato mais usado para a matriz (p. 13), e o JPEG e o PNG são recomendados para acesso (p. 15). Modelo: Câmara Municipal de Mariana/MG · Arquivista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Digitalização: representante e matriz digital",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Arquivista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Conarq, Recomendações para digitalização de documentos arquivísticos permanentes (2010), pp. 4, 13-15",
+    "url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/Recomendacoes_digitalizacao_completa.pdf",
+    "regra": "Representante digital: representação em arquivo digital de documento originalmente não digital. Matriz digital: representante de alta qualidade, alta resolução e armazenamento altamente protegido. TIFF para matriz; JPEG e PNG para acesso."
+   }
+  ]
+ },
+ {
+  "id": "tp07-17",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Uma autarquia municipal foi extinta, e as suas atividades não foram assumidas por outro órgão. Segundo a Lei nº 8.159/1991, a cessação de atividades de instituições públicas e de caráter público implica",
+  "options": [
+   "a eliminação integral da documentação depois de cinco anos, por falta de órgão produtor.",
+   "a entrega da documentação aos antigos dirigentes da entidade, que passam a responder por ela.",
+   "o recolhimento de sua documentação à instituição arquivística pública ou a sua transferência à instituição sucessora.",
+   "a doação da documentação a uma entidade privada de interesse cultural, escolhida pelo Prefeito."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 7º, § 2º, da Lei 8.159/1991 diz que a cessação de atividades de instituições públicas e de caráter público implica o recolhimento de sua documentação à instituição arquivística pública ou a sua transferência à instituição sucessora. Sem sucessora, o caminho é o recolhimento. A inventa uma eliminação automática, e a lei exige autorização da instituição arquivística pública para eliminar (art. 9º). B e D entregam documentos públicos a particulares, hipótese que a lei não prevê. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 8.159/1991: cessação de atividades",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 7º",
+    "trecho": "A cessação de atividades de instituições públicas e de caráter público implica o recolhimento de sua documentação à instituição arquivística pública ou a sua transferência à instituição sucessora"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8159",
+    "artigo": "Art. 7º",
+    "termo": "cinco anos"
+   },
+   {
+    "lei": "l8159",
+    "artigo": "Art. 7º",
+    "termo": "doação"
+   },
+   {
+    "lei": "l8159",
+    "artigo": "Art. 7º",
+    "termo": "dirigentes"
+   }
+  ]
+ },
+ {
+  "id": "tp07-18",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_2",
+  "tipo": "abcd",
+  "text": "Um processo de licitação da Câmara Municipal foi concluído, mas continua a ser consultado quase todos os dias pelo setor de contratos, que acompanha a execução. Segundo a Lei nº 8.159/1991, esse documento é classificado como",
+  "options": [
+   "corrente.",
+   "intermediário.",
+   "permanente.",
+   "privado de interesse público."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 8º, § 1º, da Lei 8.159/1991 considera correntes os documentos em curso ou que, mesmo sem movimentação, sejam de consulta frequente. Por isso o processo concluído, mas consultado quase todo dia, ainda é corrente. B erra porque o intermediário é o que não é mais de uso corrente e aguarda eliminação ou recolhimento (§ 2º). C erra porque o permanente é o de valor histórico, probatório e informativo, preservado definitivamente (§ 3º). D erra porque o documento é público, produzido pela Câmara (art. 7º). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Três idades: documento corrente",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 8º",
+    "trecho": "Consideram-se documentos correntes aqueles em curso ou que, mesmo sem movimentação, constituam"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8159",
+    "artigo": "Art. 8º",
+    "trecho": "Consideram-se documentos intermediários aqueles que, não sendo de uso corrente nos órgãos produtores"
+   }
+  ]
+ },
+ {
+  "id": "tp07-19",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_3",
+  "tipo": "abcd",
+  "text": "Segundo as Recomendações para digitalização de documentos arquivísticos permanentes, do Conarq, é correto afirmar que a digitalização",
+  "options": [
+   "substitui o documento original, que pode ser descartado assim que o arquivo digital é conferido.",
+   "dispensa o registro de metadados técnicos, pois a própria imagem identifica o documento.",
+   "deve ser feita com o menor tamanho de arquivo possível, independentemente da resolução de captura.",
+   "amplia o acesso e restringe o manuseio dos originais, que continuam devendo ser preservados."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. As Recomendações do Conarq dizem que a digitalização restringe o manuseio dos originais e amplia o acesso (p. 4), e que o produto da conversão não substitui o original, que deve ser preservado (p. 6). A contraria esse ponto. B erra porque o documento manda registrar metadados técnicos, como formato, resolução, tamanho do arquivo e hash (p. 18). C erra porque o documento fixa resoluções mínimas de captura (Tabela 1, p. 17). Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Digitalização: finalidade",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Conarq, Recomendações para digitalização de documentos arquivísticos permanentes (2010), pp. 4, 6, 17 e 18",
+    "url": "https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/Recomendacoes_digitalizacao_completa.pdf",
+    "regra": "A digitalização amplia o acesso e restringe o manuseio aos originais; o produto da conversão não substitui o original, que deve ser preservado; devem ser registrados metadados técnicos (formato, resolução, tamanho, hash)."
+   }
+  ]
+ },
+ {
+  "id": "tp07-20",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_3",
+  "tipo": "abcd",
+  "text": "Sobre a preservação digital, considerando o Guia de gestão de documentos do Arquivo Nacional e o Glossário de Documentos Arquivísticos Digitais do Conarq, é correto afirmar que ela",
+  "options": [
+   "começa somente quando o documento é recolhido ao arquivo permanente, pois antes disso basta guardá-lo no sistema de origem.",
+   "envolve ações gerenciais e técnicas para superar as mudanças tecnológicas e a fragilidade dos suportes, e se inicia desde a produção.",
+   "se resume a manter uma cópia de segurança de cada documento em mídia externa, renovada quando o suporte apresentar defeito.",
+   "dispensa a definição de formatos de arquivo na produção, pois qualquer formato poderá ser lido pelos sistemas do futuro."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O Glossário do Conarq define preservação digital como o conjunto de ações gerenciais e técnicas exigidas para superar as mudanças tecnológicas e a fragilidade dos suportes. O Guia (p. 36) diz que, nos documentos digitais, a preservação se inicia desde a produção e envolve a definição de formatos de arquivo e mídias apropriadas. A erra o momento de início. C reduz a preservação à cópia de segurança. D contraria a exigência de definir formatos. Modelo: Câmara Municipal de Mariana/MG · Arquivista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Preservação digital",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Arquivista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Conarq, Câmara Técnica de Documentos Eletrônicos, Glossário de Documentos Arquivísticos Digitais, v. 7 (2016), verbete 'preservação digital'",
+    "url": "https://www.gov.br/conarq/pt-br/assuntos/camaras-tecnicas-setoriais-inativas/camara-tecnica-de-documentos-eletronicos-ctde/2016_CTDE_Glossario_V7.pdf",
+    "regra": "Preservação digital: conjunto de ações gerenciais e técnicas exigidas para superar as mudanças tecnológicas e a fragilidade dos suportes."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, p. 36",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "No caso dos documentos digitais, a preservação também se inicia desde a produção e envolve a definição de formatos de arquivo e mídias apropriadas."
+   }
+  ]
+ },
+ {
+  "id": "tp07-21",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_3",
+  "tipo": "abcd",
+  "text": "Uma Câmara Municipal precisa de um ambiente para a preservação de longo prazo dos seus documentos digitais de valor permanente. Segundo o Guia de gestão de documentos do Arquivo Nacional, o ambiente mais apropriado é o",
+  "options": [
+   "repositório arquivístico digital confiável (RDC-Arq), que não se resume a uma solução de armazenamento (storage).",
+   "disco rígido externo guardado no cofre da Presidência, que, por estar em local seguro, dispensa outros controles.",
+   "sistema de negócio do setor que produziu os documentos, mantido sem alteração para não comprometer os arquivos.",
+   "serviço de correio eletrônico institucional, que guarda as mensagens e seus anexos por tempo indeterminado."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O Guia (pp. 36-37) diz que o ambiente computacional mais apropriado para a preservação de longo prazo de documentos digitais é o RDC-Arq, e que ele não se resume a uma solução de armazenamento (storage). O Glossário do Conarq define repositório digital confiável como aquele capaz de manter autênticos, preservar e prover acesso a materiais digitais. B é só uma mídia de armazenamento. C é um sistema que apoia atividades específicas (p. 34), e não preservação. D não é ambiente de preservação. Modelo: Câmara Municipal de Mariana/MG · Arquivista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Preservação digital: RDC-Arq",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Arquivista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, pp. 36-37",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "O ambiente computacional mais apropriado para a preservação de longo prazo de documentos digitais é o RDC-Arq, que não se resume a uma solução para armazenamento (storage)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Conarq, Câmara Técnica de Documentos Eletrônicos, Glossário de Documentos Arquivísticos Digitais, v. 7 (2016), verbete 'repositório digital confiável'",
+    "url": "https://www.gov.br/conarq/pt-br/assuntos/camaras-tecnicas-setoriais-inativas/camara-tecnica-de-documentos-eletronicos-ctde/2016_CTDE_Glossario_V7.pdf",
+    "regra": "Repositório digital confiável: repositório capaz de manter autênticos, preservar e prover acesso a materiais digitais."
+   }
+  ]
+ },
+ {
+  "id": "tp07-22",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "O Protocolo Geral de uma Câmara Municipal adotou um SIGAD. Ao dar entrada em um ofício recebido em papel, o servidor questionou o que o sistema guarda nesse caso. Segundo o Guia de gestão de documentos do Arquivo Nacional, para documentos não digitais o SIGAD",
+  "options": [
+   "guarda obrigatoriamente o próprio documento em papel, dentro de um depósito ligado ao sistema.",
+   "não pode ser usado, pois só controla documentos que nasceram digitais.",
+   "substitui o papel por uma imagem, e o original deve ser devolvido ao remetente.",
+   "registra os metadados do documento, enquanto, para os digitais, inclui os próprios documentos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O Guia (p. 35) diz que, para documentos não digitais, o SIGAD registra apenas os metadados, e que, para os digitais, inclui os próprios documentos. O SIGAD controla o ciclo de vida de ambos. A confunde o sistema com o depósito físico. B contraria o Guia, porque o sistema também gerencia documentos em papel. C inventa uma substituição do original que o Guia não prevê. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo: registro no SIGAD",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, p. 35",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "Para documentos não digitais, o SIGAD registra apenas os metadados; para os digitais, o Sigad inclui os próprios documentos; controla o ciclo de vida."
+   }
+  ]
+ },
+ {
+  "id": "tp07-23",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_1",
+  "tipo": "abcd",
+  "text": "O servidor do protocolo de uma Câmara Municipal recebe, por sistema, requerimentos que nasceram em meio digital. Ele sugeriu apagá-los quando quisesse, já que 'documento digital não segue tabela de temporalidade'. Segundo o Guia de gestão de documentos do Arquivo Nacional, a sugestão é",
+  "options": [
+   "correta, pois os documentos natos digitais podem ser eliminados a critério do setor que os recebeu, sem outras formalidades.",
+   "incorreta, pois os natos digitais têm o mesmo tratamento: só são eliminados se classificados e conforme a destinação prevista.",
+   "correta, desde que o servidor imprima os requerimentos antes de apagá-los e arquive as cópias em papel no próprio setor.",
+   "incorreta, pois os documentos natos digitais nunca podem ser eliminados, qualquer que seja o seu conteúdo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O Guia (p. 31) diz que os documentos só poderão ser eliminados se classificados e em consonância com a destinação prevista, e que os documentos arquivísticos natos digitais devem receber o mesmo tratamento. A e C admitem eliminação sem classificação nem destinação. D erra ao proibir sempre a eliminação: o nato-digital segue a destinação prevista, que pode ser a eliminação. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Protocolo: documentos natos digitais",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Arquivo Nacional, Guia de gestão de documentos, p. 31",
+    "url": "https://www.gov.br/arquivonacional/pt-br/servicos/publicacoes/Guiadegestaodedocumentos.pdf",
+    "regra": "Os documentos só poderão ser eliminados se classificados e em consonância com a destinação prevista; os documentos arquivísticos natos digitais devem receber o mesmo tratamento."
+   }
+  ]
+ },
+ {
+  "id": "tp07-24",
+  "materiaRef": "mTP",
+  "topicoRef": "tp4",
+  "subtopicoRef": "tp4_3",
+  "tipo": "abcd",
+  "text": "Relacione cada estratégia de preservação digital à sua descrição, segundo o Glossário de Documentos Arquivísticos Digitais do Conarq.\n1. Migração.\n2. Emulação.\n3. Atualização de suporte (refrescamento).\n( ) Técnica que consiste em copiar os dados de um suporte para outro, sem mudar sua codificação.\n( ) Estratégia baseada na utilização de recursos computacionais que reproduzem o ambiente tecnológico em que o objeto digital foi criado.\n( ) Conjunto de procedimentos e técnicas para assegurar que os objetos digitais continuem acessíveis diante das mudanças tecnológicas.\nA sequência está correta em",
+  "options": [
+   "1, 2, 3.",
+   "2, 3, 1.",
+   "3, 2, 1.",
+   "3, 1, 2."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo o Glossário do Conarq, a atualização de suporte (refrescamento) é a técnica de migração que copia os dados de um suporte para outro, sem mudar sua codificação (3). A emulação é a estratégia de preservação digital baseada na utilização de recursos computacionais que reproduzem o ambiente original (2). A migração é o conjunto de procedimentos e técnicas para assegurar a capacidade de os objetos digitais serem acessados diante das mudanças tecnológicas (1). A sequência é 3, 2, 1. As demais alternativas trocam as definições. Modelo: Câmara Municipal de Mariana/MG · Arquivista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Preservação digital: migração, emulação, refrescamento",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Arquivista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132711/instituto-consulplan-2025-camara-de-mariana-mg-arquivista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Conarq, Câmara Técnica de Documentos Eletrônicos, Glossário de Documentos Arquivísticos Digitais, v. 7 (2016), verbetes 'migração', 'emulação' e 'atualização de suporte'",
+    "url": "https://www.gov.br/conarq/pt-br/assuntos/camaras-tecnicas-setoriais-inativas/camara-tecnica-de-documentos-eletronicos-ctde/2016_CTDE_Glossario_V7.pdf",
+    "regra": "Atualização de suporte (refrescamento): técnica de migração que copia os dados de um suporte para outro sem mudar sua codificação; emulação: estratégia baseada na utilização de recursos computacionais; migração: procedimentos para assegurar o acesso aos objetos digitais face às mudanças tecnológicas."
+   }
+  ]
+ }
+]

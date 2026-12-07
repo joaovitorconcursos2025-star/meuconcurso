@@ -1,0 +1,1289 @@
+[
+ {
+  "id": "direito07-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Um cidadão pediu à Câmara Municipal de Cristalina cópia dos contratos de prestação de serviços firmados pela Casa. O servidor responsável respondeu que a Lei nº 12.527/2011 (Lei de Acesso à Informação) alcança apenas o Poder Executivo e, por isso, não se aplica à Câmara. Sobre essa resposta, é correto afirmar que",
+  "options": [
+   "está correta, pois as Câmaras Municipais regem o acesso às suas informações exclusivamente pelo seu Regimento Interno.",
+   "está correta, pois a Lei de Acesso à Informação disciplina apenas os órgãos e as entidades da União.",
+   "está errada, pois se subordinam à lei os órgãos públicos da administração direta do Poder Legislativo, incluindo as Cortes de Contas.",
+   "está errada apenas porque a Câmara recebe repasses do Executivo, equiparando-se às entidades privadas que recebem recursos públicos."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 1º diz que a lei se dirige à 'União, Estados, Distrito Federal e Municípios', e o seu parágrafo único, I, subordina ao regime da lei 'os órgãos públicos integrantes da administração direta dos Poderes Executivo, Legislativo, incluindo as Cortes de Contas, e Judiciário e do Ministério Público'. A Câmara Municipal, órgão do Legislativo, está sujeita diretamente à lei. A erra porque o Regimento Interno não afasta a lei federal. B erra porque a lei alcança também Estados, DF e Municípios. D erra porque a Câmara não se sujeita à lei por receber repasse: ela é órgão público, e o art. 2º trata de entidades privadas sem fins lucrativos. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 1º",
+    "trecho": "os órgãos públicos integrantes da administração direta dos Poderes Executivo, Legislativo, incluindo as Cortes de Contas"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 1º",
+    "trecho": "a serem observados pela União, Estados, Distrito Federal e Municípios"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 1º",
+    "termo": "Regimento Interno"
+   }
+  ]
+ },
+ {
+  "id": "direito07-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Uma associação privada sem fins lucrativos recebe recursos públicos, por meio de convênio com o Município, para realizar ações de interesse público. Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), a publicidade a que essa associação está submetida refere-se",
+  "options": [
+   "à parcela dos recursos públicos recebidos e à sua destinação, sem prejuízo das prestações de contas a que esteja legalmente obrigada.",
+   "a toda a sua movimentação financeira, inclusive aos recursos privados arrecadados de seus associados e doadores.",
+   "a nenhuma informação, pois a lei se aplica somente a órgãos públicos e a entidades controladas pelo poder público.",
+   "apenas aos contratos que celebrar com terceiros, ficando dispensada de prestar contas dos recursos recebidos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 2º manda aplicar a lei, no que couber, às entidades privadas sem fins lucrativos que recebam recursos públicos para ações de interesse público, inclusive por convênios. O parágrafo único limita essa publicidade: ela 'refere-se à parcela dos recursos públicos recebidos e à sua destinação, sem prejuízo das prestações de contas a que estejam legalmente obrigadas'. B estende a publicidade aos recursos privados. C nega a aplicação prevista no art. 2º. D dispensa a prestação de contas, que o parágrafo único preserva. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 2º",
+    "trecho": "às entidades privadas sem fins lucrativos que recebam, para realização de ações de interesse público, recursos públicos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 2º",
+    "trecho": "refere-se à parcela dos recursos públicos recebidos e à sua destinação, sem prejuízo das prestações de contas"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 2º",
+    "termo": "associados"
+   }
+  ]
+ },
+ {
+  "id": "direito07-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Os procedimentos previstos na Lei nº 12.527/2011 (Lei de Acesso à Informação) destinam-se a assegurar o direito fundamental de acesso à informação e devem observar determinadas diretrizes. São diretrizes expressamente previstas na lei as listadas a seguir, EXCETO:",
+  "options": [
+   "observância da publicidade como preceito geral e do sigilo como exceção.",
+   "utilização de meios de comunicação viabilizados pela tecnologia da informação.",
+   "desenvolvimento do controle social da administração pública.",
+   "divulgação de informações de interesse público condicionada à solicitação do interessado."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 3º prevê, entre as diretrizes, a 'divulgação de informações de interesse público, independentemente de solicitações' (II). Condicionar a divulgação a pedido contraria a lei, por isso D é a resposta. A reproduz o inciso I, B reproduz o inciso III e C reproduz o inciso V. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 3º",
+    "trecho": "divulgação de informações de interesse público, independentemente de solicitações"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 3º",
+    "trecho": "observância da publicidade como preceito geral e do sigilo como exceção"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 3º",
+    "trecho": "utilização de meios de comunicação viabilizados pela tecnologia da informação"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 3º",
+    "trecho": "desenvolvimento do controle social da administração pública"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 3º",
+    "termo": "condicionada"
+   }
+  ]
+ },
+ {
+  "id": "direito07-04",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Para os efeitos da Lei nº 12.527/2011 (Lei de Acesso à Informação), considera-se informação sigilosa aquela",
+  "options": [
+   "relacionada à pessoa natural identificada ou identificável.",
+   "submetida temporariamente à restrição de acesso público em razão de sua imprescindibilidade para a segurança da sociedade e do Estado.",
+   "submetida permanentemente à restrição de acesso público, por decisão discricionária da autoridade que a produziu ou custodiou.",
+   "coletada na fonte, com o máximo de detalhamento possível, sem modificações."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 4º, III, define informação sigilosa como 'aquela submetida temporariamente à restrição de acesso público em razão de sua imprescindibilidade para a segurança da sociedade e do Estado'. A traz o conceito de informação pessoal (art. 4º, IV). C erra porque a restrição é temporária e fundada na segurança da sociedade e do Estado, não permanente nem discricionária. D traz o conceito de primariedade (art. 4º, IX). Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 4º",
+    "trecho": "informação sigilosa: aquela submetida temporariamente à restrição de acesso público em razão de sua imprescindibilidade"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 4º",
+    "trecho": "informação pessoal: aquela relacionada à pessoa natural identificada ou identificável"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 4º",
+    "trecho": "primariedade: qualidade da informação coletada na fonte, com o máximo de detalhamento possível, sem modificações"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 4º",
+    "termo": "permanentemente"
+   },
+   {
+    "lei": "l12527",
+    "artigo": "Art. 4º",
+    "termo": "discricionária"
+   }
+  ]
+ },
+ {
+  "id": "direito07-05",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Relacione as qualidades da informação, conforme definidas na Lei nº 12.527/2011 (Lei de Acesso à Informação), às suas descrições.\n1. Disponibilidade.\n2. Autenticidade.\n3. Integridade.\n4. Primariedade.\n( ) Qualidade da informação não modificada, inclusive quanto à origem, trânsito e destino.\n( ) Qualidade da informação coletada na fonte, com o máximo de detalhamento possível, sem modificações.\n( ) Qualidade da informação que pode ser conhecida e utilizada por indivíduos, equipamentos ou sistemas autorizados.\n( ) Qualidade da informação que tenha sido produzida, expedida, recebida ou modificada por determinado indivíduo, equipamento ou sistema.\nA sequência correta, de cima para baixo, é",
+  "options": [
+   "3, 4, 2, 1.",
+   "4, 3, 1, 2.",
+   "3, 4, 1, 2.",
+   "1, 4, 3, 2."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Pelo art. 4º: integridade (VIII) é a qualidade da informação não modificada, inclusive quanto à origem, trânsito e destino (3); primariedade (IX) é a da informação coletada na fonte, com o máximo de detalhamento, sem modificações (4); disponibilidade (VI) é a da informação que pode ser conhecida e utilizada por autorizados (1); autenticidade (VII) é a da informação produzida, expedida, recebida ou modificada por determinado indivíduo, equipamento ou sistema (2). A troca disponibilidade e autenticidade. B troca integridade e primariedade. D troca integridade e disponibilidade. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 4º",
+    "trecho": "integridade: qualidade da informação não modificada, inclusive quanto à origem, trânsito e destino"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 4º",
+    "trecho": "primariedade: qualidade da informação coletada na fonte, com o máximo de detalhamento possível, sem modificações"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 4º",
+    "trecho": "disponibilidade: qualidade da informação que pode ser conhecida e utilizada por indivíduos, equipamentos ou sistemas autorizados"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 4º",
+    "trecho": "autenticidade: qualidade da informação que tenha sido produzida, expedida, recebida ou modificada por determinado indivíduo"
+   }
+  ],
+  "ausentes": []
+ },
+ {
+  "id": "direito07-06",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas a seguir, segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação).\nI. É dever do Estado garantir o direito de acesso à informação, que será franqueada mediante procedimentos objetivos e ágeis, de forma transparente, clara e em linguagem de fácil compreensão.\nII. Cabe aos órgãos e entidades do poder público assegurar a proteção da informação, garantindo-se sua disponibilidade, autenticidade e integridade.\nIII. Cabe aos órgãos e entidades do poder público assegurar a gestão sigilosa da informação, cuja divulgação depende sempre de requerimento do interessado.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I reproduz o art. 5º ('É dever do Estado garantir o direito de acesso à informação...'). II reproduz o art. 6º, II. III está errada: o art. 6º, I, impõe a 'gestão transparente da informação, propiciando amplo acesso a ela e sua divulgação', e o art. 3º, II, prevê divulgação independentemente de solicitações. Por isso B, C e D, que incluem a III, erram. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 5º",
+    "trecho": "É dever do Estado garantir o direito de acesso à informação, que será franqueada, mediante procedimentos objetivos e ágeis"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 6º",
+    "trecho": "proteção da informação, garantindo-se sua disponibilidade, autenticidade e integridade"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 6º",
+    "trecho": "gestão transparente da informação, propiciando amplo acesso a ela e sua divulgação"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 6º",
+    "termo": "gestão sigilosa"
+   }
+  ]
+ },
+ {
+  "id": "direito07-07",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Ana pediu à Prefeitura cópia de um processo administrativo. Apenas algumas folhas do processo contêm informação classificada como sigilosa; as demais não têm restrição. Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), nesse caso,",
+  "options": [
+   "o pedido deve ser integralmente negado, pois basta que parte do processo seja sigilosa para restringir o acesso ao todo.",
+   "deve ser concedido acesso integral ao processo, inclusive à parte sigilosa, mediante assinatura de termo de responsabilidade.",
+   "o órgão deve aguardar o término do prazo de sigilo para, então, fornecer a cópia integral do processo.",
+   "deve ser assegurado o acesso à parte não sigilosa, por meio de certidão, extrato ou cópia com ocultação da parte sob sigilo."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 7º, § 2º, dispõe: 'Quando não for autorizado acesso integral à informação por ser ela parcialmente sigilosa, é assegurado o acesso à parte não sigilosa por meio de certidão, extrato ou cópia com ocultação da parte sob sigilo'. A nega o que a lei assegura. B entrega a parte sigilosa, cuja proteção a lei exige (art. 6º, III). C adia sem base legal o acesso à parte não sigilosa. Modelo: Câmara de Mariana/MG · Técnico em Segurança do Trabalho · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico em Segurança do Trabalho",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 7º",
+    "trecho": "é assegurado o acesso à parte não sigilosa por meio de certidão, extrato ou cópia com ocultação da parte sob sigilo"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 7º",
+    "termo": "termo de responsabilidade"
+   }
+  ]
+ },
+ {
+  "id": "direito07-08",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Sobre o direito de acesso à informação, analise as afirmativas a seguir, segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação).\nI. O direito de acesso aos documentos utilizados como fundamento da tomada de decisão e do ato administrativo será assegurado com a edição do ato decisório respectivo.\nII. Informado do extravio da informação solicitada, poderá o interessado requerer à autoridade competente a imediata abertura de sindicância para apurar o desaparecimento da documentação.\nIII. Verificado o extravio, o responsável pela guarda da informação extraviada terá o prazo de 30 (trinta) dias para justificar o fato e indicar testemunhas.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I reproduz o art. 7º, § 3º. II reproduz o art. 7º, § 5º. III está errada: o § 6º dá ao responsável pela guarda 'o prazo de 10 (dez) dias' para justificar o fato e indicar testemunhas, e não 30. A omite a II; C e D incluem a III. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 7º",
+    "trecho": "será assegurado com a edição do ato decisório respectivo"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 7º",
+    "trecho": "poderá o interessado requerer à autoridade competente a imediata abertura de sindicância"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 7º",
+    "trecho": "deverá, no prazo de 10 (dez) dias, justificar o fato e indicar testemunhas que comprovem sua alegação"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 7º",
+    "termo": "30 (trinta)"
+   }
+  ]
+ },
+ {
+  "id": "direito07-09",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Sobre a divulgação de informações pelos órgãos e entidades públicas (transparência ativa), assinale a afirmativa correta, segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação).",
+  "options": [
+   "É dever dos órgãos e entidades públicas promover, independentemente de requerimentos, a divulgação em local de fácil acesso de informações de interesse coletivo ou geral por eles produzidas ou custodiadas.",
+   "A divulgação de informações de interesse coletivo depende de requerimento de qualquer interessado, após o qual o órgão deve publicá-las em seu sítio oficial no prazo legal.",
+   "A divulgação em sítios oficiais da rede mundial de computadores é facultativa, cabendo a cada órgão escolher livremente o meio que julgar adequado.",
+   "O dever de divulgação abrange apenas as informações produzidas pelo próprio órgão, excluídas aquelas que ele somente custodia."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 8º, caput, impõe aos órgãos e entidades públicas o dever de promover, 'independentemente de requerimentos', a divulgação de informações de interesse coletivo ou geral 'por eles produzidas ou custodiadas'. B condiciona a divulgação a requerimento. C contraria o § 2º, que torna 'obrigatória a divulgação em sítios oficiais da rede mundial de computadores (internet)' (ressalvado o § 4º). D exclui as informações custodiadas, que o caput inclui. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "trecho": "É dever dos órgãos e entidades públicas promover, independentemente de requerimentos, a divulgação em local de fácil acesso"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "trecho": "de informações de interesse coletivo ou geral por eles produzidas ou custodiadas"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "trecho": "sendo obrigatória a divulgação em sítios oficiais da rede mundial de computadores (internet)"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "termo": "facultativa"
+   }
+  ]
+ },
+ {
+  "id": "direito07-10",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Na divulgação de informações de interesse coletivo ou geral pelos órgãos e entidades públicas, a Lei nº 12.527/2011 (Lei de Acesso à Informação) exige que constem, no mínimo, os itens a seguir, EXCETO:",
+  "options": [
+   "registros de quaisquer repasses ou transferências de recursos financeiros.",
+   "registros das despesas.",
+   "relação nominal dos cidadãos que apresentaram pedidos de acesso à informação.",
+   "respostas a perguntas mais frequentes da sociedade."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 8º, § 1º, lista o conteúdo mínimo: competências e estrutura organizacional (I), 'registros de quaisquer repasses ou transferências de recursos financeiros' (II), 'registros das despesas' (III), licitações e contratos (IV), acompanhamento de programas, ações, projetos e obras (V) e 'respostas a perguntas mais frequentes da sociedade' (VI). A relação nominal dos requerentes não está na lista, por isso C é a resposta. A, B e D constam do § 1º. Modelo: Câmara de Mariana/MG · Técnico em Segurança do Trabalho · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico em Segurança do Trabalho",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "trecho": "registros de quaisquer repasses ou transferências de recursos financeiros"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "trecho": "registros das despesas"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "trecho": "respostas a perguntas mais frequentes da sociedade"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "termo": "nominal"
+   },
+   {
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "termo": "cidadãos"
+   }
+  ]
+ },
+ {
+  "id": "direito07-11",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Um Município com população de 8.000 habitantes não mantém sítio oficial na internet. Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), esse Município",
+  "options": [
+   "está dispensado de toda forma de transparência ativa, cabendo-lhe apenas responder aos pedidos de acesso que receber.",
+   "está dispensado da divulgação obrigatória na internet, mantida a obrigação de divulgar, em tempo real, informações relativas à execução orçamentária e financeira.",
+   "não tem dispensa alguma, pois a dispensa de divulgação na internet alcança apenas Municípios de até 5.000 habitantes.",
+   "não tem dispensa alguma, pois a lei obriga todos os Municípios, sem exceção, a divulgar suas informações em sítio oficial na internet."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 8º, § 4º, dispensa 'Os Municípios com população de até 10.000 (dez mil) habitantes' da divulgação obrigatória na internet, 'mantida a obrigatoriedade de divulgação, em tempo real, de informações relativas à execução orçamentária e financeira', nos termos do art. 73-B da LC 101/2000. A ignora essa obrigação mantida. C inventa o corte de 5.000 habitantes. D nega a dispensa que o § 4º prevê. Modelo: Câmara de Mariana/MG · Técnico em Segurança do Trabalho · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico em Segurança do Trabalho",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "trecho": "Os Municípios com população de até 10.000 (dez mil) habitantes ficam dispensados da divulgação obrigatória na internet"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "trecho": "mantida a obrigatoriedade de divulgação, em tempo real, de informações relativas à execução orçamentária e financeira"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "termo": "5.000"
+   }
+  ]
+ },
+ {
+  "id": "direito07-12",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Os sítios oficiais em que os órgãos e entidades públicas divulgam informações devem atender, na forma de regulamento, a requisitos previstos na Lei nº 12.527/2011 (Lei de Acesso à Informação). Sobre esses requisitos, analise as afirmativas a seguir.\nI. Conter ferramenta de pesquisa de conteúdo que permita o acesso à informação de forma objetiva, transparente, clara e em linguagem de fácil compreensão.\nII. Possibilitar a gravação de relatórios em diversos formatos eletrônicos, inclusive abertos e não proprietários.\nIII. Adotar as medidas necessárias para garantir a acessibilidade de conteúdo para pessoas com deficiência.\nIV. Impedir o acesso automatizado por sistemas externos, para garantir a integridade das informações disponíveis.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "I, II e III, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I, II e III reproduzem o art. 8º, § 3º, I, II e VIII. IV está errada: o inciso III do mesmo parágrafo exige 'possibilitar o acesso automatizado por sistemas externos em formatos abertos, estruturados e legíveis por máquina'. A omite a III; B e C incluem a IV. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "trecho": "conter ferramenta de pesquisa de conteúdo que permita o acesso à informação de forma objetiva"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "trecho": "possibilitar a gravação de relatórios em diversos formatos eletrônicos, inclusive abertos e não proprietários"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "trecho": "adotar as medidas necessárias para garantir a acessibilidade de conteúdo para pessoas com deficiência"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "trecho": "possibilitar o acesso automatizado por sistemas externos em formatos abertos, estruturados e legíveis por máquina"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 8º",
+    "termo": "Impedir"
+   }
+  ]
+ },
+ {
+  "id": "direito07-13",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Quanto à forma do pedido de acesso a informações, a Lei nº 12.527/2011 (Lei de Acesso à Informação) estabelece que o pedido",
+  "options": [
+   "dispensa a identificação do requerente, bastando a especificação da informação requerida.",
+   "deve ser apresentado pessoalmente, em formulário próprio do órgão, sob pena de não ser conhecido.",
+   "pode ser apresentado por qualquer meio legítimo e deve conter a identificação do requerente e a especificação da informação requerida.",
+   "deve ser instruído com cópia autenticada de documento de identidade e comprovante de residência do requerente."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 10, caput, permite a qualquer interessado apresentar o pedido 'por qualquer meio legítimo, devendo o pedido conter a identificação do requerente e a especificação da informação requerida'. A dispensa a identificação, que a lei exige. B restringe o meio, e o § 2º ainda manda viabilizar pedidos pelos sítios oficiais. D cria exigências documentais, e o § 1º proíbe que a identificação contenha 'exigências que inviabilizem a solicitação'. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 10",
+    "trecho": "por qualquer meio legítimo, devendo o pedido conter a identificação do requerente e a especificação da informação requerida"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 10",
+    "trecho": "a identificação do requerente não pode conter exigências que inviabilizem a solicitação"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 10",
+    "termo": "autenticada"
+   },
+   {
+    "lei": "l12527",
+    "artigo": "Art. 10",
+    "termo": "formulário"
+   }
+  ]
+ },
+ {
+  "id": "direito07-14",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Carlos apresentou à Câmara Municipal pedido de acesso a uma informação que não estava disponível para acesso imediato. Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), o órgão deverá responder",
+  "options": [
+   "em prazo não superior a 20 dias, prorrogável por mais 10 dias mediante justificativa expressa, da qual Carlos será cientificado.",
+   "em prazo não superior a 30 dias, prorrogável por igual período mediante justificativa expressa, da qual Carlos será cientificado.",
+   "em prazo não superior a 20 dias, prorrogável sucessivamente enquanto houver justificativa expressa para a demora.",
+   "em prazo não superior a 15 dias úteis, improrrogável, sob pena de responsabilização do agente público."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 11 manda conceder o acesso imediato à informação disponível. Não sendo possível, o § 1º fixa 'prazo não superior a 20 (vinte) dias', e o § 2º admite prorrogação 'por mais 10 (dez) dias, mediante justificativa expressa, da qual será cientificado o requerente'. B erra o prazo (30) e a prorrogação (igual período). C admite prorrogações sucessivas, que a lei não prevê. D inventa prazo de 15 dias úteis e veda a prorrogação. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "trecho": "em prazo não superior a 20 (vinte) dias"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "trecho": "poderá ser prorrogado por mais 10 (dez) dias, mediante justificativa expressa, da qual será cientificado o requerente"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "termo": "30 (trinta)"
+   },
+   {
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "termo": "15 (quinze)"
+   },
+   {
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "termo": "sucessivamente"
+   }
+  ]
+ },
+ {
+  "id": "direito07-15",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Uma Secretaria Municipal recebeu pedido de acesso a uma informação que não possui, mas sabe que ela está em poder de outro órgão do Município. Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), a Secretaria deverá",
+  "options": [
+   "arquivar o pedido, pois o órgão só responde por informações que ele próprio produziu.",
+   "devolver o pedido ao requerente, que deverá apresentar nova solicitação ao órgão competente, sendo vedada a remessa.",
+   "considerar o pedido indeferido e abrir ao requerente o prazo de recurso à autoridade hierarquicamente superior.",
+   "comunicar que não possui a informação e indicar o órgão que a detém, ou remeter-lhe o requerimento, cientificando o interessado."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 11, § 1º, III, manda o órgão 'comunicar que não possui a informação, indicar, se for do seu conhecimento, o órgão ou a entidade que a detém, ou, ainda, remeter o requerimento a esse órgão ou entidade, cientificando o interessado da remessa'. A e C dão solução que a lei não prevê (arquivamento e indeferimento). B veda a remessa que o inciso III autoriza expressamente. Modelo: Câmara de Mariana/MG · Técnico em Segurança do Trabalho · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico em Segurança do Trabalho",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "trecho": "comunicar que não possui a informação, indicar, se for do seu conhecimento, o órgão ou a entidade que a detém"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "trecho": "remeter o requerimento a esse órgão ou entidade, cientificando o interessado da remessa de seu pedido de informação"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "termo": "arquivar"
+   }
+  ]
+ },
+ {
+  "id": "direito07-16",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "A Câmara Municipal negou a um cidadão o acesso a uma informação por se tratar de informação parcialmente sigilosa. Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), nesse caso,",
+  "options": [
+   "a negativa dispensa fundamentação, pois a natureza sigilosa da informação já justifica, por si só, a recusa.",
+   "o requerente deverá ser informado sobre a possibilidade de recurso, prazos e condições para sua interposição, e ser-lhe indicada a autoridade competente.",
+   "a decisão é irrecorrível na esfera administrativa, pois a classificação de sigilo não pode ser revista a pedido do interessado.",
+   "o requerente somente poderá impugnar a negativa perante o Poder Judiciário, já que a lei não prevê recurso administrativo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 11, § 4º, determina que, quando não for autorizado o acesso por se tratar de informação total ou parcialmente sigilosa, 'o requerente deverá ser informado sobre a possibilidade de recurso, prazos e condições para sua interposição, devendo, ainda, ser-lhe indicada a autoridade competente para sua apreciação'. A erra porque o órgão deve indicar 'as razões de fato ou de direito da recusa' (art. 11, § 1º, II). C e D negam o recurso administrativo previsto no art. 15. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "trecho": "o requerente deverá ser informado sobre a possibilidade de recurso, prazos e condições para sua interposição"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "trecho": "indicar as razões de fato ou de direito da recusa, total ou parcial, do acesso pretendido"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 15",
+    "trecho": "poderá o interessado interpor recurso contra a decisão"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "termo": "irrecorrível"
+   },
+   {
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "termo": "Judiciário"
+   }
+  ]
+ },
+ {
+  "id": "direito07-17",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Sobre os custos do atendimento a pedidos de acesso à informação, assinale a afirmativa correta, segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação).",
+  "options": [
+   "O serviço de busca e de fornecimento é remunerado por taxa fixada pelo órgão, conforme o volume de documentos pesquisados.",
+   "O serviço de busca e de fornecimento é gratuito, podendo ser cobrado exclusivamente o valor necessário ao ressarcimento dos custos quando houver reprodução de documentos.",
+   "O serviço é sempre gratuito, inclusive a reprodução de documentos, cujo custo não pode ser cobrado do requerente em nenhuma hipótese.",
+   "O órgão pode cobrar o ressarcimento dos custos de reprodução, e a isenção alcança apenas os servidores públicos do próprio órgão."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 12 diz que 'O serviço de busca e de fornecimento de informação é gratuito'. O § 1º permite cobrar 'exclusivamente o valor necessário ao ressarcimento dos custos dos serviços e dos materiais utilizados' quando houver reprodução de documentos. O § 2º isenta quem não puder pagar sem prejuízo do sustento próprio ou da família. A inventa taxa de pesquisa. C nega a cobrança do custo de reprodução, que o § 1º admite. D restringe a isenção, que alcança quem declara não ter condições de pagar. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 12",
+    "trecho": "O serviço de busca e de fornecimento de informação é gratuito"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 12",
+    "trecho": "poderá cobrar exclusivamente o valor necessário ao ressarcimento dos custos dos serviços e dos materiais utilizados"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 12",
+    "trecho": "aquele cuja situação econômica não lhe permita fazê-lo sem prejuízo do sustento próprio ou da família"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 12",
+    "termo": "taxa"
+   }
+  ]
+ },
+ {
+  "id": "direito07-18",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "No âmbito do Poder Executivo Federal, sobre o recurso contra a negativa de acesso à informação, analise as afirmativas a seguir, segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação).\nI. Negado o acesso a informação não classificada como sigilosa, o requerente poderá recorrer à Controladoria-Geral da União, que deliberará no prazo de 5 (cinco) dias.\nII. O recurso à Controladoria-Geral da União somente poderá ser dirigido depois de submetido à apreciação de pelo menos uma autoridade hierarquicamente superior àquela que exarou a decisão impugnada.\nIII. Negado o acesso pela Controladoria-Geral da União, poderá ser interposto recurso ao Tribunal de Contas da União.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I reproduz o art. 16, caput e inciso I. II reproduz o art. 16, § 1º. III está errada: o § 3º prevê recurso 'à Comissão Mista de Reavaliação de Informações, a que se refere o art. 35', e não ao Tribunal de Contas da União. A omite a II; B e D incluem a III. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 16",
+    "trecho": "o requerente poderá recorrer à Controladoria-Geral da União, que deliberará no prazo de 5 (cinco) dias se"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 16",
+    "trecho": "o acesso à informação não classificada como sigilosa for negado"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 16",
+    "trecho": "depois de submetido à apreciação de pelo menos uma autoridade hierarquicamente superior"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 16",
+    "trecho": "poderá ser interposto recurso à Comissão Mista de Reavaliação de Informações"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 16",
+    "termo": "Tribunal de Contas"
+   }
+  ]
+ },
+ {
+  "id": "direito07-19",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Acerca das restrições de acesso à informação, assinale a afirmativa correta, segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação).",
+  "options": [
+   "Pode ser negado o acesso à informação necessária à tutela judicial de direitos fundamentais, desde que ela esteja classificada como reservada.",
+   "As informações sobre condutas que impliquem violação dos direitos humanos praticada por agentes públicos podem ser classificadas como ultrassecretas.",
+   "A Lei de Acesso à Informação revogou as demais hipóteses legais de sigilo e de segredo de justiça previstas na legislação.",
+   "Não poderá ser negado acesso à informação necessária à tutela judicial ou administrativa de direitos fundamentais."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 21, caput, dispõe: 'Não poderá ser negado acesso à informação necessária à tutela judicial ou administrativa de direitos fundamentais'. A contraria esse caput. B contraria o parágrafo único, segundo o qual tais informações 'não poderão ser objeto de restrição de acesso'. C contraria o art. 22: a lei 'não exclui as demais hipóteses legais de sigilo e de segredo de justiça'. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 21",
+    "trecho": "Não poderá ser negado acesso à informação necessária à tutela judicial ou administrativa de direitos fundamentais"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 21",
+    "trecho": "não poderão ser objeto de restrição de acesso"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 22",
+    "trecho": "não exclui as demais hipóteses legais de sigilo e de segredo de justiça"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 21",
+    "termo": "ultrassecreta"
+   }
+  ]
+ },
+ {
+  "id": "direito07-20",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), a informação em poder dos órgãos e entidades públicas, observado o seu teor e em razão de sua imprescindibilidade à segurança da sociedade ou do Estado, poderá ser classificada nos graus a seguir, com os respectivos prazos máximos de restrição de acesso, EXCETO:",
+  "options": [
+   "sigilosa, por até 10 anos.",
+   "ultrassecreta, por até 25 anos.",
+   "secreta, por até 15 anos.",
+   "reservada, por até 5 anos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 24 admite apenas três graus: 'ultrassecreta, secreta ou reservada', com prazos máximos de 25, 15 e 5 anos (§ 1º, I a III). 'Sigilosa' não é grau: é o gênero, definido no art. 4º, III, como informação submetida temporariamente à restrição de acesso. A lei também não prevê prazo de 10 anos. Por isso A é a resposta; B, C e D trazem graus e prazos corretos. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 24",
+    "trecho": "poderá ser classificada como ultrassecreta, secreta ou reservada"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 24",
+    "trecho": "ultrassecreta: 25 (vinte e cinco) anos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 24",
+    "trecho": "secreta: 15 (quinze) anos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 24",
+    "trecho": "reservada: 5 (cinco) anos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 24",
+    "termo": "sigilosa"
+   },
+   {
+    "lei": "l12527",
+    "artigo": "Art. 24",
+    "termo": "10 (dez)"
+   }
+  ]
+ },
+ {
+  "id": "direito07-21",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Sobre a classificação de informações quanto ao grau de sigilo, analise as afirmativas a seguir, segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação).\nI. As informações que puderem colocar em risco a segurança do Presidente e do Vice-Presidente da República e respectivos cônjuges e filhos(as) serão classificadas como reservadas e ficarão sob sigilo até o término do mandato em exercício ou do último mandato, em caso de reeleição.\nII. Os prazos máximos de restrição de acesso vigoram a partir da data de classificação da informação.\nIII. Transcorrido o prazo de classificação ou consumado o evento que defina o seu termo final, a informação tornar-se-á, automaticamente, de acesso público.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I reproduz o art. 24, § 2º. III reproduz o art. 24, § 4º. II está errada: pelo § 1º, os prazos máximos 'vigoram a partir da data de sua produção', e não da classificação. A omite a III; B e D incluem a II. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 24",
+    "trecho": "serão classificadas como reservadas e ficarão sob sigilo até o término do mandato em exercício ou do último mandato"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 24",
+    "trecho": "vigoram a partir da data de sua produção"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 24",
+    "trecho": "a informação tornar-se-á, automaticamente, de acesso público"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 24",
+    "termo": "data de classificação"
+   }
+  ]
+ },
+ {
+  "id": "direito07-22",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "No arquivo da Câmara Municipal há informações pessoais de um ex-servidor relativas à sua intimidade e vida privada, que não foram objeto de classificação de sigilo. Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), essas informações",
+  "options": [
+   "são de acesso público, pois não foram classificadas em nenhum grau de sigilo pela autoridade competente.",
+   "só terão acesso restrito se forem classificadas como reservadas, caso em que a restrição durará até 5 anos.",
+   "terão acesso restrito pelo prazo máximo de 25 anos, equiparando-se às informações classificadas como ultrassecretas.",
+   "terão acesso restrito, independentemente de classificação de sigilo, pelo prazo máximo de 100 anos a contar da sua data de produção."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 31, § 1º, I, dispõe que as informações pessoais relativas à intimidade, vida privada, honra e imagem 'terão seu acesso restrito, independentemente de classificação de sigilo e pelo prazo máximo de 100 (cem) anos a contar da sua data de produção', a agentes públicos legalmente autorizados e à pessoa a que se referirem. A e B condicionam a proteção à classificação, que a lei dispensa. C troca o prazo de 100 anos pelo de 25, próprio da informação ultrassecreta. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 31",
+    "trecho": "terão seu acesso restrito, independentemente de classificação de sigilo e pelo prazo máximo de 100 (cem) anos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 31",
+    "termo": "25 (vinte e cinco)"
+   },
+   {
+    "lei": "l12527",
+    "artigo": "Art. 31",
+    "termo": "5 (cinco)"
+   }
+  ]
+ },
+ {
+  "id": "direito07-23",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), constituem condutas ilícitas que ensejam responsabilidade do agente público ou militar as listadas a seguir, EXCETO:",
+  "options": [
+   "prorrogar por mais 10 dias, mediante justificativa expressa e com ciência do requerente, o prazo de resposta ao pedido.",
+   "retardar deliberadamente o fornecimento de informação requerida nos termos da lei.",
+   "impor sigilo à informação para obter proveito pessoal ou de terceiro.",
+   "agir com dolo ou má-fé na análise das solicitações de acesso à informação."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A prorrogação por mais 10 dias, com justificativa expressa e ciência do requerente, é expressamente autorizada pelo art. 11, § 2º, e não é conduta ilícita; por isso A é a resposta. B está no art. 32, I ('retardar deliberadamente o seu fornecimento'). C está no inciso V e D, no inciso III. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "trecho": "poderá ser prorrogado por mais 10 (dez) dias, mediante justificativa expressa"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 32",
+    "trecho": "retardar deliberadamente o seu fornecimento"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 32",
+    "trecho": "impor sigilo à informação para obter proveito pessoal ou de terceiro"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 32",
+    "trecho": "agir com dolo ou má-fé na análise das solicitações de acesso à informação"
+   }
+  ],
+  "ausentes": []
+ },
+ {
+  "id": "direito07-24",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Acerca da responsabilização pelas condutas ilícitas previstas na Lei nº 12.527/2011 (Lei de Acesso à Informação), assinale a afirmativa INCORRETA.",
+  "options": [
+   "Atendidos o contraditório, a ampla defesa e o devido processo legal, as condutas serão consideradas infrações administrativas para fins da Lei nº 8.112/1990.",
+   "As infrações administrativas decorrentes dessas condutas serão apenadas, no máximo, com advertência, segundo os critérios da Lei nº 8.112/1990.",
+   "Pelas condutas ilícitas, o agente público ou o militar poderá responder também por improbidade administrativa.",
+   "Para fins dos regulamentos disciplinares das Forças Armadas, as condutas serão transgressões militares médias ou graves, desde que não tipificadas como crime ou contravenção."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 32, § 1º, II, diz que essas infrações administrativas 'deverão ser apenadas, no mínimo, com suspensão'; logo, B é a incorreta. A reproduz o § 1º, caput e II. C reproduz o § 2º ('poderá o militar ou agente público responder, também, por improbidade administrativa'). D reproduz o § 1º, I. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei de Acesso à Informação (Lei 12.527/2011)",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 32",
+    "trecho": "deverão ser apenadas, no mínimo, com suspensão"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 32",
+    "trecho": "poderá o militar ou agente público responder, também, por improbidade administrativa"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 32",
+    "trecho": "transgressões militares médias ou graves"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 32",
+    "trecho": "Atendido o princípio do contraditório, da ampla defesa e do devido processo legal"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 32",
+    "termo": "advertência"
+   },
+   {
+    "lei": "l12527",
+    "artigo": "Art. 32",
+    "termo": "no máximo"
+   }
+  ]
+ }
+]

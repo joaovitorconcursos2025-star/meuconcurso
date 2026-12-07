@@ -1,0 +1,848 @@
+[
+ {
+  "id": "rh07-01",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_1",
+  "tipo": "abcd",
+  "text": "Segundo apostila da Escola Nacional de Administração Pública (Enap) sobre gestão de pessoas, a avaliação de desempenho é um sistema formal de gerenciamento. Quanto ao alcance desse sistema, é correto afirmar que ele",
+  "options": [
+   "restringe-se ao desempenho individual do servidor, já que equipes e unidades são aferidas somente por auditorias externas.",
+   "provê a avaliação da qualidade do desempenho individual e/ou institucional, podendo ter como foco o indivíduo, as equipes, as áreas ou a organização.",
+   "aplica-se apenas à organização como um todo, pois o desempenho de cada servidor só é aferido durante o estágio probatório.",
+   "destina-se apenas aos ocupantes de chefia, cabendo aos demais servidores somente uma autoavaliação anual sem efeitos funcionais."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A apostila da Enap define a avaliação de desempenho como um sistema formal de gerenciamento que provê a avaliação da qualidade do desempenho individual e/ou institucional, e diz que ela pode visar o indivíduo, as equipes, as áreas ou a organização. A erra ao excluir equipes e unidades. C erra ao excluir o servidor e limitar a avaliação individual ao estágio probatório. D erra ao restringir a avaliação às chefias. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Avaliação de desempenho: conceito e alcance",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap, apostila 'Gestão de pessoas: fundamentos e tendências', p. 27",
+    "url": "https://repositorio.enap.gov.br/bitstream/1/2521/1/GPFT%20-%20ApostilaCE.pdf",
+    "regra": "A avaliação de desempenho é 'um sistema formal de gerenciamento que provê a avaliação da qualidade do desempenho individual e/ou institucional' e pode visar o indivíduo, as equipes, as áreas ou a organização."
+   }
+  ]
+ },
+ {
+  "id": "rh07-02",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_1",
+  "tipo": "abcd",
+  "text": "O Decreto nº 7.133/2010 estabelece que a avaliação de desempenho individual deve considerar, no mínimo, determinados fatores. Assinale a alternativa que NÃO apresenta um desses fatores mínimos.",
+  "options": [
+   "Produtividade no trabalho.",
+   "Trabalho em equipe.",
+   "Comprometimento com o trabalho.",
+   "Tempo de serviço no órgão ou entidade."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 4º, § 1º, do Decreto 7.133/2010 lista como fatores mínimos: produtividade no trabalho; conhecimento de métodos e técnicas necessários ao desenvolvimento das atividades; trabalho em equipe; comprometimento com o trabalho; e cumprimento das normas de procedimentos e de conduta. O tempo de serviço não está na lista, porque a avaliação mede o desempenho, e não a antiguidade. A, B e C estão entre os fatores previstos. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Decreto 7.133/2010: fatores da avaliação individual",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 7.133/2010, texto atualizado (Câmara dos Deputados, Legislação Informatizada), art. 4º, § 1º",
+    "url": "https://www2.camara.leg.br/legin/fed/decret/2010/decreto-7133-19-marco-2010-604126-normaatualizada-pe.html",
+    "regra": "Fatores mínimos da avaliação individual: produtividade no trabalho; conhecimento de métodos e técnicas; trabalho em equipe; comprometimento com o trabalho; cumprimento das normas de procedimentos e de conduta. Tempo de serviço não é fator."
+   }
+  ]
+ },
+ {
+  "id": "rh07-03",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_3",
+  "tipo": "abcd",
+  "text": "Segundo Brandão e Bahry, em artigo publicado na Revista do Serviço Público (Enap), as competências humanas ou profissionais são entendidas como",
+  "options": [
+   "combinações sinérgicas de conhecimentos, habilidades e atitudes, expressas pelo desempenho profissional em determinado contexto organizacional.",
+   "o conjunto de títulos e certificados acadêmicos do servidor, considerados independentemente do desempenho que ele apresenta no trabalho.",
+   "a soma dos cargos já ocupados pelo servidor, ponderada pelo tempo de permanência em cada um deles dentro da organização.",
+   "habilidades técnicas isoladas, que devem ser avaliadas sem relação com as atitudes e com o contexto em que o trabalho é feito."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Brandão e Bahry (p. 180) definem as competências humanas como combinações sinérgicas de conhecimentos, habilidades e atitudes, expressas pelo desempenho profissional dentro de um contexto organizacional; o desempenho é a expressão dessas competências. B erra ao reduzir a competência a títulos, sem ligação com o desempenho. C confunde competência com histórico funcional. D separa a habilidade das atitudes e do contexto, o contrário da ideia de combinação sinérgica. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Gestão por competências: conceito de competência",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "BRANDÃO, H. P.; BAHRY, C. P. Gestão por competências: métodos e técnicas para mapeamento de competências. Revista do Serviço Público (Enap), v. 56, n. 2, 2005, p. 180",
+    "url": "https://repositorio.enap.gov.br/bitstream/1/1504/1/2005%20Vol.56,n.2%20Brand%C3%A3o%20e%20Bahry.pdf",
+    "regra": "Competências humanas ou profissionais são combinações sinérgicas de conhecimentos, habilidades e atitudes, expressas pelo desempenho profissional em determinado contexto organizacional."
+   }
+  ]
+ },
+ {
+  "id": "rh07-04",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_2",
+  "tipo": "abcd",
+  "text": "No Modelo de Gestão do Conhecimento para a Administração Pública Brasileira, divulgado pelo Instituto de Pesquisa Econômica Aplicada (Ipea), o processo de gestão do conhecimento é formado pelas atividades de",
+  "options": [
+   "planejar, organizar, dirigir, controlar e avaliar o conhecimento.",
+   "socializar, externalizar, combinar, internalizar e arquivar o conhecimento.",
+   "identificar, criar, armazenar, compartilhar e aplicar o conhecimento.",
+   "recrutar, selecionar, treinar, avaliar e recompensar o conhecimento."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. No modelo do Ipea, o processo de gestão do conhecimento tem cinco atividades: identificar, criar, armazenar, compartilhar e aplicar. A traz as funções clássicas da administração. B mistura os modos de conversão de Nonaka e Takeuchi com 'arquivar', e esses modos não são as etapas do processo no modelo do Ipea. D traz subsistemas de gestão de pessoas. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Gestão do conhecimento: processo (modelo Ipea)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Ipea, Observatório: Modelo de Gestão do Conhecimento para a Administração Pública Brasileira (Batista, 2012)",
+    "url": "https://www.ipea.gov.br/observatorio/estudos-e-pesquisas/119-modelo-de-gestao-do-conhecimento-para-a-administracao-publica-brasileira",
+    "regra": "Um dos componentes do modelo é o processo de GC: identificar, criar, armazenar, compartilhar e aplicar."
+   }
+  ]
+ },
+ {
+  "id": "rh07-05",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_5",
+  "tipo": "abcd",
+  "text": "Segundo o Decreto nº 7.133/2010, as gratificações de desempenho por ele regulamentadas são pagas conforme uma pontuação por servidor. Quanto aos limites dessa pontuação, é correto afirmar que",
+  "options": [
+   "até 80 pontos decorrem da avaliação individual e até 20 da institucional, com mínimo de 30 e máximo de 100 pontos.",
+   "até 50 pontos decorrem da avaliação individual e até 50 da institucional, com mínimo de 20 e máximo de 100 pontos.",
+   "até 20 pontos decorrem da avaliação individual e até 80 da institucional, com mínimo de 30 e máximo de 100 pontos.",
+   "até 20 pontos decorrem da avaliação individual e até 80 da institucional, com mínimo de 50 e máximo de 100 pontos."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 8º do Decreto 7.133/2010 fixa o limite máximo de cem pontos e o mínimo de trinta pontos por servidor: até vinte pontos vêm da avaliação individual (inciso I) e até oitenta, da institucional (inciso II). A inverte os pesos. B traz divisão e mínimo que o decreto não prevê. D acerta a divisão, mas erra o mínimo (30, e não 50). Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Decreto 7.133/2010: pontuação individual e institucional",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 7.133/2010, texto atualizado (Câmara dos Deputados, Legislação Informatizada), art. 8º",
+    "url": "https://www2.camara.leg.br/legin/fed/decret/2010/decreto-7133-19-marco-2010-604126-normaatualizada-pe.html",
+    "regra": "Limite máximo de cem pontos e mínimo de trinta pontos por servidor; até vinte pontos da avaliação individual e até oitenta pontos da avaliação institucional."
+   }
+  ]
+ },
+ {
+  "id": "rh07-06",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_4",
+  "tipo": "abcd",
+  "text": "Apostila da Enap sobre gestão de pessoas descreve a evolução da área em três estágios. O estágio que representou sensível avanço quanto ao elemento humano e aos processos de trabalho, com análise sistêmica da organização, e que se situa entre o primeiro e o terceiro estágio, é o da",
+  "options": [
+   "administração de recursos humanos.",
+   "administração de pessoal.",
+   "gestão de pessoas.",
+   "gestão do conhecimento."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A apostila (p. 13) apresenta três estágios: administração de pessoal (rotinas de folha de pagamento, registros, assentamentos funcionais e controle dos servidores); administração de recursos humanos (sensível avanço quanto ao elemento humano e aos processos de trabalho); e gestão de pessoas (organizações voltadas às pessoas como seu mais valioso componente de capital). B é o primeiro estágio, centrado em rotinas. C é o terceiro. D não é um dos três estágios descritos. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Administração de pessoal × ARH × gestão de pessoas",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap, apostila 'Gestão de pessoas: fundamentos e tendências', p. 13",
+    "url": "https://repositorio.enap.gov.br/bitstream/1/2521/1/GPFT%20-%20ApostilaCE.pdf",
+    "regra": "Três estágios: administração de pessoal (rotinas de folha, registros, assentamentos e controle); administração de recursos humanos (sensível avanço quanto ao elemento humano e nos processos de trabalho); gestão de pessoas (pessoas como o mais valioso componente de capital)."
+   }
+  ]
+ },
+ {
+  "id": "rh07-07",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_1",
+  "tipo": "abcd",
+  "text": "Em um órgão que adota o modelo do Decreto nº 7.133/2010, a chefia verificou, na metade do ciclo de avaliação, que uma das metas globais se tornou inalcançável, porque o sistema informatizado usado pela equipe ficou fora do ar por vários meses, fato que ninguém poderia prever. Considerando o decreto, a conduta adequada é",
+  "options": [
+   "manter a meta sem alteração e atribuir a pontuação mínima a toda a equipe, pois as metas fixadas no início do ciclo não podem ser modificadas.",
+   "suspender a avaliação do ciclo e conceder a pontuação máxima a todos os servidores, para compensar o problema do sistema.",
+   "aguardar a apuração final para discutir o problema, pois o decreto não prevê acompanhamento nem ajustes durante o ciclo.",
+   "usar a avaliação parcial dos resultados para os ajustes necessários, já que as metas globais podem ser revistas diante de fatores supervenientes."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 5º, § 2º, do Decreto 7.133/2010 diz que as metas globais podem ser revistas a qualquer tempo na hipótese de superveniência de fatores que influenciem significativa e diretamente sua consecução. O art. 10, § 1º, IV, prevê a avaliação parcial dos resultados para fins de ajustes necessários. A erra porque a meta pode ser revista. B cria uma solução que o decreto não prevê. C ignora as etapas de acompanhamento e de avaliação parcial (art. 10, § 1º, III e IV). Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Gestão de desempenho: revisão de metas e avaliação parcial",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 7.133/2010, texto atualizado (Câmara dos Deputados, Legislação Informatizada), art. 5º, § 2º, e art. 10, § 1º, IV",
+    "url": "https://www2.camara.leg.br/legin/fed/decret/2010/decreto-7133-19-marco-2010-604126-normaatualizada-pe.html",
+    "regra": "As metas globais são fixadas anualmente e podem ser revistas a qualquer tempo na superveniência de fatores que influenciem sua consecução; o ciclo tem avaliação parcial dos resultados obtidos, para fins de ajustes necessários."
+   }
+  ]
+ },
+ {
+  "id": "rh07-08",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_3",
+  "tipo": "abcd",
+  "text": "Para Brandão e Bahry (Revista do Serviço Público, Enap), a lacuna (gap) de competências é a diferença entre as competências necessárias à estratégia da organização e as que ela já possui. Segundo os autores, se não forem realizadas ações de captação ou de desenvolvimento, essa lacuna tende a",
+  "options": [
+   "diminuir naturalmente, porque a experiência acumulada pelos servidores supre as competências que faltam.",
+   "crescer, entre outros motivos porque as competências internas também podem tornar-se obsoletas.",
+   "permanecer estável, porque as competências já disponíveis não perdem a utilidade com o tempo.",
+   "desaparecer ao final de cada ciclo de avaliação, quando as metas organizacionais são refeitas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Brandão e Bahry (pp. 180-181) afirmam que, sem ações de captação ou desenvolvimento, a lacuna tende a crescer. Uma das razões é que competências internas podem se tornar obsoletas, e por isso o mapeamento deve ser periódico. A e D supõem que a lacuna se resolve sozinha. C nega a obsolescência apontada pelos autores. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Gestão por competências: lacuna (gap)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "BRANDÃO, H. P.; BAHRY, C. P. Gestão por competências: métodos e técnicas para mapeamento de competências. Revista do Serviço Público (Enap), v. 56, n. 2, 2005, pp. 180-181",
+    "url": "https://repositorio.enap.gov.br/bitstream/1/1504/1/2005%20Vol.56,n.2%20Brand%C3%A3o%20e%20Bahry.pdf",
+    "regra": "Sem ações de captação ou desenvolvimento, a lacuna de competências tende a crescer; competências internas podem tornar-se obsoletas, por isso o mapeamento deve ser periódico."
+   }
+  ]
+ },
+ {
+  "id": "rh07-09",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_5",
+  "tipo": "abcd",
+  "text": "Sobre os conceitos definidos no Decreto nº 7.133/2010 para a avaliação de desempenho, analise as afirmativas a seguir.\nI. Ciclo de avaliação é o período de doze meses considerado para a realização da avaliação de desempenho individual e institucional.\nII. Plano de trabalho é o documento em que são registrados os dados referentes a cada etapa do ciclo de avaliação.\nIII. Avaliação de desempenho é o monitoramento esporádico da atuação do servidor, feito apenas no encerramento do ciclo.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta (art. 2º, IV: ciclo de avaliação é o período de doze meses considerado para a avaliação individual e institucional). II está correta (art. 2º, V: plano de trabalho é o documento em que são registrados os dados de cada etapa do ciclo). III está errada: o art. 2º, I, define a avaliação de desempenho como monitoramento sistemático e contínuo da atuação individual do servidor e institucional, e não como algo esporádico e só no fim do ciclo. Por isso B, C e D erram. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Decreto 7.133/2010: conceitos",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 7.133/2010, texto atualizado (Câmara dos Deputados, Legislação Informatizada), art. 2º, I, IV e V",
+    "url": "https://www2.camara.leg.br/legin/fed/decret/2010/decreto-7133-19-marco-2010-604126-normaatualizada-pe.html",
+    "regra": "Avaliação de desempenho: monitoramento sistemático e contínuo da atuação individual do servidor e institucional; ciclo de avaliação: período de doze meses; plano de trabalho: documento em que se registram os dados de cada etapa do ciclo."
+   }
+  ]
+ },
+ {
+  "id": "rh07-10",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_2",
+  "tipo": "abcd",
+  "text": "O Modelo de Gestão do Conhecimento para a Administração Pública Brasileira, divulgado pelo Ipea, identifica fatores que viabilizam a gestão do conhecimento na organização. Esses viabilizadores são",
+  "options": [
+   "eficiência, qualidade, efetividade social e legalidade.",
+   "liderança, tecnologia, pessoas e processos.",
+   "identificação, criação, armazenamento e compartilhamento.",
+   "missão, visão, valores e metas institucionais."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. No modelo do Ipea, os viabilizadores da gestão do conhecimento são liderança, tecnologia, pessoas e processos. A lista resultados que a gestão do conhecimento busca (aumentar a eficiência, melhorar a qualidade e a efetividade social, contribuir para a legalidade), e não viabilizadores. C traz etapas do processo de gestão do conhecimento. D traz elementos do planejamento estratégico, que não são os viabilizadores do modelo. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Gestão do conhecimento: viabilizadores (modelo Ipea)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Ipea, Observatório: Modelo de Gestão do Conhecimento para a Administração Pública Brasileira (Batista, 2012)",
+    "url": "https://www.ipea.gov.br/observatorio/estudos-e-pesquisas/119-modelo-de-gestao-do-conhecimento-para-a-administracao-publica-brasileira",
+    "regra": "Componentes do modelo: viabilizadores (liderança, tecnologia, pessoas e processos) e processo de GC (identificar, criar, armazenar, compartilhar e aplicar)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Ipea, apresentação 'Referenciais de implantação de gestão do conhecimento na Administração Pública: modelo Ipea' (slide 5)",
+    "url": "https://repositorio.ipea.gov.br/bitstream/11058/1239/1/Apresenta%c3%a7%c3%a3o_Referenciais_de_implanta%c3%a7%c3%a3o_de_gest%c3%a3o_do_conhecimento_na_Administra%c3%a7%c3%a3o_P%c3%bablica-modelo_Ipea.pdf",
+    "regra": "A GC na administração pública é um método integrado de criar, compartilhar e aplicar o conhecimento para aumentar a eficiência, melhorar a qualidade e a efetividade social e contribuir para a legalidade."
+   }
+  ]
+ },
+ {
+  "id": "rh07-11",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_3",
+  "tipo": "abcd",
+  "text": "Ao mapear competências, a área de gestão de pessoas de uma Câmara Municipal precisa descrevê-las segundo as orientações de Brandão e Bahry (Revista do Serviço Público, Enap). Assinale a descrição de competência elaborada de forma adequada.",
+  "options": [
+   "Saber a legislação de pessoal.",
+   "Pensar estrategicamente e acreditar na missão da Câmara.",
+   "Conhecer, compreender, apreciar e valorizar plenamente todas as normas, sistemas e rotinas administrativas da instituição.",
+   "Elaborar pareceres sobre movimentação de pessoal, com base na legislação vigente, dentro dos prazos regimentais."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Segundo os autores (pp. 182-183), a competência deve ser descrita como um comportamento observável: um verbo que expresse ação concreta e um objeto, podendo-se acrescentar condição e critério. Devem ser evitados descrições longas, ambiguidades, duplicidades, abstrações e verbos que não expressam ação observável, como saber, apreciar, acreditar e pensar. D traz verbo de ação (elaborar), objeto (pareceres), condição (com base na legislação) e critério (dentro dos prazos). A usa 'saber'. B usa 'pensar' e 'acreditar'. C é longa, abstrata e cheia de verbos não observáveis. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Gestão por competências: descrição de competências",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "BRANDÃO, H. P.; BAHRY, C. P. Gestão por competências: métodos e técnicas para mapeamento de competências. Revista do Serviço Público (Enap), v. 56, n. 2, 2005, pp. 182-183",
+    "url": "https://repositorio.enap.gov.br/bitstream/1/1504/1/2005%20Vol.56,n.2%20Brand%C3%A3o%20e%20Bahry.pdf",
+    "regra": "A competência é descrita com verbo de ação e objeto, podendo incluir condição e critério; evitar descrições longas, ambiguidades, duplicidades, abstrações e verbos que não expressem ação observável (saber, apreciar, acreditar, pensar)."
+   }
+  ]
+ },
+ {
+  "id": "rh07-12",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_5",
+  "tipo": "abcd",
+  "text": "Segundo o Decreto nº 7.133/2010, a avaliação individual de servidor que não ocupa cargo em comissão nem função de confiança considera conceitos atribuídos por diferentes avaliadores, em proporções definidas. Essas proporções são:",
+  "options": [
+   "50% da chefia imediata, 25% do próprio avaliado e 25% da média dos demais integrantes da equipe.",
+   "60% do próprio avaliado, 25% da chefia imediata e 15% da média dos demais integrantes da equipe.",
+   "15% do próprio avaliado, 60% da chefia imediata e 25% da média dos demais integrantes da equipe.",
+   "100% da chefia imediata, pois a participação do próprio avaliado e da equipe não é prevista."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 4º, § 3º, do Decreto 7.133/2010 prevê: 15% para os conceitos atribuídos pelo próprio avaliado, 60% para os da chefia imediata e 25% para a média dos conceitos dos demais integrantes da equipe de trabalho. A e B trocam os percentuais. D nega a autoavaliação e a avaliação pela equipe, que o decreto prevê. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Decreto 7.133/2010: pesos dos avaliadores",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 7.133/2010, texto atualizado (Câmara dos Deputados, Legislação Informatizada), art. 4º, § 3º",
+    "url": "https://www2.camara.leg.br/legin/fed/decret/2010/decreto-7133-19-marco-2010-604126-normaatualizada-pe.html",
+    "regra": "Avaliação individual: quinze por cento do próprio avaliado, sessenta por cento da chefia imediata e vinte e cinco por cento da média dos demais integrantes da equipe de trabalho."
+   }
+  ]
+ },
+ {
+  "id": "rh07-13",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_1",
+  "tipo": "abcd",
+  "text": "Em um órgão que adota o Decreto nº 7.133/2010, a servidora Lúcia obteve, na avaliação de desempenho individual, resultado inferior a cinquenta por cento da pontuação máxima. Segundo o decreto, Lúcia",
+  "options": [
+   "deverá ser exonerada de imediato, pois o resultado demonstra inaptidão para o cargo.",
+   "perderá de forma definitiva o direito à gratificação de desempenho nos ciclos seguintes.",
+   "será transferida compulsoriamente para outro órgão, sem possibilidade de recurso.",
+   "será submetida a processo de capacitação ou de análise da adequação funcional, conforme o caso."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 19 do Decreto 7.133/2010 diz que os servidores com avaliação individual inferior a cinquenta por cento da pontuação máxima serão submetidos a processo de capacitação ou de análise da adequação funcional, conforme o caso. A análise da adequação funcional serve para identificar as causas dos resultados baixos (art. 19, § 2º). A, B e C impõem consequências punitivas que o artigo não prevê. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Gestão de desempenho: baixo desempenho e capacitação",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 7.133/2010, texto atualizado (Câmara dos Deputados, Legislação Informatizada), art. 19",
+    "url": "https://www2.camara.leg.br/legin/fed/decret/2010/decreto-7133-19-marco-2010-604126-normaatualizada-pe.html",
+    "regra": "Servidores com avaliação individual inferior a cinquenta por cento da pontuação máxima são submetidos a processo de capacitação ou de análise da adequação funcional, conforme o caso; a análise busca identificar as causas dos resultados."
+   }
+  ]
+ },
+ {
+  "id": "rh07-14",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_4",
+  "tipo": "abcd",
+  "text": "Apostila da Enap sobre gestão de pessoas apresenta a evolução da área de pessoal nas organizações em três estágios sucessivos. A sequência correta, do mais antigo para o mais recente, é",
+  "options": [
+   "administração de pessoal → administração de recursos humanos → gestão de pessoas.",
+   "administração de recursos humanos → administração de pessoal → gestão de pessoas.",
+   "gestão de pessoas → administração de pessoal → administração de recursos humanos.",
+   "administração de pessoal → gestão de pessoas → administração de recursos humanos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A apostila (p. 13) descreve a evolução em três estágios: primeiro a administração de pessoal (rotinas de folha, registros e controle), depois a administração de recursos humanos (avanço quanto ao elemento humano e aos processos de trabalho) e, por fim, a gestão de pessoas (pessoas como o mais valioso componente de capital). B, C e D alteram essa ordem. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Administração de pessoal × ARH × gestão de pessoas",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap, apostila 'Gestão de pessoas: fundamentos e tendências', p. 13",
+    "url": "https://repositorio.enap.gov.br/bitstream/1/2521/1/GPFT%20-%20ApostilaCE.pdf",
+    "regra": "A evolução é apresentada em três estágios: administração de pessoal, administração de recursos humanos e gestão de pessoas."
+   }
+  ]
+ },
+ {
+  "id": "rh07-15",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_3",
+  "tipo": "abcd",
+  "text": "Para mapear as competências necessárias ao setor de atendimento, a equipe de gestão de pessoas de uma Câmara Municipal reuniu oito servidores com perfis semelhantes em uma entrevista coletiva conduzida por um moderador, que registrou a discussão. Segundo Brandão e Bahry (Revista do Serviço Público, Enap), essa técnica de mapeamento é",
+  "options": [
+   "a análise documental.",
+   "a observação participante.",
+   "o grupo focal.",
+   "o questionário com escala Likert."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Brandão e Bahry (p. 185) descrevem o grupo focal como uma entrevista coletiva com 6 a 12 participantes semelhantes entre si. A análise documental (A) examina documentos da estratégia, sem reunir pessoas. A observação (B) acompanha o desempenho real no trabalho. O questionário (D) é aplicado com escalas, em geral depois de outras técnicas, e não é uma entrevista coletiva. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Gestão por competências: técnicas de mapeamento",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "BRANDÃO, H. P.; BAHRY, C. P. Gestão por competências: métodos e técnicas para mapeamento de competências. Revista do Serviço Público (Enap), v. 56, n. 2, 2005, pp. 183-186",
+    "url": "https://repositorio.enap.gov.br/bitstream/1/1504/1/2005%20Vol.56,n.2%20Brand%C3%A3o%20e%20Bahry.pdf",
+    "regra": "Técnicas de mapeamento: análise documental, entrevista, grupo focal (entrevista coletiva com 6 a 12 participantes semelhantes), observação e questionário."
+   }
+  ]
+ },
+ {
+  "id": "rh07-16",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_2",
+  "tipo": "abcd",
+  "text": "Servidores de diferentes setores de uma Câmara Municipal criaram, por iniciativa própria, um grupo informal que se reúne mensalmente para trocar experiências sobre o uso do processo eletrônico, sem vínculo com a hierarquia. Segundo apostila da Enap sobre gestão de pessoas, essa prática de gestão do conhecimento é denominada",
+  "options": [
+   "comissão de acompanhamento da avaliação.",
+   "comunidade de prática.",
+   "mentoring.",
+   "trilha de aprendizagem."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A apostila da Enap (p. 61) define as comunidades de prática como grupos informais e interdisciplinares de pessoas unidas em torno de um interesse comum. A é um colegiado formal, ligado à avaliação de desempenho. C é a modalidade em que um expert (mentor) acompanha outra pessoa, e não um grupo informal de colegas. D é um caminho de ações de desenvolvimento, e não um grupo de pessoas. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Gestão do conhecimento: comunidades de prática",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap, apostila 'Gestão de pessoas: fundamentos e tendências', p. 61",
+    "url": "https://repositorio.enap.gov.br/bitstream/1/2521/1/GPFT%20-%20ApostilaCE.pdf",
+    "regra": "Comunidades de prática são grupos informais e interdisciplinares de pessoas unidas em torno de um interesse comum; o mentoring é a modalidade em que um expert (mentor) participa do desenvolvimento de outra pessoa."
+   }
+  ]
+ },
+ {
+  "id": "rh07-17",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_5",
+  "tipo": "abcd",
+  "text": "Segundo o Decreto nº 7.133/2010, a Comissão de Acompanhamento da Avaliação de Desempenho (CAD)",
+  "options": [
+   "é composta apenas pelas chefias imediatas dos servidores avaliados, indicadas pelo dirigente máximo do órgão.",
+   "atua somente após a publicação do resultado final, sem participar das demais etapas do ciclo de avaliação.",
+   "é formada por representantes indicados pelo dirigente máximo e por membros indicados pelos servidores.",
+   "pode ser integrada por pessoas sem vínculo efetivo, desde que ocupem cargo em comissão no órgão ou entidade."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 23 do Decreto 7.133/2010 diz que a CAD participa de todas as etapas do ciclo (caput) e é formada por representantes indicados pelo dirigente máximo e por membros indicados pelos servidores (§ 1º). Somente servidores efetivos em exercício no órgão ou entidade podem compor a CAD (§ 4º). A exclui os membros indicados pelos servidores. B contraria o caput. D contraria o § 4º. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Decreto 7.133/2010: Comissão de Acompanhamento (CAD)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 7.133/2010, texto atualizado (Câmara dos Deputados, Legislação Informatizada), art. 23",
+    "url": "https://www2.camara.leg.br/legin/fed/decret/2010/decreto-7133-19-marco-2010-604126-normaatualizada-pe.html",
+    "regra": "A CAD participa de todas as etapas do ciclo; é formada por representantes indicados pelo dirigente máximo e por membros indicados pelos servidores; só servidores efetivos em exercício no órgão podem compô-la; julga em última instância os recursos."
+   }
+  ]
+ },
+ {
+  "id": "rh07-18",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_1",
+  "tipo": "abcd",
+  "text": "Na Câmara Municipal X, muitos servidores resistem à avaliação de desempenho, pois recebem apenas a nota final, sem nenhuma conversa com a chefia. Segundo apostila da Enap sobre gestão de pessoas, uma medida adequada para enfrentar o problema é",
+  "options": [
+   "suprimir a autoavaliação, para que a nota da chefia não seja contestada pelos avaliados.",
+   "divulgar as notas individuais em mural, para estimular a competição entre os servidores.",
+   "substituir a avaliação por um critério apenas quantitativo, como o número de documentos produzidos.",
+   "promover feedback individual, comparando a avaliação com a autoavaliação e definindo as metas do período seguinte."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A apostila (p. 27) descreve o feedback como um diálogo entre chefia e subordinado, em separado, que compara a avaliação com a autoavaliação, alinha expectativas e estabelece as metas do período seguinte. Segundo o texto, isso estreita o relacionamento, estimula a melhoria do desempenho e faz a chefia ser vista como aliada. A elimina a autoavaliação, que é a base dessa comparação. B expõe os servidores, sem diálogo. C troca o diálogo por um critério puramente numérico. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Avaliação de desempenho: feedback",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap, apostila 'Gestão de pessoas: fundamentos e tendências', p. 27",
+    "url": "https://repositorio.enap.gov.br/bitstream/1/2521/1/GPFT%20-%20ApostilaCE.pdf",
+    "regra": "Feedback: diálogo entre chefia e subordinado, em separado, comparando a avaliação com a autoavaliação, alinhando expectativas e estabelecendo as metas do período seguinte; estreita o relacionamento e estimula a melhoria do desempenho."
+   }
+  ]
+ },
+ {
+  "id": "rh07-19",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_3",
+  "tipo": "abcd",
+  "text": "O Decreto nº 9.991/2019, que dispõe sobre a Política Nacional de Desenvolvimento de Pessoas, prevê que a elaboração do Plano de Desenvolvimento de Pessoas (PDP) seja precedida, preferencialmente, por um diagnóstico de competências. Segundo o decreto, esse diagnóstico consiste na",
+  "options": [
+   "identificação do conjunto de conhecimentos, habilidades e condutas necessários ao exercício do cargo ou da função.",
+   "atribuição anual de pontos de produtividade ao servidor, para cálculo da gratificação de desempenho.",
+   "relação dos cursos de pós-graduação concluídos pelos servidores, para fins de progressão na carreira.",
+   "apuração do tempo de serviço de cada servidor, para definir a ordem de participação em capacitações."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 3º, § 3º, do Decreto 9.991/2019 (redação do Decreto 10.506/2020) considera diagnóstico de competências a identificação do conjunto de conhecimentos, habilidades e condutas necessários ao exercício do cargo ou da função. O § 2º diz que a elaboração do PDP deve ser precedida, preferencialmente, desse diagnóstico. B descreve a pontuação de gratificação, que é outro tema. C e D trocam a identificação de competências por títulos e tempo de serviço. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Gestão por competências: diagnóstico (Decreto 9.991/2019)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 9.991/2019 (Planalto), redação dada pelo Decreto 10.506/2020, art. 3º, §§ 2º e 3º",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9991.htm",
+    "regra": "A elaboração do PDP será precedida, preferencialmente, por diagnóstico de competências, que é a identificação do conjunto de conhecimentos, habilidades e condutas necessários ao exercício do cargo ou da função."
+   }
+  ]
+ },
+ {
+  "id": "rh07-20",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_4",
+  "tipo": "abcd",
+  "text": "Sobre a evolução da área de pessoal descrita em apostila da Enap, analise as afirmativas a seguir.\nI. A administração de pessoal concentrava-se em rotinas de geração de folha de pagamento, manutenção de registros, assentamentos funcionais e controle dos servidores.\nII. A administração de recursos humanos representou sensível avanço quanto ao elemento humano e aos processos de trabalho.\nIII. Na gestão de pessoas, as pessoas passam a ser tratadas apenas como custo a controlar, e a área volta a se limitar às rotinas legais.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I e II estão corretas (apostila, p. 13). III está errada: no terceiro estágio, a gestão de pessoas, as organizações se voltam às pessoas como seu mais valioso componente de capital, e não como mero custo, sem voltar às rotinas do primeiro estágio. A omite II. C inclui III. D inclui III. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Administração de pessoal × ARH × gestão de pessoas",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap, apostila 'Gestão de pessoas: fundamentos e tendências', p. 13",
+    "url": "https://repositorio.enap.gov.br/bitstream/1/2521/1/GPFT%20-%20ApostilaCE.pdf",
+    "regra": "Administração de pessoal: rotinas de folha, registros, assentamentos e controle; administração de recursos humanos: sensível avanço quanto ao elemento humano e nos processos de trabalho; gestão de pessoas: organizações voltadas às pessoas como seu mais valioso componente de capital."
+   }
+  ]
+ },
+ {
+  "id": "rh07-21",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_2",
+  "tipo": "abcd",
+  "text": "Segundo o modelo do Ipea para a administração pública brasileira, a gestão do conhecimento na administração pública é",
+  "options": [
+   "um método integrado de criar, compartilhar e aplicar o conhecimento, para aumentar a eficiência, melhorar a qualidade e a efetividade social e contribuir para a legalidade.",
+   "um sistema de arquivamento de documentos oficiais, voltado apenas à guarda dos registros produzidos pelos órgãos públicos, sem relação com a eficiência.",
+   "um programa de treinamento técnico obrigatório, voltado apenas ao cumprimento de cargas horárias mínimas, para fins de progressão dos servidores.",
+   "um conjunto de regras de sigilo, voltado a impedir que o conhecimento dos servidores circule entre os setores e chegue ao cidadão."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A apresentação do Ipea sobre o modelo (slide 5 e seguintes) define a gestão do conhecimento na administração pública como um método integrado de criar, compartilhar e aplicar o conhecimento, para aumentar a eficiência, melhorar a qualidade e a efetividade social e contribuir para a legalidade, com foco no cidadão. B reduz a gestão do conhecimento à guarda de documentos. C reduz a gestão do conhecimento a treinamento obrigatório. D contraria a ideia de compartilhar o conhecimento. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Gestão do conhecimento: conceito (modelo Ipea)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Ipea, apresentação 'Referenciais de implantação de gestão do conhecimento na Administração Pública: modelo Ipea' (slide 5)",
+    "url": "https://repositorio.ipea.gov.br/bitstream/11058/1239/1/Apresenta%c3%a7%c3%a3o_Referenciais_de_implanta%c3%a7%c3%a3o_de_gest%c3%a3o_do_conhecimento_na_Administra%c3%a7%c3%a3o_P%c3%bablica-modelo_Ipea.pdf",
+    "regra": "Gestão do Conhecimento na administração pública é um método integrado de criar, compartilhar e aplicar o conhecimento para aumentar a eficiência, melhorar a qualidade e a efetividade social e contribuir para a legalidade."
+   }
+  ]
+ },
+ {
+  "id": "rh07-22",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_3",
+  "tipo": "abcd",
+  "text": "Brandão e Bahry (Revista do Serviço Público, Enap) apresentam um modelo de gestão por competências como processo contínuo. A sequência de etapas desse modelo, a partir da etapa inicial, é",
+  "options": [
+   "mapeamento de competências → formulação da estratégia → retribuição → captação e desenvolvimento → acompanhamento e avaliação.",
+   "captação e desenvolvimento → acompanhamento e avaliação → formulação da estratégia → mapeamento de competências → retribuição.",
+   "formulação da estratégia → mapeamento de competências → captação e desenvolvimento → acompanhamento e avaliação → retribuição.",
+   "retribuição → acompanhamento e avaliação → mapeamento de competências → formulação da estratégia → captação e desenvolvimento."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. No modelo apresentado pelos autores (pp. 180-182, Figura 1), o processo começa pela formulação da estratégia (missão, visão, objetivos, indicadores e metas). Em seguida vêm o mapeamento das competências, a captação e o desenvolvimento, o acompanhamento e a avaliação e, por fim, a retribuição (reconhecimento e remuneração diferenciados). A, B e D alteram essa ordem: o mapeamento depende da estratégia já formulada, e a retribuição vem depois do acompanhamento e da avaliação. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Gestão por competências: etapas do modelo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "BRANDÃO, H. P.; BAHRY, C. P. Gestão por competências: métodos e técnicas para mapeamento de competências. Revista do Serviço Público (Enap), v. 56, n. 2, 2005, pp. 180-182 (Figura 1)",
+    "url": "https://repositorio.enap.gov.br/bitstream/1/1504/1/2005%20Vol.56,n.2%20Brand%C3%A3o%20e%20Bahry.pdf",
+    "regra": "Etapas do modelo: formulação da estratégia, mapeamento de competências, captação e desenvolvimento, acompanhamento e avaliação, retribuição."
+   }
+  ]
+ },
+ {
+  "id": "rh07-23",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_5",
+  "tipo": "abcd",
+  "text": "Em um órgão que adota o Decreto nº 7.133/2010, o servidor Paulo trabalhou cinco meses na Diretoria Administrativa e, depois, sete meses na Diretoria Legislativa, dentro do mesmo ciclo de avaliação. Segundo o decreto, Paulo será avaliado pela chefia imediata",
+  "options": [
+   "da Diretoria Administrativa, onde iniciou o ciclo de avaliação.",
+   "da Diretoria Legislativa, onde permaneceu por maior tempo.",
+   "de ambas as diretorias, pela média simples das duas avaliações.",
+   "de nenhuma das diretorias, pois a mudança de unidade impede a avaliação no ciclo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 17 do Decreto 7.133/2010 diz que, nesse caso, o servidor será avaliado pela chefia imediata de onde houver permanecido por maior tempo. Paulo ficou sete meses na Diretoria Legislativa, contra cinco na Administrativa. A usa o critério do início do ciclo. C inventa uma média que o artigo não prevê. D nega a avaliação, que o decreto garante pela regra do maior tempo. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Decreto 7.133/2010: servidor que muda de unidade",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 7.133/2010, texto atualizado (Câmara dos Deputados, Legislação Informatizada), art. 17",
+    "url": "https://www2.camara.leg.br/legin/fed/decret/2010/decreto-7133-19-marco-2010-604126-normaatualizada-pe.html",
+    "regra": "O servidor que tiver mudado de unidade no ciclo será avaliado pela chefia imediata de onde houver permanecido por maior tempo."
+   }
+  ]
+ },
+ {
+  "id": "rh07-24",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_421",
+  "subtopicoRef": "ssub_top_421_5",
+  "tipo": "abcd",
+  "text": "Segundo o Decreto nº 7.133/2010, o servidor que discordar do resultado da sua avaliação de desempenho individual poderá apresentar",
+  "options": [
+   "recurso diretamente ao Ministro de Estado, no prazo de trinta dias, contados da publicação do resultado final.",
+   "pedido de reconsideração no prazo de cinco dias, sem direito a recurso posterior.",
+   "recurso à chefia imediata, que o julgará em última instância, no prazo de quinze dias.",
+   "pedido de reconsideração no prazo de dez dias, contados do recebimento de cópia dos dados da avaliação, e recurso no prazo de dez dias."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 22 do Decreto 7.133/2010 prevê o pedido de reconsideração no prazo de dez dias, contados do recebimento de cópia de todos os dados sobre a avaliação (caput), e o recurso também no prazo de dez dias (§ 4º). Quem julga os recursos em última instância é a CAD (art. 23, § 2º). A erra o destinatário e o prazo. B erra o prazo e nega o recurso. C atribui à chefia imediata a decisão final, que cabe à CAD. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Decreto 7.133/2010: reconsideração e recurso",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 7.133/2010, texto atualizado (Câmara dos Deputados, Legislação Informatizada), art. 22 e art. 23, § 2º",
+    "url": "https://www2.camara.leg.br/legin/fed/decret/2010/decreto-7133-19-marco-2010-604126-normaatualizada-pe.html",
+    "regra": "Pedido de reconsideração no prazo de dez dias, contados do recebimento de cópia de todos os dados sobre a avaliação; recurso no prazo de dez dias; a CAD julga os recursos em última instância."
+   }
+  ]
+ }
+]
