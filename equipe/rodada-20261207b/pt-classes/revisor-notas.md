@@ -1,0 +1,46 @@
+# Revisor R4 · pt-classes · fase 1 (às cegas)
+- 01: C (mas = conj. adversativa). Sem dúvida.
+- 02: B (todavia). Sem dúvida.
+- 03: D (interjeição). Sem dúvida.
+- 04: A (concessiva). Sem dúvida.
+- 05: B (tempo/simultaneidade). Sem dúvida.
+- 06: C (finalidade). Sem dúvida.
+- 07: B ("Se" é condicional, não causal). Sem dúvida.
+- 08: D ("Cuidadosamente" é de modo). Sem dúvida.
+- 09: C (advérbio é invariável). Sem dúvida.
+- 10: A ("Certamente" = afirmação; "tão", "bastante", "muito" = intensidade). Sem dúvida.
+- 11: B (I, II, III; IV "ali" é lugar). Dúvida leve: "regularmente" pode ser lido como frequência/tempo por alguns autores, mas a classificação de modo (-mente) é a usual.
+- 12: C (anáfora com "esse"). Sem dúvida.
+- 13: A (esta anuncia / Essa retoma). Dúvida leve: alguns gramáticos admitem "este" para o que acabou de ser dito; pela regra escolar Consulplan, A.
+- 14: D ("foram digitalizados" no plural -> "os anexos"). Sem dúvida.
+- 15: B. Sem dúvida.
+- 16: D (I, II, III; IV é integrante). Sem dúvida.
+- 17: A ("primeiro" numeral ordinal). Sem dúvida relevante.
+- 18: C. Sem dúvida.
+- 19: C (imperativo). Sem dúvida.
+- 20: D. Sem dúvida.
+- 21: A. Sem dúvida.
+- 22: B (III é superlativo relativo, não comparativo). Sem dúvida.
+- 23: D. Sem dúvida.
+- 24: A ("Meus" acompanha; "os seus" substitui o substantivo). Sem dúvida.
+- 25: C ("nada" é invariável). Sem dúvida.
+- 26: B ("primeiro" é ordinal). Sem dúvida.
+- 27: A. Sem dúvida.
+- 28: B (logo conclusivo). Sem dúvida.
+- 29: D (proporção). Sem dúvida.
+- 30: C (III: "Embora" é concessiva). Sem dúvida.
+
+# Fase 2 (conferência)
+- Gabarito às cegas x questoes.json: 30/30 iguais. Nenhuma questão com duas defensáveis ou nenhuma.
+- Conferidor: "30 questões · reprovadas 0 · gabarito A-D [7, 8, 8, 7]".
+- Modelos: 6 URLs, todas cadernos com gabarito pós-recursos listados em equipe/banca/portugues-classes.md (BH TL II, BH Publicitário, Araraquara Ag. Adm. e Téc. Inf., Mariana Advogado, Cotia ASP). Nenhuma explanation cita "gabarito oficial" de prova sem gabarito.
+- Bases (7 URLs abertas por WebFetch em 07/12/2026):
+  - UFS/CODAP Roteiro VI: CONTÉM adversativas, conclusivas (logo), explicativas (porquanto), integrantes (que, se), proporcionais (quanto mais), causais; advérbios de modo (regularmente, melhor), intensidade (muito, bastante, tão), tempo (nunca, tarde), lugar (ali), dúvida, afirmação; indefinidos variáveis/invariáveis; pronome substantivo x adjetivo; numerais (dobro, terço, primeiro ordinal); preposições (até, com); interjeição; relativos. OK.
+  - eduCAPES CAp-UERJ ap. 23 (adverbiais): CONTÉM causal (como), concessiva, condicional, conformativa, final, temporal (enquanto), proporcional, consecutiva. OK.
+  - eduCAPES CAp-UERJ ap. 2 (morfossintaxe): advérbio invariável; interjeição sintaticamente autônoma; artigo acompanha o substantivo; preposição conectivo. OK.
+  - eduCAPES CAp-UERJ ap. 22 (adjetiva): relativo liga a oração ao referente; lista que/o qual. OK (equivalência que=o qual só em exemplo).
+  - UnB BDM (monografia Sizue Yuri 2011, citando Bechara): melhor/pior/maior/menor; superlativo relativo "o mais... de"; absoluto analítico (muito) e sintético (-íssimo). OK (repositório universitário público, não cursinho).
+  - Senado – Manual de Comunicação, este/esse: este anuncia, esse retoma; espaço e tempo. OK.
+  - Univ. do Texas – Clica Brasil (IMPERATIVO.pdf): não é fonte brasileira oficial, mas CONTÉM a regra (ordens/conselhos/pedidos; forma de você/ele igual ao presente do subjuntivo; "Talvez ele chegue cedo" x "Chegue cedo"), e a regra é consensual. Aceita (Q19, Q20).
+- Edital/tópico: todas pedem classe ou valor da palavra (não classificação de oração); cabem em "emprego das classes de palavras" (Quadros II e III).
+- Resultado: 30 aprovadas, 0 vetadas; ajustes opcionais em 13, 15, 17.

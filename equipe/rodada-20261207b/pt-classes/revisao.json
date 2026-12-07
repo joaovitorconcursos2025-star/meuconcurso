@@ -1,0 +1,40 @@
+{
+ "aprovadas": [
+  "pt-classes-01",
+  "pt-classes-02",
+  "pt-classes-03",
+  "pt-classes-04",
+  "pt-classes-05",
+  "pt-classes-06",
+  "pt-classes-07",
+  "pt-classes-08",
+  "pt-classes-09",
+  "pt-classes-10",
+  "pt-classes-11",
+  "pt-classes-12",
+  "pt-classes-13",
+  "pt-classes-14",
+  "pt-classes-15",
+  "pt-classes-16",
+  "pt-classes-17",
+  "pt-classes-18",
+  "pt-classes-19",
+  "pt-classes-20",
+  "pt-classes-21",
+  "pt-classes-22",
+  "pt-classes-23",
+  "pt-classes-24",
+  "pt-classes-25",
+  "pt-classes-26",
+  "pt-classes-27",
+  "pt-classes-28",
+  "pt-classes-29",
+  "pt-classes-30"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "pt-classes-13": "Opcional: alguns gramáticos admitem 'esta' para retomar o que acabou de ser dito; a base (Senado) não traz exceção e a pergunta diz 'segundo a norma-padrão', então fica. Se quiser blindar, trocar o comando por 'segundo a regra de anúncio/retomada no texto'.",
+  "pt-classes-17": "Opcional: na explanation, trocar \"'primeiro' não é adjetivo\" por \"'primeiro' é classificado como numeral ordinal (e não adjetivo)\", pois o ordinal funciona como adjetivo; a alternativa B erra de qualquer modo por 'pronome'/'conjunção'.",
+  "pt-classes-15": "Opcional: a apostila CAp-UERJ não afirma literalmente 'que = o qual' (só mostra a troca num exemplo); a regra da base pode citar só a lista de relativos."
+ }
+}

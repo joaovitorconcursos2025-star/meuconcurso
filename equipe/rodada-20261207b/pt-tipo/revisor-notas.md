@@ -1,0 +1,45 @@
+# Revisor R1 · pt-tipo · notas
+## Fase 1 (às cegas)
+- 01: C.
+- 02: A.
+- 03: B.
+- 04: D.
+- 05: A.
+- 06: B.
+- 07: B.
+- 08: C.
+- 09: D.
+- 10: D.
+- 11: A.
+- 12: D.
+- 13: B.
+- 14: C.
+- 15: B.
+- 16: A.
+- 17: C.
+- 18: D.
+- 19: A.
+- 20: B.
+- 21: C.
+- 22: C.
+- 23: A.
+- 24: A.
+- 25: C.
+- 26: D.
+- 27: B.
+- 28: C.
+- 29: A.
+- 30: B.
+- 31: D.
+- Dúvidas leves: 05 (expositivo; sem 'descritivo' nas opções, sem ambiguidade); 31 (aproximação também vem do 'você', mas só D é defensável entre as opções). Nenhuma com duas defensáveis.
+
+## Fase 2 (conferência)
+- Gabarito às cegas = gabarito da questão em 31/31. Nenhuma com duas defensáveis ou nenhuma.
+- Bases (3 URLs distintas, abertas via WebFetch):
+  - UFPA eduCAPES (Abdon e Pessoa, 2008): o PDF tem ~383 mil caracteres; os trechos NÃO estão nas Atividades 1-3, mas estão na parte das Atividades 4-5 (caract. 200k-300k): Fiorin — descrição "relação de simultaneidade", "presente e o pretérito imperfeito"; narração "anterioridade e de posterioridade", "tempos verbais que indicam progressão"; dissertação "relações lógicas, como causalidade, condicionalidade", "presente do indicativo"; "os tipos textuais são em número reduzido"; gêneros "conforme a função comunicativa"/tipos "classificam segmentos de texto"; "pode atualizar mais de um tipo textual"; receita com "verbos no modo imperativo" (Atividade 3). Exposição: só "caracteriza, preliminarmente, o tipo expositivo" ligado ao presente geral (análise da fábula) — suficiente. Base CONTÉM a regra; falta página (ajuste).
+  - UFES (Con)Textos Linguísticos 2025: infinitivo/imperativo/futuro/presente (p. 849), regulamento/lei (p. 847), receita/manual (pp. 847-848), frase de Adam (p. 847) — OK.
+  - UERJ Soletras 20 (2010): tipo e gênero de Marcuschi (p. 67), exemplos (p. 68), heterogeneidade tipológica e bula como injuntivo (p. 65) — OK.
+- Modelos: 5 URLs, todas no equipe/banca/portugues-tipologia-genero.md. Todas cabem em "tipologia e gênero textual".
+- (e) pt-tipo-31: explanation diz "não há pretérito perfeito no trecho", mas há "reparou" → VETO (correção simples).
+- confere_esteira.py: 31 questões · reprovadas 0 · gabarito A-D [8, 8, 8, 7].
+- Resultado: 30 aprovadas, 1 vetada (31).

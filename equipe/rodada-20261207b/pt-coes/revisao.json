@@ -1,0 +1,40 @@
+{
+ "aprovadas": [
+  "pt-coes-01",
+  "pt-coes-02",
+  "pt-coes-03",
+  "pt-coes-04",
+  "pt-coes-05",
+  "pt-coes-06",
+  "pt-coes-07",
+  "pt-coes-08",
+  "pt-coes-09",
+  "pt-coes-10",
+  "pt-coes-11",
+  "pt-coes-12",
+  "pt-coes-13",
+  "pt-coes-14",
+  "pt-coes-15",
+  "pt-coes-16",
+  "pt-coes-17",
+  "pt-coes-18",
+  "pt-coes-19",
+  "pt-coes-20",
+  "pt-coes-21",
+  "pt-coes-22",
+  "pt-coes-23",
+  "pt-coes-24",
+  "pt-coes-25",
+  "pt-coes-26",
+  "pt-coes-27",
+  "pt-coes-28",
+  "pt-coes-29"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "pt-coes-06": "Proximidade com pt-classes-28 (logo conclusivo = portanto) na mesma rodada; não é repetição, mas convém variar o conectivo (ex.: 'por conseguinte').",
+  "pt-coes-09": "Proximidade com pt-classes-02 (mas -> todavia). Aceitável; se quiser diversidade, trocar o par.",
+  "pt-coes-21": "21, 22, 27 e 20 pedem só o valor da conjunção (fronteira com 'classes de palavras'/'período composto'). Cabem em 'conectivos e relação lógica' da ordem; para reforçar o tópico, o comando poderia falar em 'relação lógica entre as orações' (21 e 27 já o fazem).",
+  "pt-coes-18": "Modelo Nova Iguaçu (ACI de Projetos, prova 128836) tem gabarito registrado no arquivo de banca pelo caderno de ACI Jurídico (128835); o próprio arquivo de banca aceita a correspondência. Conferir que a prova de Português é comum aos cargos."
+ }
+}

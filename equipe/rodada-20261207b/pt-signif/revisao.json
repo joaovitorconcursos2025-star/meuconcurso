@@ -1,0 +1,40 @@
+{
+ "aprovadas": [
+  "pt-signif-01",
+  "pt-signif-02",
+  "pt-signif-03",
+  "pt-signif-04",
+  "pt-signif-05",
+  "pt-signif-06",
+  "pt-signif-07",
+  "pt-signif-08",
+  "pt-signif-09",
+  "pt-signif-10",
+  "pt-signif-11",
+  "pt-signif-12",
+  "pt-signif-13",
+  "pt-signif-14",
+  "pt-signif-15",
+  "pt-signif-16",
+  "pt-signif-17",
+  "pt-signif-18",
+  "pt-signif-19",
+  "pt-signif-20",
+  "pt-signif-21",
+  "pt-signif-22",
+  "pt-signif-23",
+  "pt-signif-24",
+  "pt-signif-25",
+  "pt-signif-26",
+  "pt-signif-27",
+  "pt-signif-28",
+  "pt-signif-29",
+  "pt-signif-30"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "pt-signif-10": "A base TJSC define só 'latente' = oculto e diz que o correto seria 'patente'; NÃO define 'patente' = evidente. A regra da base deve citar isso literalmente ('latente significa aquilo que permanece oculto... o correto seria patente'). O gabarito se sustenta porque B é a única com 'oculto' em 1º.",
+  "pt-signif-11": "Mesmo ponto: a antonímia latente × patente é inferida do TJSC (latente usado erroneamente no lugar de patente), não está escrita. Ajustar a regra da base; os três distratores são sinônimos literais no TJSC.",
+  "pt-signif-30": "Item IV depende de 'patente' ≠ 'oculto', inferido do TJSC; ajustar a regra da base para a frase literal."
+ }
+}

@@ -20,7 +20,7 @@
   "qualidade_antes_da_meta": true,
   "faltas_a_compensar": {},
   "formato_enxuto": "Pedido do João em 01/12 (limite de uso): Comandante faz as ordens (sem Distribuidor); Analista só para item sem arquivo em equipe/banca (no máx. 3 por noite, ~25 buscas cada); 4 Elaboradores (Português; RLM+Informática; Direito+Legislação; RH+TP); 4 Revisores às cegas (mesmos pares, Legislação separada se preciso); 1 Engenheiro. Vetada sai sem voltar ao Elaborador se a matéria ainda tiver 20+.",
-  "foco_menos_de_30": "Pedido do João em 07/12: só tópicos com menos de 30 questões no app (equipe/mapa-menos-30.md); todo o resto cancelado, inclusive Bacen e tarefas paradas. Ver EQUIPE.md."
+  "foco_menos_de_30": "Pedido do João em 07/12: só tópicos com menos de 30 questões no app (equipe/mapa-menos-30.md); todo o resto cancelado, inclusive Bacen e tarefas paradas. Ver EQUIPE.md. Vários tópicos por matéria por noite, cada um até 30 (pedido do João, 07/12 tarde). Português concluído em 07/12."
  },
  "banco_atual": {
   "legislacao_especifica": {
@@ -611,6 +611,9 @@
    "Legislação Específica › Regimento Interno (ttop_417)": "105 → 129",
    "Analista de RH › 3 · Desempenho, conhecimento e competências (ttop_421)": "13 → 37",
    "Técnico Parlamentar › 3.2 · Arquivo, protocolo e fluxo documental (tp4)": "39 → 62"
+  },
+  "esteira_por_topico_20261207b": {
+   "Português (14 tópicos, pacote cristalina-portugues-30-20261207, 286 questões)": "todos os tópicos de Língua Portuguesa com 30 ou mais"
   }
  },
  "fila": [
@@ -640,7 +643,7 @@
     "Raciocínio Lógico Matemático › Sequências lógicas (números, letras, figuras)",
     "Raciocínio Lógico Matemático › Lógica dedutiva, argumentativa e quantitativa"
    ],
-   "status": "em andamento · 07/12: 7 matérias, 165 questões (Port 24 Sintaxe ttop_372 3→27; RLM 23 Sequências ttop_381 3→26; Info 23 Arquivos e pastas ttop_401 3→26; Dir 24 LAI ttop_414 3→27; LE 24 RI 105→129; RH 24 item 3 ttop_421 13→37; TP 23 tp4 39→62), nenhuma falta. Sem relatório novo do mentor. Próximos sugeridos: Português › Classes de palavras (ttop_371, 3) ou Interpretação (ttop_365, 3); a sintaxe ficou sem termos da oração e sem substantivas (falta fonte pública aberta) — completar quando houver fonte; RLM › Lógica dedutiva (ttop_379, 4) ou PA/PG (ttop_385, 3); Informática › Busca (ttop_399, 3) ou Redes sociais (ttop_400, 3); Direito › LGPD (ttop_415, 3); LE › Estatuto (rodízio, artigos sem questão); RH › item 6 (ttop_424) pela ordem de rh-mapa-itens.md; TP › tp3 (36) ou tp5 (55). TP tp4: faltaram métodos de arquivamento (sem fonte oficial aberta) e protocolo ficou com poucas. · 07/12 (pedido do João): foco só nos tópicos com menos de 30 questões (equipe/mapa-menos-30.md). LE e TP sem pacote; RH só itens 4 (ttop_422, 9) e 5 (ttop_423, 9)."
+   "status": "em andamento · 07/12: 7 matérias, 165 questões (Port 24 Sintaxe ttop_372 3→27; RLM 23 Sequências ttop_381 3→26; Info 23 Arquivos e pastas ttop_401 3→26; Dir 24 LAI ttop_414 3→27; LE 24 RI 105→129; RH 24 item 3 ttop_421 13→37; TP 23 tp4 39→62), nenhuma falta. Sem relatório novo do mentor. Próximos sugeridos: Português › Classes de palavras (ttop_371, 3) ou Interpretação (ttop_365, 3); a sintaxe ficou sem termos da oração e sem substantivas (falta fonte pública aberta) — completar quando houver fonte; RLM › Lógica dedutiva (ttop_379, 4) ou PA/PG (ttop_385, 3); Informática › Busca (ttop_399, 3) ou Redes sociais (ttop_400, 3); Direito › LGPD (ttop_415, 3); LE › Estatuto (rodízio, artigos sem questão); RH › item 6 (ttop_424) pela ordem de rh-mapa-itens.md; TP › tp3 (36) ou tp5 (55). TP tp4: faltaram métodos de arquivamento (sem fonte oficial aberta) e protocolo ficou com poucas. · 07/12 (pedido do João): foco só nos tópicos com menos de 30 questões (equipe/mapa-menos-30.md). LE e TP sem pacote; RH só itens 4 (ttop_422, 9) e 5 (ttop_423, 9). · 07/12 tarde: Português completo (14 tópicos levados a 30+, 286 questões). Próximo: RLM (11 tópicos), Direito (10), Informática (2), RH itens 4 e 5."
   },
   {
    "id": "BANCA-RH",
@@ -797,6 +800,7 @@
   "cristalina-direito-20261207",
   "cristalina-legislacao-especifica-20261207",
   "cristalina-rh-20261207",
-  "cristalina-tecnico-parlamentar-20261207"
+  "cristalina-tecnico-parlamentar-20261207",
+  "cristalina-portugues-30-20261207"
  ]
 }

@@ -1,0 +1,40 @@
+{
+ "aprovadas": [
+  "pt-fon-01",
+  "pt-fon-02",
+  "pt-fon-03",
+  "pt-fon-04",
+  "pt-fon-05",
+  "pt-fon-06",
+  "pt-fon-07",
+  "pt-fon-08",
+  "pt-fon-09",
+  "pt-fon-11",
+  "pt-fon-12",
+  "pt-fon-13",
+  "pt-fon-14",
+  "pt-fon-15",
+  "pt-fon-16",
+  "pt-fon-17",
+  "pt-fon-18",
+  "pt-fon-19",
+  "pt-fon-21",
+  "pt-fon-22",
+  "pt-fon-23",
+  "pt-fon-24",
+  "pt-fon-26",
+  "pt-fon-27"
+ ],
+ "vetadas": {
+  "pt-fon-10": "Explanation e base afirmam que a Base III traz como exemplos 'casa, exame e azedo'; conferido no Planalto: 'casa' e 'exame' NÃO aparecem na Base III (os exemplos com x sonoro são exalar, exemplo, exibir, exorbitar, exuberante, inexato, inexorável). Gabarito B está certo; trocar a citação para 'exemplo, exibir, azedo' (ou não atribuir 'exame' ao texto da Base) e reenviar.",
+  "pt-fon-20": "Base fraca: depende só do caderno da Prefeitura de Juiz de Fora (sem autoria) e do artigo do IFSC (que traz definição errada de ditongo decrescente; para tritongo diz só 'três vogais na mesma sílaba'). O Acordo não define tritongo. Gabarito D está certo; precisa de fonte pública com autoria e definição correta de tritongo (gramática/material universitário oficial).",
+  "pt-fon-25": "Base fraca: a única base é o caderno da Prefeitura de Juiz de Fora, sem autoria. Gabarito A está certo; precisa de fonte pública com autoria que defina dígrafo × encontro consonantal (o Acordo não define dígrafo)."
+ },
+ "ajustes_sugeridos": {
+  "pt-fon-23": "O enunciado enuncia só a metade da regra ('sem grupo indivisível no fim, divide antes da última consoante'), mas as três palavras têm grupo indivisível (cr, gr) e a resposta (trans-gre-dir) segue a outra metade da Base XX, 3º. Reescrever: 'a última consoante, ou o grupo indivisível de consoante + l/r, passa para a sílaba seguinte'.",
+  "pt-fon-19": "A Base XX, 4º sustenta 'cadei-ra'; trocar a 2ª base (Juiz de Fora, sem autoria) por fonte com autoria para hiato/ditongo.",
+  "pt-fon-14": "Conferir se 'Raul' está mesmo na Base X (o texto lista bainha, moinho, rainha, juiz, raiz, ruim); se não, tirar da regra citada.",
+  "pt-fon-17": "'cafezinho' não está na Base XIII (o texto traz 'cafezada'); a explanation usa como aplicação, ok, mas não atribuir ao texto.",
+  "geral": "Gabaritos em sequência cíclica perfeita A,B,C,D,A,B... (01→27): previsível se exibidas em ordem; embaralhar a distribuição."
+ }
+}

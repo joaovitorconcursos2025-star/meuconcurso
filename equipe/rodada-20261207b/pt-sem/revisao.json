@@ -1,0 +1,39 @@
+{
+ "aprovadas": [
+  "pt-sem-01",
+  "pt-sem-02",
+  "pt-sem-03",
+  "pt-sem-04",
+  "pt-sem-05",
+  "pt-sem-06",
+  "pt-sem-07",
+  "pt-sem-08",
+  "pt-sem-09",
+  "pt-sem-10",
+  "pt-sem-11",
+  "pt-sem-12",
+  "pt-sem-13",
+  "pt-sem-14",
+  "pt-sem-15",
+  "pt-sem-16",
+  "pt-sem-17",
+  "pt-sem-18",
+  "pt-sem-19",
+  "pt-sem-20",
+  "pt-sem-21",
+  "pt-sem-22",
+  "pt-sem-23",
+  "pt-sem-24",
+  "pt-sem-25",
+  "pt-sem-27",
+  "pt-sem-28"
+ ],
+ "vetadas": {
+  "pt-sem-26": "Base fraca: a fonte UERJ (Soletras) só opõe 'velha amiga/amiga velha' e lista adjetivos de sentido deslocado (longo, duro, grande, famoso, verdadeiro); NÃO menciona 'amplo', 'extenso' nem 'importante' nem afirma que eles mantêm o sentido nas duas posições. A unicidade do gabarito D depende dessa afirmação, feita na explanation sem fonte. Corrigir: trazer fonte pública não-cursinho que diga literalmente que esses adjetivos não mudam de sentido, ou trocar os distratores por pares que a própria fonte trate como sem deslocamento de sentido (ou reformular para perguntar só qual par muda de sentido entre pares que a fonte classifica)."
+ },
+ "ajustes_sugeridos": {
+  "pt-sem-25": "UERJ opõe 'velha amiga/amiga velha' mas não glosa cada leitura; a regra da base deve citar o trecho literal ('podemos opor as duas leituras de velho e novo, conforme estejam antepostos ou pospostos') em vez de parafrasear.",
+  "pt-sem-28": "UERJ cita 'simples' só como adjetivo de restrição anteposto (simples, mero, único); a explanation atribui à forma posposta o sentido 'modesto, sem luxo' sem fonte — aceitável, mas convém suavizar ou citar dicionário.",
+  "pt-sem-13": "A fonte classifica 'enquanto' como temporal; a alternativa 'simultaneidade' é sustentada pelo exemplo 'Conversava enquanto o professor explicava'. Ok; pode citar o exemplo literal."
+ }
+}

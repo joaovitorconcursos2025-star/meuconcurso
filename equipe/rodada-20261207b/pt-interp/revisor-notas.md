@@ -1,0 +1,41 @@
+# Revisor R1 · pt-interp · notas
+## Fase 1 (às cegas)
+- 01: B. Única defensável.
+- 02: A. Pressuposto de "passar a".
+- 03: C.
+- 04: B (I e III).
+- 05: A.
+- 06: D (contraria "sem abrir mão da exatidão").
+- 07: B.
+- 08: B. Pressuposto de "voltar a".
+- 09: C.
+- 10: A.
+- 11: C.
+- 12: A. Leve dúvida: "não mudou" é inferência da receita igual; demais alternativas claramente falsas, aceito.
+- 13: D.
+- 14: A.
+- 15: C.
+- 16: A.
+- 17: B.
+- 18: D (II e III).
+- 19: C.
+- 20: D.
+- 21: C (2º "importam, mas não contam toda a história"; 3º "necessário, e insuficiente"). 1º só descreve.
+- 22: B.
+- 23: D.
+- 24: A.
+- 25: D (1º e 2º).
+- 26: B.
+- 27: C.
+- 28: D.
+- 29: B.
+- 30: A.
+
+## Fase 2 (conferência)
+- Gabarito às cegas = gabarito da questão em 30/30. Nenhuma questão com duas defensáveis ou nenhuma.
+- Bases (2 URLs distintas, abertas via WebFetch): UFG Signótica (Machado 2006) contém "(re)constroem o(s) sentido(s) do texto" (p. 285) e "geração de informação semântica nova a partir de informação semântica dada" (p. 290) — OK; artigo vai de p. 283 a 308 (citado 284-290; nit). UFS Interdisciplinar (França 2012) contém pressuposto "inscrito na língua" (p. 65), "marcado (ativado) linguisticamente" (p. 66), "decorrem logicamente do sentido de certas palavras" (p. 67), verbos iterativos e de mudança de estado (pp. 69-70) — OK.
+- Modelos: 7 URLs, todas registradas em equipe/banca/portugues-interpretacao.md.
+- Item do edital: todas são compreensão/inferência/pressuposto em texto; cabem em "Compreensão e interpretação de textos".
+- Explanations sem "gabarito oficial"; nada falso encontrado.
+- confere_esteira.py: 30 questões · reprovadas 0 · gabarito A-D [8, 8, 7, 7].
+- Resultado: 30 aprovadas, 0 vetadas; ajuste sugerido de página na citação UFG.

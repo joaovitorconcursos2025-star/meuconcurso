@@ -1,0 +1,44 @@
+# Revisor R4 · pt-coes · fase 1 (às cegas)
+- 01: B (finalidade). Sem dúvida.
+- 02: A ("ela" pronome; sujeito elíptico de "criou"; "A nova ouvidora" substituição lexical). Sem dúvida.
+- 03: C ("A sala"). Sem dúvida.
+- 04: D (simultaneidade). Sem dúvida.
+- 05: D (repetição literal). Sem dúvida.
+- 06: C (logo). Sem dúvida.
+- 07: A. Sem dúvida.
+- 08: B ("Embora" é concessiva). Sem dúvida.
+- 09: A (contudo; "conquanto" é concessiva e pediria subjuntivo). Sem dúvida.
+- 10: B (porque, explicação/causa). Sem dúvida.
+- 11: C (portanto + represa vazia = incoerente). Sem dúvida.
+- 12: D (encapsulamento anafórico). Sem dúvida.
+- 13: B (isto anuncia). Sem dúvida.
+- 14: C ("e" é aditivo). Sem dúvida.
+- 15: A (hiperônimo). Sem dúvida.
+- 16: B (elipse/zeugma do verbo). Sem dúvida.
+- 17: A (contradição). Sem dúvida.
+- 18: C (pronome mantém referente; "No entanto" oposição; "Depois da reforma" tempo). Sem dúvida.
+- 19: D (I e II; III é anafórico). Sem dúvida.
+- 20: B (III é finalidade). Sem dúvida.
+- 21: C (causa). Sem dúvida.
+- 22: D (condição). Sem dúvida.
+- 23: A (concessão = embora). Sem dúvida.
+- 24: B (posse). Sem dúvida.
+- 25: C (adição). Sem dúvida.
+- 26: D (estudar muito e ser aprovado não se opõem). Sem dúvida.
+- 27: A (tempo). Sem dúvida.
+- 28: D ("Neles" plural masculino -> relatórios). Sem dúvida.
+- 29: B (III define anáfora, não catáfora). Sem dúvida.
+
+# Fase 2 (conferência)
+- Gabarito às cegas x questoes.json: 29/29 iguais. Nenhuma questão com duas defensáveis ou nenhuma.
+- Conferidor: "29 questões · reprovadas 0 · gabarito A-D [7, 8, 7, 7]".
+- Modelos: 7 URLs, todas cadernos listados em equipe/banca/portugues-coesao-coerencia.md com gabarito pós-recursos (Nova Iguaçu: gabarito do caderno ACI Jurídico, aceito pelo arquivo de banca). Nenhuma explanation cita gabarito oficial inexistente.
+- Bases (abertas por WebFetch em 07/12/2026; as já abertas em pt-classes foram reaproveitadas, com 2 reconsultas pontuais):
+  - UFMG Repositório (TCC de especialização, F. C. C. Silva, 2018): CONTÉM coesão = conexão interna (Fiorin); incoerente porque contraditório (Platão e Fiorin); anáfora/catáfora; elipse; retomada lexical por sinônimos, hiperônimos, nomes genéricos (Koch); coesão sequencial por conectivos; "mas"/"no entanto" oposição. OK.
+  - eduCAPES 705520 (Unidade 1, coordenação): aditivas "e, nem, não só, mas também". OK.
+  - eduCAPES CAp-UERJ ap. 22: "onde" exclusivamente lugar; "cujo" relação de posse. OK.
+  - eduCAPES CAp-UERJ ap. 23: causal (visto que, como), concessiva, condicional (desde que), conformativa (segundo), final (para, a fim de que), temporal (enquanto), proporcional (à medida que), consecutiva (de modo que). OK.
+  - UFS/CODAP Roteiro VI: adversativas, conclusivas, explicativas, concessivas (conquanto), temporais (logo que). OK.
+  - Senado – este/esse/isto/isso: anuncia x retoma. OK.
+- Edital/tópico: referenciação, elipse, substituição lexical, conectivos e incoerência por contradição: cabem em "coesão e coerência" (Quadro III). Questões só de valor de conjunção (20, 21, 22, 27) ficam na fronteira com classes de palavras, mas estão previstas na ordem ("conectivos e relação lógica").
+- Resultado: 29 aprovadas, 0 vetadas; ajustes opcionais em 06, 09, 18, 21.
