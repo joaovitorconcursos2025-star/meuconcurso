@@ -48,8 +48,8 @@ Concurso: Edital nº 1/2026, Instituto Consulplan, prova em 20/12/2026 (Técnico
 ## Foco nos assuntos com menos de 30 questões · desde 07/12/2026 (pedido do João, vale até a prova)
 - A equipe só trabalha tópicos do edital com **menos de 30 questões no app** (mapa inicial em `equipe/mapa-menos-30.md`; recontar no `conteudo.json` toda noite). Tópico que chegar a 30 sai da lista.
 - **Todo e qualquer outro trabalho dos agentes está cancelado:** nada de questões em tópicos com 30 ou mais (hoje: toda a Legislação Específica, todo o Técnico Parlamentar, RH itens 1, 2, 3, 6 e 7, Pontuação), nada de pesquisa de banca para eles, nenhuma tarefa da frente Bacen (BCB-EDITAL, BCB-1, BCB-BANCA) e nenhuma das tarefas paradas da fila (DISC-1, APP-1, SIM-1).
-- Um pacote por matéria que ainda tenha tópico abaixo de 30 (mínimo 20 questões); matéria sem tópico abaixo de 30 não tem pacote e não é "falta".
-- Escolha dentro da matéria: acerto < 50% no último relatório do mentor primeiro; depois o tópico com menos questões.
+- **Vários tópicos por matéria por noite (pedido do João, 07/12):** não é mais um tópico por matéria. Cada matéria com tópico abaixo de 30 trabalha o máximo de tópicos que o limite da noite permitir, levando cada um até 30 (questões = 30 − contagem atual, mais ~10% de folga para vetos), começando pelos mais vazios. O que não couber fica para a noite seguinte. Matéria sem tópico abaixo de 30 não tem pacote e não é "falta".
+- Ordem: acerto < 50% no último relatório do mentor primeiro; depois o tópico com menos questões.
 - Esta seção prevalece sobre a meta antiga de "as 7 matérias toda noite".
 
 ## Esteira de questões do edital · desde 21/11/2026 (pedido do João)
