@@ -1,0 +1,1146 @@
+[
+ {
+  "id": "pt-tipo-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho a seguir.\n\n\"Lave bem as folhas, pique a cebola e refogue-a em fogo baixo. Acrescente o arroz, mexa por dois minutos e junte a água fervente.\"\n\nNo trecho, predomina o tipo textual",
+  "options": [
+   "descritivo.",
+   "narrativo.",
+   "injuntivo.",
+   "dissertativo-argumentativo."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Os verbos estão no imperativo (\"lave\", \"pique\", \"refogue\", \"acrescente\") e incitam o leitor a agir passo a passo, como na receita culinária, exemplo de texto de incitação à ação. A erra: não se apresentam características simultâneas de um objeto; há ordens de ação ao leitor. B erra: não se relatam ações já ocorridas; o leitor é instruído a realizá-las. D erra: não há defesa de ponto de vista nem relações lógicas de causa ou condição. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFES · revista (Con)Textos Linguísticos v. 19, n. 42 (2025), A. A. da Silva e F. M. de L. Cavalcante, \"O imbricamento de sequências textuais na redação do Enem\", pp. 843-849",
+    "url": "https://periodicos.ufes.br/contextoslinguisticos/article/download/47544/35594/186454",
+    "regra": "Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho a seguir.\n\n\"A sala de atendimento é ampla e clara. Há seis guichês alinhados junto à parede do fundo, cada um com uma cadeira azul e um painel numérico. À esquerda da entrada, uma rampa leva ao balcão preferencial, mais baixo que os demais.\"\n\nNo trecho, predomina o tipo textual",
+  "options": [
+   "descritivo.",
+   "narrativo.",
+   "injuntivo.",
+   "dissertativo-argumentativo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O trecho apresenta, no presente, características e posições de elementos que coexistem no espaço (sala, guichês, rampa): relação de simultaneidade, própria da descrição. B erra: não há fatos em sequência de anterioridade e posterioridade; \"leva\" indica localização, não ação ocorrida. C erra: não há ordem ou instrução ao leitor. D erra: não há tese nem relações lógicas de causa ou condição. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Descrição: elementos apresentados em relação de simultaneidade, com predomínio do presente e do pretérito imperfeito (Fiorin, citado em UFPA). Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho a seguir.\n\n\"Às oito horas, o servidor abriu o protocolo. Logo depois, chegou uma senhora com uma pasta de documentos; ele conferiu os papéis, carimbou a primeira folha e entregou-lhe o comprovante. Ela saiu apressada, e a fila voltou a andar.\"\n\nNo trecho, predomina o tipo textual",
+  "options": [
+   "descritivo.",
+   "narrativo.",
+   "injuntivo.",
+   "expositivo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. As ações estão no pretérito perfeito e encadeadas no tempo (\"Às oito horas\", \"Logo depois\"): relação de anterioridade e posterioridade, marca da narração. A erra: os fatos não são simultâneos; um sucede o outro no tempo. C erra: as ações são relatadas como já ocorridas, não prescritas ao leitor. D erra: não se explica um conceito em presente de valor geral. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho a seguir.\n\n\"A instalação de câmeras nas escolas não resolve, por si só, o problema da violência, pois a vigilância atua sobre o efeito, e não sobre as causas. Se o objetivo é reduzir os conflitos, é preciso investir em mediação e em diálogo com as famílias.\"\n\nNo trecho, predomina o tipo textual",
+  "options": [
+   "injuntivo.",
+   "narrativo.",
+   "descritivo.",
+   "dissertativo-argumentativo."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O trecho defende um ponto de vista (câmeras não bastam) sustentado por relações lógicas de causa (\"pois\") e de condição (\"Se o objetivo é...\"), com verbos no presente. A erra: atrai por causa de \"é preciso investir\", mas não há instrução passo a passo ao leitor; a proposta é conclusão de um raciocínio. B erra: não há fatos sucessivos no tempo. C erra: não se apresentam características de um objeto ou espaço. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Dissertação: relações lógicas, como causalidade e condicionalidade, com predomínio do presente do indicativo (Fiorin, citado em UFPA). Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho a seguir.\n\n\"A ouvidoria é o canal por meio do qual o cidadão registra reclamações, sugestões, elogios e denúncias sobre os serviços públicos. Ela funciona como intermediária entre a população e a administração: recebe a manifestação, encaminha-a ao setor responsável e acompanha a resposta.\"\n\nNo trecho, predomina o tipo textual",
+  "options": [
+   "expositivo.",
+   "dissertativo-argumentativo.",
+   "narrativo.",
+   "injuntivo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O trecho define e explica um conceito com verbos no presente de valor geral (\"é\", \"registra\", \"funciona\"), sem opinião do autor: é exposição. B erra: o trecho explica o que é e como funciona a ouvidoria, sem defender tese. C erra: os verbos no presente têm valor geral; não relatam fatos ocorridos em sequência. D erra: não há ordem ou instrução dirigida ao leitor. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Exposição: verbo no presente que confere caráter geral ao enunciado (UFPA). Dissertação: relações lógicas, como causalidade e condicionalidade, com predomínio do presente do indicativo (Fiorin, citado em UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Sobre tipo e gênero textual, assinale a alternativa correta.",
+  "options": [
+   "Os tipos textuais são em número ilimitado, pois surgem conforme as necessidades de comunicação.",
+   "Gêneros textuais são textos materializados que circulam no dia a dia, como o bilhete, o sermão e o telefonema.",
+   "Cada gênero textual realiza um único tipo textual.",
+   "Narração, descrição e injunção são exemplos de gêneros textuais."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A definição de gênero como \"textos materializados, encontrados no dia-a-dia\", com exemplos como telefonema, sermão e bilhete, está em Marcuschi, citado na fonte. A erra: troca tipo por gênero: os tipos são em número reduzido; os gêneros é que surgem e se modificam. C erra: um gênero pode atualizar mais de um tipo (heterogeneidade tipológica). D erra: são tipos textuais. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UERJ · revista Soletras n. 20 (2010), S. R. da Silva, \"Gênero textual e tipologia textual: colocações sob dois enfoques teóricos\", pp. 65-69",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5165/3788/19258",
+    "regra": "Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-07",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre tipologia e gênero textual.\nI. Tipo textual é uma sequência definida teoricamente pela natureza linguística de sua composição.\nII. Os tipos textuais são em número reduzido, ao passo que os gêneros são de difícil enumeração.\nIII. A carta pessoal, por poder conter narração, descrição e argumentação, deixa de ser um gênero textual.\nIV. Requerimento e edital são exemplos de gêneros textuais.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e IV, apenas.",
+   "II e III, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I e II reproduzem as definições de Marcuschi; IV: requerimento e edital estão entre os gêneros citados (Travaglia). III é falsa: a mistura de tipos dentro de um gênero é a heterogeneidade tipológica, e a carta pessoal continua sendo gênero. A erra: omite a IV, que também está correta. C erra: inclui a III, falsa, e omite I e IV. D erra: inclui a III, falsa, e omite a II. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UERJ · revista Soletras n. 20 (2010), S. R. da Silva, \"Gênero textual e tipologia textual: colocações sob dois enfoques teóricos\", pp. 65-69",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5165/3788/19258",
+    "regra": "Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-08",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho a seguir.\n\n\"Ontem, na fila do banco, uma senhora deixou o guarda-chuva cair, e três pessoas se abaixaram ao mesmo tempo para pegá-lo. Cenas assim mostram que a gentileza não desapareceu das cidades; ela apenas deixou de ser notícia, porque o que é comum raramente vira manchete.\"\n\nSobre esse trecho de uma crônica, é correto afirmar que",
+  "options": [
+   "por ser crônica, o texto só pode apresentar sequência narrativa, já que esse gênero não admite outros tipos.",
+   "o trecho é inteiramente injuntivo, pois orienta o comportamento do leitor diante de situações de gentileza.",
+   "o primeiro período é narrativo e o segundo é argumentativo, o que ilustra a heterogeneidade tipológica de um gênero.",
+   "o trecho é inteiramente descritivo, já que apresenta uma cena de rua."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O 1º período relata ações passadas encadeadas (deixou cair, se abaixaram); o 2º defende uma ideia geral no presente com relação causal (\"porque\"). Um mesmo gênero contém mais de um tipo: heterogeneidade tipológica. A erra: um gênero pode atualizar mais de um tipo; o segundo período argumenta. B erra: não há verbo de comando nem instrução ao leitor. D erra: o primeiro período relata ações em sequência e o segundo defende uma ideia com relação de causa. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UERJ · revista Soletras n. 20 (2010), S. R. da Silva, \"Gênero textual e tipologia textual: colocações sob dois enfoques teóricos\", pp. 65-69",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5165/3788/19258",
+    "regra": "Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA). Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA). Dissertação: relações lógicas, como causalidade e condicionalidade, com predomínio do presente do indicativo (Fiorin, citado em UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA). Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA). Dissertação: relações lógicas, como causalidade e condicionalidade, com predomínio do presente do indicativo (Fiorin, citado em UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-09",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho a seguir.\n\n\"Art. 3º O usuário da biblioteca deverá apresentar a carteira de leitor no ato do empréstimo.\nArt. 4º É vedado o empréstimo de obras de referência.\nArt. 5º O prazo de devolução será de quinze dias.\"\n\nO trecho pertence ao gênero ______ e nele predomina o tipo ______. Completam, correta e respectivamente, as lacunas:",
+  "options": [
+   "injuntivo / regulamento",
+   "regulamento / narrativo",
+   "ata / descritivo",
+   "regulamento / injuntivo"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Artigos com \"deverá\", \"É vedado\", \"será\" regulam a conduta do usuário: o regulamento é gênero de incitação à ação, com predicados no futuro e no presente de valor prescritivo; o tipo predominante é o injuntivo. A erra: inverte os conceitos: injuntivo é tipo; regulamento é gênero. B erra: não há relato de fatos em sequência temporal. C erra: o trecho não registra o que ocorreu numa reunião, e sim fixa normas. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFES · revista (Con)Textos Linguísticos v. 19, n. 42 (2025), A. A. da Silva e F. M. de L. Cavalcante, \"O imbricamento de sequências textuais na redação do Enem\", pp. 843-849",
+    "url": "https://periodicos.ufes.br/contextoslinguisticos/article/download/47544/35594/186454",
+    "regra": "Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA). Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UERJ · revista Soletras n. 20 (2010), S. R. da Silva, \"Gênero textual e tipologia textual: colocações sob dois enfoques teóricos\", pp. 65-69",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5165/3788/19258",
+    "regra": "Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA). Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-10",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que os dois termos designam tipos textuais.",
+  "options": [
+   "Bilhete e descrição.",
+   "Sermão e argumentação.",
+   "Romance e telefonema.",
+   "Narração e injunção."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Os tipos textuais, para Marcuschi, abrangem narração, argumentação, exposição, descrição e injunção; bilhete, sermão, romance e telefonema são gêneros citados na mesma fonte. A erra: bilhete é gênero. B erra: sermão é gênero. C erra: os dois são gêneros. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UERJ · revista Soletras n. 20 (2010), S. R. da Silva, \"Gênero textual e tipologia textual: colocações sob dois enfoques teóricos\", pp. 65-69",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5165/3788/19258",
+    "regra": "Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-11",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que todos os termos designam gêneros textuais.",
+  "options": [
+   "Requerimento, bilhete e sermão.",
+   "Narração, edital e romance.",
+   "Bilhete, exposição e aviso.",
+   "Descrição, injunção e petição."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Requerimento (Travaglia), bilhete e sermão (Marcuschi) aparecem como gêneros na fonte; narração, exposição, descrição e injunção são tipos. B erra: narração é tipo. C erra: exposição é tipo. D erra: descrição e injunção são tipos. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UERJ · revista Soletras n. 20 (2010), S. R. da Silva, \"Gênero textual e tipologia textual: colocações sob dois enfoques teóricos\", pp. 65-69",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5165/3788/19258",
+    "regra": "Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-12",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho a seguir.\n\n\"Saí de casa cedo naquela segunda-feira. Peguei o ônibus das seis, desci duas paradas antes e caminhei até o prédio da Prefeitura. Quando cheguei, o portão ainda estava fechado; sentei no degrau e esperei. Às sete e meia, um vigia abriu o cadeado e me deixou entrar.\"\n\nContribuem para a organização narrativa do trecho os elementos a seguir, EXCETO:",
+  "options": [
+   "narrador que participa dos fatos que conta, em 1ª pessoa.",
+   "verbos de ação no pretérito perfeito.",
+   "marcas temporais que ordenam os acontecimentos do início ao fim.",
+   "predomínio do tempo psicológico, com retornos ao passado (flashbacks)."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Os fatos seguem ordem cronológica, ligados por anterioridade e posterioridade e marcados no tempo; não há retorno ao passado nem tempo psicológico. Por isso, o flashback é o único elemento que NÃO organiza a narrativa do trecho. A erra: está no trecho (\"Saí\", \"Peguei\", \"me deixou\"). B erra: está no trecho (\"desci\", \"caminhei\", \"abriu\"). C erra: está no trecho (\"cedo\", \"Quando cheguei\", \"Às sete e meia\"). Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-13",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o parágrafo final de um artigo de opinião.\n\n\"Diante desse quadro, conclui-se que a evasão escolar não decorre de uma única causa, mas da soma de fatores econômicos e familiares. Por isso, programas de transferência de renda, se articulados ao acompanhamento das famílias, tendem a produzir resultados mais duradouros do que medidas isoladas.\"\n\nEsse parágrafo caracteriza-se como",
+  "options": [
+   "injuntivo, pois dá ao leitor instruções passo a passo sobre como agir para combater a evasão escolar.",
+   "dissertativo-argumentativo, pois retoma o posicionamento do autor e o sustenta por relações de causa, conclusão e condição.",
+   "narrativo, pois relata fatos ordenados no tempo.",
+   "descritivo, pois caracteriza fisicamente as famílias e as escolas, apresentando seus traços simultâneos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O parágrafo conclui (\"conclui-se\", \"Por isso\") e encadeia causas e condição (\"não decorre de uma única causa\", \"se articulados\"), no presente: marcas da dissertação. A erra: não há verbos de comando nem passo a passo; a menção a programas é conclusão de um raciocínio. C erra: não há sequência de fatos no tempo. D erra: não há caracterização de seres ou espaços. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Dissertação: relações lógicas, como causalidade e condicionalidade, com predomínio do presente do indicativo (Fiorin, citado em UFPA). Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UFES · revista (Con)Textos Linguísticos v. 19, n. 42 (2025), A. A. da Silva e F. M. de L. Cavalcante, \"O imbricamento de sequências textuais na redação do Enem\", pp. 843-849",
+    "url": "https://periodicos.ufes.br/contextoslinguisticos/article/download/47544/35594/186454",
+    "regra": "Dissertação: relações lógicas, como causalidade e condicionalidade, com predomínio do presente do indicativo (Fiorin, citado em UFPA). Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-14",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho a seguir.\n\n\"A casa de minha avó tinha um alpendre largo, com piso de ladrilho vermelho. As janelas eram azuis, e uma parreira cobria metade do quintal.\"\n\nApesar dos verbos no passado, predomina no trecho o tipo",
+  "options": [
+   "narrativo, porque os fatos se sucedem em ordem cronológica.",
+   "injuntivo, porque o trecho orienta o leitor a visitar a casa.",
+   "descritivo, porque o pretérito imperfeito apresenta características simultâneas da casa.",
+   "dissertativo-argumentativo, porque a autora defende uma tese sobre a casa."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O pretérito imperfeito (\"tinha\", \"eram\", \"cobria\") marca simultaneidade: as características existiam ao mesmo tempo, sem progressão de fatos. É a marca da descrição. A erra: não há fatos sucessivos; as características coexistem. B erra: não há ordem ou instrução. D erra: não há tese nem argumentos. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Descrição: elementos apresentados em relação de simultaneidade, com predomínio do presente e do pretérito imperfeito (Fiorin, citado em UFPA). Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-15",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Em qual trecho predomina o tipo injuntivo?",
+  "options": [
+   "\"O formulário tem duas páginas e um campo para assinatura no rodapé.\"",
+   "\"Preencha o formulário com letra legível e anexe cópia do comprovante de residência.\"",
+   "\"Ontem, preenchi o formulário e o entreguei no balcão.\"",
+   "\"Formulários longos desestimulam o cidadão, pois tornam o atendimento mais demorado.\""
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Os verbos \"preencha\" e \"anexe\" estão no imperativo e incitam o leitor a agir. A erra: é descritivo: apresenta características do formulário. C erra: é narrativo: relata ações já ocorridas. D erra: é dissertativo-argumentativo: opinião com relação de causa. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFES · revista (Con)Textos Linguísticos v. 19, n. 42 (2025), A. A. da Silva e F. M. de L. Cavalcante, \"O imbricamento de sequências textuais na redação do Enem\", pp. 843-849",
+    "url": "https://periodicos.ufes.br/contextoslinguisticos/article/download/47544/35594/186454",
+    "regra": "Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-16",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Em qual trecho predomina o tipo narrativo?",
+  "options": [
+   "\"O paciente leu a bula, tomou o comprimido e, meia hora depois, voltou a dormir.\"",
+   "\"Tome um comprimido a cada oito horas, de preferência após as refeições.\"",
+   "\"O medicamento é indicado para o alívio de dores leves e moderadas.\"",
+   "\"A embalagem é branca, com uma faixa verde e letras em relevo.\""
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Ações no pretérito perfeito ligadas por anterioridade e posterioridade (\"leu\", \"tomou\", \"meia hora depois, voltou\"): narração. B erra: é injuntivo: imperativo dirigido ao leitor. C erra: é expositivo: informação geral no presente. D erra: é descritivo: características simultâneas do objeto. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA). Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UFES · revista (Con)Textos Linguísticos v. 19, n. 42 (2025), A. A. da Silva e F. M. de L. Cavalcante, \"O imbricamento de sequências textuais na redação do Enem\", pp. 843-849",
+    "url": "https://periodicos.ufes.br/contextoslinguisticos/article/download/47544/35594/186454",
+    "regra": "Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA). Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-17",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Em qual trecho predomina o tipo descritivo?",
+  "options": [
+   "\"O presidente abriu a sessão, fez a chamada e passou a palavra ao primeiro orador.\"",
+   "\"Mantenha o celular no modo silencioso durante a sessão.\"",
+   "\"O plenário tem formato de semicírculo; ao centro fica a Mesa Diretora, e as bancadas dos vereadores distribuem-se em três fileiras.\"",
+   "\"Sessões transmitidas ao vivo aumentam o controle social, porque permitem que o eleitor acompanhe o voto de seus representantes.\""
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O trecho apresenta, no presente, a forma e a disposição de elementos que coexistem no espaço (semicírculo, Mesa, bancadas): simultaneidade, própria da descrição. A erra: é narrativo: ações sucessivas no pretérito perfeito. B erra: é injuntivo: imperativo. D erra: é dissertativo-argumentativo: tese com relação de causa. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Descrição: elementos apresentados em relação de simultaneidade, com predomínio do presente e do pretérito imperfeito (Fiorin, citado em UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-18",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Em qual trecho predomina o tipo dissertativo-argumentativo?",
+  "options": [
+   "\"Na segunda-feira, a equipe chegou mais cedo, reorganizou as mesas do setor, conferiu os processos pendentes e começou a atender ao público às oito horas.\"",
+   "\"O setor ocupa duas salas contíguas, com janelas largas voltadas para a rua, piso de granito claro e armários de aço cinzentos alinhados junto às paredes.\"",
+   "\"Registre o ponto na entrada e na saída e justifique eventuais atrasos no sistema.\"",
+   "\"A redução da jornada só aumentaria a produtividade se viesse acompanhada de melhor organização do trabalho; caso contrário, apenas comprimiria as mesmas tarefas em menos horas.\""
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O trecho sustenta uma posição por meio de relação lógica de condição (\"só [...] se\", \"caso contrário\"): marca da dissertação. A erra: é narrativo. B erra: é descritivo. C erra: é injuntivo. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Dissertação: relações lógicas, como causalidade e condicionalidade, com predomínio do presente do indicativo (Fiorin, citado em UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-19",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho de uma ata.\n\n\"Aos dez dias do mês de março de dois mil e vinte e seis, reuniu-se a Comissão de Finanças, sob a presidência do vereador Carlos Mendes, que declarou aberta a reunião. Em seguida, foi lido o parecer, que foi aprovado por unanimidade. Nada mais havendo a tratar, o presidente encerrou a reunião.\"\n\nNo trecho, predomina o tipo",
+  "options": [
+   "narrativo, pois relata fatos ocorridos em sequência temporal.",
+   "injuntivo, pois determina ao leitor o que deve ser feito.",
+   "descritivo, pois apresenta características simultâneas do local da reunião.",
+   "expositivo, pois define em termos gerais o funcionamento das comissões."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Verbos no pretérito perfeito (\"reuniu-se\", \"declarou\", \"foi lido\", \"encerrou\") e marcadores de sequência (\"Em seguida\") ligam os fatos por anterioridade e posterioridade: narração. B erra: atrai por causa da aprovação do parecer, mas o trecho registra o que aconteceu; não há comando ao leitor. C erra: o local não é descrito; os fatos se sucedem. D erra: não há explicação geral, e sim registro de fatos datados. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA). Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UFES · revista (Con)Textos Linguísticos v. 19, n. 42 (2025), A. A. da Silva e F. M. de L. Cavalcante, \"O imbricamento de sequências textuais na redação do Enem\", pp. 843-849",
+    "url": "https://periodicos.ufes.br/contextoslinguisticos/article/download/47544/35594/186454",
+    "regra": "Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA). Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-20",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho.\n\n\"Joana Ribeiro, servidora ocupante do cargo de Assistente Administrativo, vem requerer a Vossa Senhoria a concessão de licença para capacitação, nos termos da legislação vigente.\nNestes termos, pede deferimento.\"\n\nCom base na distinção entre gênero e tipo textual, é correto afirmar que o trecho",
+  "options": [
+   "pertence ao tipo textual requerimento, definido pela natureza linguística de sua composição.",
+   "pertence ao gênero requerimento, que se define por sua função social de solicitar algo a uma autoridade.",
+   "é exemplo do gênero injunção, pois contém um pedido.",
+   "é uma ata, pois registra o que foi decidido em reunião."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Gênero se caracteriza por exercer função social específica (Travaglia); o requerimento consta entre os gêneros citados, e a função do trecho, marcada em \"vem requerer\" e \"pede deferimento\", é pedir algo à autoridade. A erra: requerimento é gênero, não tipo. C erra: injunção é tipo, não gênero. D erra: o trecho não registra reunião; formula um pedido (\"vem requerer\", \"pede deferimento\"). Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UERJ · revista Soletras n. 20 (2010), S. R. da Silva, \"Gênero textual e tipologia textual: colocações sob dois enfoques teóricos\", pp. 65-69",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5165/3788/19258",
+    "regra": "Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-21",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho de uma bula.\n\n\"Agite antes de usar. Não ultrapasse a dose indicada. Em caso de reação alérgica, suspenda o uso e procure um médico.\"\n\nO tipo predominante e uma marca linguística que o comprova são, respectivamente,",
+  "options": [
+   "narrativo; verbos no pretérito perfeito.",
+   "descritivo; adjetivos que caracterizam o produto.",
+   "injuntivo; verbos no imperativo.",
+   "dissertativo-argumentativo; conectivos de causa e consequência."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. \"Agite\", \"Não ultrapasse\", \"suspenda\" e \"procure\" estão no imperativo e incitam o leitor a agir; a bula de remédio é apontada na fonte como texto injuntivo. A erra: não há pretérito nem relato de fatos. B erra: o trecho não caracteriza o produto. D erra: não há tese nem conectivos de causa e consequência. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UERJ · revista Soletras n. 20 (2010), S. R. da Silva, \"Gênero textual e tipologia textual: colocações sob dois enfoques teóricos\", pp. 65-69",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5165/3788/19258",
+    "regra": "A bula de remédio é citada como texto injuntivo (UERJ Soletras, p. 65). Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UFES · revista (Con)Textos Linguísticos v. 19, n. 42 (2025), A. A. da Silva e F. M. de L. Cavalcante, \"O imbricamento de sequências textuais na redação do Enem\", pp. 843-849",
+    "url": "https://periodicos.ufes.br/contextoslinguisticos/article/download/47544/35594/186454",
+    "regra": "A bula de remédio é citada como texto injuntivo (UERJ Soletras, p. 65). Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-22",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho de um manual de montagem.\n\n\"Para fixar a prateleira, encaixar os pinos nos furos laterais e apertar os parafusos com a chave que acompanha o produto.\"\n\nAs formas \"encaixar\" e \"apertar\"",
+  "options": [
+   "estão no pretérito e relatam ações já realizadas, marcando o tipo narrativo.",
+   "estão no futuro e expressam previsão, marcando o tipo preditivo.",
+   "estão no infinitivo com valor de instrução, marcando o tipo injuntivo.",
+   "estão no infinitivo e apresentam características do objeto, marcando o tipo descritivo."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Nos textos de incitação à ação, os predicados podem vir no infinitivo; o manual de montagem é um dos gêneros procedurais citados na fonte. A erra: estão no infinitivo, e não no pretérito. B erra: não estão no futuro nem fazem previsão. D erra: o infinitivo aqui instrui; não caracteriza a prateleira. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFES · revista (Con)Textos Linguísticos v. 19, n. 42 (2025), A. A. da Silva e F. M. de L. Cavalcante, \"O imbricamento de sequências textuais na redação do Enem\", pp. 843-849",
+    "url": "https://periodicos.ufes.br/contextoslinguisticos/article/download/47544/35594/186454",
+    "regra": "Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-23",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia os trechos.\n\nI. \"Desliguei o disjuntor, retirei a tampa e troquei a resistência do chuveiro.\"\nII. \"Desligue o disjuntor, retire a tampa e troque a resistência do chuveiro.\"\n\nComparando-os, é correto afirmar que",
+  "options": [
+   "I relata ações já realizadas, sendo narrativo; II incita o leitor a realizá-las, sendo injuntivo.",
+   "ambos são narrativos, pois apresentam as mesmas ações, na mesma ordem e com os mesmos objetos.",
+   "I é injuntivo e II é narrativo.",
+   "ambos são descritivos, pois detalham as partes do chuveiro e do quadro elétrico da casa."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. \"Enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, p. 848): I usa o pretérito perfeito (relato); II, o imperativo (incitação). B erra: em II as ações não são relatadas; são ordenadas ao leitor. C erra: inverte a classificação. D erra: as partes são citadas, mas o que se apresenta são ações, não características. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFES · revista (Con)Textos Linguísticos v. 19, n. 42 (2025), A. A. da Silva e F. M. de L. Cavalcante, \"O imbricamento de sequências textuais na redação do Enem\", pp. 843-849",
+    "url": "https://periodicos.ufes.br/contextoslinguisticos/article/download/47544/35594/186454",
+    "regra": "Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA). Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA). Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-24",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Segundo a caracterização dos tipos textuais, na descrição predominam",
+  "options": [
+   "tempos verbais que marcam simultaneidade, como o presente e o pretérito imperfeito.",
+   "tempos verbais que indicam progressão entre fatos anteriores e posteriores.",
+   "verbos no imperativo que orientam a ação do leitor.",
+   "relações lógicas de causalidade e condicionalidade."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Na descrição, os elementos se organizam em relação de simultaneidade, com predomínio do presente e do pretérito imperfeito. B erra: é traço da narração. C erra: é traço da injunção. D erra: é traço da dissertação. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Descrição: elementos apresentados em relação de simultaneidade, com predomínio do presente e do pretérito imperfeito (Fiorin, citado em UFPA). Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA). Dissertação: relações lógicas, como causalidade e condicionalidade, com predomínio do presente do indicativo (Fiorin, citado em UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-25",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "A narração caracteriza-se, sobretudo, pela",
+  "options": [
+   "relação de simultaneidade entre as características apresentadas.",
+   "apresentação de definições em presente de valor geral.",
+   "relação de anterioridade e posterioridade entre os fatos narrados.",
+   "defesa de um ponto de vista por meio de relações de causa e condição."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Os textos narrativos \"são marcados pela relação de anterioridade e de posterioridade entre os fatos narrados\", com tempos verbais de progressão (Fiorin, citado em UFPA). A erra: é traço da descrição. B erra: é traço da exposição. D erra: é traço da dissertação. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA). Descrição: elementos apresentados em relação de simultaneidade, com predomínio do presente e do pretérito imperfeito (Fiorin, citado em UFPA). Exposição: verbo no presente que confere caráter geral ao enunciado (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-26",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho a seguir.\n\n\"Em janeiro, a prefeitura retirou os abrigos antigos do bairro e, em março, instalou os novos. Os abrigos são de vidro temperado, têm banco de madeira e painel com os horários. Ainda assim, a medida é insuficiente, pois as linhas continuam passando com intervalos longos.\"\n\nAnalise as afirmativas.\nI. O 1º período é narrativo, pois apresenta fatos em sucessão temporal.\nII. O 2º período é descritivo, pois apresenta características simultâneas dos abrigos.\nIII. O 3º período expressa posicionamento sustentado por uma relação de causa, traço dissertativo-argumentativo.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I: \"retirou\" e \"instalou\" ordenados por \"Em janeiro\" e \"em março\" (narração). II: presente, características coexistentes (descrição). III: avaliação (\"é insuficiente\") justificada por \"pois\" (dissertação). O trecho mostra a heterogeneidade tipológica. A erra: omite a III, também correta. B erra: omite a II, também correta. C erra: omite a I, também correta. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA). Descrição: elementos apresentados em relação de simultaneidade, com predomínio do presente e do pretérito imperfeito (Fiorin, citado em UFPA). Dissertação: relações lógicas, como causalidade e condicionalidade, com predomínio do presente do indicativo (Fiorin, citado em UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UERJ · revista Soletras n. 20 (2010), S. R. da Silva, \"Gênero textual e tipologia textual: colocações sob dois enfoques teóricos\", pp. 65-69",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5165/3788/19258",
+    "regra": "Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA). Descrição: elementos apresentados em relação de simultaneidade, com predomínio do presente e do pretérito imperfeito (Fiorin, citado em UFPA). Dissertação: relações lógicas, como causalidade e condicionalidade, com predomínio do presente do indicativo (Fiorin, citado em UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-27",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho a seguir.\n\n\"Joana chegou à repartição com o envelope molhado de chuva. O atendente olhou o papel, franziu a testa e disse que faltava uma assinatura. Ela voltou para casa, assinou e pegou outro ônibus. Quando retornou, o guichê já estava fechado.\"\n\nSobre o trecho, de um conto, é correto afirmar que",
+  "options": [
+   "predominam nele sequências injuntivas e expositivas, voltadas a orientar o leitor.",
+   "por meio de ações encadeadas no tempo, narra uma situação cotidiana de atendimento.",
+   "o narrador usa a 1ª pessoa para defender uma tese.",
+   "é descritivo, pois não há progressão temporal entre os fatos apresentados."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. As ações no pretérito perfeito se sucedem (\"chegou\", \"olhou\", \"voltou\", \"assinou\", \"retornou\"), ligadas por anterioridade e posterioridade: o trecho é narrativo. A erra: não há comandos ao leitor nem explicações gerais; há relato de ações. C erra: o narrador está em 3ª pessoa e não defende tese. D erra: há progressão temporal (\"Quando retornou\", \"já estava fechado\"). Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Narração: fatos ligados por relação de anterioridade e posterioridade, com predomínio de tempos verbais que indicam progressão (Fiorin, citado em UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-28",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia os trechos.\n\nI. \"O orçamento municipal é composto pela estimativa das receitas e pela fixação das despesas para o exercício seguinte.\"\nII. \"O orçamento municipal deveria reservar mais recursos à atenção básica, porque é nela que se resolve a maior parte dos problemas de saúde.\"\n\nQuanto ao tipo textual predominante, é correto afirmar que",
+  "options": [
+   "ambos são expositivos.",
+   "I é dissertativo-argumentativo e II é expositivo.",
+   "I é expositivo e II é dissertativo-argumentativo.",
+   "I é descritivo e II é narrativo."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I explica um conceito no presente de valor geral, sem opinião (exposição). II emite juízo (\"deveria\") sustentado por relação de causa (\"porque\") (dissertação). A erra: II defende uma posição (\"deveria\") e a justifica com causa (\"porque\"). B erra: inverte a classificação. D erra: II não relata fatos em sequência. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Exposição: verbo no presente que confere caráter geral ao enunciado (UFPA). Dissertação: relações lógicas, como causalidade e condicionalidade, com predomínio do presente do indicativo (Fiorin, citado em UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-29",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Gênero e tipo textual diferenciam-se porque",
+  "options": [
+   "os gêneros classificam textos pela função comunicativa, e os tipos classificam segmentos pelas propriedades linguísticas.",
+   "os gêneros são poucos e fixos, e os tipos surgem e se modificam conforme as necessidades de comunicação.",
+   "os tipos sempre correspondem a textos completos, e os gêneros, a trechos de textos.",
+   "um gênero só pode apresentar um tipo, e um tipo só aparece em um gênero."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A fonte distingue: gêneros classificam textos pela função comunicativa; tipos, segmentos pelas propriedades linguísticas; os tipos são poucos e não correspondem a textos completos. B erra: inverte: os tipos são em número reduzido; os gêneros surgem e se modificam. C erra: os tipos não correspondem a textos completos; são sequências. D erra: um gênero pode atualizar mais de um tipo. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UERJ · revista Soletras n. 20 (2010), S. R. da Silva, \"Gênero textual e tipologia textual: colocações sob dois enfoques teóricos\", pp. 65-69",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5165/3788/19258",
+    "regra": "Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-30",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho de uma bula.\n\n\"Este medicamento contém substância que reduz a febre e alivia dores leves. Tome um comprimido a cada seis horas. Não exceda quatro comprimidos por dia.\"\n\nÉ correto afirmar que",
+  "options": [
+   "o trecho apresenta um único tipo textual, já que a bula, como gênero, só admite sequências injuntivas.",
+   "o primeiro período informa sobre o produto, e os seguintes trazem instruções (sequência injuntiva), o que mostra que um gênero pode atualizar mais de um tipo.",
+   "o trecho é narrativo, pois relata no passado o efeito que o remédio produziu em um paciente específico.",
+   "a bula é um tipo textual, e a injunção é o seu gênero, pois os gêneros se definem pela composição linguística."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O 1º período, no presente (\"contém\", \"reduz\"), informa; o 2º e o 3º (\"Tome\", \"Não exceda\") instruem. Um texto de um gênero \"pode atualizar mais de um tipo textual\". A erra: o primeiro período não dá instrução; um gênero pode ter mais de um tipo. C erra: não há verbos no passado nem relato de fatos. D erra: inverte os conceitos: bula é gênero; injunção é tipo. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFPA · eduCAPES, I. N. S. Abdon e F. C. da C. Pessoa, \"Compreensão e Produção de Textos\", v. 4, Licenciatura em Letras (EDUFPA, 2008), Atividades 4 e 5",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/203484/2/Compreens%c3%a3o%20e%20Produ%c3%a7%c3%a3o%20de%20Textos.pdf",
+    "regra": "Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA). Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UERJ · revista Soletras n. 20 (2010), S. R. da Silva, \"Gênero textual e tipologia textual: colocações sob dois enfoques teóricos\", pp. 65-69",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5165/3788/19258",
+    "regra": "Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA). Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UFES · revista (Con)Textos Linguísticos v. 19, n. 42 (2025), A. A. da Silva e F. M. de L. Cavalcante, \"O imbricamento de sequências textuais na redação do Enem\", pp. 843-849",
+    "url": "https://periodicos.ufes.br/contextoslinguisticos/article/download/47544/35594/186454",
+    "regra": "Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA). Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA)."
+   }
+  ]
+ },
+ {
+  "id": "pt-tipo-31",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_369",
+  "tipo": "abcd",
+  "text": "Leia o trecho de uma crônica.\n\n\"Você já reparou como ninguém mais olha para cima? Faça o teste amanhã: pare na esquina da praça, levante os olhos e conte quantas janelas ainda têm vasos de flores.\"\n\nA aproximação com o leitor nesse trecho é construída sobretudo pelo emprego de",
+  "options": [
+   "verbos no pretérito perfeito, que narram fatos passados.",
+   "verbos no futuro do pretérito, que exprimem hipótese.",
+   "adjetivos avaliativos que descrevem a praça.",
+   "verbos no imperativo, marca de sequência injuntiva dentro da crônica."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. \"Faça\", \"pare\", \"levante\" e \"conte\" estão no imperativo e convocam o leitor a agir: marca injuntiva inserida na crônica (heterogeneidade tipológica). A erra: não há pretérito perfeito no trecho. B erra: não há futuro do pretérito no trecho. C erra: a praça não é descrita nem avaliada. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Tipologia e gênero textual",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFES · revista (Con)Textos Linguísticos v. 19, n. 42 (2025), A. A. da Silva e F. M. de L. Cavalcante, \"O imbricamento de sequências textuais na redação do Enem\", pp. 843-849",
+    "url": "https://periodicos.ufes.br/contextoslinguisticos/article/download/47544/35594/186454",
+    "regra": "Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA). Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UERJ · revista Soletras n. 20 (2010), S. R. da Silva, \"Gênero textual e tipologia textual: colocações sob dois enfoques teóricos\", pp. 65-69",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5165/3788/19258",
+    "regra": "Textos de incitação à ação (injuntivos/instrucionais) trazem predicados de ação no imperativo, no infinitivo, no futuro ou no presente e incluem regulamento, lei, receita culinária e manual de montagem; \"enquanto a narrativa relata uma ação, as instruções-prescrições incitam diretamente à ação\" (UFES, pp. 847-849). A receita ensina por meio de verbos no imperativo (UFPA). Tipo textual é \"uma espécie de sequência teoricamente definida pela natureza linguística de sua composição\" (narração, argumentação, exposição, descrição, injunção); gênero é noção para \"os textos materializados, encontrados no dia-a-dia\" (telefonema, sermão, romance, bilhete; requerimento, petição, aviso, edital), com função social específica; um gênero pode conter vários tipos (heterogeneidade tipológica) (UERJ Soletras, pp. 65-68). Os tipos são \"em número reduzido\"; os gêneros classificam textos pela função comunicativa e os tipos classificam segmentos pelas propriedades linguísticas; um texto de um gênero \"pode atualizar mais de um tipo textual\" (UFPA)."
+   }
+  ]
+ }
+]

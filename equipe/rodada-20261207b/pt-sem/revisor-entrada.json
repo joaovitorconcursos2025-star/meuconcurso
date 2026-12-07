@@ -1,0 +1,282 @@
+[
+ {
+  "id": "pt-sem-01",
+  "text": "Em “O orçamento da Câmara cresceu, mas as despesas com pessoal continuaram dentro do limite legal”, o conectivo “mas” pode ser substituído, sem alteração de sentido e sem outros ajustes na frase, por",
+  "options": [
+   "porque.",
+   "portanto.",
+   "contudo.",
+   "embora."
+  ]
+ },
+ {
+  "id": "pt-sem-02",
+  "text": "Em “O prazo de inscrição terminou ontem; portanto, os pedidos protocolados hoje serão indeferidos”, a palavra “portanto” pode ser substituída, sem alteração de sentido, por",
+  "options": [
+   "caso.",
+   "no entanto.",
+   "porque.",
+   "por conseguinte."
+  ]
+ },
+ {
+  "id": "pt-sem-03",
+  "text": "Em “Leve o crachá, pois a portaria não libera a entrada sem identificação”, o conectivo “pois” introduz",
+  "options": [
+   "uma condição para o que se pediu na oração anterior.",
+   "a conclusão do que se afirmou na oração anterior.",
+   "uma ideia que se opõe à da oração anterior.",
+   "a explicação do que se pediu na oração anterior."
+  ]
+ },
+ {
+  "id": "pt-sem-04",
+  "text": "Em “O novo sistema não só reduziu o tempo de tramitação dos processos, mas também diminuiu o consumo de papel”, a correlação “não só… mas também” estabelece entre as orações relação de",
+  "options": [
+   "adição.",
+   "oposição.",
+   "conclusão.",
+   "alternância."
+  ]
+ },
+ {
+  "id": "pt-sem-05",
+  "text": "Assinale a frase em que o conectivo destacado entre aspas foi empregado de forma INADEQUADA ao sentido.",
+  "options": [
+   "O relatório estava completo, “porém” foi devolvido por falta de assinatura.",
+   "O servidor cumpriu todas as etapas; “portanto”, teve o pedido deferido.",
+   "A comissão aprovou o parecer, “mas” todos os seus membros votaram a favor.",
+   "A sessão foi suspensa, “pois” faltou quórum."
+  ]
+ },
+ {
+  "id": "pt-sem-06",
+  "text": "Assinale a reescrita que mantém o sentido de “Embora o prazo fosse curto, a equipe entregou o relatório completo”.",
+  "options": [
+   "Como o prazo era curto, a equipe entregou o relatório completo.",
+   "O prazo era curto; portanto, a equipe entregou o relatório completo.",
+   "O prazo era curto, mas a equipe entregou o relatório completo.",
+   "Se o prazo fosse curto, a equipe entregaria o relatório completo."
+  ]
+ },
+ {
+  "id": "pt-sem-07",
+  "text": "Em “Como a sessão terminou tarde, a votação do projeto ficou para terça-feira”, o conectivo “como” exprime",
+  "options": [
+   "conformidade.",
+   "causa.",
+   "comparação.",
+   "finalidade."
+  ]
+ },
+ {
+  "id": "pt-sem-08",
+  "text": "Assinale a alternativa em que o conectivo “como” tem valor de conformidade.",
+  "options": [
+   "Como o ofício chegou atrasado, o prazo de resposta foi perdido.",
+   "Como faltou energia, a reunião foi transferida para a tarde.",
+   "A nova assessora redige como um jurista experiente.",
+   "Como determina o Regimento Interno, a ata será lida no início da sessão."
+  ]
+ },
+ {
+  "id": "pt-sem-09",
+  "text": "Em “O servidor poderá compensar as horas, contanto que apresente a autorização da chefia”, a expressão “contanto que” estabelece relação de",
+  "options": [
+   "consequência.",
+   "concessão.",
+   "condição.",
+   "proporção."
+  ]
+ },
+ {
+  "id": "pt-sem-10",
+  "text": "Em “A Câmara abriu consulta pública para ouvir os moradores sobre o novo Plano Diretor”, a preposição “para” introduz ideia de",
+  "options": [
+   "consequência.",
+   "causa.",
+   "finalidade.",
+   "conformidade."
+  ]
+ },
+ {
+  "id": "pt-sem-11",
+  "text": "Em “À medida que os processos foram digitalizados, o espaço do arquivo foi sendo liberado”, a locução “à medida que” exprime",
+  "options": [
+   "proporção.",
+   "finalidade.",
+   "concessão.",
+   "condição."
+  ]
+ },
+ {
+  "id": "pt-sem-12",
+  "text": "Em “O ofício estava tão mal redigido que precisou ser refeito pela assessoria”, a construção “tão… que” indica",
+  "options": [
+   "consequência.",
+   "comparação.",
+   "concessão.",
+   "finalidade."
+  ]
+ },
+ {
+  "id": "pt-sem-13",
+  "text": "Em “Enquanto o plenário discutia o orçamento, a assessoria preparava as emendas”, o conectivo “enquanto” indica",
+  "options": [
+   "a causa de a assessoria preparar as emendas.",
+   "simultaneidade entre as duas ações.",
+   "a condição para a discussão do orçamento.",
+   "a finalidade da discussão do orçamento."
+  ]
+ },
+ {
+  "id": "pt-sem-14",
+  "text": "Considere o período: “Embora a demanda tenha crescido, o setor manteve o prazo de atendimento, porque reorganizou as escalas para que nenhum pedido ficasse parado.” Sobre os conectivos, assinale a afirmativa INCORRETA.",
+  "options": [
+   "“para que” exprime a finalidade da reorganização das escalas.",
+   "“Embora” introduz um fato que não impediu o que se afirma na oração principal.",
+   "“porque” introduz a causa de o setor ter mantido o prazo.",
+   "“Embora” poderia ser substituído por “caso”, sem alteração de sentido."
+  ]
+ },
+ {
+  "id": "pt-sem-15",
+  "text": "Analise as afirmativas sobre o valor dos conectivos.\nI. Em “Estude o edital, pois a prova cobra a Lei Orgânica”, “pois” é explicativo.\nII. Em “O prazo acabou; logo, o pedido é intempestivo”, “logo” exprime conclusão.\nIII. Em “Ou o servidor apresenta o atestado, ou terá a falta descontada”, “ou… ou” exprime adição.\nIV. Em “Conforme informou a assessoria, a sessão foi cancelada”, “conforme” exprime conformidade.\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e IV, apenas.",
+   "I, II, III e IV."
+  ]
+ },
+ {
+  "id": "pt-sem-16",
+  "text": "No trecho “A Câmara digitalizou todo o seu acervo. Por isso, os pedidos de cópia passaram a ser atendidos no mesmo dia.”, a expressão “Por isso” estabelece com a frase anterior relação de",
+  "options": [
+   "oposição, contraste.",
+   "conclusão, consequência.",
+   "alternância.",
+   "concessão."
+  ]
+ },
+ {
+  "id": "pt-sem-17",
+  "text": "Assinale a alternativa em que o conectivo destacado entre aspas NÃO exprime contraste.",
+  "options": [
+   "O pedido estava bem fundamentado; “por conseguinte”, foi deferido.",
+   "O parecer foi favorável; “no entanto”, o projeto não foi votado.",
+   "A reunião começou cedo, “todavia” terminou depois da meia-noite.",
+   "O pedido estava bem fundamentado; “entretanto”, foi indeferido."
+  ]
+ },
+ {
+  "id": "pt-sem-18",
+  "text": "A frase “O diretor conversou com o estagiário cansado” é ambígua. Assinale a reescrita que desfaz a ambiguidade, deixando claro que quem estava cansado era o diretor.",
+  "options": [
+   "Cansado, o estagiário conversou com o diretor.",
+   "O diretor conversou com o cansado estagiário.",
+   "O diretor conversou com o estagiário, que estava cansado.",
+   "O diretor, cansado, conversou com o estagiário."
+  ]
+ },
+ {
+  "id": "pt-sem-19",
+  "text": "Em “Encontrei o vereador correndo no parque”, há ambiguidade porque",
+  "options": [
+   "o verbo “encontrar” admite dois sentidos opostos.",
+   "não se sabe se quem corria era o enunciador ou o vereador.",
+   "a palavra “parque” está em sentido figurado.",
+   "o gerúndio “correndo” indica uma ação futura."
+  ]
+ },
+ {
+  "id": "pt-sem-20",
+  "text": "A frase “Avistei o assessor saindo da Câmara” admite duas leituras. Assinale a reescrita que deixa claro que quem saía da Câmara era o enunciador.",
+  "options": [
+   "Avistei o assessor, que saía da Câmara.",
+   "Ao sair da Câmara, avistei o assessor.",
+   "Avistei o assessor quando ele saía da Câmara.",
+   "Avistei o assessor saindo da Câmara apressado."
+  ]
+ },
+ {
+  "id": "pt-sem-21",
+  "text": "Em “O servidor deixou a pasta com os contratos no banco”, a ambiguidade decorre",
+  "options": [
+   "de um pronome que pode retomar dois termos diferentes da frase, sem que se saiba a qual deles se refere.",
+   "da estrutura da frase, sem que nenhuma palavra isolada tenha dois sentidos.",
+   "de uma palavra com mais de um sentido, pois “banco” pode ser a instituição financeira ou o assento.",
+   "do emprego do verbo “deixar” em sentido figurado, o que transforma a frase em uma metáfora."
+  ]
+ },
+ {
+  "id": "pt-sem-22",
+  "text": "Em “O edital reserva vagas para servidores e estagiários experientes”, a ambiguidade",
+  "options": [
+   "não existe, porque o adjetivo sempre se refere apenas ao termo mais próximo da frase.",
+   "é lexical: a palavra “vagas” tem dois sentidos no contexto, o de cargo e o de espaço livre.",
+   "decorre do verbo “reservar”, que pode significar tanto guardar quanto esconder alguma coisa.",
+   "é estrutural: não se sabe se “experientes” caracteriza só os estagiários ou também os servidores."
+  ]
+ },
+ {
+  "id": "pt-sem-23",
+  "text": "A frase “Os assessores da Mesa falam duas línguas estrangeiras” admite duas leituras porque",
+  "options": [
+   "pode indicar que todos falam as mesmas duas línguas ou que cada um fala duas, não necessariamente as mesmas.",
+   "o verbo “falar” pode significar tanto discursar em público quanto conversar informalmente com alguém.",
+   "o adjetivo “estrangeiras” pode referir-se tanto às línguas quanto aos próprios assessores da Mesa.",
+   "o numeral “duas” pode ser lido como ordinal, indicando a posição das línguas em uma lista."
+  ]
+ },
+ {
+  "id": "pt-sem-24",
+  "text": "Analise as afirmativas sobre ambiguidade.\nI. Há ambiguidade quando uma frase admite duas ou mais leituras.\nII. Na ambiguidade lexical, a dupla leitura vem de uma palavra com mais de um sentido.\nIII. Na ambiguidade estrutural, cada palavra isolada da frase é ambígua.\nIV. Deslocar o adjetivo para junto do termo a que se refere, isolando-o por vírgulas, pode desfazer a ambiguidade.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ]
+ },
+ {
+  "id": "pt-sem-25",
+  "text": "Em “Na posse da nova Mesa, reencontrei uma velha amiga”, a anteposição do adjetivo “velha” leva a entender que se trata de",
+  "options": [
+   "amiga de longa data, sem referência necessária à idade dela.",
+   "pessoa idosa, sem referência ao tempo de amizade.",
+   "amizade que já foi rompida.",
+   "pessoa que o enunciador acabou de conhecer."
+  ]
+ },
+ {
+  "id": "pt-sem-26",
+  "text": "Assinale a alternativa em que a inversão da ordem entre o substantivo e o adjetivo ALTERA o sentido da expressão.",
+  "options": [
+   "sala ampla / ampla sala",
+   "relatório extenso / extenso relatório",
+   "decisão importante / importante decisão",
+   "velho colega / colega velho"
+  ]
+ },
+ {
+  "id": "pt-sem-27",
+  "text": "Em “Rui Barbosa foi um grande jurista”, o adjetivo anteposto ao substantivo indica",
+  "options": [
+   "a importância e o destaque do jurista.",
+   "a estatura física do jurista.",
+   "a idade avançada do jurista.",
+   "a quantidade de obras escritas pelo jurista."
+  ]
+ },
+ {
+  "id": "pt-sem-28",
+  "text": "Em “Ele não é o dono do projeto; é um simples assessor da comissão”, o adjetivo “simples”, anteposto, tem o sentido de",
+  "options": [
+   "humilde, de vida modesta.",
+   "mero, apenas, com valor restritivo.",
+   "fácil de compreender.",
+   "sem enfeites, sem luxo."
+  ]
+ }
+]

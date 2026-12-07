@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "pt-interp-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nSábado na biblioteca\n\nDesde março, a biblioteca municipal passou a abrir também aos sábados. A mudança parecia pequena: quatro horas a mais por semana, duas servidoras em regime de revezamento e uma placa nova na porta. No primeiro mês, porém, o número de empréstimos aos sábados superou o de qualquer dia útil.\n\nA explicação não exige grandes teorias. Quem trabalha de segunda a sexta, em horário comercial, simplesmente não conseguia chegar ao balcão antes de as portas fecharem. Para esse público, a biblioteca existia no papel, mas não na rotina.\n\nAmpliar o horário custa pouco quando comparado a construir prédios ou comprar acervos. Ainda assim, costuma ser a última medida lembrada. Talvez porque o problema de quem não aparece seja, por definição, invisível para quem está do lado de dentro do balcão.\n\nA ideia central do texto é:",
+  "options": [
+   "a biblioteca municipal precisa de novos prédios e de um acervo maior para atrair leitores.",
+   "ajustar o horário de um serviço ao tempo disponível do público pode ampliar o acesso a ele com baixo custo.",
+   "as servidoras da biblioteca passaram a trabalhar em regime de revezamento aos sábados.",
+   "os trabalhadores leem mais do que os demais cidadãos porque têm mais tempo livre aos sábados."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O texto parte de um fato (abrir aos sábados), explica o efeito (empréstimos superaram os dias úteis porque quem trabalha não chegava a tempo) e conclui que ampliar o horário \"custa pouco\"; a síntese é que adequar o horário ao público amplia o acesso com baixo custo. A erra: o texto diz o contrário: ampliar o horário custa menos que construir prédios ou comprar acervos. C erra: é detalhe do 1º parágrafo (aspecto parcial), não a ideia que organiza o texto. D erra: extrapolação: o texto não compara hábitos de leitura nem fala em \"mais tempo livre\"; diz apenas que, nos dias úteis, esse público não conseguia chegar ao balcão. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O texto parte de um fato (abrir aos sábados), explica o efeito (empréstimos superaram os dias úteis porque quem trabalha não chegava a tempo) e conclui que ampliar o horário \"custa pouco\"; a síntese é que adequar o horário ao público amplia o acesso com baixo custo."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nSábado na biblioteca\n\nDesde março, a biblioteca municipal passou a abrir também aos sábados. A mudança parecia pequena: quatro horas a mais por semana, duas servidoras em regime de revezamento e uma placa nova na porta. No primeiro mês, porém, o número de empréstimos aos sábados superou o de qualquer dia útil.\n\nA explicação não exige grandes teorias. Quem trabalha de segunda a sexta, em horário comercial, simplesmente não conseguia chegar ao balcão antes de as portas fecharem. Para esse público, a biblioteca existia no papel, mas não na rotina.\n\nAmpliar o horário custa pouco quando comparado a construir prédios ou comprar acervos. Ainda assim, costuma ser a última medida lembrada. Talvez porque o problema de quem não aparece seja, por definição, invisível para quem está do lado de dentro do balcão.\n\nNo trecho \"a biblioteca municipal passou a abrir também aos sábados\" (1º parágrafo), a locução \"passou a abrir\" permite pressupor que:",
+  "options": [
+   "antes de março, a biblioteca não abria aos sábados.",
+   "a partir de março, a biblioteca deixou de abrir nos dias úteis.",
+   "a abertura aos sábados foi exigida pelos trabalhadores do município.",
+   "os sábados tornaram-se o único dia em que há empréstimos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O pressuposto é marcado por palavras do próprio enunciado; verbos que indicam mudança de estado, como \"passar a\", pressupõem o estado anterior: se passou a abrir aos sábados, antes não abria (UFS, pp. 65-70). B erra: o \"também\" indica acréscimo: os dias úteis continuaram; nada indica fechamento. C erra: é suposição sobre a causa da medida; o texto não diz quem a pediu. D erra: o texto compara o sábado aos dias úteis, que continuam tendo empréstimos. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFS · revista Interdisciplinar v. 16 (2012), J. M. de França, \"Os implícitos no ensino da leitura: pressupostos e subentendidos\", pp. 65-70",
+    "url": "https://periodicos.ufs.br/interdisciplinar/article/download/1007/868/2723",
+    "regra": "Pressuposto é a informação implícita \"inscrita na língua\", marcada linguisticamente e que decorre logicamente do sentido de certas palavras do enunciado; verbos de mudança de estado ativam pressupostos (UFS, pp. 65-70). \"Passou a abrir aos sábados\" pressupõe que antes não abria aos sábados."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nSábado na biblioteca\n\nDesde março, a biblioteca municipal passou a abrir também aos sábados. A mudança parecia pequena: quatro horas a mais por semana, duas servidoras em regime de revezamento e uma placa nova na porta. No primeiro mês, porém, o número de empréstimos aos sábados superou o de qualquer dia útil.\n\nA explicação não exige grandes teorias. Quem trabalha de segunda a sexta, em horário comercial, simplesmente não conseguia chegar ao balcão antes de as portas fecharem. Para esse público, a biblioteca existia no papel, mas não na rotina.\n\nAmpliar o horário custa pouco quando comparado a construir prédios ou comprar acervos. Ainda assim, costuma ser a última medida lembrada. Talvez porque o problema de quem não aparece seja, por definição, invisível para quem está do lado de dentro do balcão.\n\nDe acordo com o 2º parágrafo, o aumento dos empréstimos aos sábados explica-se porque:",
+  "options": [
+   "o atendimento aos sábados é mais rápido, já que há menos servidores no balcão e menos burocracia.",
+   "o acervo da biblioteca foi renovado no mesmo mês da mudança.",
+   "parte do público trabalhava nos dias úteis em horário coincidente com o da biblioteca e não conseguia ir até ela.",
+   "as pessoas passaram a valorizar mais a leitura nos fins de semana, depois da divulgação da biblioteca."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O 2º parágrafo afirma literalmente que \"quem trabalha de segunda a sexta, em horário comercial, simplesmente não conseguia chegar ao balcão antes de as portas fecharem\"; é compreensão do que o texto diz. A erra: o texto não fala em rapidez de atendimento; menos servidores, aliás, não implicaria mais rapidez. B erra: o texto não menciona renovação de acervo; cita \"comprar acervos\" só como medida mais cara. D erra: extrapolação: mudança de valores não é a explicação dada no 2º parágrafo. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O 2º parágrafo afirma literalmente que \"quem trabalha de segunda a sexta, em horário comercial, simplesmente não conseguia chegar ao balcão antes de as portas fecharem\"; é compreensão do que o texto diz."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nSábado na biblioteca\n\nDesde março, a biblioteca municipal passou a abrir também aos sábados. A mudança parecia pequena: quatro horas a mais por semana, duas servidoras em regime de revezamento e uma placa nova na porta. No primeiro mês, porém, o número de empréstimos aos sábados superou o de qualquer dia útil.\n\nA explicação não exige grandes teorias. Quem trabalha de segunda a sexta, em horário comercial, simplesmente não conseguia chegar ao balcão antes de as portas fecharem. Para esse público, a biblioteca existia no papel, mas não na rotina.\n\nAmpliar o horário custa pouco quando comparado a construir prédios ou comprar acervos. Ainda assim, costuma ser a última medida lembrada. Talvez porque o problema de quem não aparece seja, por definição, invisível para quem está do lado de dentro do balcão.\n\nAnalise as afirmativas sobre o texto.\nI. O autor apresenta a ampliação do horário como medida de baixo custo em comparação com outras.\nII. O texto afirma que construir novos prédios para bibliotecas é inútil.\nIII. O último parágrafo levanta a hipótese de que a medida demora a ser lembrada porque quem não frequenta o serviço não é percebido por quem está dentro dele.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I decorre de \"Ampliar o horário custa pouco quando comparado a construir prédios ou comprar acervos\"; III parafraseia o último período, iniciado por \"Talvez\" (hipótese). II extrapola: dizer que algo custa mais não é dizer que é inútil. A erra: omite a III, que está no texto (\"Talvez porque o problema de quem não aparece seja [...] invisível\"). C erra: inclui a II, que é extrapolação: o texto compara custos, não diz que construir prédios é inútil. D erra: inclui a II, que não está no texto. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). I decorre de \"Ampliar o horário custa pouco quando comparado a construir prédios ou comprar acervos\"; III parafraseia o último período, iniciado por \"Talvez\" (hipótese). II extrapola: dizer que algo custa mais não é dizer que é inútil."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nEscrever para ser entendido\n\nToda semana, a ouvidoria de uma prefeitura recebe dezenas de pessoas com o mesmo papel na mão: uma notificação que elas não entenderam. O documento informa um prazo, cita três normas e termina com a expressão \"sob pena de\", mas não diz, em lugar nenhum, o que o cidadão deve fazer.\n\nHá quem defenda que a linguagem técnica protege o órgão público, porque evita interpretações imprecisas. O argumento tem seu valor nos pareceres internos, lidos por especialistas. Quando o destinatário é o morador, contudo, a precisão que ele não compreende não o protege de nada: apenas o afasta.\n\nEscrever de forma simples não é escrever de forma pobre. É escolher palavras comuns, frases curtas e a ordem direta, sem abrir mão da exatidão. Um comunicado que o cidadão entende na primeira leitura economiza filas, telefonemas e recursos, e cumpre, enfim, a razão de ter sido escrito.\n\nA tese defendida no texto apoia-se principalmente no contraste entre",
+  "options": [
+   "a linguagem técnica, adequada a especialistas, e a comunicação com o cidadão, que exige clareza.",
+   "as normas jurídicas antigas e as normas jurídicas recentes.",
+   "os servidores da ouvidoria e os servidores que redigem pareceres.",
+   "as frases curtas, que empobrecem o texto, e as frases longas, que garantem a exatidão."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O 2º parágrafo admite o valor da linguagem técnica \"nos pareceres internos, lidos por especialistas\", mas afirma que, \"quando o destinatário é o morador\", ela \"apenas o afasta\"; o 3º defende a escrita simples. O contraste que sustenta a tese é especialista × cidadão. B erra: o texto não opõe normas antigas e recentes; as \"três normas\" são só detalhe da notificação. C erra: o texto não opõe grupos de servidores; opõe destinatários (especialistas × morador). D erra: inverte o texto, que diz que \"escrever de forma simples não é escrever de forma pobre\". Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O 2º parágrafo admite o valor da linguagem técnica \"nos pareceres internos, lidos por especialistas\", mas afirma que, \"quando o destinatário é o morador\", ela \"apenas o afasta\"; o 3º defende a escrita simples. O contraste que sustenta a tese é especialista × cidadão."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nEscrever para ser entendido\n\nToda semana, a ouvidoria de uma prefeitura recebe dezenas de pessoas com o mesmo papel na mão: uma notificação que elas não entenderam. O documento informa um prazo, cita três normas e termina com a expressão \"sob pena de\", mas não diz, em lugar nenhum, o que o cidadão deve fazer.\n\nHá quem defenda que a linguagem técnica protege o órgão público, porque evita interpretações imprecisas. O argumento tem seu valor nos pareceres internos, lidos por especialistas. Quando o destinatário é o morador, contudo, a precisão que ele não compreende não o protege de nada: apenas o afasta.\n\nEscrever de forma simples não é escrever de forma pobre. É escolher palavras comuns, frases curtas e a ordem direta, sem abrir mão da exatidão. Um comunicado que o cidadão entende na primeira leitura economiza filas, telefonemas e recursos, e cumpre, enfim, a razão de ter sido escrito.\n\nAssinale a afirmação que NÃO corresponde às ideias do 3º parágrafo.",
+  "options": [
+   "A simplicidade da linguagem não implica perda de exatidão.",
+   "Comunicados compreendidos na primeira leitura reduzem a procura por atendimento.",
+   "Escrever de modo simples envolve escolhas como palavras comuns e ordem direta.",
+   "Para ser simples, o texto oficial precisa abrir mão de parte da exatidão."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O 3º parágrafo diz que a escrita simples se faz \"sem abrir mão da exatidão\"; a alternativa D inverte essa relação e por isso NÃO corresponde ao texto. A erra: corresponde ao texto: \"sem abrir mão da exatidão\". B erra: corresponde ao texto: o comunicado claro \"economiza filas, telefonemas e recursos\". C erra: corresponde ao texto, que lista \"palavras comuns, frases curtas e a ordem direta\". Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O 3º parágrafo diz que a escrita simples se faz \"sem abrir mão da exatidão\"; a alternativa D inverte essa relação e por isso NÃO corresponde ao texto."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-07",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nEscrever para ser entendido\n\nToda semana, a ouvidoria de uma prefeitura recebe dezenas de pessoas com o mesmo papel na mão: uma notificação que elas não entenderam. O documento informa um prazo, cita três normas e termina com a expressão \"sob pena de\", mas não diz, em lugar nenhum, o que o cidadão deve fazer.\n\nHá quem defenda que a linguagem técnica protege o órgão público, porque evita interpretações imprecisas. O argumento tem seu valor nos pareceres internos, lidos por especialistas. Quando o destinatário é o morador, contudo, a precisão que ele não compreende não o protege de nada: apenas o afasta.\n\nEscrever de forma simples não é escrever de forma pobre. É escolher palavras comuns, frases curtas e a ordem direta, sem abrir mão da exatidão. Um comunicado que o cidadão entende na primeira leitura economiza filas, telefonemas e recursos, e cumpre, enfim, a razão de ter sido escrito.\n\nEm relação à linguagem técnica, o 2º parágrafo revela que o autor",
+  "options": [
+   "a rejeita em qualquer situação, por considerá-la sempre prejudicial ao órgão e ao cidadão.",
+   "reconhece sua utilidade em textos destinados a especialistas, mas a considera inadequada quando o destinatário é o morador.",
+   "a considera indispensável nas notificações dirigidas à população, para evitar interpretações imprecisas.",
+   "ignora o argumento de quem a defende, sem mencioná-lo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O parágrafo cita o argumento contrário (\"Há quem defenda...\") e lhe reconhece valor \"nos pareceres internos, lidos por especialistas\"; em seguida, com \"contudo\", restringe: para o morador, a linguagem que ele não compreende \"apenas o afasta\". A erra: generalização: o autor reconhece que o argumento \"tem seu valor nos pareceres internos\". C erra: contradiz o texto: para o morador, ela \"apenas o afasta\". D erra: o parágrafo começa justamente mencionando esse argumento (\"Há quem defenda...\"). Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O parágrafo cita o argumento contrário (\"Há quem defenda...\") e lhe reconhece valor \"nos pareceres internos, lidos por especialistas\"; em seguida, com \"contudo\", restringe: para o morador, a linguagem que ele não compreende \"apenas o afasta\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-08",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nO caminhão das terças\n\nHá seis meses, o caminhão da coleta seletiva voltou a passar pelo bairro às terças-feiras. Na primeira semana, recolheu menos de dez sacos. Na última, foram mais de cento e vinte.\n\nNenhuma campanha publicitária explica o salto. O que mudou foi a conversa na calçada: a vizinha que separou o vidro contou ao vizinho, que contou ao síndico, que colou um aviso no elevador. A informação circulou pelo caminho mais antigo que existe, o de boca em boca.\n\nIsso não significa que campanhas sejam dispensáveis. Significa que elas funcionam melhor quando encontram uma rede de confiança já formada entre as pessoas.\n\nA expressão \"voltou a passar\" (1º parágrafo) permite pressupor que",
+  "options": [
+   "o caminhão da coleta seletiva nunca havia circulado no bairro antes daquele semestre.",
+   "o caminhão já havia passado pelo bairro em outra época e, em algum momento, deixara de passar.",
+   "a coleta seletiva passará a ocorrer todos os dias da semana.",
+   "os moradores pediram à prefeitura, por meio de abaixo-assinado, a volta do caminhão."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Verbos de iteração e mudança, como \"voltar a\", ativam pressupostos: quem \"voltou a passar\" já passava antes e deixou de passar em algum momento (UFS, pp. 69-70). A erra: contradiz o pressuposto: \"voltar a\" indica que já havia passado. C erra: projeção que o texto não faz; ele fala só das terças-feiras. D erra: é suposição sobre a causa, não pressuposto marcado pelas palavras do enunciado. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFS · revista Interdisciplinar v. 16 (2012), J. M. de França, \"Os implícitos no ensino da leitura: pressupostos e subentendidos\", pp. 65-70",
+    "url": "https://periodicos.ufs.br/interdisciplinar/article/download/1007/868/2723",
+    "regra": "O pressuposto é marcado linguisticamente e decorre logicamente do sentido de certas palavras; verbos de mudança/iteração ativam pressupostos (UFS, pp. 65-70). \"Voltou a passar\" pressupõe que o caminhão já passava antes e deixou de passar."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-09",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nO caminhão das terças\n\nHá seis meses, o caminhão da coleta seletiva voltou a passar pelo bairro às terças-feiras. Na primeira semana, recolheu menos de dez sacos. Na última, foram mais de cento e vinte.\n\nNenhuma campanha publicitária explica o salto. O que mudou foi a conversa na calçada: a vizinha que separou o vidro contou ao vizinho, que contou ao síndico, que colou um aviso no elevador. A informação circulou pelo caminho mais antigo que existe, o de boca em boca.\n\nIsso não significa que campanhas sejam dispensáveis. Significa que elas funcionam melhor quando encontram uma rede de confiança já formada entre as pessoas.\n\nO 3º parágrafo tem a função de",
+  "options": [
+   "contradizer integralmente o que foi dito no 2º parágrafo.",
+   "apresentar dados numéricos que comprovam o aumento da coleta seletiva no bairro ao longo dos seis meses.",
+   "evitar uma conclusão exagerada, esclarecendo que as campanhas não são inúteis, mas funcionam melhor quando há uma rede de confiança.",
+   "propor a extinção das campanhas publicitárias de coleta seletiva, substituindo-as pela conversa entre vizinhos."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Depois de atribuir o aumento à conversa entre vizinhos, o texto afirma: \"Isso não significa que campanhas sejam dispensáveis. Significa que elas funcionam melhor quando encontram uma rede de confiança\". O parágrafo ressalva a conclusão anterior, sem negá-la. A erra: o 3º parágrafo não nega o 2º; apenas delimita sua conclusão. B erra: os números estão no 1º parágrafo; o 3º não traz dados. D erra: o texto diz expressamente que campanhas não são dispensáveis. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). Depois de atribuir o aumento à conversa entre vizinhos, o texto afirma: \"Isso não significa que campanhas sejam dispensáveis. Significa que elas funcionam melhor quando encontram uma rede de confiança\". O parágrafo ressalva a conclusão anterior, sem negá-la."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-10",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nO caminhão das terças\n\nHá seis meses, o caminhão da coleta seletiva voltou a passar pelo bairro às terças-feiras. Na primeira semana, recolheu menos de dez sacos. Na última, foram mais de cento e vinte.\n\nNenhuma campanha publicitária explica o salto. O que mudou foi a conversa na calçada: a vizinha que separou o vidro contou ao vizinho, que contou ao síndico, que colou um aviso no elevador. A informação circulou pelo caminho mais antigo que existe, o de boca em boca.\n\nIsso não significa que campanhas sejam dispensáveis. Significa que elas funcionam melhor quando encontram uma rede de confiança já formada entre as pessoas.\n\nSegundo o texto, o aumento da quantidade de sacos recolhidos",
+  "options": [
+   "resultou principalmente da troca de informações entre os moradores.",
+   "foi provocado por uma campanha publicitária da prefeitura.",
+   "ocorreu em todos os bairros da cidade no mesmo período.",
+   "deveu-se a uma obrigação imposta aos condomínios."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O 2º parágrafo afirma: \"O que mudou foi a conversa na calçada\" e descreve a informação circulando \"de boca em boca\". É compreensão literal. B erra: contradiz o texto: \"Nenhuma campanha publicitária explica o salto\". C erra: generalização: o texto fala de um bairro. D erra: o texto não fala em obrigação; o aviso no elevador foi iniciativa do síndico. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O 2º parágrafo afirma: \"O que mudou foi a conversa na calçada\" e descreve a informação circulando \"de boca em boca\". É compreensão literal."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-11",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nA senha das seis\n\nToda primeira segunda-feira do mês, seu Anselmo chega ao posto de saúde antes das seis. Não está doente, pelo menos não do jeito que os formulários perguntam. Pega a senha, senta na cadeira perto da janela e espera.\n\nQuando chamam o número dele, aproxima-se do balcão, mostra a receita do remédio da pressão (a mesma há onze anos) e pergunta pela enfermeira Lúcia. Se ela está de folga, agradece e vai embora sem renovar nada; volta no dia seguinte.\n\nOs mais novos da equipe acharam, no início, que ele confundia as datas. Lúcia sabe que não. Desde que a mulher morreu, seu Anselmo não tem com quem conversar em casa, e o posto é o único lugar onde alguém o chama pelo nome.\n\nO tema da crônica é",
+  "options": [
+   "a demora no atendimento dos postos de saúde e a necessidade de chegar antes das seis.",
+   "a confusão de um idoso com as datas das consultas.",
+   "a solidão de um idoso, que encontra no posto de saúde um espaço de convívio e de reconhecimento.",
+   "a falta de medicamentos para hipertensão na rede pública de saúde do município."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O último parágrafo revela o sentido das visitas: \"seu Anselmo não tem com quem conversar em casa, e o posto é o único lugar onde alguém o chama pelo nome\". O tema é a solidão e a busca de convívio. A erra: a espera aparece, mas o texto não critica a demora; é aspecto acessório. B erra: é a hipótese dos \"mais novos da equipe\", que o texto desmente (\"Lúcia sabe que não\"). D erra: o texto não fala de falta de remédios. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O último parágrafo revela o sentido das visitas: \"seu Anselmo não tem com quem conversar em casa, e o posto é o único lugar onde alguém o chama pelo nome\". O tema é a solidão e a busca de convívio."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-12",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nA senha das seis\n\nToda primeira segunda-feira do mês, seu Anselmo chega ao posto de saúde antes das seis. Não está doente, pelo menos não do jeito que os formulários perguntam. Pega a senha, senta na cadeira perto da janela e espera.\n\nQuando chamam o número dele, aproxima-se do balcão, mostra a receita do remédio da pressão (a mesma há onze anos) e pergunta pela enfermeira Lúcia. Se ela está de folga, agradece e vai embora sem renovar nada; volta no dia seguinte.\n\nOs mais novos da equipe acharam, no início, que ele confundia as datas. Lúcia sabe que não. Desde que a mulher morreu, seu Anselmo não tem com quem conversar em casa, e o posto é o único lugar onde alguém o chama pelo nome.\n\nA informação entre parênteses no 2º parágrafo, \"a mesma há onze anos\", permite concluir que",
+  "options": [
+   "o tratamento da pressão de seu Anselmo é antigo e não mudou nesse período.",
+   "a receita está vencida e, por isso, não pode ser renovada.",
+   "seu Anselmo frequenta o posto há exatamente onze meses.",
+   "a enfermeira Lúcia trabalha no posto há onze anos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Se a receita do remédio da pressão é \"a mesma há onze anos\", o tratamento é antigo e continua igual. A conclusão é gerada a partir da informação dada no próprio trecho (inferência autorizada). B erra: o texto não fala em validade da receita; ele vai embora sem renovar porque Lúcia não está. C erra: troca \"anos\" por \"meses\"; o dado se refere à receita. D erra: o dado se refere à receita, não ao tempo de serviço de Lúcia. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). Se a receita do remédio da pressão é \"a mesma há onze anos\", o tratamento é antigo e continua igual. A conclusão é gerada a partir da informação dada no próprio trecho (inferência autorizada)."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-13",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nA senha das seis\n\nToda primeira segunda-feira do mês, seu Anselmo chega ao posto de saúde antes das seis. Não está doente, pelo menos não do jeito que os formulários perguntam. Pega a senha, senta na cadeira perto da janela e espera.\n\nQuando chamam o número dele, aproxima-se do balcão, mostra a receita do remédio da pressão (a mesma há onze anos) e pergunta pela enfermeira Lúcia. Se ela está de folga, agradece e vai embora sem renovar nada; volta no dia seguinte.\n\nOs mais novos da equipe acharam, no início, que ele confundia as datas. Lúcia sabe que não. Desde que a mulher morreu, seu Anselmo não tem com quem conversar em casa, e o posto é o único lugar onde alguém o chama pelo nome.\n\nO fragmento que comprova que as visitas de seu Anselmo NÃO se devem a um engano com as datas é:",
+  "options": [
+   "\"chega ao posto de saúde antes das seis\"",
+   "\"Pega a senha, senta na cadeira perto da janela e espera.\"",
+   "\"Os mais novos da equipe acharam, no início, que ele confundia as datas.\"",
+   "\"Lúcia sabe que não.\""
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O período \"Lúcia sabe que não\" responde diretamente à hipótese da frase anterior (\"acharam [...] que ele confundia as datas\"), negando-a; os demais trechos são verdadeiros, mas não provam o que se pede. A erra: mostra a rotina, mas não trata de engano com datas. B erra: descreve a espera, sem relação com a hipótese do engano. C erra: apresenta a hipótese do engano, não a sua refutação. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O período \"Lúcia sabe que não\" responde diretamente à hipótese da frase anterior (\"acharam [...] que ele confundia as datas\"), negando-a; os demais trechos são verdadeiros, mas não provam o que se pede."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-14",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nA senha das seis\n\nToda primeira segunda-feira do mês, seu Anselmo chega ao posto de saúde antes das seis. Não está doente, pelo menos não do jeito que os formulários perguntam. Pega a senha, senta na cadeira perto da janela e espera.\n\nQuando chamam o número dele, aproxima-se do balcão, mostra a receita do remédio da pressão (a mesma há onze anos) e pergunta pela enfermeira Lúcia. Se ela está de folga, agradece e vai embora sem renovar nada; volta no dia seguinte.\n\nOs mais novos da equipe acharam, no início, que ele confundia as datas. Lúcia sabe que não. Desde que a mulher morreu, seu Anselmo não tem com quem conversar em casa, e o posto é o único lugar onde alguém o chama pelo nome.\n\nInfere-se do 2º parágrafo que",
+  "options": [
+   "a renovação da receita não é o motivo principal das idas de seu Anselmo ao posto.",
+   "a enfermeira Lúcia é a única servidora autorizada a renovar receitas.",
+   "seu Anselmo desconhece o funcionamento do posto de saúde.",
+   "os demais servidores se recusam a atender seu Anselmo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Se Lúcia está de folga, ele \"agradece e vai embora sem renovar nada\"; logo, a renovação não é o que o leva ao posto. É informação nova gerada a partir do que o parágrafo diz. B erra: extrapolação: o texto não fala de regras de renovação. C erra: nada no texto indica isso; ele segue a mesma rotina há anos. D erra: o texto não diz que alguém se recusa a atendê-lo; é ele quem vai embora. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). Se Lúcia está de folga, ele \"agradece e vai embora sem renovar nada\"; logo, a renovação não é o que o leva ao posto. É informação nova gerada a partir do que o parágrafo diz."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-15",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nSessão aberta\n\nDesde que as sessões da Câmara passaram a ser transmitidas pela internet, qualquer morador pode acompanhar, do celular, a votação de um projeto. Estamos, portanto, mais perto das decisões que nos afetam. Mas estar perto é o mesmo que participar?\n\nA transmissão mostra o resultado, não o caminho. As emendas discutidas nas comissões, os pareceres e as audiências que antecedem a votação raramente chegam ao vídeo. Quem assiste vê o \"sim\" e o \"não\", mas nem sempre entende por que se chegou a eles.\n\nA tecnologia abriu a janela; cabe a nós, cidadãos, aprender a olhar por ela. Isso significa procurar a pauta com antecedência, ler os projetos e comparecer às audiências públicas. A transparência é uma oferta; a participação, uma escolha.\n\nO emprego da 1ª pessoa do plural em \"Estamos, portanto, mais perto\" e \"cabe a nós, cidadãos\" produz o efeito de",
+  "options": [
+   "distanciamento do autor em relação ao tema tratado e aos leitores do texto.",
+   "neutralidade, por apagar a presença de quem escreve e de quem lê.",
+   "inclusão do autor entre os cidadãos a quem se dirige, aproximando-o do leitor.",
+   "referência exclusiva aos vereadores da Câmara."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O texto explicita o referente do pronome: \"cabe a nós, cidadãos\". Ao usar \"estamos\" e \"nós\", o autor se coloca no mesmo grupo do leitor (os cidadãos), o que produz engajamento e aproximação. A erra: é o oposto: o \"nós\" inclui o autor. B erra: o \"nós\" marca a presença de quem escreve, não a apaga. D erra: o próprio texto especifica \"nós, cidadãos\", e não os vereadores. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O texto explicita o referente do pronome: \"cabe a nós, cidadãos\". Ao usar \"estamos\" e \"nós\", o autor se coloca no mesmo grupo do leitor (os cidadãos), o que produz engajamento e aproximação."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-16",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nSessão aberta\n\nDesde que as sessões da Câmara passaram a ser transmitidas pela internet, qualquer morador pode acompanhar, do celular, a votação de um projeto. Estamos, portanto, mais perto das decisões que nos afetam. Mas estar perto é o mesmo que participar?\n\nA transmissão mostra o resultado, não o caminho. As emendas discutidas nas comissões, os pareceres e as audiências que antecedem a votação raramente chegam ao vídeo. Quem assiste vê o \"sim\" e o \"não\", mas nem sempre entende por que se chegou a eles.\n\nA tecnologia abriu a janela; cabe a nós, cidadãos, aprender a olhar por ela. Isso significa procurar a pauta com antecedência, ler os projetos e comparecer às audiências públicas. A transparência é uma oferta; a participação, uma escolha.\n\nA pergunta que encerra o 1º parágrafo tem a finalidade de",
+  "options": [
+   "levar o leitor a refletir sobre a diferença entre acompanhar e participar, ideia desenvolvida nos parágrafos seguintes.",
+   "solicitar ao leitor uma informação que o autor desconhece e que será usada nos parágrafos seguintes.",
+   "apenas informar que as sessões passaram a ser transmitidas.",
+   "contestar a decisão da Câmara de transmitir as sessões, considerada inútil pelo autor do texto."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Os parágrafos 2 e 3 desenvolvem justamente a diferença entre ver o resultado e participar do processo (\"A transparência é uma oferta; a participação, uma escolha\"); a pergunta prepara essa reflexão. B erra: o próprio autor responde à questão nos parágrafos seguintes. C erra: redução: a informação da transmissão já está dada antes da pergunta. D erra: o texto não critica a transmissão; diz que ela \"abriu a janela\". Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). Os parágrafos 2 e 3 desenvolvem justamente a diferença entre ver o resultado e participar do processo (\"A transparência é uma oferta; a participação, uma escolha\"); a pergunta prepara essa reflexão."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-17",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nSessão aberta\n\nDesde que as sessões da Câmara passaram a ser transmitidas pela internet, qualquer morador pode acompanhar, do celular, a votação de um projeto. Estamos, portanto, mais perto das decisões que nos afetam. Mas estar perto é o mesmo que participar?\n\nA transmissão mostra o resultado, não o caminho. As emendas discutidas nas comissões, os pareceres e as audiências que antecedem a votação raramente chegam ao vídeo. Quem assiste vê o \"sim\" e o \"não\", mas nem sempre entende por que se chegou a eles.\n\nA tecnologia abriu a janela; cabe a nós, cidadãos, aprender a olhar por ela. Isso significa procurar a pauta com antecedência, ler os projetos e comparecer às audiências públicas. A transparência é uma oferta; a participação, uma escolha.\n\nMantém o sentido da frase \"A transparência é uma oferta; a participação, uma escolha.\" a seguinte reescrita:",
+  "options": [
+   "A transparência e a participação dependem exclusivamente da Câmara.",
+   "A Câmara oferece transparência, mas participar depende da decisão de cada cidadão.",
+   "Como a Câmara é transparente, a participação dos cidadãos está garantida.",
+   "A participação só será possível quando a Câmara deixar de transmitir as sessões."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O parágrafo final atribui a transparência à tecnologia/Câmara (\"abriu a janela\") e a participação aos cidadãos (\"cabe a nós [...] aprender a olhar\"); a reescrita B preserva essa oposição. A erra: contradiz a frase: a participação depende do cidadão. C erra: cria relação de causa que o texto nega (estar perto não é participar). D erra: projeção absurda, oposta ao texto. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O parágrafo final atribui a transparência à tecnologia/Câmara (\"abriu a janela\") e a participação aos cidadãos (\"cabe a nós [...] aprender a olhar\"); a reescrita B preserva essa oposição."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-18",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nSessão aberta\n\nDesde que as sessões da Câmara passaram a ser transmitidas pela internet, qualquer morador pode acompanhar, do celular, a votação de um projeto. Estamos, portanto, mais perto das decisões que nos afetam. Mas estar perto é o mesmo que participar?\n\nA transmissão mostra o resultado, não o caminho. As emendas discutidas nas comissões, os pareceres e as audiências que antecedem a votação raramente chegam ao vídeo. Quem assiste vê o \"sim\" e o \"não\", mas nem sempre entende por que se chegou a eles.\n\nA tecnologia abriu a janela; cabe a nós, cidadãos, aprender a olhar por ela. Isso significa procurar a pauta com antecedência, ler os projetos e comparecer às audiências públicas. A transparência é uma oferta; a participação, uma escolha.\n\nSobre o 2º parágrafo, analise as afirmativas.\nI. O autor afirma que a transmissão mostra em detalhe as etapas anteriores à votação.\nII. Segundo o texto, emendas, pareceres e audiências raramente aparecem na transmissão.\nIII. O \"sim\" e o \"não\" representam o resultado das votações, que o espectador vê sem necessariamente compreender suas razões.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. II parafraseia \"raramente chegam ao vídeo\"; III parafraseia \"Quem assiste vê o 'sim' e o 'não', mas nem sempre entende por que se chegou a eles\". I inverte \"A transmissão mostra o resultado, não o caminho\". A erra: a I contradiz o texto (\"mostra o resultado, não o caminho\"). B erra: omite a III, que parafraseia o último período do parágrafo. C erra: inclui a I, que é falsa. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). II parafraseia \"raramente chegam ao vídeo\"; III parafraseia \"Quem assiste vê o 'sim' e o 'não', mas nem sempre entende por que se chegou a eles\". I inverte \"A transmissão mostra o resultado, não o caminho\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-19",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nA torneira e o rio\n\nEm muitas cidades do Cerrado, a estação seca vai de maio a setembro. Nesse período, os reservatórios baixam, e a conta da economia de água costuma recair sobre o morador: banhos mais curtos, calçadas varridas em vez de lavadas.\n\nEssas atitudes importam, mas não contam toda a história. Em muitas bacias da região, a maior parte da água retirada dos rios vai para a irrigação agrícola, e não para as torneiras das casas. Pedir economia apenas ao consumidor doméstico é como tentar esvaziar uma piscina com uma colher.\n\nUm uso mais racional da água exige, portanto, que todos os setores sejam chamados à mesa: produtores, indústria, poder público e moradores. Sem isso, o esforço doméstico continuará necessário, e insuficiente.\n\nConsiderando o percurso argumentativo, o texto sustenta que a economia de água feita apenas pelos moradores é",
+  "options": [
+   "inútil e deve ser abandonada, já que não altera o nível dos reservatórios.",
+   "a única solução eficaz para a escassez de água na estação seca.",
+   "necessária, mas insuficiente sem a participação dos demais setores.",
+   "mais importante que a de qualquer outro setor."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O 2º parágrafo diz que as atitudes domésticas \"importam, mas não contam toda a história\", e o último conclui que, sem os demais setores, \"o esforço doméstico continuará necessário, e insuficiente\". A erra: exagero: o texto diz que essas atitudes \"importam\". B erra: contradiz o texto, que pede a participação de todos os setores. D erra: o texto indica o contrário: a maior parte da água vai para a irrigação. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O 2º parágrafo diz que as atitudes domésticas \"importam, mas não contam toda a história\", e o último conclui que, sem os demais setores, \"o esforço doméstico continuará necessário, e insuficiente\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-20",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nA torneira e o rio\n\nEm muitas cidades do Cerrado, a estação seca vai de maio a setembro. Nesse período, os reservatórios baixam, e a conta da economia de água costuma recair sobre o morador: banhos mais curtos, calçadas varridas em vez de lavadas.\n\nEssas atitudes importam, mas não contam toda a história. Em muitas bacias da região, a maior parte da água retirada dos rios vai para a irrigação agrícola, e não para as torneiras das casas. Pedir economia apenas ao consumidor doméstico é como tentar esvaziar uma piscina com uma colher.\n\nUm uso mais racional da água exige, portanto, que todos os setores sejam chamados à mesa: produtores, indústria, poder público e moradores. Sem isso, o esforço doméstico continuará necessário, e insuficiente.\n\nInfere-se do 2º parágrafo que",
+  "options": [
+   "a irrigação agrícola não utiliza água retirada dos rios.",
+   "os moradores são os maiores consumidores da água retirada dos rios da região durante a estação seca.",
+   "a agricultura irrigada deveria ser proibida durante a estação seca, para preservar os reservatórios.",
+   "o efeito da economia doméstica é limitado, porque o uso residencial corresponde à menor parte da água retirada em muitas bacias."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Se \"a maior parte da água retirada dos rios vai para a irrigação\", o uso doméstico é a parte menor; daí se infere que economizar só nas casas tem efeito limitado, ideia reforçada pela comparação com a colher. A erra: contradiz o texto. B erra: inverte o texto: a maior parte vai para a irrigação. C erra: extrapolação: o texto pede que os produtores sejam \"chamados à mesa\", não proibição. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). Se \"a maior parte da água retirada dos rios vai para a irrigação\", o uso doméstico é a parte menor; daí se infere que economizar só nas casas tem efeito limitado, ideia reforçada pela comparação com a colher."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-21",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nA torneira e o rio\n\nEm muitas cidades do Cerrado, a estação seca vai de maio a setembro. Nesse período, os reservatórios baixam, e a conta da economia de água costuma recair sobre o morador: banhos mais curtos, calçadas varridas em vez de lavadas.\n\nEssas atitudes importam, mas não contam toda a história. Em muitas bacias da região, a maior parte da água retirada dos rios vai para a irrigação agrícola, e não para as torneiras das casas. Pedir economia apenas ao consumidor doméstico é como tentar esvaziar uma piscina com uma colher.\n\nUm uso mais racional da água exige, portanto, que todos os setores sejam chamados à mesa: produtores, indústria, poder público e moradores. Sem isso, o esforço doméstico continuará necessário, e insuficiente.\n\nReúnem, ao mesmo tempo, o reconhecimento de que as atitudes domésticas têm valor e a ressalva de que elas não bastam os parágrafos",
+  "options": [
+   "1º e 2º.",
+   "1º e 3º.",
+   "2º e 3º.",
+   "3º, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O 2º parágrafo: \"Essas atitudes importam, mas não contam toda a história\". O 3º: \"o esforço doméstico continuará necessário, e insuficiente\". O 1º apenas descreve o que se pede ao morador. A erra: o 1º parágrafo só apresenta a situação; não faz a ressalva. B erra: o 1º parágrafo não contém a ressalva. D erra: omite o 2º, que também reúne as duas ideias (\"importam, mas não contam toda a história\"). Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O 2º parágrafo: \"Essas atitudes importam, mas não contam toda a história\". O 3º: \"o esforço doméstico continuará necessário, e insuficiente\". O 1º apenas descreve o que se pede ao morador."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-22",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nO primeiro carimbo\n\nMeu avô guardava a carteira de trabalho na gaveta da cômoda, embrulhada num lenço. Não a mostrava a qualquer visita. Quando eu insistia, ele a abria devagar, sempre na mesma página: a do primeiro registro, feito por uma serraria em 1962.\n\nAli estava, em letra caprichada, o salário de um rapaz de dezessete anos. Meu avô não lembrava o valor exato; lembrava do carimbo. \"Foi a primeira vez que um papel disse quem eu era\", explicava.\n\nDepois vieram outros empregos, outros carimbos, a aposentadoria. Mas a página que ele me mostrava era sempre aquela, como se o resto da vida tivesse cabido no instante em que alguém, pela primeira vez, reconheceu oficialmente o seu trabalho.\n\nO título \"O primeiro carimbo\" permite concluir que o texto",
+  "options": [
+   "trata apenas da história das serrarias na década de 1960.",
+   "destaca o valor simbólico do primeiro registro profissional na vida do avô.",
+   "critica a burocracia exigida para a contratação de trabalhadores.",
+   "informa os salários pagos aos jovens trabalhadores em 1962."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O avô \"lembrava do carimbo\", que foi \"a primeira vez que um papel disse quem eu era\", e mostrava sempre aquela página; o título aponta para esse valor simbólico do primeiro registro. A erra: redução e desvio: a serraria é só o local do primeiro registro. C erra: não há crítica à burocracia; o carimbo é lembrado com afeto. D erra: o texto diz que o avô \"não lembrava o valor exato\"; não informa salários. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O avô \"lembrava do carimbo\", que foi \"a primeira vez que um papel disse quem eu era\", e mostrava sempre aquela página; o título aponta para esse valor simbólico do primeiro registro."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-23",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nO primeiro carimbo\n\nMeu avô guardava a carteira de trabalho na gaveta da cômoda, embrulhada num lenço. Não a mostrava a qualquer visita. Quando eu insistia, ele a abria devagar, sempre na mesma página: a do primeiro registro, feito por uma serraria em 1962.\n\nAli estava, em letra caprichada, o salário de um rapaz de dezessete anos. Meu avô não lembrava o valor exato; lembrava do carimbo. \"Foi a primeira vez que um papel disse quem eu era\", explicava.\n\nDepois vieram outros empregos, outros carimbos, a aposentadoria. Mas a página que ele me mostrava era sempre aquela, como se o resto da vida tivesse cabido no instante em que alguém, pela primeira vez, reconheceu oficialmente o seu trabalho.\n\nSegundo o texto, o que o avô mais valorizava na página do primeiro registro era",
+  "options": [
+   "o valor do salário, que ele recordava com exatidão.",
+   "o nome da empresa que o contratou.",
+   "a letra caprichada de quem preencheu o documento na serraria.",
+   "o reconhecimento oficial de seu trabalho, representado pelo carimbo."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O texto afirma: \"não lembrava o valor exato; lembrava do carimbo\", e fecha dizendo que naquele instante alguém \"reconheceu oficialmente o seu trabalho\". A erra: contradiz o texto: \"não lembrava o valor exato\". B erra: a serraria é mencionada, mas o texto não diz que o avô valorizava o nome dela. C erra: detalhe da descrição, não o que o avô valorizava. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O texto afirma: \"não lembrava o valor exato; lembrava do carimbo\", e fecha dizendo que naquele instante alguém \"reconheceu oficialmente o seu trabalho\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-24",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nO primeiro carimbo\n\nMeu avô guardava a carteira de trabalho na gaveta da cômoda, embrulhada num lenço. Não a mostrava a qualquer visita. Quando eu insistia, ele a abria devagar, sempre na mesma página: a do primeiro registro, feito por uma serraria em 1962.\n\nAli estava, em letra caprichada, o salário de um rapaz de dezessete anos. Meu avô não lembrava o valor exato; lembrava do carimbo. \"Foi a primeira vez que um papel disse quem eu era\", explicava.\n\nDepois vieram outros empregos, outros carimbos, a aposentadoria. Mas a página que ele me mostrava era sempre aquela, como se o resto da vida tivesse cabido no instante em que alguém, pela primeira vez, reconheceu oficialmente o seu trabalho.\n\nPressupõe-se da fala \"Foi a primeira vez que um papel disse quem eu era\" que",
+  "options": [
+   "antes daquele registro, na visão do avô, nenhum papel havia dito quem ele era.",
+   "depois daquele registro, nenhum outro documento voltou a identificá-lo.",
+   "o avô não sabia ler o que estava escrito na carteira.",
+   "a serraria emitia documentos de identidade para os empregados."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A expressão \"a primeira vez\" marca linguisticamente que o fato não ocorrera antes: se aquela foi a primeira vez, até então nenhum papel havia dito quem ele era. É pressuposto, porque decorre do sentido das palavras do enunciado. B erra: contradiz o texto, que cita \"outros carimbos\". C erra: nada no texto autoriza essa conclusão. D erra: extrapolação sem apoio no texto. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFS · revista Interdisciplinar v. 16 (2012), J. M. de França, \"Os implícitos no ensino da leitura: pressupostos e subentendidos\", pp. 65-70",
+    "url": "https://periodicos.ufs.br/interdisciplinar/article/download/1007/868/2723",
+    "regra": "Pressupostos estão inscritos na língua: são marcados linguisticamente e decorrem logicamente do sentido de certas palavras do enunciado (UFS, pp. 65-67). \"Foi a primeira vez que X\" pressupõe que X não ocorrera antes."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-25",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nAtendimento em um clique\n\nO município lançou um aplicativo que permite agendar consultas, emitir certidões e pagar tributos sem sair de casa. Em três meses, o tempo médio de espera nos balcões caiu pela metade, segundo a própria secretaria.\n\nHá, porém, um grupo que esse número não mostra. Muitos idosos não têm celular com acesso à internet ou não se sentem seguros para digitar dados pessoais numa tela. Para eles, o balcão mais vazio não é um ganho: é o sinal de que o atendimento passou a pensar em outra pessoa.\n\nA saída não é recusar a tecnologia, e sim acompanhá-la de alternativas: atendimento presencial mantido, um telefone que funcione e servidores preparados para ensinar quem quer aprender.\n\nOs resultados positivos do aplicativo e a preocupação com quem não o utiliza aparecem, respectivamente, nos parágrafos",
+  "options": [
+   "1º e 3º.",
+   "2º e 3º.",
+   "3º e 1º.",
+   "1º e 2º."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O 1º parágrafo traz o resultado positivo (espera \"caiu pela metade\"); o 2º, iniciado por \"Há, porém\", apresenta o grupo que esse número não mostra (os idosos). O 3º propõe a saída. A erra: o 3º parágrafo apresenta a saída proposta, não a preocupação. B erra: o 2º traz a preocupação, não os resultados positivos. C erra: inverte a ordem e troca os conteúdos. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O 1º parágrafo traz o resultado positivo (espera \"caiu pela metade\"); o 2º, iniciado por \"Há, porém\", apresenta o grupo que esse número não mostra (os idosos). O 3º propõe a saída."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-26",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nAtendimento em um clique\n\nO município lançou um aplicativo que permite agendar consultas, emitir certidões e pagar tributos sem sair de casa. Em três meses, o tempo médio de espera nos balcões caiu pela metade, segundo a própria secretaria.\n\nHá, porém, um grupo que esse número não mostra. Muitos idosos não têm celular com acesso à internet ou não se sentem seguros para digitar dados pessoais numa tela. Para eles, o balcão mais vazio não é um ganho: é o sinal de que o atendimento passou a pensar em outra pessoa.\n\nA saída não é recusar a tecnologia, e sim acompanhá-la de alternativas: atendimento presencial mantido, um telefone que funcione e servidores preparados para ensinar quem quer aprender.\n\nInfere-se do 2º parágrafo que",
+  "options": [
+   "a redução da espera nos balcões beneficiou igualmente todos os cidadãos.",
+   "para parte dos idosos, a mudança pode representar perda de atenção do serviço público.",
+   "todos os idosos recusam a tecnologia por desconfiança.",
+   "a secretaria divulgou dados falsos sobre o tempo de espera."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Para os idosos sem acesso, \"o balcão mais vazio não é um ganho: é o sinal de que o atendimento passou a pensar em outra pessoa\"; daí se infere que, para eles, a mudança significa perda de atenção. A erra: contradiz o texto: há \"um grupo que esse número não mostra\". C erra: generalização: o texto diz \"muitos idosos\", e cita também a falta de celular com internet. D erra: o texto não questiona a veracidade do dado, só o que ele deixa de mostrar. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). Para os idosos sem acesso, \"o balcão mais vazio não é um ganho: é o sinal de que o atendimento passou a pensar em outra pessoa\"; daí se infere que, para eles, a mudança significa perda de atenção."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-27",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nAtendimento em um clique\n\nO município lançou um aplicativo que permite agendar consultas, emitir certidões e pagar tributos sem sair de casa. Em três meses, o tempo médio de espera nos balcões caiu pela metade, segundo a própria secretaria.\n\nHá, porém, um grupo que esse número não mostra. Muitos idosos não têm celular com acesso à internet ou não se sentem seguros para digitar dados pessoais numa tela. Para eles, o balcão mais vazio não é um ganho: é o sinal de que o atendimento passou a pensar em outra pessoa.\n\nA saída não é recusar a tecnologia, e sim acompanhá-la de alternativas: atendimento presencial mantido, um telefone que funcione e servidores preparados para ensinar quem quer aprender.\n\nAssinale a afirmação que NÃO corresponde às ideias do último parágrafo.",
+  "options": [
+   "O autor propõe que a tecnologia seja acompanhada de alternativas.",
+   "A manutenção do atendimento presencial é uma das medidas sugeridas.",
+   "O autor defende a desativação do aplicativo para proteger os idosos.",
+   "Servidores devem estar preparados para ensinar quem deseja aprender."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O último parágrafo afirma que \"a saída não é recusar a tecnologia\"; defender a desativação do aplicativo inverte essa ideia. A erra: corresponde ao texto (\"acompanhá-la de alternativas\"). B erra: corresponde ao texto (\"atendimento presencial mantido\"). D erra: corresponde ao texto. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O último parágrafo afirma que \"a saída não é recusar a tecnologia\"; defender a desativação do aplicativo inverte essa ideia."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-28",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nA horta atrás da escola\n\nQuando a diretora propôs transformar o terreno baldio atrás da escola numa horta, ouviu mais objeções do que apoio. Faltaria tempo, faltariam ferramentas, ninguém cuidaria das plantas nas férias.\n\nDois anos depois, a horta abastece parte da merenda e virou sala de aula ao ar livre: em Ciências, os alunos medem o crescimento das mudas; em Matemática, calculam a área dos canteiros. Nas férias, os próprios pais organizam uma escala de rega.\n\nNem todas as previsões estavam erradas. As ferramentas de fato faltaram no início, e o primeiro canteiro se perdeu numa semana de chuva forte. Mas os problemas, em vez de encerrar o projeto, passaram a fazer parte dele.\n\nDe acordo com o texto, a objeção de que ninguém cuidaria das plantas nas férias",
+  "options": [
+   "confirmou-se, e a horta foi abandonada no primeiro ano.",
+   "levou a escola a suspender as férias dos alunos.",
+   "foi resolvida com a contratação de jardineiros.",
+   "foi superada pela organização dos pais em uma escala de rega."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O 2º parágrafo diz: \"Nas férias, os próprios pais organizam uma escala de rega\", o que responde à objeção do 1º parágrafo. A erra: contradiz o texto: dois anos depois, a horta funciona. B erra: nada no texto diz isso. C erra: o texto diz que quem rega são os pais. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). O 2º parágrafo diz: \"Nas férias, os próprios pais organizam uma escala de rega\", o que responde à objeção do 1º parágrafo."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-29",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nA horta atrás da escola\n\nQuando a diretora propôs transformar o terreno baldio atrás da escola numa horta, ouviu mais objeções do que apoio. Faltaria tempo, faltariam ferramentas, ninguém cuidaria das plantas nas férias.\n\nDois anos depois, a horta abastece parte da merenda e virou sala de aula ao ar livre: em Ciências, os alunos medem o crescimento das mudas; em Matemática, calculam a área dos canteiros. Nas férias, os próprios pais organizam uma escala de rega.\n\nNem todas as previsões estavam erradas. As ferramentas de fato faltaram no início, e o primeiro canteiro se perdeu numa semana de chuva forte. Mas os problemas, em vez de encerrar o projeto, passaram a fazer parte dele.\n\nO 3º parágrafo tem a função de",
+  "options": [
+   "negar que o projeto da horta tenha enfrentado qualquer dificuldade nos dois anos.",
+   "reconhecer que algumas objeções se confirmaram, sem que isso impedisse a continuidade do projeto.",
+   "anunciar o encerramento da horta depois da perda do primeiro canteiro por causa da chuva.",
+   "criticar a diretora pela falta de ferramentas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. \"Nem todas as previsões estavam erradas\": faltaram ferramentas e um canteiro se perdeu; \"Mas os problemas, em vez de encerrar o projeto, passaram a fazer parte dele\". A erra: o parágrafo faz o contrário: cita as dificuldades. C erra: contradiz o texto: os problemas não encerraram o projeto. D erra: não há crítica à diretora. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). \"Nem todas as previsões estavam erradas\": faltaram ferramentas e um canteiro se perdeu; \"Mas os problemas, em vez de encerrar o projeto, passaram a fazer parte dele\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-interp-30",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_365",
+  "tipo": "abcd",
+  "text": "Leia o texto a seguir para responder à questão.\n\nA horta atrás da escola\n\nQuando a diretora propôs transformar o terreno baldio atrás da escola numa horta, ouviu mais objeções do que apoio. Faltaria tempo, faltariam ferramentas, ninguém cuidaria das plantas nas férias.\n\nDois anos depois, a horta abastece parte da merenda e virou sala de aula ao ar livre: em Ciências, os alunos medem o crescimento das mudas; em Matemática, calculam a área dos canteiros. Nas férias, os próprios pais organizam uma escala de rega.\n\nNem todas as previsões estavam erradas. As ferramentas de fato faltaram no início, e o primeiro canteiro se perdeu numa semana de chuva forte. Mas os problemas, em vez de encerrar o projeto, passaram a fazer parte dele.\n\nAnalise as afirmativas sobre o texto.\nI. A horta passou a ser usada em atividades de mais de uma disciplina.\nII. O texto afirma que a horta abastece toda a merenda da escola.\nIII. A perda do primeiro canteiro foi causada pela falta de rega nas férias.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está no texto (Ciências e Matemática usam a horta). II troca \"parte\" por \"toda\". III atribui a perda a uma causa diferente da que o texto informa (chuva forte). B erra: inclui a II: o texto diz \"parte da merenda\". C erra: inclui a III: o canteiro se perdeu \"numa semana de chuva forte\". D erra: as duas são falsas. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compreensão e interpretação de textos",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFG · revista Signótica v. 18, n. 2 (2006), M. A. R. Machado, \"O papel do processo inferencial na compreensão da leitura\", pp. 284-290",
+    "url": "https://revistas.ufg.br/sig/article/download/2788/2780/11471",
+    "regra": "Compreender é (re)construir o sentido a partir do que o texto diz; inferir é gerar informação nova a partir de informação dada no texto (UFG, p. 290). I está no texto (Ciências e Matemática usam a horta). II troca \"parte\" por \"toda\". III atribui a perda a uma causa diferente da que o texto informa (chuva forte)."
+   }
+  ]
+ }
+]

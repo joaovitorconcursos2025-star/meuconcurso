@@ -1,0 +1,950 @@
+[
+ {
+  "id": "pt-fon-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "De acordo com o Acordo Ortográfico em vigor, há INCORREÇÃO no emprego do hífen em todas as palavras do grupo:",
+  "options": [
+   "auto-estima, anti-social, mini-saia.",
+   "autoescola, antiaéreo, semirreta.",
+   "micro-ondas, contra-ataque, anti-inflamatório.",
+   "super-homem, pré-história, ex-diretor."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pela Base XVI, 2º, prefixo terminado em vogal se junta ao elemento iniciado por vogal diferente (autoestima, como autoestrada) e, diante de r ou s, junta-se dobrando a consoante (antissocial, minissaia). Logo 'auto-estima, anti-social, mini-saia' são grafias anteriores ao Acordo. B está correta (vogal diferente e r dobrado). C está correta: mesma vogal pede hífen (Base XVI, 1º, b). D está correta: segundo elemento com h (1º, a) e prefixo ex- (1º, e). Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Hífen com prefixos",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XVI, 2º, a) e b)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Prefixo terminado em vogal: sem hífen diante de vogal diferente (antiaéreo, coeducação) e diante de r/s, que se dobram (antirreligioso, minissaia)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XVI, 1º",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Hífen quando o 2º elemento começa por h (super-homem), pela mesma vogal do prefixo (micro-onda) e com ex- (ex-presidente)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que todas as palavras estão grafadas corretamente quanto ao emprego do hífen.",
+  "options": [
+   "antiinflamatório, micro-ondas, super-homem.",
+   "anti-inflamatório, micro-ondas, contra-almirante.",
+   "microondas, anti-ibérico, autoestrada.",
+   "contra-ataque, arquiinimigo, semi-internato."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A Base XVI, 1º, b, manda usar hífen quando o prefixo termina na mesma vogal com que começa o segundo elemento (anti-ibérico, micro-onda, contra-almirante); por isso anti-inflamatório, micro-ondas e contra-almirante estão certos. A erra em 'antiinflamatório' (i + i pede hífen). C erra em 'microondas' (o + o pede hífen). D erra em 'arquiinimigo' (i + i: arqui-inimigo). Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Hífen: mesma vogal",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XVI, 1º, b)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Usa-se hífen quando o prefixo termina na mesma vogal que inicia o segundo elemento: anti-ibérico, contra-almirante, micro-onda."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Considerando o emprego do hífen em formações cujo segundo elemento começa por \"h\", está correto o grupo:",
+  "options": [
+   "anti-higiênico, superomem, pré-história.",
+   "antihigiênico, super-homem, pré-história.",
+   "anti-higiênico, super-homem, pré-história.",
+   "anti-higiênico, super-homem, préhistória."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A Base XVI, 1º, a, determina o hífen nas formações em que o segundo elemento começa por h: anti-higiênico, super-homem, pré-história. A erra em 'superomem' (supressão do h e do hífen). B erra em 'antihigiênico' (falta o hífen). D erra em 'préhistória' (falta o hífen). Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Hífen: elemento iniciado por h",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XVI, 1º, a)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Usa-se hífen nas formações em que o segundo elemento começa por h (ex.: anti-higiênico, super-homem)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que a palavra formada por prefixo está grafada de forma INCORRETA.",
+  "options": [
+   "O ex-diretor compareceu à reunião da Mesa Diretora.",
+   "A vice-prefeita presidiu a solenidade de abertura.",
+   "É preciso prever os gastos do próximo exercício.",
+   "O servidor concluiu o curso de posgraduação em gestão."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Pela Base XVI, 1º, e) e f), levam hífen os prefixos ex- (estado anterior) e vice-, bem como os tônicos pós-, pré-, pró- quando o segundo elemento tem vida à parte: pós-graduação. Logo 'posgraduação' está errado. A (ex-diretor) e B (vice-prefeita) estão corretas. C está correta: o pre- átono se aglutina ao segundo elemento (prever, como 'pospor, prever, promover' no texto da Base). Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Hífen: ex-, vice-, pós-",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XVI, 1º, e) e f)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Hífen com ex- (ex-presidente) e vice- (vice-reitor) e com pós-, pré-, pró- tônicos (pós-graduação, pré-escolar); as formas átonas se aglutinam (pospor, prever, promover)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Segundo o Acordo Ortográfico, as palavras formadas por \"anti- + racismo\" e \"ultra- + som\" grafam-se, respectivamente:",
+  "options": [
+   "antirracismo e ultrassom.",
+   "anti-racismo e ultra-som.",
+   "antiracismo e ultrasom.",
+   "antirracismo e ultra-som."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A Base XVI, 2º, a, diz que, quando o prefixo termina em vogal e o segundo elemento começa por r ou s, não há hífen e essas consoantes se dobram (antirreligioso, minissaia). Daí antirracismo e ultrassom. B usa a grafia antiga com hífen. C junta sem dobrar r e s, o que mudaria a pronúncia. D acerta a primeira, mas mantém o hífen em 'ultra-som'. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Hífen: prefixo + r/s",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XVI, 2º, a)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Prefixo terminado em vogal + elemento iniciado por r ou s: sem hífen, dobrando a consoante (antirreligioso, minissaia)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Alguns compostos em que se perdeu a noção de composição passaram a ser grafados sem hífen, de forma aglutinada. É o caso de:",
+  "options": [
+   "guarda-chuva.",
+   "paraquedas.",
+   "arco-íris.",
+   "ano-luz."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A Base XV, 1º, manda usar hífen nos compostos por justaposição (ano-luz, arco-íris, guarda-chuva), mas sua observação registra que certos compostos, em que se perdeu a noção de composição, se escrevem aglutinados: girassol, pontapé, paraquedas. A, C e D continuam com hífen por serem compostos por justaposição. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Hífen: compostos por justaposição",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XV, 1º e Obs.",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Hífen nos compostos por justaposição (ano-luz, arco-íris, guarda-chuva); os que perderam a noção de composição grafam-se aglutinadamente (girassol, pontapé, paraquedas)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-07",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Conforme a Base XV do Acordo Ortográfico, que trata dos compostos com os advérbios \"bem\" e \"mal\", está correta a dupla:",
+  "options": [
+   "bemcriado / malcriado.",
+   "bem-criado / mal-criado.",
+   "bem-criado / malcriado.",
+   "bemcriado / mal-criado."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A Base XV, 4º, manda usar hífen nos compostos com bem e mal, mas ressalva que bem, ao contrário de mal, pode não se aglutinar com palavra iniciada por consoante: o próprio texto contrapõe bem-criado a malcriado. A erra em 'bemcriado'. B erra em 'mal-criado' (mal se aglutina diante de consoante). D inverte as duas grafias. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Hífen: bem e mal",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XV, 4º",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Hífen nos compostos com bem e mal; bem, diferentemente de mal, não se aglutina com palavra começada por consoante: bem-criado × malcriado."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-08",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Está corretamente empregado o hífen em todos os compostos de:",
+  "options": [
+   "recémnascido, além-mar, sem-vergonha.",
+   "recém-nascido, alémmar, sem-vergonha.",
+   "recém-nascido, além-mar, semvergonha.",
+   "recém-nascido, além-mar, sem-vergonha."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A Base XV, 5º, determina o hífen nos compostos com os elementos além, aquém, recém e sem (ex.: sem-vergonha). Por isso recém-nascido, além-mar e sem-vergonha. A erra em 'recémnascido', B em 'alémmar' e C em 'semvergonha': todos deveriam ter hífen. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Hífen: além, aquém, recém, sem",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XV, 5º",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Emprega-se o hífen nos compostos com além, aquém, recém e sem (ex.: sem-vergonha)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-09",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Os prefixos \"hiper-\", \"inter-\" e \"super-\" recebem tratamento especial quando o segundo elemento começa por \"r\". Assinale a palavra grafada de acordo com essa regra.",
+  "options": [
+   "inter-racial.",
+   "superresistente.",
+   "hiperrealista.",
+   "interegional."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A Base XVI, 1º, d, determina o hífen quando hiper-, inter- e super- se combinam com elementos iniciados por r (hiper-requintado, inter-resistente, super-revista). Daí inter-racial. B deveria ser super-resistente, C hiper-realista e D inter-regional (com hífen e r mantido). Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Hífen: hiper-, inter-, super- + r",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XVI, 1º, d)",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Hífen com hiper-, inter- e super- diante de elemento iniciado por r: hiper-requintado, inter-resistente, super-revista."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-10",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "A distinção entre letras que representam o mesmo som (como \"ch\" e \"x\", ou \"s\", \"x\" e \"z\" entre vogais) segue a história das palavras. Estão todas corretamente grafadas as palavras de:",
+  "options": [
+   "xave, deixar, exame.",
+   "chave, deixar, exame.",
+   "chave, deichar, exame.",
+   "chave, deixar, ezame."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A Base III trata das consoantes que têm o mesmo som e traz como exemplos chave e achar (com ch), baixo e deixar (com x) e, entre as sibilantes sonoras, casa, exame e azedo. Logo chave, deixar e exame. A erra em 'xave', C em 'deichar' e D em 'ezame'. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Ortografia: ch/x e s/x/z",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base III",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Grafemas de mesmo som distinguidos pela história da palavra: ch (chave, achar) × x (baixo, deixar); sibilante sonora com s, x ou z (casa, exame, azedo)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-11",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Todas as oxítonas estão corretamente acentuadas em:",
+  "options": [
+   "já, você, porem.",
+   "avó, tambem, chapéu.",
+   "pontapé, armazém, herói.",
+   "até, voce, anéis."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Pela Base VIII, levam agudo as oxítonas terminadas em a, e, o abertos (já, até, avó, pontapé), as terminadas em -em/-ens (também, armazém, porém) e os ditongos abertos -éi, -éu, -ói (anéis, chapéu, herói); levam circunflexo as de e/o fechados (você). A erra em 'porem', B em 'tambem' e D em 'voce', todas sem o acento devido. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Acentuação: oxítonas",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base VIII",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Oxítonas acentuadas: em a/e/o abertos (já, até, avó), em -em/-ens (armazém, também), nos ditongos abertos éi, éu, ói (anéis, céu, herói); circunflexo em e/o fechados (você, avô)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-12",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Após o Acordo Ortográfico, assinale a alternativa em que há palavra acentuada INCORRETAMENTE.",
+  "options": [
+   "herói, papéis, céu.",
+   "assembleia, jiboia, heroico.",
+   "chapéu, constrói, fiéis.",
+   "plateia, paranóico, estreia."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A Base IX dispensa o acento nos ditongos tônicos ei e oi das paroxítonas (ideia, boia, heroico); assim, 'paranóico' está errado (paranoico). As oxítonas e monossílabos tônicos com ditongo aberto éi, éu, ói continuam acentuados (Base VIII): herói, papéis, céu, chapéu, constrói, fiéis — por isso A e C estão corretas. B está correta: assembleia, jiboia e heroico são paroxítonas sem acento. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Acentuação: ditongos abertos",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base IX",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Não se acentuam os ditongos tônicos ei e oi das paroxítonas (ideia, boia, heroico)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base VIII",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Oxítonas com ditongos abertos éi, éu, ói mantêm o acento (anéis, céu, herói)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-13",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre o acento diferencial após o Acordo Ortográfico.\nI. \"Pôde\" (pretérito perfeito) mantém o circunflexo para distinguir-se de \"pode\" (presente).\nII. O verbo \"pôr\" mantém o circunflexo para distinguir-se da preposição \"por\".\nIII. A forma verbal \"para\" (de parar) mantém o acento agudo para distinguir-se da preposição \"para\".\nIV. \"Têm\" e \"vêm\" (plural) mantêm o circunflexo, distinguindo-se de \"tem\" e \"vem\" (singular).\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e IV, apenas.",
+   "I e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta: a Base IX torna obrigatório o circunflexo em pôde. II está correta: a Base VIII excetua a forma verbal pôr, para distingui-la da preposição por. IV está correta: a Base IX mantém o circunflexo em têm e vêm. III está errada: a Base IX dispensa o acento que distinguia paroxítonas homógrafas, como para (verbo) e para (preposição). Por isso B, C e D, que incluem III, erram. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Acentuação: acento diferencial",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base IX",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Obrigatório o circunflexo em pôde; mantido em têm/vêm; dispensado o acento que distinguia paroxítonas homógrafas (para, pelo, polo)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base VIII, 3º",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Excetua-se a forma verbal pôr, para a distinguir da preposição por."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-14",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Quanto à acentuação do \"i\" e do \"u\" tônicos que formam hiato com a vogal anterior, todas as palavras estão corretamente grafadas em:",
+  "options": [
+   "raínha, saída, país.",
+   "rainha, faísca, juiz.",
+   "ruím, país, baú.",
+   "juíz, faísca, Luís."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pela Base X, leva agudo o i ou u tônico precedido de vogal com que não forma ditongo (saída, faísca, país, Luís); mas não leva quando forma sílaba com consoante seguinte, como nh, l, m, n, r, z (rainha, Raul, ruim, juiz). A erra em 'raínha', C em 'ruím' e D em 'juíz'. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Acentuação: i e u tônicos em hiato",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base X",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Agudo no i/u tônico em hiato (saída, faísca, Luís, país), salvo se formar sílaba com nh, l, m, n, r, z seguinte (rainha, Raul, ruim, juiz)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-15",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Sobre o \"i\" e o \"u\" tônicos precedidos de ditongo, assinale a alternativa em que ambas as palavras estão grafadas segundo o Acordo Ortográfico.",
+  "options": [
+   "feiúra, Piauí.",
+   "feiura, Piaui.",
+   "feiura, Piauí.",
+   "feiúra, Piaui."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A Base X dispensa o agudo no i e no u tônicos das paroxítonas quando vêm depois de ditongo (como em baiuca): por isso feiura. Mas mantém o agudo quando, precedidos de ditongo, estão em palavras oxítonas: Piauí. A erra em 'feiúra', B em 'Piaui' e D erra nas duas. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Acentuação: i e u após ditongo",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base X",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Sem agudo no i/u tônico de paroxítona precedido de ditongo (baiuca, feiura); com agudo quando a palavra é oxítona (Piauí)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-16",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Assinale o grupo formado apenas por palavras trissílabas e proparoxítonas.",
+  "options": [
+   "lâmpada, matemática, sábado.",
+   "máquina, caderno, cômodo.",
+   "pêssego, pó, música.",
+   "lâmpada, cômodo, pêssego."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Lâm-pa-da, cô-mo-do e pês-se-go têm três sílabas e tônica na antepenúltima; a Base XI manda acentuar as proparoxítonas. A erra por 'matemática' (ma-te-má-ti-ca, cinco sílabas). B erra por 'caderno' (paroxítona, sem acento). C erra por 'pó' (monossílabo). Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Tonicidade e número de sílabas",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XI",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "As proparoxítonas levam acento gráfico na sílaba tônica (agudo em vogal aberta, circunflexo em vogal fechada)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-17",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Conforme a Base XIII do Acordo, que trata da supressão do acento em palavras derivadas, está corretamente grafada a frase:",
+  "options": [
+   "Ele resolveu o caso rapidamente e tomou um cafezinho.",
+   "Ele resolveu o caso rápidamente e tomou um cafezinho.",
+   "Ele resolveu o caso rapidamente e tomou um cafézinho.",
+   "Ele resolveu o caso rápidamente e tomou um cafézinho."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A Base XIII suprime o acento do adjetivo nos advérbios em -mente (rápido → rapidamente) e o da palavra primitiva nos derivados com sufixos iniciados por z (café → cafezinho). B erra em 'rápidamente', C em 'cafézinho' e D erra nas duas. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Acentuação: -mente e -zinho",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XIII",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Advérbios em -mente e derivados com sufixos iniciados por z perdem o acento da palavra de origem (facilmente; aneizinhos, de anéis)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-18",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Assinale o grupo cujas palavras são todas acentuadas por serem paroxítonas terminadas em -l, -r ou -x.",
+  "options": [
+   "fácil, órgão, tórax.",
+   "amável, açúcar, tórax.",
+   "útil, açúcar, câmara.",
+   "dócil, caráter, vírus."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A Base IX manda acentuar as paroxítonas terminadas em -l, -n, -r, -x, -ps (amável, açúcar, tórax). Em A, 'órgão' é paroxítona terminada em -ão, outra terminação prevista na Base IX. Em C, 'câmara' é proparoxítona (Base XI). Em D, 'vírus' é paroxítona terminada em -us. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Acentuação: paroxítonas",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base IX",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Paroxítonas acentuadas: terminadas em -l, -n, -r, -x, -ps (amável, açúcar, tórax) e em -ã(s), -ão(s), -ei(s), -i(s), -um, -us (órfã, órgão, júri, álbum, vírus)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-19",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Ditongo decrescente é o encontro de vogal seguida de semivogal na mesma sílaba. Todas as palavras apresentam ditongo decrescente em:",
+  "options": [
+   "cadeira, saída, pai.",
+   "poeta, couro, reino.",
+   "cadeira, couro, reino.",
+   "caixa, saída, peixe."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Em ca-dei-ra, cou-ro e rei-no há vogal + semivogal na mesma sílaba (ei, ou, ei); a Base XX cita 'cadei-ra' entre os ditongos decrescentes, que não se separam. A erra por 'saída' (sa-í-da, hiato). B erra por 'poeta' (po-e-ta, hiato). D erra por 'saída' (hiato), embora caixa e peixe tenham ditongo decrescente. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Encontros vocálicos: ditongo decrescente",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XX, 4º",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Os ditongos decrescentes nunca se separam na divisão silábica (ai-roso, cadei-ra, insti-tui); vogais em hiato podem separar-se (do-er)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Prefeitura de Juiz de Fora (pjf.mg.gov.br) — Caderno de Português PISM, módulo 01",
+    "url": "https://www.pjf.mg.gov.br/secretarias/sas/educacao_permanente/cpc/modulos/pism2/2021/portugues/port_01_pism2.pdf",
+    "regra": "Ditongo é a junção de vogal + semivogal, ou vice-versa, na mesma sílaba (noite, quase); hiato é a junção de duas vogais pronunciadas separadamente, em sílabas distintas (saída, coelho)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-20",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Há tritongo (semivogal + vogal + semivogal na mesma sílaba) na palavra:",
+  "options": [
+   "poeira.",
+   "caixa.",
+   "Piauí.",
+   "iguais."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Em i-guais, a sílaba 'guais' tem u (semivogal) + a (vogal) + i (semivogal), como em Paraguai e Uruguai. A erra: po-ei-ra tem hiato (o-ei) e ditongo (ei). B erra: cai-xa tem só ditongo. C erra: Pi-au-í tem ditongo 'au' e hiato com o 'í'. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Encontros vocálicos: tritongo",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Prefeitura de Juiz de Fora (pjf.mg.gov.br) — Caderno de Português PISM, módulo 01",
+    "url": "https://www.pjf.mg.gov.br/secretarias/sas/educacao_permanente/cpc/modulos/pism2/2021/portugues/port_01_pism2.pdf",
+    "regra": "Tritongo é a junção de semivogal + vogal + semivogal formando uma só sílaba (Paraguai, arguiu)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Revista de Educação a Distância do IFSC, v.1, n.6, 2024 — 'Tópicos de ortografia: ditongo, tritongo e hiato'",
+    "url": "https://ojs.ifsc.edu.br/index.php/eadifsc/article/download/3816/4853/17254",
+    "regra": "No tritongo, três vogais permanecem na mesma sílaba na divisão silábica (U-ru-guai); no hiato, as duas vogais ficam em sílabas separadas."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-21",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Considerando que ditongos decrescentes não se separam e que vogais em hiato ficam em sílabas diferentes, assinale a divisão silábica INCORRETA.",
+  "options": [
+   "ca-de-i-ra.",
+   "á-re-as.",
+   "do-er.",
+   "co-or-de-nar."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A Base XX, 4º, determina que os ditongos decrescentes nunca se separam (cadei-ra): o correto é ca-dei-ra. As demais respeitam a mesma Base, que separa as vogais consecutivas que não formam ditongo decrescente: á-re-as, do-er, co-or-de-nar (o texto traz 'áre-as', 'do-er' e 'co-ordenar'). Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Divisão silábica: ditongo × hiato",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XX, 4º",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Vogais consecutivas que não formam ditongo decrescente podem separar-se (áre-as, co-ordenar, do-er); ditongos decrescentes nunca se separam (ai-roso, cadei-ra)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-22",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Na divisão silábica, a consoante seguida de \"l\" ou \"r\" forma grupo indivisível. Está correta a divisão de todas as palavras em:",
+  "options": [
+   "ab-ra-ço, cor-ro-er, de-cre-to.",
+   "a-bra-ço, cor-ro-er, de-cre-to.",
+   "a-bra-ço, co-rro-er, de-cre-to.",
+   "a-bra-ço, cor-ro-er, dec-re-to."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pela Base XX, 1º, consoante + l ou r é indivisível e forma sílaba para a frente (a-blução, de-creto): a-bra-ço, de-cre-to. Pelo 2º, o rr se separa (cor-roer). A erra em 'ab-ra-ço', C em 'co-rro-er' e D em 'dec-re-to'. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Divisão silábica: grupos com l/r",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XX, 1º e 2º",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Consoante + l/r é indivisível e vai para a sílaba seguinte (a-blução, cele-brar, de-creto); rr e ss se separam (cor-roer, as-segurar)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-23",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Quando há três ou mais consoantes seguidas, sem grupo indivisível no fim, a divisão silábica se faz antes da última consoante. Está correta a divisão em:",
+  "options": [
+   "in-scri-ção.",
+   "sub-scre-ver.",
+   "trans-gre-dir.",
+   "tran-sgre-dir."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A Base XX, 3º, manda dividir antes da última consoante ou, se houver grupo indivisível (consoante + l/r), antes desse grupo; seus exemplos são ins-crição, subs-crever, trans-gredir. Assim, trans-gre-dir está certo. A deveria ser ins-cri-ção; B, subs-cre-ver; D, trans-gre-dir. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Divisão silábica: três consoantes",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XX, 3º",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Três ou mais consoantes: o grupo indivisível vai para diante; sem ele, divide-se antes da última consoante (ins-crição, subs-crever, trans-gredir)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-24",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Os dígrafos \"gu\" e \"qu\", em que o \"u\" não é pronunciado, nunca se separam da vogal seguinte. Respeita essa regra e a divisão silábica a forma:",
+  "options": [
+   "ne-gu-e.",
+   "pe-qu-ei.",
+   "á-gu-a.",
+   "pe-quei."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A Base XX, 5º, diz que os digramas gu e qu, com u mudo, não se separam da vogal ou do ditongo seguinte (ne-gue, pe-quei). A e B separam indevidamente o u. C também erra: em 'água' o u é pronunciado e o texto da Base divide 'á-gua', sem separar u do a. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Divisão silábica: gu e qu",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008, Planalto), Base XX, 5º",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "regra": "Os digramas gu e qu (u mudo) nunca se separam da vogal ou ditongo seguinte (ne-gue, pe-quei); com u pronunciado também não se separam: á-gua, ambí-guo."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-25",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Considere as palavras: chaveiro, trigo, barro, clima. Apresentam dígrafo (duas letras representando um único som) apenas:",
+  "options": [
+   "chaveiro e barro.",
+   "trigo e clima.",
+   "chaveiro, trigo e barro.",
+   "barro e clima."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Dígrafo são duas letras que representam um só som: 'ch' em chaveiro e 'rr' em barro. Em trigo (tr) e clima (cl) há encontro consonantal, isto é, duas consoantes pronunciadas, cada uma com seu som. B só traz encontros consonantais; C inclui trigo; D inclui clima e exclui chaveiro. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Dígrafo × encontro consonantal",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Prefeitura de Juiz de Fora (pjf.mg.gov.br) — Caderno de Português PISM, módulo 01",
+    "url": "https://www.pjf.mg.gov.br/secretarias/sas/educacao_permanente/cpc/modulos/pism2/2021/portugues/port_01_pism2.pdf",
+    "regra": "Dígrafo: duas letras representando um único som (machismo, agulha, sobrinho, correto). Encontro consonantal: sequência de duas ou mais consoantes na palavra (cla-ri-da-de, fri-tu-ra)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-26",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Prosódia é a parte da fonética que trata da correta posição da sílaba tônica. Segundo a norma-padrão, são paroxítonas todas as palavras de:",
+  "options": [
+   "gratuito, ibero, ínterim.",
+   "gratuito, ibero, pudico.",
+   "Nobel, pudico, avaro.",
+   "condor, fluido, ibero."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pela norma-padrão, gratuito (gra-TUI-to), ibero (i-BE-ro) e pudico (pu-DI-co) são paroxítonas. A erra por 'ínterim', proparoxítona. C erra por 'Nobel', oxítona (no-BEL). D erra por 'condor', oxítona (con-DOR). Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Prosódia",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TRF da 3ª Região, Escola de Magistrados — ConexãoEMAG Língua Portuguesa: 'Prosódia e silabada: definições e exemplos'",
+    "url": "https://www.trf3.jus.br/emag/emagconecta/conexaoemag-lingua-portuguesa/prosodia-e-silabada-definicoes-e-exemplos",
+    "regra": "Paroxítonas: avaro, fluido, gratuito, ibero, pudico; oxítonas: condor, Nobel, ruim; proparoxítona: ínterim. Deslocar o acento tônico é silabada."
+   }
+  ]
+ },
+ {
+  "id": "pt-fon-27",
+  "materiaRef": "mmat_33",
+  "topicoRef": "pt_fon",
+  "tipo": "abcd",
+  "text": "Sobre prosódia, analise as afirmativas.\nI. \"Nobel\" é oxítona.\nII. \"Ínterim\" é proparoxítona.\nIII. \"Réptil\" admite também a forma oxítona \"reptil\".\nIV. Em \"gratuito\", a sílaba tônica é \"i\" (gra-tu-Í-to).\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "II e IV, apenas.",
+   "I, II e III, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo a lista de prosódia do TRF da 3ª Região, Nobel é oxítona (I correta), ínterim é proparoxítona (II correta) e réptil/reptil tem dupla prosódia (III correta; plurais répteis/reptis). IV está errada: gratuito é paroxítona (gra-TUI-to); pronunciar 'gratuíto' é silabada. A omite III; B inclui IV e omite I e III; D inclui IV e omite II. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Prosódia: silabada e dupla prosódia",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TRF da 3ª Região, Escola de Magistrados — ConexãoEMAG Língua Portuguesa: 'Prosódia e silabada: definições e exemplos'",
+    "url": "https://www.trf3.jus.br/emag/emagconecta/conexaoemag-lingua-portuguesa/prosodia-e-silabada-definicoes-e-exemplos",
+    "regra": "Nobel é oxítona; ínterim, proparoxítona; gratuito, paroxítona; réptil/reptil admite dupla prosódia (plurais répteis/reptis)."
+   }
+  ]
+ }
+]

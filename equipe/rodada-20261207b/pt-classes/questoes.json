@@ -1,0 +1,1070 @@
+[
+ {
+  "id": "pt-classes-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Leia o trecho: \"O orçamento foi aprovado, mas a execução das obras depende de novas receitas.\" A palavra \"mas\" classifica-se, no trecho, como",
+  "options": [
+   "pronome, pois retoma o termo \"o orçamento\".",
+   "preposição, pois relaciona dois termos dentro da mesma oração.",
+   "conjunção adversativa, pois liga orações e marca oposição entre elas.",
+   "interjeição, pois exprime a emoção de quem escreve."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. \"Mas\" é conjunção coordenativa adversativa (mas, porém, entretanto, contudo, todavia): liga as duas orações e opõe a aprovação do orçamento à dependência de receitas. Não é pronome, porque não retoma nem substitui nome algum; não é preposição, porque não liga dois termos de uma oração, e sim duas orações; não é interjeição, porque não exprime emoção nem é autônoma na frase. Modelo: Câmara Municipal de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Classe de \"mas\"",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Conjunção liga termos ou orações; adversativas: mas, porém, entretanto, contudo, todavia. Preposição relaciona dois termos; interjeição exprime emoção."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Em \"O servidor conhecia bem o sistema, mas cometeu um erro no cadastro.\", a conjunção \"mas\" pode ser substituída, sem alteração de sentido e sem outra mudança na frase, por",
+  "options": [
+   "embora.",
+   "todavia.",
+   "ainda que.",
+   "porquanto."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. \"Todavia\" é conjunção adversativa, como \"mas\", e mantém a oposição sem exigir outra mudança. \"Embora\" e \"ainda que\" são concessivas: alteram a estrutura (pedem o verbo no subjuntivo: \"embora cometesse\") e deslocam o contraste. \"Porquanto\" é explicativa/causal e daria ao erro o papel de justificativa, o que muda o sentido. Modelo: Câmara Municipal de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Conjunção que substitui \"mas\"",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Adversativas: mas, porém, entretanto, contudo, todavia. Concessivas: embora, conquanto, ainda que, mesmo que. Explicativas: que, porque, pois, porquanto."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Em \"Ufa! Finalmente o relatório anual ficou pronto.\", a palavra \"Ufa\" pertence à classe dos(as)",
+  "options": [
+   "advérbios, pois indica o tempo em que o relatório ficou pronto.",
+   "conjunções, pois liga a frase ao período seguinte.",
+   "substantivos, pois nomeia um sentimento do falante.",
+   "interjeições, pois exprime emoção (alívio) e é sintaticamente autônoma."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. \"Ufa\" é interjeição: exprime emoção (alívio) e não exerce função sintática na oração. A circunstância de tempo está em \"Finalmente\", que é o advérbio; \"Ufa\" não liga orações (não é conjunção) e não nomeia um ser ou sentimento (não é substantivo, apenas exprime a emoção). Modelo: Câmara Municipal de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Interjeição",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Interjeição é a classe que exprime emoção."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES – CAp-UERJ, Apostila 2: Revisão Morfossintaxe (quadro das classes segundo a NGB)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/742226/2/2%29%20Revis%c3%a3o%20morfossintaxe.pdf",
+    "regra": "Interjeição: palavra ou expressão sintaticamente autônoma."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Em \"Embora o prazo tenha sido curto, a comissão entregou o parecer completo.\", a palavra \"Embora\" é conjunção",
+  "options": [
+   "concessiva, pois introduz um fato que não impede o que se afirma na oração principal.",
+   "causal, pois apresenta o motivo da entrega do parecer.",
+   "condicional, pois indica a condição para a entrega do parecer.",
+   "final, pois exprime o objetivo da comissão."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. \"Embora\" é conjunção subordinativa concessiva: o prazo curto é um obstáculo que não impediu a entrega. Não é causal (o prazo curto não é o motivo da entrega), não é condicional (não se trata de hipótese de que dependa a entrega) e não é final (não exprime finalidade). Modelo: Câmara Municipal de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Valor de \"embora\"",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES – CAp-UERJ, Apostila 23: Orações subordinadas adverbiais",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Concessiva (embora, ainda que, apesar de, conquanto, por mais que): indica um fato que não impede a ocorrência do que foi dito na principal."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "No período \"Enquanto os vereadores discutiam a pauta, a assessoria preparava as atas da sessão anterior.\", a conjunção \"Enquanto\" exprime",
+  "options": [
+   "condição, pois a preparação das atas depende da discussão da pauta.",
+   "tempo, pois indica que as duas ações ocorriam simultaneamente.",
+   "concessão, pois a discussão não impede a preparação das atas.",
+   "finalidade, pois a discussão tem por objetivo a preparação das atas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. \"Enquanto\" é conjunção temporal: marca o momento em que ocorre o fato da principal, aqui duas ações simultâneas. Não há hipótese de que uma ação dependa (condição), nem obstáculo superado (concessão), nem objetivo (finalidade). Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Valor de \"enquanto\"",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES – CAp-UERJ, Apostila 23: Orações subordinadas adverbiais",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Temporal (quando, depois que, antes que, enquanto, até que, sempre que): indica o momento em que ocorre o fato da principal."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Em \"Os documentos foram digitalizados para que o acesso ao acervo fosse mais rápido.\", a locução conjuntiva \"para que\" introduz ideia de",
+  "options": [
+   "causa.",
+   "consequência.",
+   "finalidade.",
+   "condição."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. \"Para que\" é locução conjuntiva final: indica o objetivo da digitalização. Não é causa (o motivo já ocorrido), nem consequência (o resultado efetivo, como em \"de modo que\"), nem condição (como \"se\", \"caso\", \"desde que\"). Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Locução \"para que\"",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES – CAp-UERJ, Apostila 23: Orações subordinadas adverbiais",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Final (a fim de que, para que, para): indica a finalidade do que foi dito na principal; consecutiva (de modo que): a consequência; condicional (se, caso, desde que): a condição."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-07",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Leia: \"Talvez o prédio da Câmara seja reformado no próximo ano. Se a verba for liberada em março, a obra começará em abril. Os engenheiros entregaram o cronograma aos vereadores e pediram-lhes uma resposta rápida, para evitar atrasos.\"\nSobre palavras do trecho, assinale a afirmativa INCORRETA.",
+  "options": [
+   "\"Talvez\" é advérbio que exprime dúvida.",
+   "\"Se\" é conjunção que exprime causa.",
+   "\"lhes\" é pronome que retoma \"aos vereadores\".",
+   "\"para\" introduz ideia de finalidade."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A afirmativa incorreta é a que dá valor causal ao \"se\": ele introduz hipótese (\"Se a verba for liberada\") e é conjunção condicional. As demais estão corretas: \"talvez\" é advérbio de dúvida; \"lhes\" é pronome oblíquo que retoma \"aos vereadores\" (a quem se pediu a resposta); \"para\", antes de \"evitar atrasos\", indica finalidade. Modelo: Câmara Municipal de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "INCORRETA: valor de palavras em contexto",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Advérbios de dúvida: acaso, porventura, possivelmente, quiçá, talvez. Conjunções condicionais incluem \"se\" e \"caso\"."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES – CAp-UERJ, Apostila 23: Orações subordinadas adverbiais",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Condicional (se, caso, contanto que, desde que): indica a condição; final (a fim de que, para que, para): a finalidade."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-08",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Leia: \"Ana recebeu um elogio do diretor e guardou-o com carinho. Cuidadosamente, arquivou a mensagem na pasta pessoal.\"\nAssinale a afirmativa INCORRETA sobre palavras do trecho.",
+  "options": [
+   "O \"o\" de \"guardou-o\" é pronome que retoma \"um elogio\".",
+   "A conjunção \"e\" liga as orações com valor de adição.",
+   "\"pessoal\" é adjetivo que caracteriza o substantivo \"pasta\".",
+   "\"Cuidadosamente\" é advérbio de intensidade."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. \"Cuidadosamente\" é advérbio de modo (como \"bondosamente\", \"regularmente\"): indica a maneira como Ana arquivou a mensagem; não intensifica nada. As outras estão corretas: o \"o\" de \"guardou-o\" é pronome oblíquo que retoma \"um elogio\"; \"e\" é conjunção aditiva; \"pessoal\" é adjetivo que caracteriza \"pasta\". Modelo: Câmara Municipal de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "INCORRETA: classes em trecho",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Advérbios de modo: assim, bem, depressa, bondosamente, regularmente; de intensidade: muito, pouco, bastante, demais, tão. Aditiva: e. O adjetivo caracteriza seres ou objetos."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-09",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Considere: \"O prefeito nunca respondeu aos ofícios, e os moradores reclamaram muito.\"\nAssinale a afirmativa INCORRETA.",
+  "options": [
+   "\"nunca\" é advérbio de tempo.",
+   "\"muito\" é advérbio de intensidade que modifica o verbo \"reclamaram\".",
+   "\"nunca\" flexiona-se em número para concordar com \"ofícios\".",
+   "\"e\" é conjunção coordenativa aditiva."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O advérbio é palavra invariável: \"nunca\" não tem plural nem concorda com \"ofícios\". As demais estão corretas: \"nunca\" é advérbio de tempo; \"muito\", junto de \"reclamaram\", é advérbio de intensidade (o advérbio modifica verbos, adjetivos e outros advérbios); \"e\" é conjunção aditiva. Modelo: Câmara Municipal de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "INCORRETA: advérbio invariável",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES – CAp-UERJ, Apostila 2: Revisão Morfossintaxe (quadro das classes segundo a NGB)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/742226/2/2%29%20Revis%c3%a3o%20morfossintaxe.pdf",
+    "regra": "Advérbio: classe invariável (não flexiona)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Advérbios de tempo incluem \"nunca\"; de intensidade, \"muito\"; o advérbio modifica verbos, adjetivos e outros advérbios; aditiva: e."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-10",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que NÃO há palavra com valor de intensidade.",
+  "options": [
+   "Certamente o projeto será votado na próxima sessão.",
+   "O relatório da auditoria ficou bastante claro.",
+   "A sessão foi tão demorada que muitos vereadores saíram.",
+   "Os servidores estavam muito cansados depois do plantão."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. \"Certamente\" é advérbio de afirmação: reforça a certeza do fato, mas não intensifica nenhuma qualidade. Nas demais há intensificadores de adjetivo: \"bastante claro\", \"tão demorada\" (com a consequência introduzida por \"que\") e \"muito cansados\". Modelo: Câmara Municipal de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Advérbio de intensidade",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Advérbios de intensidade: muito, pouco, bastante, bem, demais, quão, tão; de afirmação: sim, certamente, efetivamente, realmente."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-11",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre os advérbios.\nI. Em \"Possivelmente a votação será adiada.\", o advérbio exprime dúvida.\nII. Em \"Ela comparece regularmente às sessões.\", o advérbio exprime modo.\nIII. Em \"Realmente o prazo terminou.\", o advérbio exprime afirmação.\nIV. Em \"A sede da Câmara fica ali, perto da praça.\", o advérbio exprime tempo.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e III, apenas.",
+   "III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I, II e III estão corretas: \"possivelmente\" é advérbio de dúvida, \"regularmente\" de modo e \"realmente\" de afirmação. IV está errada: \"ali\" é advérbio de lugar, não de tempo. Por isso \"I e II\" deixa de fora a III, e as opções com IV estão erradas. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Circunstâncias do advérbio",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Lugar: abaixo, acima, adiante, ali, aqui; modo: bondosamente, regularmente; dúvida: possivelmente, talvez; afirmação: certamente, realmente."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-12",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Leia: \"O número de processos parados aumentou 30% no semestre. Esse dado preocupa a Mesa Diretora.\"\nO emprego do pronome demonstrativo \"Esse\" justifica-se porque ele",
+  "options": [
+   "anuncia uma informação que ainda será apresentada no texto.",
+   "indica algo que está próximo de quem fala, no espaço físico.",
+   "retoma uma informação já mencionada no texto.",
+   "situa o fato no tempo presente, em que o texto é escrito."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. No texto, \"esse\" retoma o que já foi dito (o aumento de 30%); \"este\" é que anuncia o que vem a seguir. As referências ao espaço próximo de quem fala e ao tempo presente são empregos de \"este\" fora do texto, e não se aplicam aqui. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Demonstrativo \"esse\" (retomada)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal – Manual de Comunicação da Secom, verbete \"este, esse, esta, essa, isto, isso\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/este-esse-esta-essa-isto-isso",
+    "regra": "No texto, \"este\" anuncia o que vem a seguir e \"esse\" retoma algo já mencionado; no espaço, \"este\" é o que está perto de quem fala; no tempo, \"este\" refere-se ao presente."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-13",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que preenche corretamente as lacunas, segundo a norma-padrão: \"A orientação da chefia foi ______: nenhum documento sai sem protocolo. ______ regra vale para todos os setores.\"",
+  "options": [
+   "esta / Essa",
+   "essa / Esta",
+   "esta / Esta",
+   "essa / Essa"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Na primeira lacuna, o pronome anuncia o que vem depois dos dois-pontos: usa-se \"esta\". Na segunda, o pronome retoma a regra já enunciada: usa-se \"essa\". As outras combinações invertem ou repetem as formas, contrariando a regra de \"este\" (anúncio) e \"esse\" (retomada). Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Este × esse no texto",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal – Manual de Comunicação da Secom, verbete \"este, esse, esta, essa, isto, isso\"",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/este-esse-esta-essa-isto-isso",
+    "regra": "No texto, \"este/esta/isto\" anuncia o que vem a seguir; \"esse/essa/isso\" retoma o que já foi mencionado."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-14",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Em \"A secretaria enviou aos vereadores os anexos do processo que foram digitalizados na semana passada.\", o pronome relativo \"que\" refere-se a",
+  "options": [
+   "\"A secretaria\".",
+   "\"aos vereadores\".",
+   "\"do processo\".",
+   "\"os anexos\"."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O relativo liga a oração adjetiva ao seu referente (antecedente). A forma \"foram digitalizados\", no plural, e o sentido mostram que o que foi digitalizado são \"os anexos\". \"A secretaria\" e \"o processo\" estão no singular e não concordam com \"foram\"; \"vereadores\" é plural, mas não faz sentido dizer que os vereadores foram digitalizados. Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Referente do pronome relativo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES – CAp-UERJ, Apostila 22: Oração subordinada adjetiva",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/742302/2/22%29%20ora%c3%a7%c3%a3o%20subordinada%20adjetiva.pdf",
+    "regra": "O pronome relativo liga a oração adjetiva ao seu referente (antecedente); a oração adjetiva funciona como adjunto do referente."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-15",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que a palavra \"que\" é pronome relativo.",
+  "options": [
+   "O secretário informou que a sessão foi adiada.",
+   "O ofício que chegou ontem trata do orçamento.",
+   "Espero que todos compareçam à audiência.",
+   "É necessário que o prazo seja cumprido."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Em \"O ofício que chegou ontem\", \"que\" retoma \"ofício\" e pode ser trocado por \"o qual\": é pronome relativo, iniciando oração adjetiva. Nas demais, \"que\" é conjunção integrante: não retoma nenhum termo e só introduz a oração que completa \"informou\", \"Espero\" e \"É necessário\" (como em \"Garanto que sou corajosa\"). Modelo: Câmara Municipal de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "\"Que\" relativo × integrante",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES – CAp-UERJ, Apostila 22: Oração subordinada adjetiva",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/742302/2/22%29%20ora%c3%a7%c3%a3o%20subordinada%20adjetiva.pdf",
+    "regra": "O pronome relativo (que, o qual, cujo, onde) liga a oração ao seu referente; \"que\" e \"o qual\" têm o mesmo papel."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Conjunções integrantes: que, se (ex.: \"Garanto que sou corajosa\"); \"que\" também figura entre os pronomes relativos."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-16",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas.\nI. Em \"A lei que regula o concurso foi publicada.\", \"que\" é pronome relativo.\nII. Em \"Não sei se o prazo foi prorrogado.\", \"se\" é conjunção integrante.\nIII. Em \"Se o prazo acabar, o pedido será negado.\", \"se\" é conjunção condicional.\nIV. Em \"Garantiram que a obra termina em maio.\", \"que\" é pronome relativo.\nEstá correto apenas o que se afirma em",
+  "options": [
+   "I e III.",
+   "II e IV.",
+   "I, III e IV.",
+   "I, II e III."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I: \"que\" retoma \"lei\" (= \"a qual\"): relativo. II: \"se\" introduz a oração que completa \"sei\": integrante. III: \"se\" introduz hipótese: condicional. IV está errada: \"que\" não retoma termo algum; introduz a oração que completa \"Garantiram\", sendo conjunção integrante. Por isso só I, II e III. Modelo: Câmara Municipal de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "\"Que\" e \"se\" em contexto",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Conjunções integrantes: que, se; condicionais incluem \"se\"; \"que\" figura também entre os pronomes relativos."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES – CAp-UERJ, Apostila 22: Oração subordinada adjetiva",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/742302/2/22%29%20ora%c3%a7%c3%a3o%20subordinada%20adjetiva.pdf",
+    "regra": "O pronome relativo liga a oração adjetiva ao seu referente; \"que\" equivale a \"o qual\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-17",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Em \"O primeiro relatório ficou pronto ontem com atraso.\", as palavras \"O\", \"primeiro\", \"ontem\" e \"com\" classificam-se, respectivamente, como",
+  "options": [
+   "artigo, numeral, advérbio e preposição.",
+   "pronome, adjetivo, advérbio e conjunção.",
+   "artigo, adjetivo, substantivo e preposição.",
+   "pronome, numeral, advérbio e conjunção."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. \"O\" é artigo definido (determina \"relatório\"); \"primeiro\" é numeral ordinal (posição numa série); \"ontem\" é advérbio de tempo; \"com\" é preposição (relaciona \"pronto\" e \"atraso\"). \"O\" junto de substantivo não é pronome; \"primeiro\" não é adjetivo; \"ontem\" não é substantivo; \"com\" não é conjunção, pois não liga orações. Modelo: Câmara Municipal de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sequência de classes",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Artigos definidos: o, a, os, as; numerais ordinais: primeiro, segundo; advérbios de tempo: agora, amanhã, ontem; preposições: a, ante, após, até, com, contra, de..."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-18",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Em \"A diretora entregou o ofício a Pedro e depois o arquivou.\", as palavras \"o\" (em \"o ofício\"), \"a\" (em \"a Pedro\") e \"o\" (em \"o arquivou\") classificam-se, respectivamente, como",
+  "options": [
+   "artigo, artigo e pronome.",
+   "pronome, preposição e artigo.",
+   "artigo, preposição e pronome.",
+   "preposição, artigo e pronome."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O primeiro \"o\" acompanha e determina o substantivo \"ofício\": artigo. O \"a\" antes de \"Pedro\" (nome masculino) liga \"entregou\" ao complemento: preposição. O último \"o\" substitui \"o ofício\" junto ao verbo: pronome oblíquo. Chamar o \"a\" de artigo ignora que \"Pedro\" é masculino; chamar o primeiro \"o\" de pronome ou preposição ignora que ele determina um substantivo. Modelo: Câmara Municipal de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Artigo × preposição × pronome",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Artigo determina o substantivo e vem antes dele (o, a, os, as); preposição relaciona dois termos (a, de, em, para...); o pronome pode funcionar como substantivo."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES – CAp-UERJ, Apostila 2: Revisão Morfossintaxe (quadro das classes segundo a NGB)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/742226/2/2%29%20Revis%c3%a3o%20morfossintaxe.pdf",
+    "regra": "Artigo: determinante que sempre acompanha o substantivo; preposição: conectivo."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-19",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Na campanha \"Economize água: feche a torneira ao escovar os dentes.\", as formas verbais \"Economize\" e \"feche\" estão no modo",
+  "options": [
+   "indicativo, pois relatam ações já realizadas pelo leitor.",
+   "subjuntivo, pois exprimem hipótese sobre o comportamento do leitor.",
+   "imperativo, pois exprimem pedido ou conselho dirigido ao leitor.",
+   "indicativo, pois exprimem certeza sobre fatos do presente."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. \"Economize\" e \"feche\" estão no imperativo afirmativo, usado para ordens, conselhos e pedidos. A forma coincide com a do presente do subjuntivo (\"talvez ele feche\"), mas aqui não há hipótese: há um apelo ao leitor. Também não há relato de ação realizada nem afirmação de fato. Modelo: Câmara Municipal de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Modo imperativo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "The University of Texas at Austin – Clica Brasil, \"Imperativo\"",
+    "url": "https://www.laits.utexas.edu/clicabrasil/sites/laits.utexas.edu.clicabrasil/files/IMPERATIVO.pdf",
+    "regra": "O imperativo serve para expressar ordens e conselhos, pedidos e súplicas; no afirmativo, para você/ele, a forma é igual à do presente do subjuntivo (\"Talvez ele chegue cedo\" / \"Chegue cedo\")."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-20",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que a forma verbal \"chegue\" está no modo imperativo.",
+  "options": [
+   "Talvez o diretor chegue antes das oito.",
+   "Espero que o processo chegue amanhã.",
+   "Caso o técnico chegue cedo, a reunião começa.",
+   "Chegue cedo amanhã, por favor."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Em \"Chegue cedo amanhã, por favor\", a forma exprime pedido dirigido ao interlocutor: imperativo. Nas demais, a mesma forma está no presente do subjuntivo, exprimindo possibilidade (\"Talvez\"), desejo (\"Espero que\") ou hipótese (\"Caso\"). A coincidência de forma entre os dois modos é a pegadinha. Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Modo verbal: imperativo × subjuntivo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "The University of Texas at Austin – Clica Brasil, \"Imperativo\"",
+    "url": "https://www.laits.utexas.edu/clicabrasil/sites/laits.utexas.edu.clicabrasil/files/IMPERATIVO.pdf",
+    "regra": "O imperativo expressa ordens, conselhos e pedidos; a forma afirmativa de você/ele é igual à do presente do subjuntivo: \"Talvez ele chegue cedo\" (subjuntivo) / \"Chegue cedo\" (imperativo)."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-21",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Em \"O novo sistema de protocolo é melhor do que o antigo.\", a palavra \"melhor\" é",
+  "options": [
+   "adjetivo no grau comparativo de superioridade, forma sintética de \"bom\".",
+   "advérbio de modo, pois modifica o verbo \"é\".",
+   "adjetivo no grau superlativo absoluto sintético.",
+   "adjetivo no grau comparativo de igualdade."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. \"Melhor do que\" compara dois seres (o sistema novo e o antigo) e indica superioridade: é o comparativo sintético de \"bom\" (em lugar de \"mais bom\"). Não é advérbio, pois caracteriza o substantivo \"sistema\" por meio do verbo de ligação; não é superlativo absoluto (como \"ótimo\"), nem comparativo de igualdade (\"tão bom quanto\"). Modelo: Câmara Municipal de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Grau comparativo sintético",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UnB – Biblioteca Digital da Produção Intelectual Discente, monografia de Sizue Yuri (2011), cap. 1, p. 6–8 (graus do adjetivo segundo Cegalla, Lima e Bechara)",
+    "url": "https://bdm.unb.br/bitstream/10483/1919/1/2011_SizueYuri.pdf",
+    "regra": "Comparativos sintéticos de bom, mau, grande e pequeno: melhor, pior, maior e menor (substituem \"mais bom\", \"mais mau\" etc.); o comparativo distingue igualdade, superioridade e inferioridade; o superlativo absoluto pode ser analítico (com \"muito\") ou sintético (-íssimo)."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-22",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre o grau dos adjetivos destacados.\nI. Em \"O prazo é curtíssimo.\", há superlativo absoluto sintético.\nII. Em \"O prazo é muito curto.\", há superlativo absoluto analítico.\nIII. Em \"Este é o prazo mais curto de todos.\", há comparativo de superioridade.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I e II estão corretas: \"-íssimo\" forma o superlativo absoluto sintético; \"muito\" + adjetivo forma o analítico. III está errada: \"o mais curto de todos\" destaca o ser em relação a um conjunto, é superlativo relativo de superioridade, e não comparativo (que confronta dois termos, como \"mais curto do que\"). Modelo: Câmara Municipal de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Graus do adjetivo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UnB – Biblioteca Digital da Produção Intelectual Discente, monografia de Sizue Yuri (2011), cap. 1, p. 6–8 (graus do adjetivo segundo Cegalla, Lima e Bechara)",
+    "url": "https://bdm.unb.br/bitstream/10483/1919/1/2011_SizueYuri.pdf",
+    "regra": "Superlativo relativo: \"o mais... de\" (\"Júlia é a mais generosa dos meus irmãos\"); superlativo absoluto analítico, com \"muito\"; sintético, com \"-íssimo\", \"-érrimo\" ou \"-imo\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-23",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que \"melhor\" é advérbio.",
+  "options": [
+   "Este método de arquivo é melhor que aquele.",
+   "A comissão escolheu a melhor proposta.",
+   "Nenhum plano é melhor do que o diálogo.",
+   "A servidora redigiu melhor o segundo parecer."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Em \"redigiu melhor o segundo parecer\", \"melhor\" modifica o verbo \"redigiu\" e indica o modo: é advérbio (invariável). Nas demais, \"melhor\" caracteriza um substantivo (\"método\", \"proposta\", \"plano\") e é adjetivo (comparativo de \"bom\" ou, em \"a melhor proposta\", superlativo relativo). Modelo: Câmara Municipal de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "\"Melhor\": adjetivo × advérbio",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Advérbios de modo: assim, bem, depressa, melhor, pior...; o advérbio modifica verbos, adjetivos e advérbios; o adjetivo caracteriza seres."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UnB – Biblioteca Digital da Produção Intelectual Discente, monografia de Sizue Yuri (2011), cap. 1, p. 6–8 (graus do adjetivo segundo Cegalla, Lima e Bechara)",
+    "url": "https://bdm.unb.br/bitstream/10483/1919/1/2011_SizueYuri.pdf",
+    "regra": "\"Melhor\" é o comparativo sintético do adjetivo \"bom\"."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-24",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Em \"Meus colegas entregaram os relatórios; os seus ainda estão pendentes.\", os pronomes \"Meus\" e \"seus\" funcionam, respectivamente, como pronome",
+  "options": [
+   "adjetivo e pronome substantivo.",
+   "substantivo e pronome adjetivo.",
+   "adjetivo e pronome adjetivo.",
+   "substantivo e pronome substantivo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. \"Meus\" acompanha o substantivo \"colegas\": pronome adjetivo. \"Seus\" aparece sem substantivo, no lugar de \"relatórios\" (\"os seus\"): pronome substantivo. As outras combinações invertem ou igualam as funções. Modelo: Câmara Municipal de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Pronome adjetivo × substantivo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Pronome substantivo aparece isolado na frase; pronome adjetivo acompanha e caracteriza um substantivo (\"Meus diários são fundamentais na minha história\")."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-25",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Leia: \"Alguém deixou o relatório na mesa, mas nenhum assessor o leu; nada foi decidido, e tudo ficou para segunda-feira.\"\nAssinale a afirmativa INCORRETA.",
+  "options": [
+   "\"Alguém\" é pronome indefinido invariável.",
+   "\"nenhum\" é pronome indefinido variável (nenhuma, nenhuns, nenhumas).",
+   "\"nada\" é pronome indefinido que varia em gênero e número.",
+   "\"tudo\" é pronome indefinido invariável."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. \"Nada\" é pronome indefinido invariável (não há \"nada/nadas\" no feminino ou plural). As demais estão corretas: \"alguém\" e \"tudo\" são indefinidos invariáveis; \"nenhum\" é indefinido variável. Modelo: Câmara Municipal de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "INCORRETA: pronomes indefinidos",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Pronomes indefinidos variáveis: algum, nenhum, todo, outro, muito...; invariáveis: alguém, ninguém, outrem, tudo, nada, cada, algo."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-26",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Leia: \"O município recebeu o dobro da verba prevista, gastou um terço dela em obras e ficou em primeiro lugar no ranking estadual.\"\nI. \"dobro\" é numeral multiplicativo.\nII. \"terço\" é numeral fracionário.\nIII. \"primeiro\" é numeral cardinal.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I e II estão corretas: \"dobro\" é multiplicativo e \"terço\" é fracionário. III está errada: \"primeiro\" indica posição numa série, é numeral ordinal; cardinais são \"um, dois, três\". Modelo: Câmara Municipal de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Tipos de numeral",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Numerais cardinais: um, dois, três; ordinais: primeiro, segundo; multiplicativos: dobro, triplo; fracionários: metade, terço; coletivos: dezena, dúzia."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-27",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Em \"Os servidores trabalharam até tarde porque o balanço vencia no dia seguinte.\", as palavras \"até\", \"tarde\" e \"porque\" classificam-se, respectivamente, como",
+  "options": [
+   "preposição, advérbio e conjunção.",
+   "conjunção, substantivo e preposição.",
+   "advérbio, adjetivo e conjunção.",
+   "preposição, adjetivo e preposição."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. \"Até\" é preposição (indica limite); \"tarde\" é advérbio de tempo; \"porque\" é conjunção causal, ligando a oração que dá o motivo. \"Tarde\", aqui, não é substantivo (\"a tarde\") nem adjetivo; \"porque\" liga orações, logo não é preposição. Modelo: Câmara Municipal de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Preposição, advérbio e conjunção",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Preposições: a, ante, após, até, com...; advérbios de tempo: cedo, tarde, nunca...; conjunções causais: porque, pois, porquanto, como, visto que."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-28",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Em \"A votação terminou empatada; logo, o presidente da Câmara precisará desempatar.\", a palavra \"logo\" é",
+  "options": [
+   "advérbio de tempo, equivalente a \"imediatamente\".",
+   "conjunção conclusiva, equivalente a \"portanto\".",
+   "conjunção adversativa, equivalente a \"porém\".",
+   "conjunção explicativa, equivalente a \"pois\"."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Entre vírgulas, depois de ponto e vírgula, \"logo\" introduz a conclusão tirada do empate: é conjunção conclusiva (logo, portanto, por conseguinte, por isso). O sentido de tempo (\"imediatamente\") não cabe no trecho; não há oposição (adversativa) nem justificativa da ideia anterior (explicativa). Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "\"Logo\" conclusivo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Conjunções conclusivas: logo, portanto, por conseguinte, por isso, assim; adversativas: mas, porém...; explicativas: que, porque, pois, porquanto."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-29",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Em \"Quanto mais o prazo se aproxima, mais pedidos de prorrogação chegam à Mesa.\", a expressão \"Quanto mais\" estabelece relação de",
+  "options": [
+   "comparação.",
+   "consequência.",
+   "condição.",
+   "proporção."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. \"Quanto mais... mais\" é locução proporcional: os pedidos aumentam na mesma medida em que o prazo se aproxima. A presença de \"mais\" sugere comparação, mas não há dois termos confrontados (\"mais do que\"); também não há consequência (\"de modo que\") nem hipótese (\"se\", \"caso\"). Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "\"Quanto mais... mais\"",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES – CAp-UERJ, Apostila 23: Orações subordinadas adverbiais",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Proporcional (à medida que, à proporção que, ao passo que, quanto mais, quanto menos): indica que uma ideia cresce ou diminui na mesma proporção da principal."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "CODAP/UFS – Colégio de Aplicação da Universidade Federal de Sergipe, Roteiro de Estudos VI – Classes Gramaticais",
+    "url": "https://daffy.ufs.br/uploads/page_attach/path/8822/Roteiro_de_estudos_VI-classes_de_palavras.pdf",
+    "regra": "Proporcionais: à medida que, ao passo que, quanto mais, quanto menos, tanto mais."
+   }
+  ]
+ },
+ {
+  "id": "pt-classes-30",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_371",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas.\nI. Em \"Conforme determina o Regimento, a sessão foi suspensa.\", \"Conforme\" é conjunção conformativa.\nII. Em \"Como o sistema saiu do ar, o protocolo foi feito em papel.\", \"Como\" é conjunção causal.\nIII. Em \"Embora chovesse, a audiência pública foi mantida.\", \"Embora\" é conjunção condicional.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "III, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I: \"conforme\" indica que o fato está de acordo com o Regimento (conformativa). II: \"como\", no início do período, introduz o motivo (causal). III está errada: \"embora\" é concessiva, pois a chuva não impediu a audiência; condicionais são \"se\", \"caso\", \"desde que\". Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Valor de conjunções subordinativas",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES – CAp-UERJ, Apostila 23: Orações subordinadas adverbiais",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Conformativa: como, conforme, segundo, consoante; causal: porque, pois, já que, visto que, como; concessiva: embora, ainda que; condicional: se, caso, contanto que, desde que."
+   }
+  ]
+ }
+]

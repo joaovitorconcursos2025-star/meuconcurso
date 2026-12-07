@@ -1,0 +1,14 @@
+{
+ "aprovadas": [
+  "pt-conc-01",
+  "pt-conc-02",
+  "pt-conc-03",
+  "pt-conc-04",
+  "pt-conc-05"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "pt-conc-02": "No manual da AL-MA não há verbete \"a maioria\": a regra (partitivo: singular ou plural, conforme a ênfase) está em Concordância verbal, item a) Coletivos. Corrigir a indicação da fonte e evitar os rótulos \"gramatical/lógica\", que não estão no texto.",
+  "pt-conc-05": "III repete o ângulo \"cerca de + número\" de duas questões existentes (cerca de trinta pessoas / cerca de quarenta moradores); aceitável dentro de assertivas, mas não usar de novo."
+ }
+}

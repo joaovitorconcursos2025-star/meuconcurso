@@ -1,0 +1,1070 @@
+[
+ {
+  "id": "pt-signif-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "No despacho “A Presidência ratifica a decisão tomada pela Mesa na reunião anterior”, o verbo “ratifica” pode ser substituído, sem alteração de sentido, por",
+  "options": [
+   "confirma.",
+   "corrige.",
+   "suspende.",
+   "anula."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. “Ratificar” significa confirmar (TJSC: retificar = corrigir; ratificar = confirmar). A Presidência mantém a decisão da Mesa. B erra porque “corrigir” é o sentido do parônimo “retificar”. C e D erram porque suspender e anular vão no sentido contrário: tiram o efeito da decisão, em vez de confirmá-la. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parônimos: ratificar",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Parônimos têm grafia e pronúncia parecidas e sentidos diferentes: ratificar = confirmar; retificar = corrigir."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que completa, correta e respectivamente, as lacunas: “Como o edital saiu com a data da prova errada, a comissão publicou aviso para ______ o texto; depois de conferir a correção, a autoridade ______ o novo cronograma.”",
+  "options": [
+   "ratificar – ratificou",
+   "ratificar – retificou",
+   "retificar – ratificou",
+   "retificar – retificou"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Na primeira lacuna, a comissão vai corrigir a data errada: “retificar” (corrigir). Na segunda, a autoridade confirma o cronograma já corrigido: “ratificou” (confirmar). B inverte os dois verbos. A usa “ratificar” para o texto errado, como se ele fosse confirmado. D usa “retificou” para o cronograma que já estava conferido, quando o sentido é de confirmação. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parônimos: retificar × ratificar",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Retificar = corrigir; ratificar = confirmar (parônimos)."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que completa, correta e respectivamente, as lacunas: “Com a cheia do rio, o desabamento da ponte era ______, e o ______ engenheiro convidado pela Câmara recomendou a interdição imediata.”",
+  "options": [
+   "eminente – eminente",
+   "eminente – iminente",
+   "iminente – eminente",
+   "iminente – iminente"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O desabamento estava prestes a ocorrer: “iminente” (imediato). O engenheiro é ilustre, de destaque: “eminente” (superior). B inverte os parônimos. A chama de “eminente” (ilustre) um desabamento. D chama de “iminente” (prestes a ocorrer) uma pessoa. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parônimos: iminente × eminente",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Iminente = imediato, prestes a acontecer; eminente = superior, ilustre (parônimos)."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que completa, correta e respectivamente, as lacunas: “O servidor que ______ o regulamento interno estará sujeito à penalidade que a autoridade competente lhe ______.”",
+  "options": [
+   "infringir – infringir",
+   "infligir – infringir",
+   "infligir – infligir",
+   "infringir – infligir"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Quem viola o regulamento o “infringe” (transgredir); a autoridade “inflige” (aplica) a pena. B troca os dois sentidos. C diz que o servidor “aplica” o regulamento, o que contraria a ideia de infração. A diz que a autoridade “transgride” a penalidade, o que não faz sentido. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parônimos: infringir × infligir",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Infringir = transgredir, violar; infligir = aplicar (pena, castigo). São parônimos."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Em “A comissão vai aferir a produtividade de cada setor antes de definir as metas do próximo ano”, o verbo “aferir” significa",
+  "options": [
+   "ampliar.",
+   "obter.",
+   "avaliar.",
+   "dispensar."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. “Aferir” é avaliar, medir: a comissão vai avaliar a produtividade antes de fixar metas. B erra porque “obter” é o sentido do parônimo “auferir”. A e D atribuem ao verbo sentidos que ele não tem (aumentar, deixar de exigir). Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parônimos: aferir × auferir",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Aferir = avaliar; auferir = obter (parônimos)."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Em qual das frases o verbo foi empregado com o sentido de “obter”?",
+  "options": [
+   "A testemunha delatou o esquema à corregedoria.",
+   "O fiscal aferiu o peso das mercadorias apreendidas.",
+   "A empresa auferiu lucro elevado com o contrato de manutenção.",
+   "A Mesa dilatou o prazo de entrega das emendas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. “Auferir” significa obter: a empresa obteve lucro. B erra porque “aferir” é avaliar (o fiscal avaliou o peso). A erra porque “delatar” é denunciar. D erra porque “dilatar” é estender (o prazo foi estendido). Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parônimos: sentido de verbos",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Auferir = obter; aferir = avaliar; delatar = denunciar; dilatar = estender."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-07",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que completa, correta e respectivamente, as lacunas: “Diante do volume de documentos, o presidente da comissão decidiu ______ o prazo por mais dez dias; já o servidor que ______ a fraude passou a contar com proteção.”",
+  "options": [
+   "delatar – delatou",
+   "delatar – dilatou",
+   "dilatar – delatou",
+   "dilatar – dilatou"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O prazo foi estendido: “dilatar”. A fraude foi denunciada: “delatou”. B inverte os parônimos. A diz que o presidente “denunciou” o prazo. D diz que o servidor “estendeu” a fraude, o que não combina com a proteção dada a quem denuncia. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parônimos: dilatar × delatar",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Dilatar = estender; delatar = denunciar (parônimos)."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-08",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Em “O projeto de lei pretende descriminar a conduta, que deixaria de ser tratada como crime”, o verbo “descriminar” tem o sentido de",
+  "options": [
+   "diferenciar, separar.",
+   "inocentar, tirar o caráter de crime.",
+   "denunciar, acusar.",
+   "agravar, tornar mais grave."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. “Descriminar” é inocentar, deixar de considerar crime, como o próprio trecho explica (“deixaria de ser tratada como crime”). A erra porque “diferenciar” é o sentido do parônimo “discriminar”. C e D dão sentidos contrários ao do contexto, que fala em retirar a conduta do rol dos crimes. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parônimos: descriminar × discriminar",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Discriminar = diferenciar; descriminar = inocentar (parônimos)."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-09",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que a palavra destacada entre aspas foi empregada de acordo com o seu sentido.",
+  "options": [
+   "A polícia desarticulou uma rede de “tráfego” de animais silvestres.",
+   "O “tráfego” de veículos na avenida foi desviado durante a obra.",
+   "O “tráfico” de pedestres aumenta na saída das escolas.",
+   "O “tráfico” na rodovia ficou lento por causa da chuva."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. “Tráfego” é trânsito: o trânsito de veículos foi desviado. A erra porque comércio clandestino de animais é “tráfico”. C e D erram porque o movimento de pedestres e o trânsito lento na rodovia são “tráfego”, não “tráfico”. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parônimos: tráfego × tráfico",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Tráfego = trânsito; tráfico = comércio clandestino (parônimos)."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-10",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Em “O conflito entre os dois setores, antes latente, tornou-se patente na última reunião”, as palavras “latente” e “patente” significam, respectivamente,",
+  "options": [
+   "evidente e oculto.",
+   "oculto e evidente.",
+   "grave e leve.",
+   "antigo e recente."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. “Latente” é o que está oculto; “patente” é o que está evidente. O conflito estava escondido e ficou visível na reunião. A inverte os sentidos (a troca de “latente” por “evidente” é o erro que o TJSC aponta). C e D dão sentidos que as palavras não têm. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sentido no contexto: latente × patente",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "“Latente” significa oculto; o sentido de evidente é expresso por “patente”."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-11",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que as duas palavras mantêm entre si relação de antonímia.",
+  "options": [
+   "tráfego – trânsito",
+   "retificar – corrigir",
+   "aferir – avaliar",
+   "latente – patente"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Antônimos têm sentidos opostos (UNIFAL): “latente” (oculto) × “patente” (evidente). B, C e A trazem sinônimos, segundo o próprio TJSC: retificar = corrigir; aferir = avaliar; tráfego = trânsito. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Antonímia",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG — Letras para Todos: “Semântica” (texto de divulgação do curso de Letras)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Antonímia é a relação entre palavras de sentidos opostos; sinonímia, entre palavras de mesmo sentido."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Latente = oculto; patente = evidente; retificar = corrigir; aferir = avaliar; tráfego = trânsito."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-12",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que as duas palavras são sinônimas.",
+  "options": [
+   "eminente – imediato",
+   "ratificar – corrigir",
+   "infringir – transgredir",
+   "descriminar – diferenciar"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. “Infringir” significa transgredir (TJSC). Nas demais, o sentido dado é o do parônimo: B “corrigir” é retificar (ratificar = confirmar); A “imediato” é iminente (eminente = superior); D “diferenciar” é discriminar (descriminar = inocentar). Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sinonímia × paronímia",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG — Letras para Todos: “Semântica” (texto de divulgação do curso de Letras)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Sinonímia é a relação entre palavras de mesmo sentido."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Infringir = transgredir; ratificar = confirmar (retificar = corrigir); eminente = superior (iminente = imediato); descriminar = inocentar (discriminar = diferenciar)."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-13",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Assinale a associação INADEQUADA entre a palavra e o seu significado.",
+  "options": [
+   "eminente – imediato",
+   "infligir – aplicar",
+   "aferir – avaliar",
+   "dilatar – estender"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. “Eminente” significa superior, ilustre; “imediato” é o sentido de “iminente”. As demais associações estão corretas segundo o TJSC: B infligir = aplicar; C aferir = avaliar; D dilatar = estender. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parônimos: associação inadequada",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Eminente = superior; iminente = imediato; infligir = aplicar; aferir = avaliar; dilatar = estender."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-14",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que apresenta a palavra com o significado correto.",
+  "options": [
+   "auferir – avaliar",
+   "iminente – superior",
+   "discriminar – inocentar",
+   "retificar – corrigir"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. “Retificar” é corrigir (TJSC). B dá a “iminente” o sentido de “eminente” (superior); iminente é imediato. C dá a “discriminar” o sentido de “descriminar” (inocentar); discriminar é diferenciar. A dá a “auferir” o sentido de “aferir” (avaliar); auferir é obter. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parônimos: significado correto",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Retificar = corrigir; iminente = imediato (eminente = superior); discriminar = diferenciar (descriminar = inocentar); auferir = obter (aferir = avaliar)."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-15",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre o sentido das palavras.\nI. Em “O juiz expediu mandado de busca”, “mandado” significa ordem judicial escrita.\nII. “Infringir” significa aplicar uma pena a alguém.\nIII. Em “A cessão do imóvel ao Município foi assinada”, “cessão” significa ato de ceder.\nIV. “Tráfico” é sinônimo de trânsito de veículos.\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "II e IV, apenas.",
+   "I, II e III, apenas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta: “mandado” é a ordem judicial escrita (ALEGO), diferente de “mandato”. III está correta: “cessão” é o ato de ceder, a transferência de um bem (ALEGO; STJ). II está errada: aplicar pena é “infligir”; “infringir” é transgredir (TJSC). IV está errada: trânsito é “tráfego”; “tráfico” é comércio clandestino. Por isso B e D (incluem II) e C (inclui II e IV) erram. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parônimos e homófonos (assertivas)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ALEGO — Manual de Redação da Assembleia Legislativa de Goiás, item 3.1.23 “Termos homófonos e parônimos”",
+    "url": "https://portal.al.go.leg.br/documentos/manual/manual_de_redacao.pdf",
+    "regra": "Mandato = tempo de exercício de cargo eletivo; mandado = ordem judicial escrita. Cessão = transferência de um direito ou bem."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Infringir = transgredir; infligir = aplicar; tráfego = trânsito; tráfico = comércio clandestino."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-16",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Pares como “retificar/ratificar” e “tráfego/tráfico” são chamados de parônimos porque reúnem palavras",
+  "options": [
+   "de grafia e pronúncia idênticas e significados diferentes.",
+   "de grafia e pronúncia parecidas, mas de significados diferentes.",
+   "de significados iguais ou muito próximos.",
+   "de significados opostos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O TJSC define parônimos como palavras de grafia parecida e pronúncia semelhante, com significados diferentes. A descreve os homônimos perfeitos (grafia e pronúncia iguais, como “manga” fruta × “manga” da camisa). C descreve sinônimos. D descreve antônimos. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Paronímia: conceito",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Parônimos são palavras de grafia parecida e pronúncia semelhante, com significados diferentes."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG — Letras para Todos: “Semântica” (texto de divulgação do curso de Letras)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Homônimos perfeitos têm a mesma grafia e a mesma pronúncia; sinônimos têm o mesmo sentido; antônimos, sentidos opostos."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-17",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que completa, correta e respectivamente, as lacunas: “A ______ extraordinária da Câmara aprovou a ______ de dois servidores à Prefeitura, onde eles serão lotados na ______ de Protocolo.”",
+  "options": [
+   "sessão – seção – Cessão",
+   "seção – sessão – Cessão",
+   "cessão – seção – Sessão",
+   "sessão – cessão – Seção"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. “Sessão” é a reunião (sessão extraordinária); “cessão” é o ato de ceder (os servidores são cedidos à Prefeitura); “Seção” é a divisão, o setor (Seção de Protocolo). B e C trocam as três palavras. A acerta “sessão”, mas usa “seção” para o ato de ceder e “Cessão” para o setor. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Homófonos: sessão, cessão, seção",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "STJ — Dica 8: “Diferença entre Cessão, Seção e Sessão” (adaptada do Manual de Padronização de Textos do STJ)",
+    "url": "https://ead.stj.jus.br/pluginfile.php/105436/mod_resource/content/11/assets/files/1dica-8.pdf",
+    "regra": "Cessão = ato de ceder; seção = divisão, repartição, setor; sessão = reunião ou assembleia, tempo dedicado a um trabalho, espetáculo."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-18",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Em qual frase a palavra “sessão” tem o mesmo sentido que em “A sessão ordinária da Câmara começou às 19 horas”?",
+  "options": [
+   "O Conselho de Saúde realizou sessão para votar o relatório anual.",
+   "O paciente fará dez sessões de fisioterapia.",
+   "A sessão das 21 horas do cinema foi cancelada.",
+   "O fotógrafo agendou uma sessão de fotos com os vereadores."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. No enunciado, “sessão” é reunião de um órgão colegiado, o mesmo sentido da sessão do Conselho (STJ: reunião, assembleia). B usa o sentido de tempo dedicado a um tratamento. C usa o sentido de espetáculo. D usa o sentido de tempo dedicado a um trabalho (as fotos), não de reunião deliberativa. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sessão: sentidos (reunião)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "STJ — Dica 8: “Diferença entre Cessão, Seção e Sessão” (adaptada do Manual de Padronização de Textos do STJ)",
+    "url": "https://ead.stj.jus.br/pluginfile.php/105436/mod_resource/content/11/assets/files/1dica-8.pdf",
+    "regra": "Sessão: (a) reunião ou assembleia (sessão do Conselho); (b) tempo dedicado a um trabalho ou tratamento (sessões de quimioterapia); (c) espetáculo (sessão teatral)."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-19",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Em “O prefeito autorizou a cessão do servidor à Câmara Municipal pelo prazo de um ano”, a palavra “cessão” refere-se",
+  "options": [
+   "ao ato de ceder o servidor a outro órgão.",
+   "à reunião em que o caso do servidor foi discutido.",
+   "ao setor em que o servidor está lotado.",
+   "ao fim do vínculo do servidor com o serviço público."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. “Cessão” é o ato de ceder (STJ): o servidor é cedido à Câmara por um ano. B dá o sentido de “sessão” (reunião). C dá o sentido de “seção” (setor). D erra porque a cessão é temporária e não encerra o vínculo do servidor. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Homófonos: cessão",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "STJ — Dica 8: “Diferença entre Cessão, Seção e Sessão” (adaptada do Manual de Padronização de Textos do STJ)",
+    "url": "https://ead.stj.jus.br/pluginfile.php/105436/mod_resource/content/11/assets/files/1dica-8.pdf",
+    "regra": "Cessão = ato de ceder (cessão de direitos); seção = divisão, setor; sessão = reunião."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-20",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que a palavra destacada entre aspas foi empregada corretamente.",
+  "options": [
+   "A “sessão” de Arquivo guarda os processos antigos.",
+   "A “Seção” de Recursos Humanos funciona no segundo andar.",
+   "O vereador pediu a palavra na “seção” de ontem.",
+   "A “seção” dos direitos autorais foi registrada em contrato."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. “Seção” é divisão, setor de uma repartição (STJ): Seção de Recursos Humanos. A erra: setor de Arquivo é “seção”. C erra: a reunião em que se pede a palavra é “sessão”. D erra: transferir direitos autorais é “cessão”. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Homófonos: seção",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "STJ — Dica 8: “Diferença entre Cessão, Seção e Sessão” (adaptada do Manual de Padronização de Textos do STJ)",
+    "url": "https://ead.stj.jus.br/pluginfile.php/105436/mod_resource/content/11/assets/files/1dica-8.pdf",
+    "regra": "Seção = divisão, repartição, parte de um setor; sessão = reunião; cessão = ato de ceder (cessão de direitos)."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-21",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que completa, correta e respectivamente, as lacunas: “Durante o ______ do vereador, um oficial de justiça cumpriu, na sede da Câmara, um ______ de intimação.”",
+  "options": [
+   "mandado – mandado",
+   "mandado – mandato",
+   "mandato – mandato",
+   "mandato – mandado"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O período em que o vereador exerce o cargo eletivo é o “mandato”; a ordem judicial escrita cumprida pelo oficial de justiça é o “mandado” (ALEGO). B inverte as palavras. C chama a ordem judicial de “mandato”. A chama o tempo de cargo de “mandado”. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Parônimos: mandato × mandado",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ALEGO — Manual de Redação da Assembleia Legislativa de Goiás, item 3.1.23 “Termos homófonos e parônimos”",
+    "url": "https://portal.al.go.leg.br/documentos/manual/manual_de_redacao.pdf",
+    "regra": "Mandato = tempo de exercício de um cargo eletivo; mandado = ordem judicial escrita (“O juiz expediu um mandado de prisão”)."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-22",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que a palavra entre aspas foi empregada de acordo com o seu sentido.",
+  "options": [
+   "A comissão precisa de “mas” tempo para concluir a análise.",
+   "O relatório é extenso, “mas” está bem organizado.",
+   "O candidato estudou muito, “mais” não alcançou a nota mínima.",
+   "Quanto “mas” documentos, maior a demora no protocolo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. “Mas” é conjunção adversativa (= porém): o relatório é extenso, porém organizado (ALEGO). A e D pedem “mais”, que indica quantidade (mais tempo, mais documentos). C pede “mas”, pois há oposição entre estudar muito e não alcançar a nota. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Homófonos: mas × mais",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ALEGO — Manual de Redação da Assembleia Legislativa de Goiás, item 3.1.23 “Termos homófonos e parônimos”",
+    "url": "https://portal.al.go.leg.br/documentos/manual/manual_de_redacao.pdf",
+    "regra": "“Mas” é conjunção adversativa (= porém); “mais” indica quantidade ou intensidade, oposto de “menos”."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-23",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Em “A proposta do Executivo vem ao encontro das reivindicações dos servidores, que pediam exatamente essa mudança”, a expressão “ao encontro de” indica",
+  "options": [
+   "oposição, choque com as reivindicações.",
+   "concordância, alinhamento com as reivindicações.",
+   "causa das reivindicações.",
+   "momento em que as reivindicações foram feitas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. “Ao encontro de” indica alinhamento (ALEGO): a proposta atende ao que os servidores pediam. A dá o sentido de “de encontro a” (oposição). C e D atribuem à expressão sentidos de causa e de tempo, que ela não tem. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Ao encontro de × de encontro a",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ALEGO — Manual de Redação da Assembleia Legislativa de Goiás, item 3.1.23 “Termos homófonos e parônimos”",
+    "url": "https://portal.al.go.leg.br/documentos/manual/manual_de_redacao.pdf",
+    "regra": "“De encontro a” expressa oposição; “ao encontro de” indica alinhamento, concordância."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-24",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que a expressão destacada entre aspas foi empregada de acordo com o seu sentido.",
+  "options": [
+   "A entidade agradeceu o veto, que foi “de encontro ao” pedido que ela mesma havia feito.",
+   "O projeto foi aprovado por unanimidade porque ia “de encontro aos” interesses de todos os vereadores.",
+   "Os servidores comemoraram a decisão, que veio “de encontro ao” que tinham solicitado.",
+   "A medida foi bem recebida, pois veio “ao encontro do” que a população pedia."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A medida foi bem recebida porque concordava com o pedido da população: “ao encontro de” (alinhamento, ALEGO). B, C e A usam “de encontro a” (oposição) em contextos de concordância: aprovação unânime, comemoração e agradecimento só fazem sentido se a decisão atendesse aos interesses e pedidos, o que exigiria “ao encontro de”. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Ao encontro de × de encontro a",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ALEGO — Manual de Redação da Assembleia Legislativa de Goiás, item 3.1.23 “Termos homófonos e parônimos”",
+    "url": "https://portal.al.go.leg.br/documentos/manual/manual_de_redacao.pdf",
+    "regra": "“De encontro a” expressa oposição; “ao encontro de” indica alinhamento, concordância."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-25",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "As palavras “concerto” (apresentação musical) e “conserto” (reparo) são classificadas como",
+  "options": [
+   "antônimas: sentidos opostos.",
+   "homônimas homógrafas: mesma grafia, pronúncia diferente.",
+   "sinônimas: mesmo sentido.",
+   "homônimas homófonas: mesma pronúncia, grafia e sentido diferentes."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. “Concerto” e “conserto” soam iguais, mas têm grafia e sentido diferentes: são homófonas (SEDUC-CE, que usa exatamente esse par; UFMG). B erra porque homógrafas têm a mesma grafia, e aqui a grafia muda (c × s). C erra porque os sentidos (música × reparo) não são iguais. A erra porque os sentidos não são opostos, apenas diferentes. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Homônimos homófonos",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Secretaria da Educação do Ceará (SEDUC-CE) — Língua Portuguesa: tipos de homonímia",
+    "url": "https://www.ced.seduc.ce.gov.br/wp-content/uploads/sites/82/2023/07/LINGUA-PORTUGUESA-TIPOS-DE-HOMONIMIA.pdf",
+    "regra": "Homófonas: mesma pronúncia (ou semelhante), escrita e significado diferentes (concerto = musical; conserto = ajuste). Homógrafas: mesma escrita, pronúncia diferente."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UFMG — Silva, S. M. C. da, “Análise de ambiguidade lexical: homonímia e polissemia nos livros didáticos” (monografia de especialização, 2023)",
+    "url": "https://repositorio.ufmg.br/bitstream/1843/58315/1/An%c3%a1lise%20de%20Ambiguidade%20Lexical_Homon%c3%admia%20e%20Polissemia%20nos%20livros%20did%c3%a1ticos.pdf",
+    "regra": "Homófonos: palavras com sentidos diferentes para o mesmo som e grafias diferentes (ex.: sexta/cesta)."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-26",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Em “Sentado no banco da praça, o servidor lembrou que ainda precisava ir ao banco pagar a conta”, as duas ocorrências de “banco” são",
+  "options": [
+   "parônimas: grafia e pronúncia apenas parecidas, como em “tráfego” e “tráfico”.",
+   "homônimas perfeitas: mesma grafia e mesma pronúncia, com sentidos diferentes.",
+   "homófonas: mesma pronúncia e grafia diferente, como em “sessão” e “cessão”.",
+   "sinônimas: o mesmo sentido empregado em dois contextos diferentes."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. As duas ocorrências se escrevem e se pronunciam do mesmo modo, mas uma é o assento da praça e a outra, a instituição financeira (UFMG): são homônimas perfeitas (UNIFAL). A erra porque a grafia e a pronúncia são idênticas, não só parecidas. C erra porque a grafia também é igual. D erra porque os sentidos são diferentes. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Homônimos perfeitos",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG — Letras para Todos: “Semântica” (texto de divulgação do curso de Letras)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Homônimos perfeitos: mesma grafia e mesma pronúncia, sentidos diferentes (“manga” fruta × “manga” da camisa)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UFMG — Silva, S. M. C. da, “Análise de ambiguidade lexical: homonímia e polissemia nos livros didáticos” (monografia de especialização, 2023)",
+    "url": "https://repositorio.ufmg.br/bitstream/1843/58315/1/An%c3%a1lise%20de%20Ambiguidade%20Lexical_Homon%c3%admia%20e%20Polissemia%20nos%20livros%20did%c3%a1ticos.pdf",
+    "regra": "“Banco” pode ser a instituição financeira ou o lugar em que se assenta: mesma forma e mesmo som, sentidos não relacionados (homonímia)."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-27",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Em “Eu acordo cedo para revisar o acordo assinado com a Prefeitura”, o verbo “acordo” e o substantivo “acordo” são palavras",
+  "options": [
+   "homógrafas: mesma grafia e pronúncia diferente.",
+   "homófonas: mesma pronúncia e grafia diferente.",
+   "parônimas: grafia e pronúncia parecidas, mas não iguais.",
+   "antônimas: sentidos opostos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. As duas formas se escrevem igual, mas o verbo tem o “o” tônico aberto (acórdo) e o substantivo, fechado (acôrdo): são homógrafas, exemplo dado pela SEDUC-CE. B erra porque a grafia é a mesma e a pronúncia é que muda. C erra porque a grafia não é só parecida, é idêntica. D erra porque acordar e acordo (concordância) não têm sentidos opostos. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Homônimos homógrafos",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Secretaria da Educação do Ceará (SEDUC-CE) — Língua Portuguesa: tipos de homonímia",
+    "url": "https://www.ced.seduc.ce.gov.br/wp-content/uploads/sites/82/2023/07/LINGUA-PORTUGUESA-TIPOS-DE-HOMONIMIA.pdf",
+    "regra": "Homógrafas: mesma escrita, pronúncia diferente (acordo = concordância × acordo, 1ª pessoa do verbo acordar). Homófonas: mesma pronúncia, escrita diferente."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-28",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Sobre polissemia e homonímia, assinale a afirmativa correta.",
+  "options": [
+   "Há polissemia quando os vários sentidos de uma mesma forma guardam relação entre si; na homonímia, os sentidos não se relacionam.",
+   "Há homonímia quando os vários sentidos de uma mesma forma guardam relação entre si; na polissemia, os sentidos não se relacionam.",
+   "Polissemia é a relação entre duas palavras diferentes cujos sentidos são opostos, como “latente” e “patente”.",
+   "Homonímia é a relação entre palavras de grafia e pronúncia apenas parecidas, como “retificar” e “ratificar”."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pelo critério citado na monografia da UFMG (Cançado), a polissemia ocorre quando os sentidos possíveis têm relação entre si; a homonímia, quando não se relacionam. B inverte o critério. C descreve a antonímia. D descreve a paronímia (TJSC). Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Polissemia × homonímia",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFMG — Silva, S. M. C. da, “Análise de ambiguidade lexical: homonímia e polissemia nos livros didáticos” (monografia de especialização, 2023)",
+    "url": "https://repositorio.ufmg.br/bitstream/1843/58315/1/An%c3%a1lise%20de%20Ambiguidade%20Lexical_Homon%c3%admia%20e%20Polissemia%20nos%20livros%20did%c3%a1ticos.pdf",
+    "regra": "Polissemia: uma só forma tem mais de um significado, e os sentidos têm relação entre si; homonímia: os sentidos da palavra não são relacionados (Cançado; Bechara)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Parônimos: grafia parecida e pronúncia semelhante."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-29",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "No trecho “O setor recebeu três ofícios e um memorando; todos os documentos foram protocolados no mesmo dia”, a palavra “documentos” mantém com “ofícios” e “memorando” relação de",
+  "options": [
+   "hiperonímia, pois tem sentido mais genérico que o deles.",
+   "hiponímia, pois tem sentido mais específico que o deles.",
+   "antonímia, pois tem sentido oposto ao deles.",
+   "paronímia, pois tem grafia parecida com a deles."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. “Documentos” é o termo geral que abrange ofícios e memorandos: é hiperônimo deles, como “animal” em relação a “cachorro” (UNIFAL). B inverte a relação: hipônimos são ofício e memorando. C erra porque não há oposição de sentido. D erra porque não há semelhança de grafia. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Hiperonímia e hiponímia",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG — Letras para Todos: “Semântica” (texto de divulgação do curso de Letras)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Hiperônimo é a palavra de sentido mais geral (“animal”); hipônimo, a de sentido mais específico que se inclui nela (“cachorro”)."
+   }
+  ]
+ },
+ {
+  "id": "pt-signif-30",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_370",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas.\nI. “Infringir” e “transgredir” são sinônimos.\nII. “Cachorro” é hiperônimo de “animal”.\nIII. “Cumprimento” (saudação) e “comprimento” (extensão) são parônimos.\nIV. “Latente” e “patente” são sinônimos.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "II e IV, apenas.",
+   "I e III, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I está correta: infringir = transgredir (TJSC). III está correta: “cumprimento” e “comprimento” são o exemplo de paronímia da UNIFAL. II está errada: “animal” é o hiperônimo; “cachorro” é hipônimo. IV está errada: latente (oculto) e patente (evidente) são antônimos. Por isso A e B (incluem II) e D (inclui IV) erram. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Relações de sentido (assertivas)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG — Letras para Todos: “Semântica” (texto de divulgação do curso de Letras)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Sinonímia: mesmo sentido; antonímia: sentidos opostos; paronímia: “cumprimento” × “comprimento”; hiperônimo “animal”, hipônimo “cachorro”."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "TJSC — Dicas de Português para servidores: “Emprego de parônimos”",
+    "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+    "regra": "Infringir = transgredir; latente = oculto; patente = evidente."
+   }
+  ]
+ }
+]

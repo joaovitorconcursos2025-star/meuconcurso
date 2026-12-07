@@ -1,0 +1,990 @@
+[
+ {
+  "id": "pt-sem-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “O orçamento da Câmara cresceu, mas as despesas com pessoal continuaram dentro do limite legal”, o conectivo “mas” pode ser substituído, sem alteração de sentido e sem outros ajustes na frase, por",
+  "options": [
+   "porque.",
+   "portanto.",
+   "contudo.",
+   "embora."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. “Mas” é adversativo (contraste), como “contudo” (CAp-UERJ). B erra porque “portanto” é conclusivo. A erra porque “porque” é explicativo/causal. D erra porque “embora” é concessivo e subordinativo: exigiria reescrever a frase com o verbo no subjuntivo (“embora as despesas continuassem”), o que o enunciado veda. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Valor de conectivo: adversativo",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Material de Estágio V, orações coordenadas (refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "Adversativas acrescentam ideia de contraste: mas, porém, contudo, todavia, no entanto, entretanto. Conclusivas: logo, portanto. Explicativas: pois, porque."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Concessiva (embora, ainda que) expressa fato que não impede o da principal; é conjunção subordinativa."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “O prazo de inscrição terminou ontem; portanto, os pedidos protocolados hoje serão indeferidos”, a palavra “portanto” pode ser substituída, sem alteração de sentido, por",
+  "options": [
+   "caso.",
+   "no entanto.",
+   "porque.",
+   "por conseguinte."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. “Portanto” e “por conseguinte” são conclusivos (CAp-UERJ): o indeferimento é conclusão do fim do prazo. B erra porque “no entanto” é adversativo. C erra porque “porque” introduziria a explicação, invertendo a relação. A erra porque “caso” é condicional. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Valor de conectivo: conclusivo",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Material de Estágio V, orações coordenadas (refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "Conclusivas exprimem conclusão, consequência: logo, pois, portanto, por conseguinte, por isso, assim. Adversativas: no entanto. Explicativas: porque."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Condicional: se, caso, contanto que, desde que."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “Leve o crachá, pois a portaria não libera a entrada sem identificação”, o conectivo “pois” introduz",
+  "options": [
+   "uma condição para o que se pediu na oração anterior.",
+   "a conclusão do que se afirmou na oração anterior.",
+   "uma ideia que se opõe à da oração anterior.",
+   "a explicação do que se pediu na oração anterior."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Depois de uma ordem (“Leve o crachá”), “pois” traz o motivo dela: é explicativo (CAp-UERJ). B erra porque o “pois” conclusivo vem depois do verbo e tira uma consequência, o que não ocorre aqui. C erra porque não há contraste. A erra porque a portaria não é condição para levar o crachá; é a razão do pedido. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Valor de conectivo: explicativo",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Material de Estágio V, orações coordenadas (refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "Nas coordenadas explicativas, a segunda oração encerra o motivo ou a explicação do que se disse na primeira; conectivos: pois, porque."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “O novo sistema não só reduziu o tempo de tramitação dos processos, mas também diminuiu o consumo de papel”, a correlação “não só… mas também” estabelece entre as orações relação de",
+  "options": [
+   "adição.",
+   "oposição.",
+   "conclusão.",
+   "alternância."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A correlação “não só… mas também” soma duas vantagens do sistema: é aditiva (CAp-UERJ). B erra porque o “mas” aqui não é adversativo, já que não há contraste entre as ideias. C erra porque a segunda oração não é conclusão da primeira. D erra porque as ideias não se excluem. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Valor de conectivo: não só… mas também",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ, Profª Angélica Castilho — Unidade 1: períodos compostos por coordenação e subordinação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/705520/2/UNIDADE%201_%20poema%20Quadrilha_de%20Carlos%20Drummond%20de%20Andrade_rela%C3%A7%C3%B5es%20entre%20leitura_interpreta%C3%A7%C3%A3o%20e%20per%C3%ADodos%20compostos%20por%20coordena%C3%A7%C3%A3o%20e%20subordina%C3%A7%C3%A3o.pdf",
+    "regra": "As coordenadas sindéticas aditivas são introduzidas por e, nem e pela correlação não só… mas também, que somam as ideias."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que o conectivo destacado entre aspas foi empregado de forma INADEQUADA ao sentido.",
+  "options": [
+   "O relatório estava completo, “porém” foi devolvido por falta de assinatura.",
+   "O servidor cumpriu todas as etapas; “portanto”, teve o pedido deferido.",
+   "A comissão aprovou o parecer, “mas” todos os seus membros votaram a favor.",
+   "A sessão foi suspensa, “pois” faltou quórum."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. “Mas” é adversativo e pede contraste; não há oposição entre aprovar o parecer e todos votarem a favor (o adequado seria um aditivo ou explicativo, como “pois”). B está adequada: o deferimento é conclusão do cumprimento das etapas. A está adequada: há contraste entre estar completo e ser devolvido. D está adequada: a falta de quórum explica a suspensão. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Conectivo inadequado ao sentido",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Material de Estágio V, orações coordenadas (refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "Adversativas (mas, porém) acrescentam ideia de contraste; conclusivas (portanto) exprimem conclusão; explicativas (pois) trazem o motivo."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Assinale a reescrita que mantém o sentido de “Embora o prazo fosse curto, a equipe entregou o relatório completo”.",
+  "options": [
+   "Como o prazo era curto, a equipe entregou o relatório completo.",
+   "O prazo era curto; portanto, a equipe entregou o relatório completo.",
+   "O prazo era curto, mas a equipe entregou o relatório completo.",
+   "Se o prazo fosse curto, a equipe entregaria o relatório completo."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A concessiva com “embora” apresenta um fato (prazo curto) que não impediu a entrega; a adversativa com “mas” expressa o mesmo contraste (CAp-UERJ). B transforma o prazo curto em razão da entrega (conclusão). A faz o mesmo com “como” causal. D cria uma hipótese com “se”, quando o original afirma fatos. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Concessão × adversidade",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Concessiva: expressa um fato que não impede o que diz a principal (embora, ainda que). Causal: como, porque. Condicional: se, caso."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Material de Estágio V, orações coordenadas (refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "Adversativas acrescentam ideia de contraste (mas, porém); conclusivas: portanto."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-07",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “Como a sessão terminou tarde, a votação do projeto ficou para terça-feira”, o conectivo “como” exprime",
+  "options": [
+   "conformidade.",
+   "causa.",
+   "comparação.",
+   "finalidade."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O fim tardio da sessão é a causa do adiamento; “como” anteposto à principal equivale a “já que” (CAp-UERJ). A erra porque não há ideia de “de acordo com”. C erra porque nada é comparado. D erra porque o adiamento não é objetivo da sessão. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Valores de “como”: causa",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Causal: porque, pois, já que, visto que, como, uma vez que. Conformativa: como, conforme, segundo, consoante. Comparativa: como, assim como. Final: para que, a fim de que."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-08",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que o conectivo “como” tem valor de conformidade.",
+  "options": [
+   "Como o ofício chegou atrasado, o prazo de resposta foi perdido.",
+   "Como faltou energia, a reunião foi transferida para a tarde.",
+   "A nova assessora redige como um jurista experiente.",
+   "Como determina o Regimento Interno, a ata será lida no início da sessão."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. “Como determina o Regimento” equivale a “conforme determina o Regimento”: valor conformativo (CAp-UERJ). B e A trazem “como” causal (= já que): a falta de energia e o atraso do ofício são causas. C traz “como” comparativo: compara a redação da assessora à de um jurista. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Valores de “como”: conformidade",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Conformativa: apresenta um fato em conformidade com o expresso na principal (como, conforme, segundo, consoante). Causal: como, já que. Comparativa: como, assim como."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-09",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “O servidor poderá compensar as horas, contanto que apresente a autorização da chefia”, a expressão “contanto que” estabelece relação de",
+  "options": [
+   "consequência.",
+   "concessão.",
+   "condição.",
+   "proporção."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A compensação depende da autorização: “contanto que” é condicional (CAp-UERJ). B erra porque não há fato que deixe de impedir o outro (concessão: embora). A erra porque a autorização não é efeito da compensação. D erra porque não há variação proporcional entre os fatos. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Valor de conectivo: condição",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Condicional: se, caso, contanto que, desde que. Concessiva: embora, ainda que. Consecutiva: de modo que, tão… que. Proporcional: à medida que, à proporção que."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-10",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “A Câmara abriu consulta pública para ouvir os moradores sobre o novo Plano Diretor”, a preposição “para” introduz ideia de",
+  "options": [
+   "consequência.",
+   "causa.",
+   "finalidade.",
+   "conformidade."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Ouvir os moradores é o objetivo da consulta: “para” introduz finalidade (CAp-UERJ). B erra porque a oitiva dos moradores vem depois e não é o motivo que provocou a consulta. A erra porque não se trata de resultado involuntário, e sim de propósito. D erra porque não há ideia de “de acordo com”. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Valor de conectivo: finalidade",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "A oração subordinada adverbial final indica a finalidade do que se declara na principal; conectivos: a fim de que, para que, para."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-11",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “À medida que os processos foram digitalizados, o espaço do arquivo foi sendo liberado”, a locução “à medida que” exprime",
+  "options": [
+   "proporção.",
+   "finalidade.",
+   "concessão.",
+   "condição."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A liberação do espaço acompanha, na mesma proporção, a digitalização: “à medida que” é proporcional (CAp-UERJ). B erra porque não há objetivo expresso. C erra porque não há fato que deixe de impedir o outro. D erra porque a digitalização é apresentada como fato em curso, não como hipótese. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Valor de conectivo: proporção",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "A adverbial proporcional expressa aumento ou diminuição na mesma proporção do fato da principal; conectivos: à medida que, à proporção que, ao passo que, quanto mais."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-12",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “O ofício estava tão mal redigido que precisou ser refeito pela assessoria”, a construção “tão… que” indica",
+  "options": [
+   "consequência.",
+   "comparação.",
+   "concessão.",
+   "finalidade."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Refazer o ofício é resultado da má redação: “tão… que” é consecutivo (CAp-UERJ). B erra porque a comparação usa “tão… quanto/como”, e aqui vem “tão… que”. C erra porque não há oposição. D erra porque refazer não é objetivo da má redação. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Valor de conectivo: consequência",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "A adverbial consecutiva indica a consequência do que se declara na principal: de modo que, de forma que, ou tão, tal, tanto, tamanho na principal seguidos de “que”. Comparativa: como, tanto quanto."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-13",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “Enquanto o plenário discutia o orçamento, a assessoria preparava as emendas”, o conectivo “enquanto” indica",
+  "options": [
+   "a causa de a assessoria preparar as emendas.",
+   "simultaneidade entre as duas ações.",
+   "a condição para a discussão do orçamento.",
+   "a finalidade da discussão do orçamento."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. As duas ações ocorrem ao mesmo tempo: “enquanto” é temporal (CAp-UERJ, exemplo “Conversava enquanto o professor explicava”). A, C e D atribuem ao conectivo valores de causa, condição e finalidade, que ele não tem nesse período. Modelo: Câmara de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Valor de conectivo: tempo",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Temporal: indica o tempo da ação da principal; conectivos: quando, depois que, antes que, enquanto, até que, sempre que (ex.: “Conversava enquanto o professor explicava”)."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-14",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Considere o período: “Embora a demanda tenha crescido, o setor manteve o prazo de atendimento, porque reorganizou as escalas para que nenhum pedido ficasse parado.” Sobre os conectivos, assinale a afirmativa INCORRETA.",
+  "options": [
+   "“para que” exprime a finalidade da reorganização das escalas.",
+   "“Embora” introduz um fato que não impediu o que se afirma na oração principal.",
+   "“porque” introduz a causa de o setor ter mantido o prazo.",
+   "“Embora” poderia ser substituído por “caso”, sem alteração de sentido."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A afirmativa é incorreta porque “caso” é condicional: transformaria o crescimento da demanda, que é fato, em hipótese. As outras estão corretas (CAp-UERJ): B “embora” é concessivo; C “porque” é causal; A “para que” é final. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Valores de conectivos (INCORRETA)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Concessiva: fato que não impede o da principal (embora, ainda que). Condicional: se, caso. Causal: porque, já que. Final: para que, a fim de que."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-15",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre o valor dos conectivos.\nI. Em “Estude o edital, pois a prova cobra a Lei Orgânica”, “pois” é explicativo.\nII. Em “O prazo acabou; logo, o pedido é intempestivo”, “logo” exprime conclusão.\nIII. Em “Ou o servidor apresenta o atestado, ou terá a falta descontada”, “ou… ou” exprime adição.\nIV. Em “Conforme informou a assessoria, a sessão foi cancelada”, “conforme” exprime conformidade.\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I está correta: após a ordem, “pois” traz o motivo (explicativo). II está correta: “logo” é conclusivo. IV está correta: “conforme” é conformativo. III está errada: “ou… ou” liga ideias que se excluem (alternativa), não soma. Por isso A e B (incluem III e deixam de fora afirmativas corretas) e D (inclui III) erram. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Valores de conectivos (assertivas)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Material de Estágio V, orações coordenadas (refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "Explicativas: pois, porque. Conclusivas: logo, portanto. Alternativas relacionam ideias que se excluem ou se alternam (ou)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Conformativa: como, conforme, segundo, consoante."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-16",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "No trecho “A Câmara digitalizou todo o seu acervo. Por isso, os pedidos de cópia passaram a ser atendidos no mesmo dia.”, a expressão “Por isso” estabelece com a frase anterior relação de",
+  "options": [
+   "oposição, contraste.",
+   "conclusão, consequência.",
+   "alternância.",
+   "concessão."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O atendimento no mesmo dia é consequência da digitalização: “por isso” é conclusivo (CAp-UERJ). A erra porque não há contraste. C erra porque as ideias não se excluem. D erra porque não há fato que deixe de impedir o outro. Modelo: Câmara de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Relação entre frases: conclusão",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Material de Estágio V, orações coordenadas (refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "Conclusivas exprimem conclusão, consequência; conectivos: logo, pois, portanto, por conseguinte, por isso, assim."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-17",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que o conectivo destacado entre aspas NÃO exprime contraste.",
+  "options": [
+   "O pedido estava bem fundamentado; “por conseguinte”, foi deferido.",
+   "O parecer foi favorável; “no entanto”, o projeto não foi votado.",
+   "A reunião começou cedo, “todavia” terminou depois da meia-noite.",
+   "O pedido estava bem fundamentado; “entretanto”, foi indeferido."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. “Por conseguinte” é conclusivo: o deferimento decorre da boa fundamentação. B, C e D usam adversativos (no entanto, todavia, entretanto), que marcam contraste (CAp-UERJ). Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Adversativas × conclusivas",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Material de Estágio V, orações coordenadas (refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "Adversativas (contraste): mas, porém, contudo, todavia, no entanto, entretanto. Conclusivas: logo, portanto, por conseguinte, por isso."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-18",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "A frase “O diretor conversou com o estagiário cansado” é ambígua. Assinale a reescrita que desfaz a ambiguidade, deixando claro que quem estava cansado era o diretor.",
+  "options": [
+   "Cansado, o estagiário conversou com o diretor.",
+   "O diretor conversou com o cansado estagiário.",
+   "O diretor conversou com o estagiário, que estava cansado.",
+   "O diretor, cansado, conversou com o estagiário."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Deslocar o adjetivo para junto de “diretor”, entre vírgulas, atribui o cansaço a ele, como recomenda o Manual da ALEGO (“O gerente, nervoso, falou com o funcionário”). B, C e A também desfazem a dúvida, mas atribuem o cansaço ao estagiário, contrariando o pedido do enunciado. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Ambiguidade: reescrita",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ALEGO — Manual de Redação da Assembleia Legislativa de Goiás, item 3.1.20.4 “Evite ambiguidades”",
+    "url": "https://portal.al.go.leg.br/documentos/manual/manual_de_redacao.pdf",
+    "regra": "Frases podem gerar dúvida sobre a qual termo uma característica se refere (“O gerente falou com o funcionário nervoso”); a versão clara desloca o adjetivo para junto do termo, entre vírgulas: “O gerente, nervoso, falou com o funcionário”."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-19",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “Encontrei o vereador correndo no parque”, há ambiguidade porque",
+  "options": [
+   "o verbo “encontrar” admite dois sentidos opostos.",
+   "não se sabe se quem corria era o enunciador ou o vereador.",
+   "a palavra “parque” está em sentido figurado.",
+   "o gerúndio “correndo” indica uma ação futura."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O gerúndio pode referir-se ao sujeito (eu corria) ou ao objeto (o vereador corria): duas leituras possíveis, como no exemplo da UNIFAL (“Eu peguei o ônibus correndo”). A erra porque “encontrar” não tem sentidos opostos. C erra porque “parque” está em sentido literal. D erra porque o gerúndio indica ação em curso, não futura. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Ambiguidade: gerúndio",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG — Letras para Todos: “Semântica” (texto de divulgação do curso de Letras)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Ambiguidade é a frase com duas ou mais leituras possíveis; em “Eu peguei o ônibus correndo”, não se sabe quem corria."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-20",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "A frase “Avistei o assessor saindo da Câmara” admite duas leituras. Assinale a reescrita que deixa claro que quem saía da Câmara era o enunciador.",
+  "options": [
+   "Avistei o assessor, que saía da Câmara.",
+   "Ao sair da Câmara, avistei o assessor.",
+   "Avistei o assessor quando ele saía da Câmara.",
+   "Avistei o assessor saindo da Câmara apressado."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. “Ao sair da Câmara” tem como sujeito o mesmo de “avistei”: só o enunciador saía. A e C desfazem a ambiguidade, mas atribuem a saída ao assessor (“que saía”, “ele saía”). D mantém as duas leituras, pois “saindo” e “apressado” continuam podendo referir-se a qualquer dos dois. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Ambiguidade: reescrita",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG — Letras para Todos: “Semântica” (texto de divulgação do curso de Letras)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Ambiguidade é a frase com duas ou mais leituras possíveis; em “Eu peguei o ônibus correndo”, não se sabe quem corria."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-21",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “O servidor deixou a pasta com os contratos no banco”, a ambiguidade decorre",
+  "options": [
+   "de um pronome que pode retomar dois termos diferentes da frase, sem que se saiba a qual deles se refere.",
+   "da estrutura da frase, sem que nenhuma palavra isolada tenha dois sentidos.",
+   "de uma palavra com mais de um sentido, pois “banco” pode ser a instituição financeira ou o assento.",
+   "do emprego do verbo “deixar” em sentido figurado, o que transforma a frase em uma metáfora."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A dupla leitura vem do item lexical “banco” (instituição financeira ou assento): é ambiguidade lexical, como no exemplo da monografia da UFMG. B descreve a ambiguidade sintática, que não é o caso. A erra porque a frase não tem pronome. D erra porque “deixar” está em sentido literal. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Ambiguidade lexical",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFMG — Silva, S. M. C. da, “Análise de ambiguidade lexical: homonímia e polissemia nos livros didáticos” (monografia de especialização, 2023)",
+    "url": "https://repositorio.ufmg.br/bitstream/1843/58315/1/An%c3%a1lise%20de%20Ambiguidade%20Lexical_Homon%c3%admia%20e%20Polissemia%20nos%20livros%20did%c3%a1ticos.pdf",
+    "regra": "Ambiguidade lexical: dupla interpretação de um item lexical (“Vou te esperar na frente do banco”: instituição financeira ou banco de praça). Na ambiguidade sintática, nenhuma palavra isolada é ambígua; a estrutura gera as leituras."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-22",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “O edital reserva vagas para servidores e estagiários experientes”, a ambiguidade",
+  "options": [
+   "não existe, porque o adjetivo sempre se refere apenas ao termo mais próximo da frase.",
+   "é lexical: a palavra “vagas” tem dois sentidos no contexto, o de cargo e o de espaço livre.",
+   "decorre do verbo “reservar”, que pode significar tanto guardar quanto esconder alguma coisa.",
+   "é estrutural: não se sabe se “experientes” caracteriza só os estagiários ou também os servidores."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O adjetivo pode caracterizar os dois substantivos ou só o último: ambiguidade estrutural, como em “Homens e mulheres competentes têm os melhores empregos” (UFMG). B e C erram porque nenhuma palavra isolada causa a dupla leitura. A erra porque é justamente a possibilidade de o adjetivo se referir aos dois termos que cria a ambiguidade. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Ambiguidade estrutural",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFMG — Silva, S. M. C. da, “Análise de ambiguidade lexical: homonímia e polissemia nos livros didáticos” (monografia de especialização, 2023)",
+    "url": "https://repositorio.ufmg.br/bitstream/1843/58315/1/An%c3%a1lise%20de%20Ambiguidade%20Lexical_Homon%c3%admia%20e%20Polissemia%20nos%20livros%20did%c3%a1ticos.pdf",
+    "regra": "Na ambiguidade sintática (estrutural), nenhuma palavra isolada é ambígua: “[Homens e mulheres] competentes” × “[Homens] e [mulheres competentes] têm os melhores empregos”."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-23",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "A frase “Os assessores da Mesa falam duas línguas estrangeiras” admite duas leituras porque",
+  "options": [
+   "pode indicar que todos falam as mesmas duas línguas ou que cada um fala duas, não necessariamente as mesmas.",
+   "o verbo “falar” pode significar tanto discursar em público quanto conversar informalmente com alguém.",
+   "o adjetivo “estrangeiras” pode referir-se tanto às línguas quanto aos próprios assessores da Mesa.",
+   "o numeral “duas” pode ser lido como ordinal, indicando a posição das línguas em uma lista."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O numeral pode valer para o grupo (as mesmas duas línguas) ou para cada assessor (duas línguas quaisquer): é a ambiguidade de escopo exemplificada pela UFMG (“Os alunos dessa sala falam duas línguas”). B erra porque o verbo está em sentido único (dominar um idioma). C erra porque “estrangeiras” é feminino e concorda com “línguas”, não com “assessores”. D erra porque “duas” é cardinal. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Ambiguidade de escopo",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UFMG — Silva, S. M. C. da, “Análise de ambiguidade lexical: homonímia e polissemia nos livros didáticos” (monografia de especialização, 2023)",
+    "url": "https://repositorio.ufmg.br/bitstream/1843/58315/1/An%c3%a1lise%20de%20Ambiguidade%20Lexical_Homon%c3%admia%20e%20Polissemia%20nos%20livros%20did%c3%a1ticos.pdf",
+    "regra": "Ambiguidade semântica (de escopo): “Os alunos dessa sala falam duas línguas” pode significar que todos falam as mesmas duas línguas ou que cada aluno fala duas línguas diferentes."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-24",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre ambiguidade.\nI. Há ambiguidade quando uma frase admite duas ou mais leituras.\nII. Na ambiguidade lexical, a dupla leitura vem de uma palavra com mais de um sentido.\nIII. Na ambiguidade estrutural, cada palavra isolada da frase é ambígua.\nIV. Deslocar o adjetivo para junto do termo a que se refere, isolando-o por vírgulas, pode desfazer a ambiguidade.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta (UNIFAL). II está correta (UFMG: dupla interpretação do item lexical). IV está correta: é a solução do Manual da ALEGO (“O gerente, nervoso, falou com o funcionário”). III está errada: na ambiguidade estrutural nenhuma palavra isolada é ambígua; a estrutura é que gera as leituras (UFMG). Por isso A (omite IV), C e D (incluem III) erram. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Ambiguidade (assertivas)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG — Letras para Todos: “Semântica” (texto de divulgação do curso de Letras)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Ambiguidade = frase com duas ou mais leituras possíveis."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UFMG — Silva, S. M. C. da, “Análise de ambiguidade lexical: homonímia e polissemia nos livros didáticos” (monografia de especialização, 2023)",
+    "url": "https://repositorio.ufmg.br/bitstream/1843/58315/1/An%c3%a1lise%20de%20Ambiguidade%20Lexical_Homon%c3%admia%20e%20Polissemia%20nos%20livros%20did%c3%a1ticos.pdf",
+    "regra": "Ambiguidade lexical: dupla interpretação de um item lexical; na sintática, não se interpreta cada palavra isolada como ambígua."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ALEGO — Manual de Redação da Assembleia Legislativa de Goiás, item 3.1.20.4 “Evite ambiguidades”",
+    "url": "https://portal.al.go.leg.br/documentos/manual/manual_de_redacao.pdf",
+    "regra": "“O gerente falou com o funcionário nervoso” (ambígua) → “O gerente, nervoso, falou com o funcionário” (clara)."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-25",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “Na posse da nova Mesa, reencontrei uma velha amiga”, a anteposição do adjetivo “velha” leva a entender que se trata de",
+  "options": [
+   "amiga de longa data, sem referência necessária à idade dela.",
+   "pessoa idosa, sem referência ao tempo de amizade.",
+   "amizade que já foi rompida.",
+   "pessoa que o enunciador acabou de conhecer."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Anteposto, “velha” qualifica a amizade (antiga); posposto (“amiga velha”), indicaria a idade da pessoa. O artigo da UERJ opõe justamente “velha amiga” e “amiga velha”. B dá o sentido da forma posposta. C e D contradizem o contexto: “reencontrar” pressupõe amizade anterior e não indica rompimento. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Posição do adjetivo: velha amiga",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UERJ — revista Soletras n. 20 (2010), Afrânio da Silva Garcia, “Deslocamento de adjetivos no sintagma nominal do português”",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5190/3802/19309",
+    "regra": "A posição do adjetivo pode mudar o sentido (“uma velha amiga ou uma amiga velha?”): anteposto, o adjetivo tende ao sentido deslocado/figurado; posposto, ao sentido próprio."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-26",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que a inversão da ordem entre o substantivo e o adjetivo ALTERA o sentido da expressão.",
+  "options": [
+   "sala ampla / ampla sala",
+   "relatório extenso / extenso relatório",
+   "decisão importante / importante decisão",
+   "velho colega / colega velho"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. “Velho colega” é colega de longa data; “colega velho” é colega idoso: a posição muda o sentido, como no par “velha amiga / amiga velha” do artigo da UERJ. Em B, C e A, a anteposição só dá ênfase ou tom mais formal: extenso, importante e ampla mantêm o mesmo sentido nas duas posições. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Posição do adjetivo: inversão",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UERJ — revista Soletras n. 20 (2010), Afrânio da Silva Garcia, “Deslocamento de adjetivos no sintagma nominal do português”",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5190/3802/19309",
+    "regra": "Há adjetivos cujo sentido muda com a posição (“uma velha amiga ou uma amiga velha?”); a posposição é a colocação geral quando não há deslocamento de sentido."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-27",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “Rui Barbosa foi um grande jurista”, o adjetivo anteposto ao substantivo indica",
+  "options": [
+   "a importância e o destaque do jurista.",
+   "a estatura física do jurista.",
+   "a idade avançada do jurista.",
+   "a quantidade de obras escritas pelo jurista."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Anteposto, “grande” assume sentido deslocado, de magnífico, notável (UERJ): o jurista foi importante. B é o sentido do adjetivo posposto (“jurista grande”, de tamanho físico). C e D atribuem a “grande” sentidos que ele não tem no contexto. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Posição do adjetivo: grande",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UERJ — revista Soletras n. 20 (2010), Afrânio da Silva Garcia, “Deslocamento de adjetivos no sintagma nominal do português”",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5190/3802/19309",
+    "regra": "Adjetivos como grande, duro, famoso e verdadeiro, em sentido deslocado (grande = magnífico), tendem a ser antepostos (“vamos ao grande ataque!”)."
+   }
+  ]
+ },
+ {
+  "id": "pt-sem-28",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_377",
+  "tipo": "abcd",
+  "text": "Em “Ele não é o dono do projeto; é um simples assessor da comissão”, o adjetivo “simples”, anteposto, tem o sentido de",
+  "options": [
+   "humilde, de vida modesta.",
+   "mero, apenas, com valor restritivo.",
+   "fácil de compreender.",
+   "sem enfeites, sem luxo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Anteposto, “simples” restringe: “um simples assessor” = apenas um assessor, não o dono do projeto, como em “um simples desentendimento” (UERJ). A e D dão sentidos próprios do adjetivo posposto (“assessor simples”, isto é, modesto, sem luxo). C dá um sentido que não se aplica a pessoa no contexto. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Posição do adjetivo: simples",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "UERJ — revista Soletras n. 20 (2010), Afrânio da Silva Garcia, “Deslocamento de adjetivos no sintagma nominal do português”",
+    "url": "https://www.e-publicacoes.uerj.br/soletras/article/download/5190/3802/19309",
+    "regra": "Em “Foi um simples desentendimento”, “simples” é anteposto como adjetivo de restrição; a anteposição costuma ocorrer quando o adjetivo ganha sentido restrito ou deslocado."
+   }
+  ]
+ }
+]

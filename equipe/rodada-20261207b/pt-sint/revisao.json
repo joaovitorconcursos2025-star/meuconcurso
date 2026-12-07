@@ -1,0 +1,13 @@
+{
+ "aprovadas": [
+  "pt-sint-01",
+  "pt-sint-02",
+  "pt-sint-03",
+  "pt-sint-04",
+  "pt-sint-05"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "pt-sint-01": "A fonte não define \"predicativo do sujeito\" à parte; a regra está no verbete de predicado verbo-nominal (\"Os alunos saíram da aula alegres\"). Ajustar a frase da base para não atribuir à fonte a definição \"indica o estado do sujeito\"."
+ }
+}

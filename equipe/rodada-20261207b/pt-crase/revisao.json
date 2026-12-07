@@ -1,0 +1,15 @@
+{
+ "aprovadas": [
+  "pt-crase-01",
+  "pt-crase-02",
+  "pt-crase-03",
+  "pt-crase-04",
+  "pt-crase-05",
+  "pt-crase-06"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "pt-crase-05": "Aprovada com ressalva: a URL do verbete \"Assistir\" (www12.senado.leg.br/manualdecomunicacao/estilos/assistir) não pôde ser aberta (bloqueio de rede/permissão); a parte de crase está provada pelo verbete Crase. Conferir o verbete Assistir antes de publicar.",
+  "pt-crase-02": "Base de locuções traz \"à espera (de)\" — ok; trocar na regra \"à espera (de)\" para ficar literal."
+ }
+}

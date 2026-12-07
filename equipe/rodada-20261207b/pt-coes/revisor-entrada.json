@@ -1,0 +1,292 @@
+[
+ {
+  "id": "pt-coes-01",
+  "text": "No período \"As reuniões da comissão passaram a ser transmitidas pela internet para ampliar a participação popular.\", o conectivo \"para\" introduz a ideia de",
+  "options": [
+   "consequência já obtida com a transmissão.",
+   "finalidade das transmissões.",
+   "causa das transmissões.",
+   "condição para que as reuniões ocorram."
+  ]
+ },
+ {
+  "id": "pt-coes-02",
+  "text": "Leia: \"A servidora Joana assumiu a ouvidoria em março. Desde então, ela reorganizou o atendimento e criou um formulário on-line. A nova ouvidora pretende, agora, publicar relatórios mensais.\"\nNo trecho, o referente \"A servidora Joana\" é retomado por meio de",
+  "options": [
+   "pronome pessoal, elipse do sujeito e substituição lexical.",
+   "pronome demonstrativo, repetição literal e catáfora.",
+   "pronome relativo, conjunção aditiva e hiperônimo.",
+   "pronome pessoal apenas, sem outro recurso coesivo."
+  ]
+ },
+ {
+  "id": "pt-coes-03",
+  "text": "Em \"A sala onde ficam os arquivos do setor de pessoal passará por reforma em janeiro.\", o pronome relativo \"onde\" retoma",
+  "options": [
+   "\"os arquivos\".",
+   "\"o setor de pessoal\".",
+   "\"A sala\".",
+   "\"reforma\"."
+  ]
+ },
+ {
+  "id": "pt-coes-04",
+  "text": "Leia: \"A comissão analisava as emendas ao orçamento. Enquanto isso, a secretaria organizava a pauta da sessão.\"\nA expressão \"Enquanto isso\" indica que",
+  "options": [
+   "a organização da pauta é consequência da análise das emendas.",
+   "a organização da pauta começou depois de concluída a análise.",
+   "a organização da pauta se opõe à análise das emendas.",
+   "as duas ações ocorriam ao mesmo tempo."
+  ]
+ },
+ {
+  "id": "pt-coes-05",
+  "text": "Leia: \"O Conselho Municipal de Saúde aprovou seu novo regimento. Nesse documento, estão as regras de funcionamento do órgão. As reuniões do colegiado passarão a ser mensais. O Conselho Municipal de Saúde também elegerá nova diretoria.\"\nAssinale o trecho em que o referente é retomado por simples repetição do mesmo grupo nominal, e não por pronome ou palavra equivalente.",
+  "options": [
+   "\"Nesse documento\"",
+   "\"do órgão\"",
+   "\"do colegiado\"",
+   "\"O Conselho Municipal de Saúde também\""
+  ]
+ },
+ {
+  "id": "pt-coes-06",
+  "text": "Em \"O prazo de recurso terminou; portanto, a decisão tornou-se definitiva.\", o conectivo \"portanto\" pode ser substituído, sem alteração de sentido, por",
+  "options": [
+   "entretanto.",
+   "porque.",
+   "logo.",
+   "embora."
+  ]
+ },
+ {
+  "id": "pt-coes-07",
+  "text": "Leia: \"Os pedidos de licença aumentaram em 2025. Porém, o setor de pessoal não ampliou a equipe, de modo que os prazos de análise dobraram.\"\nSobre a coesão do trecho, é correto afirmar que",
+  "options": [
+   "\"Porém\" marca contraste entre o aumento dos pedidos e a falta de ampliação da equipe.",
+   "\"de modo que\" introduz a causa do aumento dos pedidos de licença.",
+   "\"Porém\" poderia ser substituído por \"portanto\" sem alteração de sentido.",
+   "\"de modo que\" equivale, no trecho, a \"embora\"."
+  ]
+ },
+ {
+  "id": "pt-coes-08",
+  "text": "Leia: \"Caso a verba seja liberada, novos computadores serão comprados. Embora o pregão já esteja pronto, a compra depende de autorização da Mesa, porque o valor supera o limite. À medida que os equipamentos chegarem, serão instalados nos gabinetes.\"\nAssinale a afirmativa INCORRETA quanto ao valor dos conectivos.",
+  "options": [
+   "\"Caso\" introduz condição.",
+   "\"Embora\" introduz causa.",
+   "\"porque\" introduz causa.",
+   "\"À medida que\" introduz proporção."
+  ]
+ },
+ {
+  "id": "pt-coes-09",
+  "text": "Em \"A proposta tinha o apoio da maioria; entretanto, não foi votada por falta de quórum.\", a substituição de \"entretanto\" que mantém o sentido e a correção do período é",
+  "options": [
+   "contudo.",
+   "conquanto.",
+   "por conseguinte.",
+   "porquanto."
+  ]
+ },
+ {
+  "id": "pt-coes-10",
+  "text": "Em \"O plano de cargos precisa ser revisto: muitas funções previstas nele deixaram de existir.\", a relação entre as orações, marcada apenas pelos dois-pontos, pode ser explicitada, sem alteração de sentido, pelo conectivo",
+  "options": [
+   "portanto.",
+   "porque.",
+   "mas.",
+   "embora."
+  ]
+ },
+ {
+  "id": "pt-coes-11",
+  "text": "Assinale a frase em que o conector foi empregado de forma incoerente com o sentido das orações.",
+  "options": [
+   "Choveu muito durante a semana; por isso, a represa encheu.",
+   "Embora tenha chovido pouco, a represa encheu com a água transposta de outro rio.",
+   "Choveu muito durante a semana; portanto, a represa continuou quase vazia.",
+   "Choveu pouco durante a semana; logo, o racionamento continuou."
+  ]
+ },
+ {
+  "id": "pt-coes-12",
+  "text": "Leia: \"A Câmara reduziu em 40% o consumo de papel no último ano. Isso gerou uma economia de R$ 50 mil.\"\nNo trecho, o pronome \"Isso\"",
+  "options": [
+   "antecipa uma informação que só aparecerá adiante no texto.",
+   "indica um objeto que está próximo do leitor, no espaço físico.",
+   "refere-se apenas à palavra \"papel\".",
+   "retoma toda a informação do período anterior."
+  ]
+ },
+ {
+  "id": "pt-coes-13",
+  "text": "Assinale a alternativa em que o termo destacado tem função catafórica.",
+  "options": [
+   "O diretor chegou atrasado. ELE pediu desculpas aos presentes.",
+   "Só peço ISTO: revisem os anexos antes de assinar.",
+   "A lei foi publicada em março. ESSA norma vale desde janeiro.",
+   "Os servidores, QUE estavam de férias, voltaram ontem."
+  ]
+ },
+ {
+  "id": "pt-coes-14",
+  "text": "Leia: \"Marta recebeu um convite da prefeitura e o do sindicato no mesmo dia. Apesar do cansaço, aceitou os dois.\"\nAssinale a afirmativa INCORRETA sobre os recursos coesivos do trecho.",
+  "options": [
+   "O \"o\", em \"o do sindicato\", retoma \"convite\" e evita sua repetição.",
+   "A expressão \"os dois\" retoma os convites mencionados.",
+   "O \"e\" (em \"e o do sindicato\") estabelece relação de consequência.",
+   "O sujeito de \"aceitou\" está omitido e é recuperado como \"Marta\"."
+  ]
+ },
+ {
+  "id": "pt-coes-15",
+  "text": "Leia: \"A Câmara comprou cinco notebooks. Os equipamentos serão usados pelas comissões permanentes.\"\nA expressão \"Os equipamentos\" retoma \"cinco notebooks\" por meio de",
+  "options": [
+   "hiperônimo, palavra de sentido mais geral que abrange a anterior.",
+   "repetição do mesmo grupo nominal.",
+   "catáfora, pois antecipa uma informação.",
+   "elipse, pois omite o termo retomado."
+  ]
+ },
+ {
+  "id": "pt-coes-16",
+  "text": "Em \"Os vereadores chegaram às 9h; os assessores, às 8h.\", a vírgula depois de \"os assessores\" marca a omissão",
+  "options": [
+   "do sujeito \"Os vereadores\".",
+   "da forma verbal \"chegaram\".",
+   "do advérbio de tempo.",
+   "de um pronome catafórico."
+  ]
+ },
+ {
+  "id": "pt-coes-17",
+  "text": "Leia: \"O relatório de frequência mostra que nenhum servidor faltou ao trabalho em maio. Os três servidores que faltaram nesse mês serão notificados pela chefia.\"\nO problema do trecho é",
+  "options": [
+   "incoerência, pois as duas afirmações se contradizem.",
+   "falta de concordância entre sujeito e verbo.",
+   "uso de pronome catafórico no lugar de anafórico.",
+   "ausência de conectivo entre os períodos, o que basta para torná-lo coerente."
+  ]
+ },
+ {
+  "id": "pt-coes-18",
+  "text": "Leia: \"A biblioteca municipal ampliou o horário de funcionamento. Ela agora abre aos sábados. No entanto, faltam funcionários para o novo turno. Depois da reforma, o problema deve ser resolvido.\"\nO segundo, o terceiro e o quarto períodos começam, respectivamente, por recursos de",
+  "options": [
+   "catáfora, conclusão e condição.",
+   "manutenção do referente, adição e causa.",
+   "manutenção do referente, oposição e tempo.",
+   "repetição, oposição e finalidade."
+  ]
+ },
+ {
+  "id": "pt-coes-19",
+  "text": "Analise as afirmativas.\nI. Em \"Os contratos venceram, e eles serão renovados.\", \"eles\" é elemento anafórico.\nII. Em \"Anote isto: a reunião mudou de sala.\", \"isto\" é elemento catafórico.\nIII. Em \"A diretora pediu silêncio. Ela estava ao telefone.\", \"Ela\" é elemento catafórico.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I, II e III.",
+   "I e II, apenas."
+  ]
+ },
+ {
+  "id": "pt-coes-20",
+  "text": "Analise as afirmativas sobre o valor dos conectivos.\nI. Em \"À medida que a sessão avançava, o plenário esvaziava.\", \"À medida que\" indica proporção.\nII. Em \"Segundo informou a assessoria, a pauta foi mantida.\", \"Segundo\" indica conformidade.\nIII. Em \"A Mesa antecipou a sessão a fim de que todos pudessem viajar.\", \"a fim de que\" indica causa.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ },
+ {
+  "id": "pt-coes-21",
+  "text": "Em \"A sessão extraordinária foi cancelada, visto que não havia quórum.\", a expressão \"visto que\" estabelece entre as orações relação de",
+  "options": [
+   "consequência.",
+   "concessão.",
+   "causa.",
+   "finalidade."
+  ]
+ },
+ {
+  "id": "pt-coes-22",
+  "text": "Em \"O servidor poderá trabalhar em regime remoto, desde que cumpra as metas do setor.\", a locução \"desde que\" exprime",
+  "options": [
+   "tempo, indicando o momento a partir do qual o regime remoto começa.",
+   "causa, indicando o motivo do regime remoto.",
+   "concessão, indicando um obstáculo que não impede o regime remoto.",
+   "condição, indicando o requisito para o regime remoto."
+  ]
+ },
+ {
+  "id": "pt-coes-23",
+  "text": "Mantém o sentido de \"Ainda que o orçamento seja apertado, a manutenção dos elevadores será feita.\" a seguinte reescrita:",
+  "options": [
+   "Embora o orçamento seja apertado, a manutenção dos elevadores será feita.",
+   "Como o orçamento é apertado, a manutenção dos elevadores será feita.",
+   "Se o orçamento for apertado, a manutenção dos elevadores será feita.",
+   "Visto que o orçamento é apertado, a manutenção dos elevadores será feita."
+  ]
+ },
+ {
+  "id": "pt-coes-24",
+  "text": "Em \"O servidor cujo pedido de férias foi negado apresentou recurso à Mesa.\", o pronome relativo \"cujo\" estabelece relação",
+  "options": [
+   "de lugar entre \"servidor\" e \"Mesa\".",
+   "de posse entre \"servidor\" e \"pedido\".",
+   "de tempo entre \"pedido\" e \"recurso\".",
+   "de causa entre \"pedido\" e \"recurso\"."
+  ]
+ },
+ {
+  "id": "pt-coes-25",
+  "text": "No período \"A reforma não só modernizou o plenário, mas também tornou o prédio acessível a pessoas com deficiência.\", a correlação \"não só... mas também\" estabelece relação de",
+  "options": [
+   "oposição entre a modernização e a acessibilidade.",
+   "conclusão, pois a acessibilidade decorre da modernização.",
+   "acréscimo, somando dois resultados da reforma.",
+   "explicação, pois justifica a modernização do plenário."
+  ]
+ },
+ {
+  "id": "pt-coes-26",
+  "text": "Assinale a frase em que o emprego de \"mas\" torna o enunciado incoerente.",
+  "options": [
+   "O candidato estudou pouco, mas foi aprovado.",
+   "A proposta era boa, mas não houve tempo para votá-la.",
+   "O prédio é antigo, mas está bem conservado.",
+   "O candidato estudou muito, mas foi aprovado em primeiro lugar."
+  ]
+ },
+ {
+  "id": "pt-coes-27",
+  "text": "Em \"Logo que a ata foi aprovada, o presidente encerrou a sessão.\", a locução \"Logo que\" estabelece relação de",
+  "options": [
+   "tempo.",
+   "conclusão.",
+   "causa.",
+   "condição."
+  ]
+ },
+ {
+  "id": "pt-coes-28",
+  "text": "Leia: \"Os relatórios das comissões serão publicados no portal da Câmara. Neles constarão os votos de cada membro.\"\nO pronome \"Neles\" retoma",
+  "options": [
+   "\"as comissões\".",
+   "\"o portal da Câmara\".",
+   "\"os votos de cada membro\".",
+   "\"Os relatórios das comissões\"."
+  ]
+ },
+ {
+  "id": "pt-coes-29",
+  "text": "Analise as afirmativas.\nI. A coesão corresponde à conexão interna entre os enunciados do texto, sinalizada por elementos linguísticos como pronomes e conectivos.\nII. Um texto que apresenta informações contraditórias é incoerente.\nIII. A catáfora é o recurso pelo qual se retoma um referente já mencionado.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ }
+]

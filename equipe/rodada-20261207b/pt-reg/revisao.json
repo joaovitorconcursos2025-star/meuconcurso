@@ -1,0 +1,18 @@
+{
+ "aprovadas": [
+  "pt-reg-01",
+  "pt-reg-03",
+  "pt-reg-04",
+  "pt-reg-05",
+  "pt-reg-06",
+  "pt-reg-07",
+  "pt-reg-08"
+ ],
+ "vetadas": {
+  "pt-reg-02": "Base fraca: o Manual da ALESP (p. 156, erros frequentes) traz só o par \"E - Custei a conseguir isto / C - Custou-me conseguir isto\", sem enunciar a regra; a frase da base \"com o sentido de ser difícil, a pessoa é objeto indireto\" NÃO está na fonte. Precisa de fonte pública que enuncie a regência de custar (sentido de ser difícil: coisa como sujeito, pessoa como OI) ou trocar de verbo.",
+  "pt-reg-09": "Base fraca: a fonte prova só que obedecer pede \"a\" (AL-GO; ALESP \"obedecer a: Obedeceu aos critérios\"); a regra de substituir o OI de pessoa por \"lhe\" está no item 47 da ALESP apenas para informar/avisar/comunicar/participar/lembrar e assemelhados — obedecer-lhe não aparece. Precisa de fonte que enuncie a regra geral OI de pessoa = lhe (ou cite obedecer-lhe)."
+ },
+ "ajustes_sugeridos": {
+  "pt-reg-06": "Estrutura do enunciado (\"reproduzido com desvios [sic]... duas infrações\") repete o molde de questão existente (compatível a / preferem do que); conteúdo distinto, aprovada, mas evitar mais clones desse molde."
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "aprovadas": [
+  "pt-morf-01",
+  "pt-morf-04"
+ ],
+ "vetadas": {
+  "pt-morf-02": "Base fraca: a monografia UFMG diz só que a vogal temática, nos verbos, indica a conjugação (p. 26); não traz a correspondência -a-/-e-/-i- = 1ª/2ª/3ª nem o \"-r\" como desinência do infinitivo, que decidem A×B. Precisa de fonte pública que enuncie as vogais temáticas verbais e a desinência -r.",
+  "pt-morf-03": "Base fraca e atribuição falsa: a monografia não define o prefixo \"in-\" como negação (p. 21 só menciona que uma atividade do livro explica o prefixo; p. 28 define prefixo em geral). A base afirma \"o prefixo in- expressa negação (pp. 21 e 28)\", o que não está na fonte. Precisa de fonte que traga in-/i-/ir- = negação."
+ },
+ "ajustes_sugeridos": {
+  "pt-morf-01": "A fonte define radical (base de significação, p. 26); \"família de palavras\" só aparece por exemplo (chocolat-). Suficiente para o gabarito.",
+  "pt-morf-04": "Regressiva e imprópria estão definidas no trecho final (Azeredo 2014, pp. 464/466 citados), não nas pp. 22 e 27–28; corrigir a paginação da base."
+ }
+}

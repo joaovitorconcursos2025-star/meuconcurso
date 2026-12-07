@@ -1,0 +1,1290 @@
+[
+ {
+  "id": "pt-denot-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Assinale o trecho em que há linguagem conotativa.",
+  "options": [
+   "O servidor protocolou o requerimento às nove horas.",
+   "A planilha teimosa insistia em travar a cada cálculo.",
+   "A sala de reuniões fica no segundo andar do prédio.",
+   "O prazo para o recurso termina na sexta-feira."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Em 'A planilha teimosa insistia em travar a cada cálculo', 'teimosa' e 'insistia' atribuem a um programa uma vontade que ele não tem: sentido figurado. A erra: relata um fato em sentido literal. C erra: informa uma localização em sentido literal. D erra: informa um prazo em sentido literal. Modelo: Câmara Municipal de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que o adjetivo ÁSPERO (ou ÁSPERA) está empregado em sentido figurado.",
+  "options": [
+   "O tecido da cortina era ÁSPERO ao toque.",
+   "A lixa ÁSPERA deixou a madeira lisa.",
+   "A voz ÁSPERA do diretor encerrou a conversa.",
+   "O muro de reboco ÁSPERO arranhou o braço do pedreiro."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Em 'A voz ÁSPERA do diretor encerrou a conversa', a qualidade de textura (própria do tato) é transferida para a voz e passa a significar 'ríspida, dura'. A erra: o tecido é de fato áspero ao tato: sentido literal. B erra: a lixa é de fato áspera: sentido literal. D erra: o reboco é de fato áspero ao tato: sentido literal. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Sentido figurado: termo usado fora do seu campo próprio de significação, transferido de outro campo (ex.: 'professor é um dicionário ambulante')."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Em “Formou-se um engarrafamento monstruoso na saída do estádio”, o adjetivo “monstruoso” significa, no contexto,",
+  "options": [
+   "relativo a monstros ou habitado por eles.",
+   "pequeno e de pouca importância.",
+   "organizado e de fácil circulação.",
+   "muito grande, enorme."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. 'Monstruoso' está em sentido conotativo: indica tamanho ou intensidade fora do comum (enorme), e não relação com monstros. A erra: é o sentido denotativo de dicionário, que não cabe num engarrafamento. B erra: é o sentido oposto ao que o contexto indica. C erra: contradiz a ideia de congestionamento. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Assinale a passagem que NÃO pode ser entendida em sentido literal.",
+  "options": [
+   "Passei a noite digerindo a notícia da transferência.",
+   "Ninguém da equipe faltou nesta semana.",
+   "Feche a porta ao sair da sala.",
+   "O almoço foi servido ao meio-dia no refeitório."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Em 'Passei a noite digerindo a notícia da transferência', 'digerir' (processo do aparelho digestivo) significa 'assimilar, aceitar aos poucos': sentido figurado. B erra: apesar do tom enfático, a frase pode ser verdadeira ao pé da letra. C erra: é uma ordem em sentido literal. D erra: relata um fato em sentido literal. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que o termo PESADO (ou PESADA) está empregado em sentido denotativo.",
+  "options": [
+   "O relator fez uma crítica PESADA ao projeto.",
+   "Ela teve um dia PESADO de audiências.",
+   "A caixa de documentos era PESADA demais para um só servidor.",
+   "Ele fez uma piada PESADA durante a reunião."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Em 'A caixa de documentos era PESADA demais', o adjetivo indica peso físico: sentido literal (denotativo). A erra: 'pesada' significa 'severa, dura': sentido figurado. B erra: 'pesado' significa 'cansativo, difícil': sentido figurado. D erra: 'pesada' significa 'ofensiva, de mau gosto': sentido figurado. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Uma crônica intitulada “A última ponte do bairro” trata de um professor aposentado, o único morador que ainda conversava tanto com os jovens quanto com os idosos da vizinhança. Considerando esse resumo, o título sugere",
+  "options": [
+   "a figura do professor como elo entre gerações do bairro.",
+   "uma reportagem sobre a demolição da única ponte de concreto do bairro.",
+   "um relato técnico sobre a conservação de pontes antigas.",
+   "um aviso da Defesa Civil sobre a interdição de uma passagem."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O título deve ser lido em sentido conotativo: 'ponte' é o professor, que liga gerações que já não conversam entre si. B erra: toma 'ponte' ao pé da letra, sem relação com o conteúdo resumido. C erra: lê o título em sentido literal, como texto de engenharia. D erra: lê o título como notícia literal, o que o resumo não autoriza. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Sentido figurado: termo usado fora do seu campo próprio de significação, transferido de outro campo (ex.: 'professor é um dicionário ambulante')."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-07",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Leia: “Em tempos de crise, a gestão pública precisa remar contra a maré e acender faróis onde só há neblina.” A linguagem predominante no trecho é",
+  "options": [
+   "objetiva e técnica, sem palavras em sentido figurado.",
+   "coloquial, marcada por gírias e marcas da fala.",
+   "jurídica, com termos próprios da linguagem das leis.",
+   "figurada, posta a serviço de um ponto de vista sobre a gestão."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Predomina a linguagem conotativa (figurada): 'remar contra a maré' e 'acender faróis onde só há neblina' não descrevem barcos nem faróis, mas defendem um ponto de vista sobre a gestão. A erra: as expressões 'remar contra a maré' e 'acender faróis' não estão em sentido literal. B erra: não há gírias nem marcas de oralidade no trecho. C erra: não há vocabulário técnico-jurídico no trecho. Modelo: Câmara Municipal de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "IFSC Campus Araranguá · RODRIGUES, F. S. Apostila de Comunicação Técnica – Português (2009), quadro texto técnico × texto literário",
+    "url": "https://wiki.ifsc.edu.br/images/f/f2/APOSTILADECOMUNICACAO.pdf",
+    "regra": "No texto técnico predomina o valor denotativo (a palavra transmite ideias com precisão); no texto literário, o valor conotativo (a palavra serve à criação sensível e estética)."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-08",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Considere as frases:\nI. “O bombeiro apagou o incêndio no galpão.”\nII. “O líder do governo apagou o incêndio entre os dois vereadores.”\nQuanto ao sentido de “apagou o incêndio”, é correto afirmar que",
+  "options": [
+   "está em sentido conotativo em I e em sentido denotativo em II.",
+   "está em sentido denotativo em I e em sentido conotativo em II.",
+   "está em sentido denotativo nas duas frases.",
+   "está em sentido conotativo nas duas frases."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Em I a expressão é literal (fogo real); em II é conotativa: 'apagar o incêndio' significa 'acalmar o conflito'. A erra: inverte os sentidos: em I o fogo é real. C erra: em II não há fogo; trata-se de um conflito. D erra: em I o bombeiro apaga um fogo real. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-09",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Assinale a reescrita que preserva o sentido de “A proposta naufragou na comissão”, empregando linguagem denotativa.",
+  "options": [
+   "A proposta foi rejeitada na comissão.",
+   "A proposta afundou na comissão.",
+   "A proposta foi aprovada na comissão.",
+   "A proposta foi lançada ao mar pela comissão."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. 'Naufragou' está em sentido conotativo (= fracassou); a reescrita denotativa fiel é 'A proposta foi rejeitada na comissão'. B erra: mantém o sentido figurado ('afundar'), não usa linguagem denotativa. C erra: inverte o sentido original. D erra: lê 'naufragar' ao pé da letra e altera o sentido. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-10",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Leia o parágrafo: “O novo regimento é a espinha dorsal da Câmara. Ele foi aprovado em 2024 e tem 120 artigos. Desde então, as sessões deixaram de ser um campo de batalha.”\nI. “espinha dorsal” está em sentido figurado.\nII. “tem 120 artigos” está em sentido denotativo.\nIII. “campo de batalha” está em sentido denotativo.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta ('espinha dorsal' = base, sustentação do funcionamento da Câmara). II está correta (informação numérica literal). III está errada: as sessões não eram batalhas reais; 'campo de batalha' significa ambiente de conflito, sentido figurado. A erra: omite II. C erra: inclui III e omite I. D erra: III não está em sentido denotativo. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-11",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que a expressão destacada tem sentido conotativo.",
+  "options": [
+   "A criança ABRIU A MÃO e mostrou a moeda.",
+   "A enfermeira colocou PANOS QUENTES sobre a testa do paciente.",
+   "O secretário ABRIU MÃO do adicional a que tinha direito.",
+   "Antes de sair, ele VESTIU O CASACO."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. 'ABRIU MÃO' significa 'renunciou' ao adicional: a mão não é aberta de fato, sentido conotativo. A erra: a mão é aberta de fato: sentido literal. B erra: são panos aquecidos de verdade (compressa): sentido literal. D erra: ação física real: sentido literal. Modelo: Câmara Municipal de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-12",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Assinale a afirmação INCORRETA sobre o sentido do verbo destacado.",
+  "options": [
+   "Em “O servidor QUEBROU o vidro da janela”, o verbo está em sentido denotativo.",
+   "Em “A notícia QUEBROU o silêncio da sala”, o verbo está em sentido conotativo.",
+   "Em “A tristeza QUEBROU o ânimo da equipe”, o verbo está em sentido conotativo.",
+   "Em “O pedreiro QUEBROU a parede para abrir a porta”, o verbo está em sentido conotativo."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Em 'O pedreiro QUEBROU a parede para abrir a porta', 'quebrar' indica ação física real: sentido denotativo, e não conotativo. A erra: a afirmação está correta: o vidro se partiu de fato. B erra: a afirmação está correta: o silêncio não se parte fisicamente. C erra: a afirmação está correta: 'quebrar o ânimo' é desanimar. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-13",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "No comentário “O atendimento no balcão foi frio e apressado”, o adjetivo “frio” significa",
+  "options": [
+   "impessoal, sem cordialidade.",
+   "de baixa temperatura.",
+   "caloroso e acolhedor.",
+   "realizado ao ar livre."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. 'Frio' está em sentido conotativo: qualifica o modo de atender (impessoal, sem cordialidade), não a temperatura. B erra: é o sentido denotativo, que não se aplica a 'atendimento'. C erra: é o sentido oposto ao do contexto. D erra: não tem relação com o sentido da palavra no contexto. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-14",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que o verbo DISPARAR está empregado em sentido figurado.",
+  "options": [
+   "O caçador DISPAROU a espingarda para o alto.",
+   "Os preços dos aluguéis DISPARARAM neste ano.",
+   "Assustado com o trovão, o cavalo DISPAROU pelo pasto.",
+   "O policial DISPAROU um tiro de advertência."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Em 'Os preços dos aluguéis DISPARARAM', o verbo (próprio de arma ou de corrida) significa 'subiram muito e depressa': sentido figurado. A erra: há disparo real de arma: sentido literal. C erra: o cavalo correu de fato: sentido literal. D erra: há disparo real de arma: sentido literal. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Sentido figurado: termo usado fora do seu campo próprio de significação, transferido de outro campo (ex.: 'professor é um dicionário ambulante')."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-15",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Assinale o trecho que caberia num ofício, por empregar linguagem denotativa.",
+  "options": [
+   "A Câmara amanheceu em festa, de coração aberto para o povo.",
+   "Nossa equipe é uma família que navega unida em mares revoltos.",
+   "Encaminhamos, em anexo, a relação dos servidores convocados para a sessão de 15 de março.",
+   "O prazo, esse carrasco silencioso, vence amanhã."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Textos oficiais e técnicos pedem linguagem denotativa, de sentido literal e preciso, como em 'Encaminhamos, em anexo, a relação dos servidores convocados...'. A erra: 'amanheceu em festa' e 'de coração aberto' estão em sentido figurado. B erra: 'família' e 'navega em mares revoltos' estão em sentido figurado. D erra: 'carrasco silencioso' está em sentido figurado. Modelo: Câmara Municipal de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "IFSC Campus Araranguá · RODRIGUES, F. S. Apostila de Comunicação Técnica – Português (2009), quadro texto técnico × texto literário",
+    "url": "https://wiki.ifsc.edu.br/images/f/f2/APOSTILADECOMUNICACAO.pdf",
+    "regra": "No texto técnico predomina o valor denotativo (a palavra transmite ideias com precisão); no texto literário, o valor conotativo (a palavra serve à criação sensível e estética)."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-16",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Os termos destacados estão em sentido próprio (denotativo), EXCETO em:",
+  "options": [
+   "O projeto foi a SEMENTE de uma nova política de saúde.",
+   "A SECRETÁRIA arquivou o processo.",
+   "O agricultor plantou a SEMENTE de milho no quintal.",
+   "A CHAVE da sala está na portaria."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Em 'O projeto foi a SEMENTE de uma nova política de saúde', 'semente' significa 'origem, ponto de partida': sentido figurado. B erra: sentido próprio: a funcionária arquivou o documento. C erra: sentido próprio: semente vegetal. D erra: sentido próprio: objeto que abre a fechadura. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-17",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Em “A feira de sábado é o coração do bairro”, a palavra “coração” significa",
+  "options": [
+   "o órgão que bombeia o sangue.",
+   "a região mais afastada e pouco frequentada.",
+   "um sentimento amoroso entre os feirantes.",
+   "o centro, o ponto mais vivo e importante."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. 'Coração' está em sentido conotativo: o centro, o ponto mais vivo e importante do bairro. A erra: é o sentido denotativo, que não cabe para uma feira. B erra: é o sentido oposto ao do contexto. C erra: atribui um sentido que o contexto não autoriza. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-18",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Em “O parecer da procuradoria freou os planos da secretaria”, o emprego conotativo do verbo “frear” expressa que o parecer",
+  "options": [
+   "parou um veículo oficial da secretaria.",
+   "interrompeu ou retardou os planos da secretaria.",
+   "acelerou a execução dos planos.",
+   "aprovou os planos sem nenhuma ressalva."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. 'Frear' (parar um veículo) está em sentido conotativo: o parecer interrompeu ou retardou os planos. A erra: toma o verbo em sentido denotativo, sem relação com 'planos'. C erra: é o sentido oposto. D erra: contradiz a ideia de obstáculo expressa pelo verbo. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-19",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Sobre denotação e conotação, assinale a afirmativa correta.",
+  "options": [
+   "Denotação é o sentido literal e objetivo; conotação é o sentido figurado, ligado a associações do contexto.",
+   "A conotação ocorre apenas em textos literários, nunca na fala cotidiana.",
+   "Denotação é o sentido que a palavra só ganha em contextos poéticos.",
+   "Cada palavra tem um único sentido possível, o denotativo, independente do contexto."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Denotação é o sentido literal e objetivo; conotação é o sentido figurado, ligado a associações do contexto. Uma mesma palavra pode assumir um ou outro conforme o contexto. B erra: a conotação aparece também na fala do dia a dia (ex.: 'é um cão chupando manga' = é difícil). C erra: confunde denotação com conotação. D erra: a mesma palavra pode ter sentido denotativo ou conotativo conforme o contexto. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-20",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas.\nI. A linguagem denotativa predomina em textos que exigem precisão, como atas e manuais.\nII. Uma mesma palavra pode estar em sentido denotativo numa frase e em sentido conotativo em outra.\nIII. O sentido conotativo depende do contexto e das associações que ele desperta.\nIV. Em textos técnicos, deve-se preferir a conotação para garantir precisão.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I, II e III estão corretas. IV está errada: a precisão do texto técnico vem da denotação (sentido literal); a conotação é subjetiva. A erra: omite III. C erra: inclui IV e omite I. D erra: inclui IV e omite II. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "IFSC Campus Araranguá · RODRIGUES, F. S. Apostila de Comunicação Técnica – Português (2009), quadro texto técnico × texto literário",
+    "url": "https://wiki.ifsc.edu.br/images/f/f2/APOSTILADECOMUNICACAO.pdf",
+    "regra": "No texto técnico predomina o valor denotativo (a palavra transmite ideias com precisão); no texto literário, o valor conotativo (a palavra serve à criação sensível e estética)."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-21",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Leia o trecho: “(1) Às sete horas, a rodoviária já estava cheia. (2) Os ônibus chegavam do interior com poeira nas janelas. (3) Num banco, uma senhora contava moedas para a passagem. (4) O relógio da parede bocejava, cansado de tanta espera.” Há sentido conotativo no período",
+  "options": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. No período 4, 'bocejava' e 'cansado' atribuem ao relógio ações e estados humanos que ele não tem: sentido figurado. A erra: descreve a lotação da rodoviária em sentido literal. B erra: a poeira nas janelas é literal. C erra: a senhora conta moedas de fato: sentido literal. Modelo: Câmara Municipal de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-22",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Em “Com a queda da arrecadação, o orçamento deste ano está apertado”, o adjetivo “apertado” significa",
+  "options": [
+   "justo ao corpo, como uma roupa pequena.",
+   "folgado, com sobra de dinheiro.",
+   "restrito, com pouca margem de recursos.",
+   "fechado a chave num cofre."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. 'Apertado' está em sentido conotativo: orçamento com pouca folga de recursos. A erra: é o sentido denotativo, que não se aplica a orçamento. B erra: é o sentido oposto ao do contexto. D erra: não corresponde ao sentido da palavra no contexto. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-23",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Assinale a frase que deve ser lida em sentido figurado.",
+  "options": [
+   "Todos os vinte vereadores votaram a favor.",
+   "O plenário estava lotado: não havia uma cadeira vazia.",
+   "Ninguém saiu antes do fim da sessão.",
+   "A votação foi uma montanha-russa de emoções."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. 'A votação foi uma montanha-russa de emoções' não descreve um brinquedo: indica alternância intensa de emoções, sentido figurado. A erra: a totalidade é informação literal, não exagero. B erra: pode ser verdade ao pé da letra. C erra: relata um fato em sentido literal. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-24",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Em “A prefeitura abraçou a causa dos ambulantes”, o verbo “abraçar” significa",
+  "options": [
+   "adotar, passar a defender.",
+   "envolver com os braços.",
+   "recusar, rejeitar.",
+   "fiscalizar, multar."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. 'Abraçar' está em sentido conotativo: adotar, passar a defender a causa. B erra: é o sentido denotativo, impossível para 'prefeitura' e 'causa'. C erra: é o sentido oposto. D erra: não corresponde ao sentido do verbo no contexto. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-25",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Assinale a reescrita em linguagem denotativa que preserva o sentido de “O novo secretário é uma muralha nas negociações”.",
+  "options": [
+   "O novo secretário é um paredão nas negociações.",
+   "O novo secretário é firme e difícil de convencer nas negociações.",
+   "O novo secretário cede facilmente nas negociações.",
+   "O novo secretário mandou construir um muro durante as negociações."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. 'Muralha' está em sentido conotativo (firmeza, resistência); a reescrita denotativa fiel é 'é firme e difícil de convencer'. A erra: mantém o sentido figurado ('paredão'). C erra: inverte o sentido original. D erra: lê 'muralha' ao pé da letra e altera o sentido. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-26",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Leia o trecho de uma ata: “Às dezenove horas, o presidente declarou aberta a sessão, com a presença de onze vereadores.” Nele predomina a linguagem",
+  "options": [
+   "conotativa, com palavras em sentido figurado.",
+   "poética, voltada para efeitos sonoros e estéticos.",
+   "denotativa, com palavras em sentido literal e preciso.",
+   "coloquial, com gírias e marcas da fala."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Predomina a linguagem denotativa: as palavras estão em sentido literal e preciso, como se espera de uma ata. A erra: nenhuma palavra do trecho está em sentido figurado. B erra: o trecho só registra fatos. D erra: não há gírias nem marcas de oralidade. Modelo: Câmara Municipal de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "IFSC Campus Araranguá · RODRIGUES, F. S. Apostila de Comunicação Técnica – Português (2009), quadro texto técnico × texto literário",
+    "url": "https://wiki.ifsc.edu.br/images/f/f2/APOSTILADECOMUNICACAO.pdf",
+    "regra": "No texto técnico predomina o valor denotativo (a palavra transmite ideias com precisão); no texto literário, o valor conotativo (a palavra serve à criação sensível e estética)."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-27",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Leia: “A cidade é um livro aberto para quem sabe ler suas ruas. A Rua Direita tem 800 metros e abriga 40 lojas.”\nI. “livro aberto” está em sentido figurado.\nII. “tem 800 metros” está em sentido denotativo.\nIII. “ler suas ruas” está em sentido literal.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I está correta (a cidade não é um livro; 'livro aberto' = fácil de entender). II está correta (medida literal). III está errada: ruas não são lidas como textos; 'ler' significa observar e interpretar, sentido figurado. A erra: omite II. B erra: omite I. D erra: inclui III e omite II. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-28",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Há palavra ou expressão em sentido conotativo em todas as frases, EXCETO em:",
+  "options": [
+   "O servidor lavou as mãos antes do almoço.",
+   "O vereador saiu de mãos vazias da negociação.",
+   "A secretaria nadava em papéis no fim do ano.",
+   "O projeto morreu na gaveta do relator."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Em 'O servidor lavou as mãos antes do almoço', a expressão está em sentido literal (higiene); nas demais há sentido figurado. B erra: 'de mãos vazias' significa 'sem conseguir nada': sentido figurado. C erra: 'nadava em papéis' significa 'tinha papéis em excesso': sentido figurado. D erra: 'morreu' significa 'foi abandonado': sentido figurado. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-29",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que a palavra DOCE está empregada em sentido denotativo.",
+  "options": [
+   "Ela tem um jeito DOCE de falar com o público.",
+   "Guardo DOCES lembranças da infância no interior.",
+   "Que DOCE ilusão achar que o prazo seria cumprido!",
+   "O suco ficou DOCE demais por causa do açúcar."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Em 'O suco ficou DOCE demais por causa do açúcar', 'doce' indica o sabor: sentido literal. A erra: 'doce' significa 'gentil, suave': sentido figurado. B erra: 'doces' significa 'agradáveis': sentido figurado. C erra: 'doce' significa 'ingênua, agradável mas falsa': sentido figurado. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-30",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Em “O valor da reforma da praça foi astronômico”, o adjetivo “astronômico” significa",
+  "options": [
+   "relativo aos astros e ao estudo do céu.",
+   "baixíssimo, quase simbólico.",
+   "excessivamente alto.",
+   "calculado com exatidão científica."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. 'Astronômico' está em sentido conotativo: valor excessivamente alto, e não relativo aos astros. A erra: é o sentido denotativo, que não cabe para um valor em dinheiro. B erra: é o sentido oposto. D erra: atribui ao adjetivo um sentido que o contexto não autoriza. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   }
+  ]
+ },
+ {
+  "id": "pt-denot-31",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_366",
+  "tipo": "abcd",
+  "text": "Uma estudante escreveu, numa redação sobre a biblioteca municipal: “Aquela biblioteca é uma janela para o mundo.” A frase sugere que a biblioteca",
+  "options": [
+   "tem uma janela ampla, voltada para a rua principal.",
+   "amplia o conhecimento e os horizontes de quem a frequenta.",
+   "oferece viagens internacionais aos estudantes.",
+   "está instalada num prédio com vista panorâmica."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. 'Janela para o mundo' está em sentido conotativo: a biblioteca amplia o conhecimento e os horizontes de quem a frequenta. A erra: lê a frase ao pé da letra. C erra: lê 'mundo' ao pé da letra e extrapola o texto. D erra: lê 'janela' em sentido literal. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Denotação e conotação",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Denotação e conotação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Denotação: sentido objetivo, literal e preciso da palavra; conotação: sentido subjetivo e figurado, ligado a associações do contexto (ex.: 'rosa' = a flor × 'rosa' = delicadeza)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "UNIFAL-MG, projeto Letras para Todos: Semântica (texto de Evando Cesar S. Oliveira)",
+    "url": "https://www.unifal-mg.edu.br/letrasparatodos/wp-content/uploads/sites/259/2024/07/Semantica_Edvando_Sa.pdf",
+    "regra": "Denotação é o sentido literal da palavra; conotação é o uso da palavra além do sentido literal, em sentido figurado que o contexto revela."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Sentido figurado: termo usado fora do seu campo próprio de significação, transferido de outro campo (ex.: 'professor é um dicionário ambulante')."
+   }
+  ]
+ }
+]

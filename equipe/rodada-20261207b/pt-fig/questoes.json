@@ -1,0 +1,1172 @@
+[
+ {
+  "id": "pt-fig-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "No trecho “O arquivo é a memória da Câmara”, predomina a figura de linguagem denominada",
+  "options": [
+   "comparação.",
+   "metáfora.",
+   "metonímia.",
+   "hipérbole."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Há metáfora: 'memória' é transferida para 'arquivo' sem conectivo comparativo (não há 'como', 'tal qual'). A erra: não há conectivo comparativo explícito ligando os dois termos. C erra: não se troca um termo por outro com o qual tenha relação de proximidade; atribui-se a 'arquivo' um sentido de outro campo. D erra: não há exagero intencional de quantidade ou intensidade. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Metáfora: aproximação de dois termos sem conectivo comparativo; um termo é usado em sentido figurado (ex.: 'A vida é um rio que corre sem parar')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Metáfora: uso de um termo em sentido figurado, transferido de outro campo de significação (ex.: 'professor é um dicionário ambulante')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Em “Na véspera do prazo, o setor de protocolo ficou cheio como um formigueiro”, predomina a figura de linguagem denominada",
+  "options": [
+   "metáfora.",
+   "eufemismo.",
+   "comparação.",
+   "antítese."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Há comparação: os dois elementos (setor cheio / formigueiro) são aproximados pelo conectivo 'como'. A erra: a metáfora dispensa o conectivo; aqui o 'como' está expresso. B erra: não se suaviza nenhuma ideia desagradável. D erra: não há termos de sentido oposto. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Comparação: aproxima dois elementos por meio de conectivo comparativo explícito (como, tal qual, assim como)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Em “Durante as férias, a servidora releu Machado de Assis”, predomina a figura de linguagem denominada",
+  "options": [
+   "metáfora.",
+   "ironia.",
+   "prosopopeia.",
+   "metonímia."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Há metonímia: o nome do autor substitui a obra dele, termo com o qual mantém relação de associação. A erra: não se transfere a 'Machado de Assis' sentido de outro campo; apenas se troca a obra pelo autor. B erra: nada é dito com o sentido contrário ao que se pensa. C erra: nenhum ser inanimado recebe característica humana. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Metonímia: troca de uma palavra por outra com a qual mantém relação de proximidade ou associação (ex.: 'O Brasil venceu a partida' = a seleção)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Em “Ao fim da longa sessão, o vereador bebeu dois copos, um atrás do outro”, predomina a figura de linguagem denominada",
+  "options": [
+   "metonímia.",
+   "comparação.",
+   "pleonasmo.",
+   "antítese."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Há metonímia: 'copos' (o recipiente) está no lugar do líquido que contêm, por relação de proximidade. B erra: não há conectivo comparativo nem dois elementos aproximados. C erra: não há repetição de palavra ou ideia já expressa. D erra: não há termos de sentido oposto. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Metonímia: troca de uma palavra por outra com a qual mantém relação de proximidade ou associação (ex.: 'O Brasil venceu a partida' = a seleção)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Em “Já pedi mil vezes que o relatório fosse entregue até sexta-feira”, predomina a figura de linguagem denominada",
+  "options": [
+   "eufemismo.",
+   "hipérbole.",
+   "metáfora.",
+   "antítese."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Há hipérbole: 'mil vezes' é exagero intencional para enfatizar a insistência do pedido. A erra: o exagero intensifica a ideia em vez de suavizá-la. C erra: 'mil vezes' não transfere sentido de outro campo; exagera a quantidade. D erra: não há termos opostos. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Hipérbole: exagero intencional para enfatizar uma ideia (ex.: 'esperei uma eternidade')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Em “No plenário, havia aplausos na galeria e vaias no fundo da sala”, predomina a figura de linguagem denominada",
+  "options": [
+   "paradoxo.",
+   "pleonasmo.",
+   "antítese.",
+   "metonímia."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Há antítese: 'aplausos' e 'vaias' são termos de sentido oposto aproximados para criar contraste, atribuídos a lugares diferentes, sem contradição lógica. A erra: não há ideias contrárias atribuídas ao mesmo ser a ponto de desafiar a lógica; aplausos e vaias vêm de grupos distintos. B erra: não há repetição de ideia já expressa. D erra: nenhum termo foi trocado por outro associado a ele. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Antítese: aproximação/oposição de termos ou ideias contrárias (ex.: 'entre o riso e o pranto')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Paradoxo: junção de ideias contrárias num mesmo ser ou conceito, a ponto de desafiar a lógica (ex.: 'certeza feita de dúvidas')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-07",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Em “Diante das perguntas da imprensa, o secretário respondeu com um silêncio eloquente”, predomina a figura de linguagem denominada",
+  "options": [
+   "paradoxo.",
+   "antítese.",
+   "comparação.",
+   "eufemismo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Há paradoxo: 'silêncio' e 'eloquente' (que fala bem, expressivo pela fala) são ideias contrárias reunidas no mesmo ser, o que desafia a lógica. B erra: na antítese os opostos ficam em termos distintos que se contrastam; aqui a contradição está reunida num mesmo ser ('silêncio eloquente'). C erra: não há conectivo comparativo. D erra: não se suaviza ideia desagradável. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Paradoxo: junção de ideias contrárias num mesmo ser ou conceito, a ponto de desafiar a lógica (ex.: 'certeza feita de dúvidas')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Antítese: aproximação/oposição de termos ou ideias contrárias (ex.: 'entre o riso e o pranto')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-08",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Em “Após quarenta anos de serviço, o antigo porteiro da Câmara nos deixou ontem, aos oitenta anos; o velório será hoje à tarde”, a expressão “nos deixou” constitui a figura de linguagem denominada",
+  "options": [
+   "ironia.",
+   "hipérbole.",
+   "pleonasmo.",
+   "eufemismo."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Há eufemismo: 'nos deixou' suaviza a informação da morte, confirmada pela menção ao velório. A erra: não se diz o contrário do que se pensa; suaviza-se um fato triste. B erra: não há exagero; há atenuação. C erra: não há repetição de ideia. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Eufemismo: expressão suave usada no lugar de outra desagradável ou chocante (ex.: 'Ele nos deixou' em vez de 'Ele morreu')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-09",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Em “Que pontualidade admirável! O ônibus da excursão chegou só duas horas depois do horário marcado”, predomina a figura de linguagem denominada",
+  "options": [
+   "eufemismo.",
+   "hipérbole.",
+   "ironia.",
+   "antítese."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Há ironia: elogia-se a 'pontualidade' para criticar justamente o atraso, dizendo o contrário do que se pensa. A erra: a intenção não é suavizar, e sim criticar dizendo o contrário. B erra: duas horas de atraso é dado informado, não exagero. D erra: não há dois termos opostos postos em contraste. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Ironia: dizer o contrário do que se pensa, em geral com intenção crítica ou humorística."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-10",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Em “Na segunda-feira, a impressora da secretaria se recusou a trabalhar”, predomina a figura de linguagem denominada",
+  "options": [
+   "metonímia.",
+   "prosopopeia.",
+   "comparação.",
+   "pleonasmo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Há prosopopeia (personificação): 'recusar-se a trabalhar' é atitude humana atribuída a um objeto. A erra: não se troca um termo por outro associado. C erra: não há conectivo comparativo. D erra: não há repetição de ideia. Modelo: Câmara Municipal de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Prosopopeia (personificação): atribuição de características humanas a seres inanimados, animais ou abstrações."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-11",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Em “O fiscal saiu para fora do prédio antes do fim do expediente”, predomina a figura de linguagem denominada",
+  "options": [
+   "hipérbole.",
+   "antítese.",
+   "ironia.",
+   "pleonasmo."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Há pleonasmo: 'para fora' repete a ideia já contida em 'sair'. A erra: não há exagero intencional. B erra: não há termos opostos. C erra: nada é dito com sentido contrário ao pensado. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Pleonasmo: repetição de palavras ou ideias já expressas (ex.: 'subir para cima', 'sair para fora')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-12",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Em “Foi o povo que pediu a praça; foi o povo que escolheu o projeto; foi o povo que plantou as árvores”, o recurso expressivo predominante é a figura denominada",
+  "options": [
+   "anáfora.",
+   "hipérbole.",
+   "eufemismo.",
+   "paradoxo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Há anáfora: a expressão 'foi o povo que' é repetida intencionalmente no início de cada oração. B erra: não há exagero; a repetição organiza a frase. C erra: não há suavização de ideia desagradável. D erra: não há ideias contrárias reunidas. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Anáfora: repetição intencional de palavras no início de versos, frases ou parágrafos."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-13",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "A metonímia consiste em empregar uma palavra no lugar de outra com a qual mantém relação de proximidade ou associação. Assinale a frase que NÃO apresenta metonímia.",
+  "options": [
+   "Toda a escola foi ao desfile de Sete de Setembro.",
+   "Ela guarda dois Portinari na sala de visitas.",
+   "O Palácio do Planalto ainda não comentou a decisão.",
+   "O novo assessor é uma raposa nas negociações."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. 'O novo assessor é uma raposa nas negociações' traz metáfora (astúcia atribuída por transferência de sentido), não metonímia. A erra: há metonímia: 'escola' designa os alunos e professores. B erra: há metonímia: o nome do pintor está no lugar dos quadros. C erra: há metonímia: o prédio está no lugar de quem nele governa. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Metonímia: troca de uma palavra por outra com a qual mantém relação de proximidade ou associação (ex.: 'O Brasil venceu a partida' = a seleção)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Metáfora: aproximação de dois termos sem conectivo comparativo; um termo é usado em sentido figurado (ex.: 'A vida é um rio que corre sem parar')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-14",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "O eufemismo consiste em substituir uma expressão desagradável ou chocante por outra mais suave. Assinale a frase que NÃO contém eufemismo.",
+  "options": [
+   "No debate, o candidato faltou com a verdade.",
+   "Com a reestruturação, doze funcionários foram desligados.",
+   "Esperei uma eternidade na fila do protocolo.",
+   "Após longa enfermidade, o paciente descansou em paz."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. 'Esperei uma eternidade na fila do protocolo' traz hipérbole (exagero), não suavização. A erra: há eufemismo: 'faltou com a verdade' suaviza 'mentiu'. B erra: há eufemismo: 'desligados' suaviza 'demitidos'. D erra: há eufemismo: 'descansou em paz' suaviza 'morreu'. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Eufemismo: expressão suave usada no lugar de outra desagradável ou chocante (ex.: 'Ele nos deixou' em vez de 'Ele morreu')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Hipérbole: exagero intencional para enfatizar uma ideia (ex.: 'esperei uma eternidade')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-15",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que há metáfora, e não comparação.",
+  "options": [
+   "O plenário estava quente como um forno.",
+   "A pauta da sessão era um labirinto.",
+   "A secretária trabalhava tal qual uma formiga.",
+   "Assim como o rio, o processo seguiu seu curso."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Em 'A pauta da sessão era um labirinto' os termos são aproximados sem conectivo: metáfora. A erra: o conectivo 'como' marca comparação. C erra: o conectivo 'tal qual' marca comparação. D erra: o conectivo 'assim como' marca comparação. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Metáfora: aproximação de dois termos sem conectivo comparativo; um termo é usado em sentido figurado (ex.: 'A vida é um rio que corre sem parar')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Comparação: aproxima dois elementos por meio de conectivo comparativo explícito (como, tal qual, assim como)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-16",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Dito sobre um relatório repleto de erros graves, o comentário “O trabalho do estagiário deixou um pouco a desejar” apresenta, como recurso predominante, a figura denominada",
+  "options": [
+   "eufemismo.",
+   "hipérbole.",
+   "pleonasmo.",
+   "antítese."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Há eufemismo: 'deixou um pouco a desejar' suaviza a avaliação de um trabalho muito ruim. B erra: o comentário atenua, em vez de exagerar. C erra: não há repetição de ideia. D erra: não há termos opostos. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Eufemismo: expressão suave usada no lugar de outra desagradável ou chocante (ex.: 'Ele nos deixou' em vez de 'Ele morreu')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-17",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre figuras de linguagem.\nI. Em “Estou morrendo de sede depois dessa caminhada”, há hipérbole, pois o exagero é intencional.\nII. Em “O vigia subiu para cima com a lanterna”, há antítese.\nIII. Em “O Brasil assistiu à final pela televisão”, há metonímia, pois “Brasil” designa os brasileiros.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I e III estão corretas (hipérbole; metonímia do lugar pelos habitantes). II está errada: 'subir para cima' é pleonasmo (repete a ideia de 'subir'), não antítese. A erra: omite III, que também está correta. B erra: inclui II, que confunde pleonasmo com antítese. D erra: inclui II e omite I. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Hipérbole: exagero intencional para enfatizar uma ideia (ex.: 'esperei uma eternidade')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Pleonasmo: repetição de palavras ou ideias já expressas (ex.: 'subir para cima', 'sair para fora')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Metonímia: troca de uma palavra por outra com a qual mantém relação de proximidade ou associação (ex.: 'O Brasil venceu a partida' = a seleção)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-18",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Leia o trecho: “O velho ônibus tossiu, engasgou e parou no meio da ladeira. Os passageiros ganharam de presente uma caminhada sob o sol do meio-dia.”\nI. Em “tossiu, engasgou”, há prosopopeia.\nII. Em “ganharam de presente uma caminhada”, há ironia.\nIII. Em “sol do meio-dia”, há metonímia.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta (ações humanas atribuídas ao ônibus). II está correta (chama de 'presente' o que foi um transtorno: diz o contrário do que se pensa). III está errada: 'sol do meio-dia' está em sentido literal, sem troca de termos. B erra: inclui III e omite II. C erra: inclui III e omite I. D erra: III não traz metonímia. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Prosopopeia (personificação): atribuição de características humanas a seres inanimados, animais ou abstrações."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Ironia: dizer o contrário do que se pensa, em geral com intenção crítica ou humorística."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Metonímia: troca de uma palavra por outra com a qual mantém relação de proximidade ou associação (ex.: 'O Brasil venceu a partida' = a seleção)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-19",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Sobre as figuras de linguagem, analise as afirmativas.\nI. O eufemismo suaviza uma expressão desagradável.\nII. A ironia consiste em dizer o contrário do que se pensa.\nIII. O pleonasmo é o exagero intencional de uma ideia.\nIV. A antítese aproxima termos ou ideias de sentido oposto.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I, II e IV estão corretas. III está errada: o exagero intencional é a hipérbole; pleonasmo é a repetição de palavra ou ideia já expressa. A erra: omite IV, que está correta. C erra: inclui III e omite I. D erra: inclui III e omite II. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Eufemismo: expressão suave usada no lugar de outra desagradável ou chocante (ex.: 'Ele nos deixou' em vez de 'Ele morreu')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Ironia: dizer o contrário do que se pensa, em geral com intenção crítica ou humorística."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Pleonasmo: repetição de palavras ou ideias já expressas (ex.: 'subir para cima', 'sair para fora')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Antítese: aproximação/oposição de termos ou ideias contrárias (ex.: 'entre o riso e o pranto')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-20",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Analise as frases e a figura indicada para cada uma.\nI. “Entre o sim e o não, ficou a dúvida” — antítese.\nII. “Sua ausência estava presente em cada cadeira vazia” — paradoxo.\nIII. “O carteiro desceu lá para baixo com as cartas” — prosopopeia.\nA indicação está correta em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I está correta ('sim' × 'não', termos opostos). II está correta ('ausência presente' reúne ideias contrárias no mesmo ser). III está errada: 'descer lá para baixo' é pleonasmo, e não há característica humana dada a ser inanimado. A erra: omite II. B erra: omite I. D erra: III não é prosopopeia. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Antítese: aproximação/oposição de termos ou ideias contrárias (ex.: 'entre o riso e o pranto')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Paradoxo: junção de ideias contrárias num mesmo ser ou conceito, a ponto de desafiar a lógica (ex.: 'certeza feita de dúvidas')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Pleonasmo: repetição de palavras ou ideias já expressas (ex.: 'subir para cima', 'sair para fora')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-21",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que a figura de linguagem indicada está INCORRETA.",
+  "options": [
+   "“Os sinos da matriz choraram a morte do padre” — prosopopeia.",
+   "“Vi o acidente com meus próprios olhos” — pleonasmo.",
+   "“A notícia correu como fogo em capim seco” — comparação.",
+   "“Ele é um poço de paciência” — eufemismo."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. 'Ele é um poço de paciência' traz metáfora (transferência de sentido), e não eufemismo, pois nada desagradável é suavizado. A erra: a indicação está correta: 'chorar' é ação humana atribuída aos sinos. B erra: a indicação está correta: 'com meus próprios olhos' repete a ideia de 'ver'. C erra: a indicação está correta: há o conectivo 'como'. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Metáfora: aproximação de dois termos sem conectivo comparativo; um termo é usado em sentido figurado (ex.: 'A vida é um rio que corre sem parar')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Prosopopeia (personificação): atribuição de características humanas a seres inanimados, animais ou abstrações."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Pleonasmo: repetição de palavras ou ideias já expressas (ex.: 'subir para cima', 'sair para fora')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Comparação: aproxima dois elementos por meio de conectivo comparativo explícito (como, tal qual, assim como)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-22",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que a classificação da figura de linguagem está INCORRETA.",
+  "options": [
+   "“Ela é como uma estrela no palco” — metáfora.",
+   "“Li Drummond durante a viagem” — metonímia.",
+   "“Que beleza: a reunião de cinco minutos durou quatro horas!” — ironia.",
+   "“Chorei rios de lágrimas na despedida” — hipérbole."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. 'Ela é como uma estrela no palco' traz comparação (conectivo 'como'), e não metáfora. B erra: a classificação está correta: o autor está no lugar da obra. C erra: a classificação está correta: 'que beleza' diz o contrário do que se pensa. D erra: a classificação está correta: há exagero intencional. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Comparação: aproxima dois elementos por meio de conectivo comparativo explícito (como, tal qual, assim como)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Metonímia: troca de uma palavra por outra com a qual mantém relação de proximidade ou associação (ex.: 'O Brasil venceu a partida' = a seleção)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Ironia: dizer o contrário do que se pensa, em geral com intenção crítica ou humorística."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Hipérbole: exagero intencional para enfatizar uma ideia (ex.: 'esperei uma eternidade')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-23",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "A prosopopeia atribui características humanas a seres inanimados, animais ou abstrações. Assinale a frase em que ela ocorre.",
+  "options": [
+   "O vereador falou por mais de uma hora na tribuna.",
+   "As luzes do plenário se apagaram às dez da noite.",
+   "O cachorro do vizinho latiu durante a noite inteira.",
+   "O vento sussurrava segredos às janelas do casarão."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Em 'O vento sussurrava segredos às janelas', 'sussurrar segredos' é ação humana atribuída ao vento. A erra: ação humana atribuída a um ser humano: sentido literal. B erra: descrição literal de um fato. C erra: latir é ação própria do cão: sentido literal. Modelo: Câmara Municipal de Belo Horizonte/MG · Técnico Legislativo II · 2024 — https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Técnico Legislativo II",
+   "ano": "2024",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/pagina-basica/2024/04/tecnico_legislativo_ii_-_tipo_2_-_verde.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Prosopopeia (personificação): atribuição de características humanas a seres inanimados, animais ou abstrações."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-24",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "A ironia consiste em dizer o contrário do que se pensa, geralmente com intenção crítica. Assinale a situação em que a fala é irônica.",
+  "options": [
+   "Depois de o servidor derrubar café sobre os processos, o chefe diz: “Parabéns, que cuidado exemplar!”",
+   "Depois de a equipe bater a meta do mês, o chefe diz: “Parabéns, excelente trabalho!”",
+   "Num dia de geada, a recepcionista comenta: “Hoje está muito frio.”",
+   "Depois de receber ajuda na mudança, o vizinho diz: “Obrigado pelo apoio.”"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O elogio ao 'cuidado exemplar' de quem derrubou café nos processos diz o contrário do que o chefe pensa, com intenção crítica. B erra: o elogio corresponde ao que o chefe pensa: sentido literal. C erra: a fala descreve o fato tal como é. D erra: o agradecimento é sincero, não há inversão de sentido. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Ironia: dizer o contrário do que se pensa, em geral com intenção crítica ou humorística."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-25",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "A hipérbole é o exagero intencional para enfatizar uma ideia. Assinale a frase que NÃO contém hipérbole.",
+  "options": [
+   "Já te expliquei esse procedimento cem vezes.",
+   "A fila do protocolo tinha doze pessoas às nove horas.",
+   "Morri de rir com a piada do colega.",
+   "A fila do protocolo dava a volta no planeta."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. 'A fila do protocolo tinha doze pessoas às nove horas' é informação literal, sem exagero. A erra: há hipérbole em 'cem vezes'. C erra: há hipérbole em 'morri de rir'. D erra: há hipérbole: exagero evidente do tamanho da fila. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Hipérbole: exagero intencional para enfatizar uma ideia (ex.: 'esperei uma eternidade')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-26",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que há paradoxo, e não simples antítese.",
+  "options": [
+   "Uns chegam, outros partem.",
+   "Nasci no inverno e me casei no verão.",
+   "Sentia uma alegre tristeza ao se despedir da escola.",
+   "O dia e a noite se alternam sem pressa."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Em 'alegre tristeza' as ideias contrárias estão reunidas no mesmo sentimento, o que desafia a lógica: paradoxo. A erra: os opostos ('chegam' × 'partem') referem-se a sujeitos diferentes: antítese. B erra: os opostos se referem a momentos diferentes: antítese. D erra: os opostos ('dia' × 'noite') são contrastados, sem contradição lógica: antítese. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Paradoxo: junção de ideias contrárias num mesmo ser ou conceito, a ponto de desafiar a lógica (ex.: 'certeza feita de dúvidas')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Antítese: aproximação/oposição de termos ou ideias contrárias (ex.: 'entre o riso e o pranto')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-27",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Em “Os cabelos brancos merecem o respeito de todos”, predomina a figura de linguagem denominada",
+  "options": [
+   "hipérbole.",
+   "ironia.",
+   "pleonasmo.",
+   "metonímia."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Há metonímia: 'cabelos brancos' (característica associada à velhice) está no lugar das pessoas idosas. A erra: não há exagero. B erra: a frase não diz o contrário do que pensa. C erra: não há repetição de ideia. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Metonímia: troca de uma palavra por outra com a qual mantém relação de proximidade ou associação (ex.: 'O Brasil venceu a partida' = a seleção)."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-28",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Assinale a frase em que há comparação.",
+  "options": [
+   "O vereador discursou tal qual um professor em sala de aula.",
+   "O orçamento municipal é uma colcha de retalhos.",
+   "Os olhos da menina eram duas estrelas.",
+   "A votação foi um terremoto político."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Em 'discursou tal qual um professor' os elementos são aproximados pelo conectivo 'tal qual': comparação. B erra: não há conectivo comparativo: metáfora. C erra: não há conectivo comparativo: metáfora. D erra: não há conectivo comparativo: metáfora. Modelo: Câmara de Araraquara/SP · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128239/instituto-consulplan-2025-camara-de-araraquara-sp-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Comparação: aproxima dois elementos por meio de conectivo comparativo explícito (como, tal qual, assim como)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Metáfora: aproximação de dois termos sem conectivo comparativo; um termo é usado em sentido figurado (ex.: 'A vida é um rio que corre sem parar')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-29",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "Leia o trecho: “Seu Joaquim, homem de poucas palavras, partiu desta para melhor no domingo. No velório, um sobrinho comentou: ‘Que tio generoso! Nunca me emprestou um centavo.’”\nI. “partiu desta para melhor” é eufemismo.\nII. “Que tio generoso!” é ironia.\nIII. “homem de poucas palavras” é hipérbole.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta (suaviza 'morreu'). II está correta (chama de generoso quem nunca emprestou nada). III está errada: 'de poucas palavras' informa que ele falava pouco, sem exagero intencional. A erra: omite II. C erra: inclui III e omite I. D erra: III não é hipérbole. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Eufemismo: expressão suave usada no lugar de outra desagradável ou chocante (ex.: 'Ele nos deixou' em vez de 'Ele morreu')."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Ironia: dizer o contrário do que se pensa, em geral com intenção crítica ou humorística."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · Apostila \"Canção e figuras de linguagem\" (CAp-UERJ, Instituto de Aplicação Fernando Rodrigues da Silveira, CC BY-NC-SA 4.0)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/726838/2/APOSTILA_can%c3%a7%c3%a3o%20e%20figuras%20de%20linguagem.pdf",
+    "regra": "Hipérbole: exagero intencional para enfatizar uma ideia (ex.: 'esperei uma eternidade')."
+   }
+  ]
+ },
+ {
+  "id": "pt-fig-30",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_367",
+  "tipo": "abcd",
+  "text": "No lema de campanha “Nenhuma rua sem luz, nenhuma escola sem merenda, nenhum posto sem médico”, o recurso expressivo predominante é a figura denominada",
+  "options": [
+   "pleonasmo.",
+   "anáfora.",
+   "eufemismo.",
+   "metonímia."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Há anáfora: a palavra 'nenhuma/nenhum' é repetida intencionalmente no início de cada segmento. A erra: a repetição não reitera ideia já expressa; organiza o paralelismo do lema. C erra: não há suavização de ideia desagradável. D erra: nenhum termo está no lugar de outro associado. Modelo: Câmara de Araraquara/SP · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Figuras de linguagem",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128240/instituto-consulplan-2025-camara-de-araraquara-sp-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES · CORRÊA, E. A. Mapas Mentais – Desmistificando a Matemática e a Língua Portuguesa (produto educacional, ProfEPT/IFPR, 2024), seção Figuras de linguagem",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/921355/2/Mapas%20Mentais%20_%20Produto%20Educacional%20_%20Evandro%20-%20Evandro%20Antonio%20Correa.pdf",
+    "regra": "Anáfora: repetição intencional de palavras no início de versos, frases ou parágrafos."
+   }
+  ]
+ }
+]
