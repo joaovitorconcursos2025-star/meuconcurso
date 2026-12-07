@@ -45,6 +45,13 @@ Concurso: Edital nº 1/2026, Instituto Consulplan, prova em 20/12/2026 (Técnico
 - 4 Revisores às cegas, um por grupo (resolvem uma matéria inteira antes de abrir a próxima). O Revisor nunca é o mesmo agente do Elaborador.
 - 1 Engenheiro. Questão vetada sai sem voltar ao Elaborador quando a matéria ainda fica com 20 ou mais.
 
+## Foco nos assuntos com menos de 30 questões · desde 07/12/2026 (pedido do João, vale até a prova)
+- A equipe só trabalha tópicos do edital com **menos de 30 questões no app** (mapa inicial em `equipe/mapa-menos-30.md`; recontar no `conteudo.json` toda noite). Tópico que chegar a 30 sai da lista.
+- **Todo e qualquer outro trabalho dos agentes está cancelado:** nada de questões em tópicos com 30 ou mais (hoje: toda a Legislação Específica, todo o Técnico Parlamentar, RH itens 1, 2, 3, 6 e 7, Pontuação), nada de pesquisa de banca para eles, nenhuma tarefa da frente Bacen (BCB-EDITAL, BCB-1, BCB-BANCA) e nenhuma das tarefas paradas da fila (DISC-1, APP-1, SIM-1).
+- Um pacote por matéria que ainda tenha tópico abaixo de 30 (mínimo 20 questões); matéria sem tópico abaixo de 30 não tem pacote e não é "falta".
+- Escolha dentro da matéria: acerto < 50% no último relatório do mentor primeiro; depois o tópico com menos questões.
+- Esta seção prevalece sobre a meta antiga de "as 7 matérias toda noite".
+
 ## Esteira de questões do edital · desde 21/11/2026 (pedido do João)
 Toda rodada segue a skill **`equipe/skills/esteira-questoes-edital/SKILL.md`** (leia inteira antes de começar): pesquisa de provas reais da Consulplan → questões gêmeas → revisor às cegas → `confere_esteira.py` → um pacote por matéria.
 **Meta (reforçada pelo João em 22/11): TODAS as 7 matérias toda noite, no mínimo 20 questões cada; o que faltar numa noite é compensado na seguinte** (Português, Raciocínio Lógico, Informática, Direito Adm. e Constitucional, Legislação Específica, Cargo · Analista de RH, Cargo · Técnico Parlamentar). Qualidade vem antes da meta: o que for barrado sai e é completado na rodada seguinte.
