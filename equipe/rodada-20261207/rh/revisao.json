@@ -1,0 +1,34 @@
+{
+ "aprovadas": [
+  "rh07-01",
+  "rh07-02",
+  "rh07-03",
+  "rh07-04",
+  "rh07-05",
+  "rh07-06",
+  "rh07-07",
+  "rh07-08",
+  "rh07-09",
+  "rh07-10",
+  "rh07-11",
+  "rh07-12",
+  "rh07-13",
+  "rh07-14",
+  "rh07-15",
+  "rh07-16",
+  "rh07-17",
+  "rh07-18",
+  "rh07-19",
+  "rh07-20",
+  "rh07-21",
+  "rh07-22",
+  "rh07-23",
+  "rh07-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rh07-15": "Página do grupo focal no PDF de Brandão e Bahry aparece como p. 186 na conferência; explanation diz p. 185 (conferir).",
+  "rh07-18": "Feedback na apostila Enap aparece na p. 28 (explanation e base dizem p. 27); conferir paginação.",
+  "rh07-21": "Base é apresentação (slides) de F. F. Batista/Ipea 2013; a definição está distribuída em slides. Aceitável; se possível citar também o livro Batista 2012 (hdl.handle.net/11058/754)."
+ }
+}

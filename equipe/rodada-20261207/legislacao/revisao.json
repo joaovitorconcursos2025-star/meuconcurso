@@ -1,0 +1,34 @@
+{
+ "aprovadas": [
+  "legislacao07-01",
+  "legislacao07-02",
+  "legislacao07-03",
+  "legislacao07-04",
+  "legislacao07-05",
+  "legislacao07-06",
+  "legislacao07-07",
+  "legislacao07-08",
+  "legislacao07-09",
+  "legislacao07-10",
+  "legislacao07-11",
+  "legislacao07-12",
+  "legislacao07-13",
+  "legislacao07-14",
+  "legislacao07-15",
+  "legislacao07-16",
+  "legislacao07-17",
+  "legislacao07-18",
+  "legislacao07-19",
+  "legislacao07-20",
+  "legislacao07-21",
+  "legislacao07-22",
+  "legislacao07-23",
+  "legislacao07-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "legislacao07-04": "Alternativa B (correta no contexto de INCORRETA) simplifica o caput do art. 45 ('prorrogado por tantos dias quantos restarem para o seu esgotamento, até o efetivo atendimento'); opcional acrescentar 'por tantos dias quantos restarem para o seu esgotamento' para não sugerir prorrogação indefinida.",
+  "legislacao07-05": "Usa art. 45 §4º e art. 48 §3º, que reaparecem em 07-04 e 07-07 (ordem pedia um ângulo por artigo). Ângulos distintos, sem sobreposição de ideia; só registro.",
+  "legislacao07-11": "Art. 60 também é base de 07-10 (§2º x §3º): ângulos distintos; só registro."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "aprovadas": [
+  "direito07-01",
+  "direito07-02",
+  "direito07-03",
+  "direito07-04",
+  "direito07-05",
+  "direito07-06",
+  "direito07-07",
+  "direito07-08",
+  "direito07-09",
+  "direito07-10",
+  "direito07-11",
+  "direito07-12",
+  "direito07-13",
+  "direito07-14",
+  "direito07-15",
+  "direito07-16",
+  "direito07-17",
+  "direito07-18",
+  "direito07-19",
+  "direito07-20",
+  "direito07-21",
+  "direito07-22",
+  "direito07-23",
+  "direito07-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "direito07-01": "modelo.url (PDF qconcursos 132717, Mariana Agente Legislativo) não aparece literalmente em direito-lai.md (lá consta a página da Gran e a remissão a direito-cf-administracao-publica.md #9, onde o PDF está). Caderno real e identificado; sugerir registrar o link do PDF no direito-lai.md.",
+  "direito07-16": "Mesmo ponto do modelo de 07-01 (Mariana Agente Legislativo, PDF 132717 só listado em direito-cf-administracao-publica.md).",
+  "direito07-20": "O app já tem questão sobre os prazos de ultrassecreta e reservada (ttop_414). O ângulo aqui é outro ('sigilosa' não é grau, gêmea de Mariana Corregedor Q24); sem veto, só registro."
+ }
+}

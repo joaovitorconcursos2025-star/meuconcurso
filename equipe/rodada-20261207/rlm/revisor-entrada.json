@@ -1,0 +1,242 @@
+[
+ {
+  "id": "rlm07-01",
+  "text": "Observe a sequência numérica a seguir, construída segundo uma lei de formação: 4, 6, 10, 16, 24, … O próximo termo é",
+  "options": [
+   "32.",
+   "34.",
+   "36.",
+   "40."
+  ]
+ },
+ {
+  "id": "rlm07-02",
+  "text": "Na sequência 5, 7, 12, 20, 31, …, as diferenças entre termos consecutivos seguem um padrão regular. Mantido esse padrão, o sexto termo da sequência é",
+  "options": [
+   "42.",
+   "43.",
+   "44.",
+   "45."
+  ]
+ },
+ {
+  "id": "rlm07-03",
+  "text": "A sequência 3, 7, 11, 15, 19, … é formada somando-se sempre 4 ao termo anterior. Todos os números a seguir são termos dessa sequência, EXCETO:",
+  "options": [
+   "62.",
+   "71.",
+   "79.",
+   "87."
+  ]
+ },
+ {
+  "id": "rlm07-04",
+  "text": "A sequência 3, 20, 8, 18, 13, 16, 18, … é formada por dois grupos intercalados: os termos de ordem ímpar seguem uma regra e os de ordem par seguem outra. O oitavo termo dessa sequência é",
+  "options": [
+   "12.",
+   "13.",
+   "14.",
+   "23."
+  ]
+ },
+ {
+  "id": "rlm07-05",
+  "text": "Na sequência 2, 5, 7, 12, 19, 31, …, cada termo, a partir do terceiro, é obtido a partir dos dois termos imediatamente anteriores. Mantida essa lei, o oitavo termo é",
+  "options": [
+   "50.",
+   "62.",
+   "81.",
+   "100."
+  ]
+ },
+ {
+  "id": "rlm07-06",
+  "text": "Na sequência 4, 9, 16, Z, 36, 49, os termos seguem uma lei de formação baseada em quadrados perfeitos. O valor de Z − √Z é",
+  "options": [
+   "20.",
+   "25.",
+   "30.",
+   "35."
+  ]
+ },
+ {
+  "id": "rlm07-07",
+  "text": "A sequência 2, 5, 10, 17, 26, 37, … é formada somando-se 1 ao quadrado da posição do termo (1º termo = 1² + 1; 2º termo = 2² + 1; e assim por diante). São termos dessa sequência os números a seguir, EXCETO:",
+  "options": [
+   "120.",
+   "145.",
+   "170.",
+   "197."
+  ]
+ },
+ {
+  "id": "rlm07-08",
+  "text": "O setor de protocolo de uma Câmara Municipal registrou 4 requerimentos no 1º dia de um mutirão e, a cada dia seguinte, registrou 3 requerimentos a mais do que no dia anterior. Ao final dos 10 primeiros dias, o total de requerimentos registrados foi",
+  "options": [
+   "31.",
+   "144.",
+   "160.",
+   "175."
+  ]
+ },
+ {
+  "id": "rlm07-09",
+  "text": "Uma servidora arquivou 12 processos na 1ª semana de trabalho e, em cada semana seguinte, arquivou 5 processos a mais do que na semana anterior. Mantido esse ritmo, o número de processos arquivados por ela na 20ª semana será",
+  "options": [
+   "102.",
+   "107.",
+   "112.",
+   "117."
+  ]
+ },
+ {
+  "id": "rlm07-10",
+  "text": "Em um setor, o número de processos pendentes caiu sempre na mesma proporção de uma semana para a seguinte. Na 2ª semana havia 48 processos pendentes e, na 5ª semana, 6. O número de processos pendentes na 1ª semana era",
+  "options": [
+   "12.",
+   "24.",
+   "72.",
+   "96."
+  ]
+ },
+ {
+  "id": "rlm07-11",
+  "text": "Para divulgar uma audiência pública, uma equipe distribuiu 320 folhetos no 1º dia e, a cada dia seguinte, distribuiu a metade do número de folhetos do dia anterior. O total de folhetos distribuídos nos 5 primeiros dias foi",
+  "options": [
+   "320.",
+   "600.",
+   "620.",
+   "640."
+  ]
+ },
+ {
+  "id": "rlm07-12",
+  "text": "Considere a sequência 5, 12, 19, 26, …, em que cada termo, a partir do segundo, é obtido somando-se sempre o mesmo número ao anterior. Analise as afirmativas a seguir.\nI. A razão da sequência é 7.\nII. O 10º termo da sequência é 68.\nIII. A soma dos 5 primeiros termos é 100.\nIV. O número 100 é um termo da sequência.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ]
+ },
+ {
+  "id": "rlm07-13",
+  "text": "O sistema de protocolo de uma Câmara distribui os processos, em rodízio, entre 4 servidores: o processo nº 1 vai para o 1º servidor, o nº 2 para o 2º, o nº 3 para o 3º, o nº 4 para o 4º, o nº 5 novamente para o 1º, e assim por diante. O processo nº 2028 será distribuído ao",
+  "options": [
+   "1º servidor.",
+   "2º servidor.",
+   "3º servidor.",
+   "4º servidor."
+  ]
+ },
+ {
+  "id": "rlm07-14",
+  "text": "Na sequência 1, 3, 5, 2, 4, 6, 1, 3, 5, 2, 4, 6, …, o bloco de seis números \"1, 3, 5, 2, 4, 6\" se repete indefinidamente. Analise as afirmativas.\nI. O 500º termo da sequência é 3.\nII. A soma dos 12 primeiros termos é 42.\nIII. Todo termo cuja posição é múltipla de 6 é igual a 6.\nIV. Entre os 100 primeiros termos, o número 5 aparece 20 vezes.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ]
+ },
+ {
+  "id": "rlm07-15",
+  "text": "Na sequência 1, 2, 3, 1, 2, 3, 1, 2, 3, …, o bloco \"1, 2, 3\" se repete indefinidamente. A soma dos 50 primeiros termos dessa sequência é",
+  "options": [
+   "93.",
+   "96.",
+   "98.",
+   "99."
+  ]
+ },
+ {
+  "id": "rlm07-16",
+  "text": "Na sequência de letras A, B, B, C, A, B, B, C, A, B, B, C, …, o bloco \"A, B, B, C\" se repete indefinidamente. Entre os 50 primeiros termos dessa sequência, a quantidade de letras B é",
+  "options": [
+   "12.",
+   "24.",
+   "25.",
+   "26."
+  ]
+ },
+ {
+  "id": "rlm07-17",
+  "text": "Observe a sequência de letras: B, E, H, K, N, … Considere o alfabeto de 26 letras, incluindo K, W e Y (A = 1ª, B = 2ª, …, Z = 26ª). A próxima letra da sequência ocupa a posição",
+  "options": [
+   "14ª (letra N).",
+   "15ª (letra O).",
+   "16ª (letra P).",
+   "17ª (letra Q)."
+  ]
+ },
+ {
+  "id": "rlm07-18",
+  "text": "Observe a sequência de letras: Z, X, U, Q, L, … Considere o alfabeto de 26 letras, incluindo K, W e Y (A = 1ª, B = 2ª, …, Z = 26ª). A próxima letra da sequência ocupa a posição",
+  "options": [
+   "6ª (letra F).",
+   "7ª (letra G).",
+   "8ª (letra H).",
+   "9ª (letra I)."
+  ]
+ },
+ {
+  "id": "rlm07-19",
+  "text": "Observe a sequência de letras: A, Z, C, Y, E, X, G, … Considere o alfabeto de 26 letras, incluindo K, W e Y (A = 1ª, B = 2ª, …, Z = 26ª). A próxima letra da sequência ocupa a posição",
+  "options": [
+   "9ª (letra I).",
+   "22ª (letra V).",
+   "23ª (letra W).",
+   "24ª (letra X)."
+  ]
+ },
+ {
+  "id": "rlm07-20",
+  "text": "A sequência J, F, M, A, M, J, J, A, S, … é formada pelas letras iniciais de palavras que seguem uma ordem conhecida do calendário. Considere o alfabeto de 26 letras, incluindo K, W e Y (A = 1ª, B = 2ª, …, Z = 26ª). A soma das posições, no alfabeto, das duas próximas letras da sequência é",
+  "options": [
+   "27.",
+   "29.",
+   "30.",
+   "33."
+  ]
+ },
+ {
+  "id": "rlm07-21",
+  "text": "Com palitos de fósforo, monta-se uma fileira de quadrados lado a lado: 1 quadrado usa 4 palitos, 2 quadrados usam 7 palitos e 3 quadrados usam 10 palitos, pois quadrados vizinhos compartilham um lado. Mantido esse padrão, o número de palitos necessários para uma fileira de 15 quadrados é",
+  "options": [
+   "46.",
+   "48.",
+   "60.",
+   "61."
+  ]
+ },
+ {
+  "id": "rlm07-22",
+  "text": "Bolinhas são arrumadas em triângulos: a figura 1 tem 1 bolinha; a figura 2, 3 bolinhas; a figura 3, 6 bolinhas; a figura 4, 10 bolinhas, sempre acrescentando uma nova fileira com uma bolinha a mais que a fileira anterior. A figura 8 terá",
+  "options": [
+   "28 bolinhas.",
+   "36 bolinhas.",
+   "45 bolinhas.",
+   "55 bolinhas."
+  ]
+ },
+ {
+  "id": "rlm07-23",
+  "text": "Uma sequência de figuras é feita com quadradinhos: a figura 1 tem 1 quadradinho, a figura 2 tem 3, a figura 3 tem 5, e cada figura tem 2 quadradinhos a mais que a anterior. O total de quadradinhos usados para montar, juntas, as 8 primeiras figuras é",
+  "options": [
+   "49.",
+   "64.",
+   "72.",
+   "81."
+  ]
+ },
+ {
+  "id": "rlm07-24",
+  "text": "Na sequência 32, 48, 72, Z, 162, cada termo, a partir do segundo, é obtido multiplicando-se o anterior por um mesmo número. O valor de Z dividido por 12 é",
+  "options": [
+   "9.",
+   "10.",
+   "12.",
+   "13,5."
+  ]
+ }
+]

@@ -1,0 +1,34 @@
+{
+ "aprovadas": [
+  "tp07-01",
+  "tp07-02",
+  "tp07-03",
+  "tp07-04",
+  "tp07-05",
+  "tp07-06",
+  "tp07-07",
+  "tp07-08",
+  "tp07-09",
+  "tp07-10",
+  "tp07-11",
+  "tp07-12",
+  "tp07-13",
+  "tp07-14",
+  "tp07-15",
+  "tp07-16",
+  "tp07-17",
+  "tp07-18",
+  "tp07-19",
+  "tp07-20",
+  "tp07-21",
+  "tp07-23",
+  "tp07-24"
+ ],
+ "vetadas": {
+  "tp07-22": "Repete a ideia de tp07-14 no mesmo lote: o SIGAD registra os metadados dos documentos não digitais e inclui os próprios documentos digitais (Guia p. 35), e as alternativas corretas são quase iguais. Precisa trocar por outro conceito de protocolo (tp4_1), como autuação, distribuição ou expedição, com base no Guia."
+ },
+ "ajustes_sugeridos": {
+  "tp07-04": "A afirmativa I repete a resposta de tp07-02 (recolhimento direto do corrente para o permanente). Aceitável, mas se houver substituta, trocar uma das duas.",
+  "lote": "A ordem pedia cerca de 9 questões de métodos de arquivamento (alfabético, numérico, geográfico, ideográfico) em tp4_2, e não há nenhuma. Os métodos já têm 2 questões no app, mas fica a lacuna em relação à ordem. tp4_1 tem só 4 questões (01, 06, 22, 23); com o veto, ficam 3."
+ }
+}

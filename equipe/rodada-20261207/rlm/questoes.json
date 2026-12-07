@@ -1,0 +1,770 @@
+[
+ {
+  "id": "rlm07-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Observe a sequência numérica a seguir, construída segundo uma lei de formação: 4, 6, 10, 16, 24, … O próximo termo é",
+  "options": [
+   "32.",
+   "34.",
+   "36.",
+   "40."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. As diferenças entre termos consecutivos são 2, 4, 6 e 8, crescendo de 2 em 2; a próxima diferença é 10, logo 24 + 10 = 34. A (32) repete a última diferença (8); C (36) soma 12, pulando uma etapa; D (40) dobra a diferença anterior (16). Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Diferenças de 2ª ordem",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "24+10"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Na sequência 5, 7, 12, 20, 31, …, as diferenças entre termos consecutivos seguem um padrão regular. Mantido esse padrão, o sexto termo da sequência é",
+  "options": [
+   "42.",
+   "43.",
+   "44.",
+   "45."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. As diferenças são 2, 5, 8 e 11: crescem de 3 em 3. A próxima diferença é 14, e 31 + 14 = 45. A (42) repete a última diferença (11); B (43) e C (44) usam diferenças de 12 e 13, como se o acréscimo fosse de 1 em 1. Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Diferenças de 2ª ordem",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "31+14"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "A sequência 3, 7, 11, 15, 19, … é formada somando-se sempre 4 ao termo anterior. Todos os números a seguir são termos dessa sequência, EXCETO:",
+  "options": [
+   "62.",
+   "71.",
+   "79.",
+   "87."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Os termos são da forma 3 + 4·k, isto é, deixam resto 3 na divisão por 4. 62 = 4·15 + 2 deixa resto 2, logo não é termo. Os demais são: 71 = 3 + 4·17; 79 = 3 + 4·19; 87 = 3 + 4·21. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: identificar termo",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4*15+2"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "A sequência 3, 20, 8, 18, 13, 16, 18, … é formada por dois grupos intercalados: os termos de ordem ímpar seguem uma regra e os de ordem par seguem outra. O oitavo termo dessa sequência é",
+  "options": [
+   "12.",
+   "13.",
+   "14.",
+   "23."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Termos de ordem ímpar: 3, 8, 13, 18 (somam 5). Termos de ordem par: 20, 18, 16 (subtraem 2). O 8º termo é de ordem par: 16 − 2 = 14. D (23) é o 9º termo (18 + 5), da sequência ímpar; A (12) subtrai 4; B (13) trata tudo como uma única lei a partir do 7º termo (18 − 5). Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sequências intercaladas",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "16-2"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Na sequência 2, 5, 7, 12, 19, 31, …, cada termo, a partir do terceiro, é obtido a partir dos dois termos imediatamente anteriores. Mantida essa lei, o oitavo termo é",
+  "options": [
+   "50.",
+   "62.",
+   "81.",
+   "100."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Cada termo é a soma dos dois anteriores (2 + 5 = 7, 5 + 7 = 12, 7 + 12 = 19, 12 + 19 = 31). O 7º termo é 19 + 31 = 50 e o 8º é 31 + 50 = 81. A (50) é o 7º termo, não o 8º; B (62) dobra o 6º termo; D (100) dobra o 7º termo. Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sequência tipo Fibonacci",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "31+50"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Na sequência 4, 9, 16, Z, 36, 49, os termos seguem uma lei de formação baseada em quadrados perfeitos. O valor de Z − √Z é",
+  "options": [
+   "20.",
+   "25.",
+   "30.",
+   "35."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Os termos são 2², 3², 4², 5², 6², 7²; logo Z = 25 e √Z = 5, então Z − √Z = 20. B (25) é o próprio Z, sem a operação pedida; C (30) é Z + √Z (sinal trocado); D (35) soma ao Z o dobro da raiz (25 + 10). Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Termo que falta + operação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "25-5"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "A sequência 2, 5, 10, 17, 26, 37, … é formada somando-se 1 ao quadrado da posição do termo (1º termo = 1² + 1; 2º termo = 2² + 1; e assim por diante). São termos dessa sequência os números a seguir, EXCETO:",
+  "options": [
+   "120.",
+   "145.",
+   "170.",
+   "197."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Os termos são n² + 1. 145 = 12² + 1, 170 = 13² + 1 e 197 = 14² + 1 pertencem à sequência. Já 120 = 11² − 1 e 119 não é quadrado perfeito, logo 120 não é termo. Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Quadrados: identificar termo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "11**2-1"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "O setor de protocolo de uma Câmara Municipal registrou 4 requerimentos no 1º dia de um mutirão e, a cada dia seguinte, registrou 3 requerimentos a mais do que no dia anterior. Ao final dos 10 primeiros dias, o total de requerimentos registrados foi",
+  "options": [
+   "31.",
+   "144.",
+   "160.",
+   "175."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. É uma PA com a₁ = 4 e r = 3. a₁₀ = 4 + 9·3 = 31 e S₁₀ = 10·(4 + 31)/2 = 175. A (31) é só o registro do 10º dia, não o total; B (144) é a soma de apenas 9 dias; C (160) usa um 10º termo errado (28, com um salto a menos). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA em caso prático: soma",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "10*(4+31)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Uma servidora arquivou 12 processos na 1ª semana de trabalho e, em cada semana seguinte, arquivou 5 processos a mais do que na semana anterior. Mantido esse ritmo, o número de processos arquivados por ela na 20ª semana será",
+  "options": [
+   "102.",
+   "107.",
+   "112.",
+   "117."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. PA com a₁ = 12 e r = 5: a₂₀ = 12 + (20 − 1)·5 = 107. C (112) usa n·r (20·5) em vez de (n − 1)·r; A (102) e D (117) contam 18 e 21 saltos. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA em caso prático: termo geral",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12+19*5"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Em um setor, o número de processos pendentes caiu sempre na mesma proporção de uma semana para a seguinte. Na 2ª semana havia 48 processos pendentes e, na 5ª semana, 6. O número de processos pendentes na 1ª semana era",
+  "options": [
+   "12.",
+   "24.",
+   "72.",
+   "96."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Trata-se de uma PG: de a₂ = 48 até a₅ = 6 há três saltos, então q³ = 6/48 = 1/8 e q = 1/2. Logo a₁ = a₂ ÷ q = 48 · 2 = 96. B (24) multiplica pela razão em vez de dividir (razão invertida); A (12) é o 4º termo; C (72) soma metade de 48 em vez de dobrar. Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "48*2"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Para divulgar uma audiência pública, uma equipe distribuiu 320 folhetos no 1º dia e, a cada dia seguinte, distribuiu a metade do número de folhetos do dia anterior. O total de folhetos distribuídos nos 5 primeiros dias foi",
+  "options": [
+   "320.",
+   "600.",
+   "620.",
+   "640."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. PG de razão 1/2: 320, 160, 80, 40, 20. A soma é 620. A (320) é só o 1º dia; B (600) soma apenas 4 dias; D (640) é o dobro do 1º termo (limite da soma infinita, não a soma de 5 dias). Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG decrescente: soma",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "320+160+80+40+20"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Considere a sequência 5, 12, 19, 26, …, em que cada termo, a partir do segundo, é obtido somando-se sempre o mesmo número ao anterior. Analise as afirmativas a seguir.\nI. A razão da sequência é 7.\nII. O 10º termo da sequência é 68.\nIII. A soma dos 5 primeiros termos é 100.\nIV. O número 100 é um termo da sequência.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I correta: 12 − 5 = 7. II correta: a₁₀ = 5 + 9·7 = 68. III incorreta: 5 + 12 + 19 + 26 + 33 = 95. IV incorreta: 100 − 5 = 95 não é múltiplo de 7 (os termos vizinhos são 96 e 103). São 2 corretas; as demais alternativas contam errado. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: análise de afirmativas",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+0+0"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "O sistema de protocolo de uma Câmara distribui os processos, em rodízio, entre 4 servidores: o processo nº 1 vai para o 1º servidor, o nº 2 para o 2º, o nº 3 para o 3º, o nº 4 para o 4º, o nº 5 novamente para o 1º, e assim por diante. O processo nº 2028 será distribuído ao",
+  "options": [
+   "1º servidor.",
+   "2º servidor.",
+   "3º servidor.",
+   "4º servidor."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O ciclo tem 4 posições; divide-se 2028 por 4: 2028 = 4·507, resto 0. Resto 0 corresponde à ÚLTIMA posição do ciclo, ou seja, o 4º servidor (o processo nº 4, nº 8, …, nº 2028). A (1º) é o erro de associar resto 0 à 1ª posição; B e C não correspondem ao resto da divisão. Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Ciclo: resto da divisão",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2028-4*506"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Na sequência 1, 3, 5, 2, 4, 6, 1, 3, 5, 2, 4, 6, …, o bloco de seis números \"1, 3, 5, 2, 4, 6\" se repete indefinidamente. Analise as afirmativas.\nI. O 500º termo da sequência é 3.\nII. A soma dos 12 primeiros termos é 42.\nIII. Todo termo cuja posição é múltipla de 6 é igual a 6.\nIV. Entre os 100 primeiros termos, o número 5 aparece 20 vezes.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I correta: 500 = 6·83 + 2, resto 2 → 2ª posição do bloco = 3. II correta: cada bloco soma 21, e 12 termos são 2 blocos = 42. III correta: posição múltipla de 6 = última do bloco = 6. IV incorreta: 100 = 6·16 + 4; são 16 blocos completos (16 vezes o 5) mais 1, 3, 5, 2 (mais uma vez) = 17 vezes. São 3 corretas. Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Ciclo: resto da divisão",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+1+0"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Na sequência 1, 2, 3, 1, 2, 3, 1, 2, 3, …, o bloco \"1, 2, 3\" se repete indefinidamente. A soma dos 50 primeiros termos dessa sequência é",
+  "options": [
+   "93.",
+   "96.",
+   "98.",
+   "99."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. 50 = 3·16 + 2: são 16 blocos completos (cada um soma 6, total 96) mais os dois primeiros termos do bloco seguinte (1 + 2). Soma = 96 + 3 = 99. B (96) ignora os 2 termos que sobram; C (98) soma só o 2 do resto; A (93) usa 15 blocos e 3 termos. Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Ciclo: soma de termos",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "16*6+1+2"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Na sequência de letras A, B, B, C, A, B, B, C, A, B, B, C, …, o bloco \"A, B, B, C\" se repete indefinidamente. Entre os 50 primeiros termos dessa sequência, a quantidade de letras B é",
+  "options": [
+   "12.",
+   "24.",
+   "25.",
+   "26."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. 50 = 4·12 + 2: 12 blocos completos têm 12·2 = 24 letras B; os 2 termos restantes são A e B, mais 1 B. Total: 25. B (24) ignora o resto; A (12) conta um B por bloco; D (26) conta dois B no resto. Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Ciclo: contagem",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12*2+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Observe a sequência de letras: B, E, H, K, N, … Considere o alfabeto de 26 letras, incluindo K, W e Y (A = 1ª, B = 2ª, …, Z = 26ª). A próxima letra da sequência ocupa a posição",
+  "options": [
+   "14ª (letra N).",
+   "15ª (letra O).",
+   "16ª (letra P).",
+   "17ª (letra Q)."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. As posições são 2, 5, 8, 11, 14: somam 3. A próxima é 14 + 3 = 17, a letra Q. A (14ª) repete o último termo; B (15ª) e C (16ª) usam saltos de 1 e 2. Atenção ao K (11ª letra), que faz parte do alfabeto de 26 letras. Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sequência de letras",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "14+3"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Observe a sequência de letras: Z, X, U, Q, L, … Considere o alfabeto de 26 letras, incluindo K, W e Y (A = 1ª, B = 2ª, …, Z = 26ª). A próxima letra da sequência ocupa a posição",
+  "options": [
+   "6ª (letra F).",
+   "7ª (letra G).",
+   "8ª (letra H).",
+   "9ª (letra I)."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. As posições são 26, 24, 21, 17, 12: os recuos são 2, 3, 4, 5. O próximo recuo é 6: 12 − 6 = 6, a letra F. B (7ª) repete o recuo de 5; C (8ª) e D (9ª) usam recuos de 4 e 3. Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sequência de letras",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12-6"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Observe a sequência de letras: A, Z, C, Y, E, X, G, … Considere o alfabeto de 26 letras, incluindo K, W e Y (A = 1ª, B = 2ª, …, Z = 26ª). A próxima letra da sequência ocupa a posição",
+  "options": [
+   "9ª (letra I).",
+   "22ª (letra V).",
+   "23ª (letra W).",
+   "24ª (letra X)."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. São duas sequências intercaladas: nas posições ímpares, A, C, E, G (avançam 2); nas pares, Z, Y, X (recuam 1: 26, 25, 24). O 8º termo é de ordem par: 24 − 1 = 23, a letra W. A (9ª, I) seria o 9º termo (G + 2); B (22ª) recua 2; D (24ª) repete o X. Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Letras intercaladas",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "24-1"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "A sequência J, F, M, A, M, J, J, A, S, … é formada pelas letras iniciais de palavras que seguem uma ordem conhecida do calendário. Considere o alfabeto de 26 letras, incluindo K, W e Y (A = 1ª, B = 2ª, …, Z = 26ª). A soma das posições, no alfabeto, das duas próximas letras da sequência é",
+  "options": [
+   "27.",
+   "29.",
+   "30.",
+   "33."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. As letras são as iniciais dos meses (janeiro a setembro). As duas próximas são O (outubro, 15ª) e N (novembro, 14ª): 15 + 14 = 29. A (27) usa N e M; C (30) soma O duas vezes; D (33) usa O e R, sem relação com os meses. Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sequência de palavras",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "15+14"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Com palitos de fósforo, monta-se uma fileira de quadrados lado a lado: 1 quadrado usa 4 palitos, 2 quadrados usam 7 palitos e 3 quadrados usam 10 palitos, pois quadrados vizinhos compartilham um lado. Mantido esse padrão, o número de palitos necessários para uma fileira de 15 quadrados é",
+  "options": [
+   "46.",
+   "48.",
+   "60.",
+   "61."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Cada quadrado novo acrescenta 3 palitos: P(n) = 4 + 3·(n − 1) = 3n + 1. Para n = 15: 46. C (60) conta 4 palitos por quadrado, ignorando os lados compartilhados; D (61) soma 1 a esse erro; B (48) usa 3·16. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sequência de figuras",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3*15+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Bolinhas são arrumadas em triângulos: a figura 1 tem 1 bolinha; a figura 2, 3 bolinhas; a figura 3, 6 bolinhas; a figura 4, 10 bolinhas, sempre acrescentando uma nova fileira com uma bolinha a mais que a fileira anterior. A figura 8 terá",
+  "options": [
+   "28 bolinhas.",
+   "36 bolinhas.",
+   "45 bolinhas.",
+   "55 bolinhas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A figura n tem 1 + 2 + … + n = n·(n + 1)/2 bolinhas. Figura 8: 8·9/2 = 36. A (28) é a figura 7; C (45), a figura 9; D (55), a figura 10. Modelo: Prefeitura de João Ramalho/SP · Agente de Apoio Escolar · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sequência de figuras",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Agente de Apoio Escolar",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137273/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-agente-de-apoio-escolar-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "8*9/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Uma sequência de figuras é feita com quadradinhos: a figura 1 tem 1 quadradinho, a figura 2 tem 3, a figura 3 tem 5, e cada figura tem 2 quadradinhos a mais que a anterior. O total de quadradinhos usados para montar, juntas, as 8 primeiras figuras é",
+  "options": [
+   "49.",
+   "64.",
+   "72.",
+   "81."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. As figuras formam a PA 1, 3, 5, …, com a₈ = 1 + 7·2 = 15. Soma: 8·(1 + 15)/2 = 64. A (49) soma só 7 figuras; D (81) soma 9 figuras; C (72) usa 8·(1 + 17)/2, com o 8º termo errado. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sequência de figuras: soma",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "8*(1+15)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm07-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_381",
+  "tipo": "abcd",
+  "text": "Na sequência 32, 48, 72, Z, 162, cada termo, a partir do segundo, é obtido multiplicando-se o anterior por um mesmo número. O valor de Z dividido por 12 é",
+  "options": [
+   "9.",
+   "10.",
+   "12.",
+   "13,5."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A razão é 48/32 = 3/2 (72/48 também). Z = 72 · 3/2 = 108 (confere: 108 · 3/2 = 162). 108 ÷ 12 = 9. B (10) vem de Z = 120 (somar 48 ao 72); C (12) vem de Z = 144 (dobrar o 72); D (13,5) divide o 5º termo (162) em vez de Z. Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG: termo que falta + operação",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "108/12"
+   }
+  ]
+ }
+]

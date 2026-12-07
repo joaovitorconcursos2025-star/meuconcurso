@@ -1,0 +1,842 @@
+[
+ {
+  "id": "informatica07-01",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Um servidor da Câmara, usando o Windows 11, precisa enviar por e-mail, em um único arquivo .zip, uma pasta com vários ofícios digitalizados. O computador não tem nenhum programa de compactação de terceiros instalado. Segundo o Suporte Microsoft, ele deve",
+  "options": [
+   "instalar obrigatoriamente o WinRAR ou o 7-Zip, pois o Windows não cria arquivos compactados sem esses programas.",
+   "clicar com o botão direito na pasta, no Explorador de Arquivos, e usar a opção de enviá-la para uma pasta compactada (zipada), recurso do próprio Windows.",
+   "renomear a pasta acrescentando \".zip\" ao final do nome, o que a converte em arquivo compactado.",
+   "abrir as Configurações e ativar o Sensor de Armazenamento, que gera uma cópia .zip de cada pasta."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A página 'Compactar e descompactar arquivos' ensina a compactar pelo menu de contexto do item (botão direito > Mostrar mais opções > enviar para pasta compactada/zipada), recurso nativo do Windows 11 e 10. A erra: o Windows compacta sem programa de terceiros (a página só sugere 7-Zip ou WinRAR para arquivos compactados criptografados). C erra: segundo a página de extensões do Suporte Microsoft, alterar a extensão não converte o arquivo em outro formato. D erra: o Sensor de Armazenamento serve para liberar espaço, não para criar arquivos .zip. Modelo: CISBAF/RJ · Apoio Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/133192/instituto-consulplan-2025-cisbaf-rj-apoio-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compactação .zip nativa",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Apoio Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/133192/instituto-consulplan-2025-cisbaf-rj-apoio-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Compactar e descompactar arquivos' (Windows 11 e 10)",
+    "url": "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/zip-and-unzip-files",
+    "regra": "No Windows 11 e 10, para compactar um arquivo ou pasta, clica-se com o botão direito sobre ele, escolhe-se 'Mostrar mais opções' e a opção de enviar para pasta compactada (zipada); não é necessário programa de terceiros."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Extensões de nome de arquivo comuns no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/extens%C3%B5es-de-nome-de-arquivo-comuns-no-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+    "regra": "Alterar a extensão de nome de arquivo não converte o arquivo em outro formato."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-02",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "No Windows 10, uma assistente compactou o arquivo \"orcamento2026.xlsx\" usando o recurso nativo de compactação do Explorador de Arquivos. Segundo o Suporte Microsoft, a pasta compactada (zipada) é criada",
+  "options": [
+   "na pasta Documentos, com um nome gerado automaticamente pelo sistema.",
+   "na Lixeira, e o arquivo original é substituído por ela.",
+   "na Área de Trabalho, com o nome \"Nova pasta compactada\".",
+   "no mesmo local do item original e com o mesmo nome dele."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Segundo a página, a pasta compactada é criada no mesmo local e com o mesmo nome do item; se quiser outro nome, basta renomeá-la. A, B e C inventam outro local (Documentos, Lixeira, Área de Trabalho) ou outro nome, e B ainda diz que o original é substituído, o que a página não prevê. Modelo: CISBAF/RJ · Apoio Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/133192/instituto-consulplan-2025-cisbaf-rj-apoio-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compactação .zip nativa",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Apoio Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/133192/instituto-consulplan-2025-cisbaf-rj-apoio-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Compactar e descompactar arquivos' (Windows 11 e 10)",
+    "url": "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/zip-and-unzip-files",
+    "regra": "A pasta compactada é criada no mesmo local e com o mesmo nome do arquivo ou pasta compactado; para mudar o nome, usa-se Renomear."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-03",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Um técnico recebeu, no Windows 11, uma pasta compactada (.zip) com 30 planilhas e quer extrair TODO o conteúdo de uma só vez, usando apenas recursos do Windows. Segundo o Suporte Microsoft, ele deve",
+  "options": [
+   "clicar com o botão direito na pasta compactada, selecionar \"Extrair tudo...\" e seguir as instruções.",
+   "renomear a pasta compactada, trocando a extensão .zip por .exe, para que ela se abra sozinha.",
+   "enviar a pasta compactada, novamente, para uma pasta compactada (zipada).",
+   "excluir a pasta compactada e, em seguida, esvaziar a Lixeira, o que libera os arquivos contidos nela."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A página orienta: para extrair todo o conteúdo, botão direito na pasta compactada > 'Extrair tudo...'. B erra: mudar a extensão não converte o arquivo (página de extensões do Suporte Microsoft), e .exe é extensão de programa executável. C apenas compactaria de novo. D apagaria definitivamente o arquivo: esvaziar a Lixeira remove os itens por completo do dispositivo. Modelo: CISBAF/RJ · Apoio Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/133192/instituto-consulplan-2025-cisbaf-rj-apoio-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Descompactação .zip",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Apoio Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/133192/instituto-consulplan-2025-cisbaf-rj-apoio-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Compactar e descompactar arquivos' (Windows 11 e 10)",
+    "url": "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/zip-and-unzip-files",
+    "regra": "Para descompactar todo o conteúdo, clica-se com o botão direito na pasta compactada, seleciona-se 'Extrair tudo...' e seguem-se as instruções."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Extensões de nome de arquivo comuns no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/extens%C3%B5es-de-nome-de-arquivo-comuns-no-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+    "regra": "Alterar a extensão de nome de arquivo não converte o arquivo em outro formato."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-04",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Sobre pastas compactadas (zipadas) no Windows 10 e 11, segundo o Suporte Microsoft, analise as afirmativas a seguir.\nI. Para extrair um único arquivo, basta abrir a pasta compactada e arrastá-lo para um novo local.\nII. Para incluir novos arquivos em uma pasta compactada já existente, é obrigatório extrair todo o conteúdo e compactá-lo novamente.\nIII. A opção \"Extrair tudo...\" extrai todo o conteúdo da pasta compactada.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I e III estão corretas: a página ensina a arrastar o item para fora da pasta compactada (um só item) e a usar 'Extrair tudo...' (todo o conteúdo). II está errada: para adicionar arquivos a uma pasta compactada, basta arrastá-los para dentro dela. Por isso A omite III, B traz só a errada e D inclui a II. Modelo: CISBAF/RJ · Assistente Administrativo V · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Descompactação .zip",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Administrativo V",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Compactar e descompactar arquivos' (Windows 11 e 10)",
+    "url": "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/zip-and-unzip-files",
+    "regra": "Para descompactar um item, abre-se a pasta compactada e arrasta-se o item para outro local; para extrair tudo, usa-se 'Extrair tudo...'; para adicionar itens a uma pasta compactada, basta arrastá-los para dentro dela."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-05",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Considerando as orientações do Suporte Microsoft sobre compactar e descompactar arquivos no Windows 10 e 11, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Arquivos criptografados adicionados a uma pasta compactada são descriptografados quando extraídos.",
+   "Depois de criada, a pasta compactada pode ser renomeada.",
+   "Imagens JPEG, por já serem bastante compactadas, costumam ficar com cerca da metade do tamanho original ao serem zipadas.",
+   "A opção \"Extrair tudo...\" permite descompactar todo o conteúdo da pasta compactada."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. C é a incorreta: a página diz que tipos de arquivo já compactados, como imagens JPEG, quase não diminuem; uma pasta com muitas fotos JPEG fica quase do mesmo tamanho da coleção original. A está correta (a página alerta que arquivos criptografados são descriptografados ao serem extraídos). B está correta (a página indica usar Renomear para mudar o nome). D está correta ('Extrair tudo...'). Modelo: CISBAF/RJ · Apoio Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/133192/instituto-consulplan-2025-cisbaf-rj-apoio-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compactação .zip: observações",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Apoio Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/133192/instituto-consulplan-2025-cisbaf-rj-apoio-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Compactar e descompactar arquivos' (Windows 11 e 10)",
+    "url": "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/zip-and-unzip-files",
+    "regra": "Arquivos que já são compactados, como imagens JPEG, quase não diminuem ao serem zipados: uma pasta com muitas imagens JPEG fica com tamanho quase igual ao da coleção original."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-06",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Sobre a compactação de arquivos no Windows 11, segundo o Suporte Microsoft, analise as afirmativas a seguir.\nI. O Windows 11, versão 24H2, oferece suporte aos formatos ZIP e RAR, além de 7z e TAR.\nII. Para operações com arquivos compactados criptografados, que não têm suporte nativo, a página sugere aplicativos de terceiros, como o 7-Zip ou o WinRAR.\nIII. Arquivos criptografados extraídos de uma pasta compactada continuam criptografados, por isso compactá-los é a forma recomendada de protegê-los.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I e II estão corretas, conforme as perguntas frequentes da página (formatos suportados no 24H2; 7-Zip ou WinRAR para compactados criptografados). III está errada: a página alerta que arquivos criptografados são descriptografados ao serem extraídos, o que pode expor informações, e recomenda evitar compactá-los. Assim, B, C e D erram por incluir a III. Modelo: CISBAF/RJ · Apoio Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/133192/instituto-consulplan-2025-cisbaf-rj-apoio-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Compactação: formatos e criptografia",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Apoio Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/133192/instituto-consulplan-2025-cisbaf-rj-apoio-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Compactar e descompactar arquivos' (Windows 11 e 10)",
+    "url": "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/zip-and-unzip-files",
+    "regra": "O Windows 11 24H2 suporta ZIP, RAR, 7z e TAR; operações em arquivos compactados criptografados não têm suporte, e a página sugere apps de terceiros (7-Zip, WinRAR); arquivos criptografados são descriptografados ao serem extraídos, por isso a página recomenda evitar compactá-los."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-07",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Segundo o Suporte Microsoft, os nomes de arquivo do Windows são divididos em duas partes por um ponto. A segunda parte, chamada extensão de nome de arquivo, serve para",
+  "options": [
+   "indicar ao computador qual aplicativo criou ou pode abrir o arquivo.",
+   "registrar a data e a hora em que o arquivo foi criado.",
+   "definir em qual pasta do disco o arquivo deve ser salvo.",
+   "limitar o tamanho máximo que o arquivo pode ocupar no disco."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A página explica que as extensões dizem ao computador qual aplicativo criou ou pode abrir o arquivo (e qual ícone mostrar). Data e hora (B), pasta de destino (C) e tamanho máximo (D) não são definidos pela extensão. Modelo: CISBAF/RJ · Assistente Administrativo V · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Extensão de nome de arquivo",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Administrativo V",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Extensões de nome de arquivo comuns no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/extens%C3%B5es-de-nome-de-arquivo-comuns-no-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+    "regra": "O nome de arquivo do Windows tem duas partes separadas por um ponto (nome e extensão); a extensão diz ao computador qual aplicativo criou ou pode abrir o arquivo e qual ícone usar."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-08",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Um servidor precisava enviar um parecer em PDF e, no Explorador de Arquivos, apenas renomeou o arquivo \"parecer.docx\" para \"parecer.pdf\". Segundo o Suporte Microsoft, com essa ação",
+  "options": [
+   "o Windows converte automaticamente o documento do Word para o formato PDF.",
+   "o arquivo é enviado para a Lixeira e substituído por uma cópia em PDF.",
+   "o conteúdo do arquivo é compactado no formato .zip.",
+   "o arquivo não é convertido para outro formato; apenas a extensão do nome é alterada."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A página de extensões é expressa: alterar a extensão de nome de arquivo não converte o arquivo em outro formato. Por isso não há conversão automática (A), envio à Lixeira (B) nem compactação (C); o arquivo continua sendo um documento do Word com o nome trocado. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Extensão: renomear não converte",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Extensões de nome de arquivo comuns no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/extens%C3%B5es-de-nome-de-arquivo-comuns-no-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+    "regra": "É possível alterar a extensão de nome de um arquivo, mas isso não converte o arquivo em outro formato."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-09",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Uma servidora percebeu que, no Explorador de Arquivos do Windows 11, os nomes dos arquivos aparecem sem a extensão (por exemplo, \"ata\" em vez de \"ata.docx\"). Segundo o Suporte Microsoft, para exibir as extensões ela deve, no Explorador de Arquivos, selecionar",
+  "options": [
+   "Configurações > Personalização > Cores e marcar a opção de extensões.",
+   "Exibir > Mostrar e marcar a opção Extensões de nome de arquivo.",
+   "o arquivo e pressionar a opção Compartilhar, que exibe o nome completo.",
+   "Painel de Controle > Programas e marcar a opção de mostrar extensões."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A página orienta abrir o Explorador de Arquivos e ir em Exibir > Mostrar > Extensões de nome de arquivo (a página 'Explorador de Arquivos no Windows' traz o mesmo caminho). A e D apontam para as Configurações e para o Painel de Controle, que não são o caminho indicado; C (Compartilhar) serve para enviar o item a outras pessoas, não para mostrar extensões. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Mostrar extensões",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Extensões de nome de arquivo comuns no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/extens%C3%B5es-de-nome-de-arquivo-comuns-no-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+    "regra": "Para mostrar as extensões de nome de arquivo, abre-se o Explorador de Arquivos, seleciona-se Exibir > Mostrar e marca-se 'Extensões de nome de arquivo'."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-10",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Relacione as extensões de nome de arquivo às descrições dadas pelo Suporte Microsoft.\n1. .exe\n2. .csv\n3. .rtf\n( ) Arquivo de formato Rich Text.\n( ) Arquivo de programa executável.\n( ) Arquivo de valores separados por vírgula.\nA sequência está correta em",
+  "options": [
+   "1, 2, 3.",
+   "2, 3, 1.",
+   "3, 2, 1.",
+   "3, 1, 2."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Rich Text = .rtf (3); programa executável = .exe (1); valores separados por vírgula = .csv (2). Sequência 3, 1, 2. As outras alternativas trocam ao menos duas associações. Modelo: CISBAF/RJ · Assistente Administrativo V · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Extensões e tipos",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Administrativo V",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Extensões de nome de arquivo comuns no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/extens%C3%B5es-de-nome-de-arquivo-comuns-no-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+    "regra": "Na tabela do Suporte Microsoft: .exe = arquivo de programa executável; .csv = arquivo de valores separados por vírgula; .rtf = arquivo de formato Rich Text."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-11",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Segundo a tabela de extensões comuns do Suporte Microsoft, a extensão .doc identifica",
+  "options": [
+   "pasta de trabalho do Microsoft Excel anterior ao Excel 2007.",
+   "arquivo de texto não formatado.",
+   "documento do Microsoft Word anterior ao Word 2007.",
+   "arquivo de formato de documento portátil."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A tabela descreve .doc como documento do Microsoft Word antes do Word 2007 (o formato atual é .docx). A descreve .xls; B descreve .txt; D descreve .pdf. Modelo: CISBAF/RJ · Assistente Administrativo V · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Extensões e tipos",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Administrativo V",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Extensões de nome de arquivo comuns no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/extens%C3%B5es-de-nome-de-arquivo-comuns-no-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+    "regra": ".doc = documento do Microsoft Word antes do Word 2007 (.docx = documento do Microsoft Word); .xls = pasta de trabalho do Excel antes do Excel 2007; .txt = arquivo de texto não formatado; .pdf = arquivo de formato de documento portátil."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-12",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Segundo a tabela de extensões comuns do Suporte Microsoft, as extensões a seguir identificam arquivos de imagem, EXCETO:",
+  "options": [
+   ".jpg",
+   ".mp4",
+   ".gif",
+   ".bmp"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. .mp4 é vídeo MPEG 4, não imagem. As demais são imagens segundo a tabela: .jpg (foto JPEG), .gif (formato de intercâmbio gráfico) e .bmp (bitmap). Modelo: CISBAF/RJ · Assistente Administrativo V · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Extensões e tipos",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Administrativo V",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Extensões de nome de arquivo comuns no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/extens%C3%B5es-de-nome-de-arquivo-comuns-no-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+    "regra": "Na tabela: .jpg = arquivos de foto Joint Photographic Experts Group; .gif = arquivo de formato de intercâmbio gráfico; .bmp = arquivo de bitmap; .mp4 = vídeo MPEG 4."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-13",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Considerando a tabela de extensões comuns do Suporte Microsoft, assinale a associação INCORRETA.",
+  "options": [
+   ".pdf — arquivo de formato de documento portátil.",
+   ".htm — página de linguagem de marcação de hipertexto.",
+   ".pptx — apresentação do Microsoft PowerPoint.",
+   ".txt — arquivo de texto com formatação avançada, como fontes, cores e tabelas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. D é a incorreta: a tabela descreve .txt como arquivo de texto NÃO formatado. A (.pdf), B (.htm) e C (.pptx) reproduzem as descrições da tabela. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Extensões e tipos",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Extensões de nome de arquivo comuns no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/extens%C3%B5es-de-nome-de-arquivo-comuns-no-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+    "regra": "Na tabela: .txt = arquivo de texto não formatado; .pdf = arquivo de formato de documento portátil; .htm/.html = página de linguagem de marcação de hipertexto; .pptx = apresentação do Microsoft PowerPoint."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-14",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Segundo a tabela de extensões comuns do Suporte Microsoft, analise as afirmativas a seguir.\nI. A extensão .xls identifica pasta de trabalho do Microsoft Excel anterior ao Excel 2007.\nII. A extensão .mp3 identifica arquivo de vídeo MPEG.\nIII. A extensão .csv identifica arquivo de valores separados por vírgula.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I e III reproduzem a tabela. II está errada: .mp3 é arquivo de ÁUDIO MPEG camada 3 (vídeo MPEG 4 é .mp4). A omite III; B e D incluem a II. Modelo: CISBAF/RJ · Assistente Administrativo V · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Extensões e tipos",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Administrativo V",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Extensões de nome de arquivo comuns no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/extens%C3%B5es-de-nome-de-arquivo-comuns-no-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+    "regra": "Na tabela: .xls = pasta de trabalho do Microsoft Excel antes do Excel 2007; .mp3 = arquivo de áudio MPEG camada 3; .csv = arquivo de valores separados por vírgula."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-15",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Um técnico sabe que existe um arquivo oculto em uma pasta, mas ele não aparece no Explorador de Arquivos do Windows 11. Segundo o Suporte Microsoft, para ver arquivos e pastas ocultos, ele deve selecionar",
+  "options": [
+   "Exibir > Mostrar > Painel de navegação.",
+   "o botão Compartilhar, na parte superior da janela.",
+   "Exibir > Mostrar > Caixas de seleção de itens.",
+   "Exibir > Mostrar > Itens ocultos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A página 'Explorador de Arquivos no Windows' manda ir em Exibir > Mostrar e marcar Itens ocultos. A exibe o painel de navegação; C exibe caixas de seleção ao lado dos itens; B serve para compartilhar o item. Nenhuma delas revela itens ocultos. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Explorador: itens ocultos",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Explorador de Arquivos no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows",
+    "regra": "No Explorador de Arquivos, para ver arquivos e pastas ocultos, seleciona-se Exibir > Mostrar > Itens ocultos; no mesmo menu Mostrar ficam o Painel de navegação, as extensões e as caixas de seleção de itens."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-16",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Uma servidora abre todos os dias a pasta \"Atas 2026\" e quer que ela apareça sempre na área de acesso rápido do Explorador de Arquivos do Windows 11. Segundo o Suporte Microsoft, ela deve clicar com o botão direito na pasta e escolher a opção de",
+  "options": [
+   "fixar na barra de tarefas.",
+   "enviar para pasta compactada (zipada).",
+   "fixar no Acesso rápido.",
+   "compartilhar com o Acesso rápido."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A página orienta clicar com o botão direito na pasta e fixá-la no Acesso rápido (grafado na página, em português de Portugal, \"Afixar em Acesso rápido\"; para remover, \"Desafixar\"). A confunde com a fixação de aplicativos na barra de tarefas; B apenas compacta a pasta; D inventa um recurso: Compartilhar envia o item a outras pessoas. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Explorador: Acesso rápido",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Explorador de Arquivos no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows",
+    "regra": "Para que uma pasta apareça no Acesso rápido, clica-se nela com o botão direito e escolhe-se a opção de fixá-la no Acesso rápido; para retirá-la, usa-se a opção de desafixar."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-17",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "No Explorador de Arquivos do Windows 11, um assistente quer transferir o arquivo \"oficio_15.docx\" da pasta \"Rascunhos\" para a pasta \"Enviados\", SEM manter o arquivo na pasta de origem, usando os comandos da barra superior. Segundo o Suporte Microsoft, ele deve",
+  "options": [
+   "selecionar Copiar, abrir a pasta \"Enviados\" e selecionar Colar.",
+   "selecionar Compartilhar e escolher a pasta \"Enviados\".",
+   "selecionar Renomear e digitar \"Enviados\" antes do nome do arquivo.",
+   "selecionar Recortar, abrir a pasta \"Enviados\" e selecionar Colar."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A página 'Explorador de Arquivos no Windows' descreve mover um arquivo com Recortar (grafado \"Cortar\" na página), navegar até o destino e Colar. A (Copiar + Colar) deixaria o arquivo também na origem; B envia o item a outras pessoas; C só muda o nome do arquivo, sem mudá-lo de pasta. Modelo: CISBAF/RJ · Assistente Administrativo V · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Explorador: mover arquivos",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Administrativo V",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Explorador de Arquivos no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows",
+    "regra": "Para mover um arquivo, seleciona-se Recortar (cortar) na barra de comandos, navega-se até o novo local e seleciona-se Colar."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-18",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "No Windows 11, um usuário clicou com o botão direito em um arquivo no Explorador de Arquivos e não encontrou, no menu simplificado, uma opção que costumava usar no Windows 10. Segundo o Suporte Microsoft, para ver as opções do menu antigo, ele deve selecionar",
+  "options": [
+   "Mostrar mais opções.",
+   "Propriedades.",
+   "Exibir > Mostrar > Itens ocultos.",
+   "Extrair tudo..."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A página explica que, no Windows 11, o menu de contexto foi simplificado e que 'Mostrar mais opções' exibe as opções antigas (é por ele, por exemplo, que se chega ao envio para pasta compactada). B mostra as propriedades do item; C revela arquivos ocultos; D é a opção usada em pastas compactadas para extrair o conteúdo. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Explorador: menu de contexto",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Explorador de Arquivos no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows",
+    "regra": "No Windows 11 o menu de contexto do Explorador é simplificado; para ver as opções do menu antigo, seleciona-se 'Mostrar mais opções'."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-19",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Sobre o Explorador de Arquivos do Windows 11, segundo o Suporte Microsoft, analise as afirmativas a seguir.\nI. Ele pode ser aberto selecionando-o na barra de tarefas ou no menu Iniciar.\nII. No menu Exibir, é possível escolher a apresentação dos itens em ícones, lista ou detalhes, entre outras.\nIII. Para exibir caixas de seleção ao lado dos itens, é necessário instalar um complemento de terceiros.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I e II reproduzem a página. III está errada: as caixas de seleção de itens são ativadas no próprio Explorador, em Exibir > Mostrar, sem complemento. A omite II; B traz só a errada; D inclui a III. Modelo: CISBAF/RJ · Assistente Administrativo V · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Explorador: visão geral",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Administrativo V",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Explorador de Arquivos no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows",
+    "regra": "O Explorador abre pela barra de tarefas ou pelo menu Iniciar; no menu Exibir escolhe-se ícones, listas, detalhes e outros modos; caixas de seleção de itens são ativadas em Exibir > Mostrar."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-20",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Um servidor quer remover do Windows 11 um aplicativo que não usa mais. Segundo o Suporte Microsoft, uma forma correta de desinstalá-lo é",
+  "options": [
+   "excluir o atalho do aplicativo na Área de Trabalho, o que remove o programa do computador.",
+   "abrir Configurações > Aplicativos > Aplicativos instalados, localizar o aplicativo, selecionar Mais e, depois, Desinstalar.",
+   "abrir o Explorador de Arquivos, selecionar o aplicativo e usar \"Mostrar mais opções\" > \"Extrair tudo...\".",
+   "abrir Configurações > Aplicativos > Aplicativos padrão e desmarcar o aplicativo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A página 'Desinstalar ou remover aplicativos e programas no Windows' traz o caminho pelas Configurações: Aplicativos > Aplicativos instalados > Mais > Desinstalar (a página, com trechos em português de Portugal, grafa \"Definições > Aplicações > Aplicações instaladas\"). A erra: apagar o atalho não está entre as formas de desinstalar indicadas e não remove o programa. C usa o comando de pastas compactadas, sem relação. D erra: Aplicativos padrão serve para escolher qual aplicativo abre cada tipo de arquivo ou link (página 'Alterar os aplicativos padrão no Windows'). Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Programas: desinstalar",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Desinstalar ou remover aplicativos e programas no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/desinstalar-ou-remover-aplicativos-e-programas-no-windows-4b55f974-2cc6-2d2b-d092-5905080eaf98",
+    "regra": "Para desinstalar pelo aplicativo Configurações: Iniciar > Configurações > Aplicativos > Aplicativos instalados, localizar o app, selecionar Mais > Desinstalar. Também é possível pelo menu Iniciar (botão direito > Desinstalar) ou pelo Painel de Controle (Programas)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Alterar os aplicativos padrão no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/apps/change-default-apps-in-windows",
+    "regra": "Em Configurações > Aplicativos > Aplicativos padrão define-se o aplicativo padrão por tipo de arquivo ou de link."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-21",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Sobre desinstalar aplicativos e programas no Windows, segundo o Suporte Microsoft, analise as afirmativas a seguir.\nI. É possível desinstalar um aplicativo pelo menu Iniciar, clicando com o botão direito sobre ele e selecionando Desinstalar.\nII. Alguns aplicativos não podem ser desinstalados pelas Configurações; nesses casos, pode-se recorrer ao Painel de Controle.\nIII. Todos os programas, inclusive os incorporados ao Windows, podem ser desinstalados.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I e II reproduzem a página. III está errada: a página avisa que alguns programas e aplicativos são incorporados ao Windows e não podem ser desinstalados. B, C e D incluem a III. Modelo: CISBAF/RJ · Assistente Administrativo V · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Programas: desinstalar",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Administrativo V",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Desinstalar ou remover aplicativos e programas no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/desinstalar-ou-remover-aplicativos-e-programas-no-windows-4b55f974-2cc6-2d2b-d092-5905080eaf98",
+    "regra": "Pode-se desinstalar pelo menu Iniciar (botão direito > Desinstalar), pelas Configurações ou pelo Painel de Controle; alguns apps não podem ser desinstalados nas Configurações (usa-se o Painel de Controle); alguns programas e aplicativos são incorporados ao Windows e não podem ser desinstalados."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-22",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Um programa antigo não aparece para desinstalação nas Configurações do Windows 10 de um computador da Câmara. Segundo o Suporte Microsoft, o técnico pode removê-lo pelo Painel de Controle, acessando",
+  "options": [
+   "Sistema e Segurança > Firewall do Windows Defender e bloqueando o programa.",
+   "Programas > Programas e Recursos, clicando com o botão direito no programa e selecionando Desinstalar (ou Desinstalar/Alterar).",
+   "Aparência e Personalização > Opções do Explorador de Arquivos e ocultando o programa.",
+   "Contas de Usuário > Alterar o tipo de conta e excluindo o programa da conta."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A página indica, no Painel de Controle, Programas > Programas e Recursos (a página, com trechos em português de Portugal, grafa \"Programas e Funcionalidades\"), botão direito no programa > Desinstalar ou Desinstalar/Alterar. A, C e D usam áreas do Painel de Controle que não servem para desinstalar: bloquear no firewall, ocultar ou mexer na conta de usuário não remove o programa. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Programas: desinstalar",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Desinstalar ou remover aplicativos e programas no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/desinstalar-ou-remover-aplicativos-e-programas-no-windows-4b55f974-2cc6-2d2b-d092-5905080eaf98",
+    "regra": "Pelo Painel de Controle: Programas > Programas e Recursos; pressiona-se e segura (ou clica-se com o botão direito) o programa e seleciona-se Desinstalar ou Desinstalar/Alterar, seguindo as instruções."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-23",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Em um computador com Windows 11, os arquivos com extensão .txt sempre abrem no Bloco de Notas, mas a servidora quer que passem a abrir em outro editor já instalado. Segundo o Suporte Microsoft, ela pode",
+  "options": [
+   "renomear cada arquivo, trocando a extensão .txt por .docx, o que converte o arquivo para o novo editor.",
+   "abrir Configurações > Aplicativos > Aplicativos padrão, digitar a extensão .txt na pesquisa e escolher o aplicativo desejado.",
+   "abrir Configurações > Aplicativos > Aplicativos instalados e reparar o Bloco de Notas.",
+   "abrir o Explorador de Arquivos e marcar Exibir > Mostrar > Extensões de nome de arquivo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A página 'Alterar os aplicativos padrão no Windows' indica Configurações > Aplicativos > Aplicativos padrão, onde se digita a extensão (ex.: .txt) e se escolhe o aplicativo. A erra: mudar a extensão não converte o arquivo (página de extensões). C não muda o aplicativo padrão. D apenas mostra as extensões nos nomes, sem alterar o programa que abre o arquivo. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Programas: aplicativo padrão",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Alterar os aplicativos padrão no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/apps/change-default-apps-in-windows",
+    "regra": "Em Configurações > Aplicativos > Aplicativos padrão pode-se definir o aplicativo padrão por tipo de arquivo ou tipo de link: digita-se a extensão (por exemplo, .txt) e escolhe-se o aplicativo."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Extensões de nome de arquivo comuns no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/extens%C3%B5es-de-nome-de-arquivo-comuns-no-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+    "regra": "Alterar a extensão de nome de arquivo não converte o arquivo em outro formato."
+   }
+  ]
+ },
+ {
+  "id": "informatica07-24",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Uma servidora excluiu, pelo Explorador de Arquivos do Windows 10, vários vídeos pessoais grandes para liberar espaço, mas o espaço livre do disco praticamente não mudou. Segundo o Suporte Microsoft, para remover esses arquivos completamente do dispositivo e liberar o espaço, ela deve",
+  "options": [
+   "esvaziar a Lixeira.",
+   "compactar a Lixeira em uma pasta .zip.",
+   "renomear os vídeos trocando a extensão .mp4 por .txt.",
+   "fixar a Lixeira no Acesso rápido."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A página 'Libere espaço em disco no Windows' lembra que, depois de excluir arquivos pessoais, é preciso esvaziar a Lixeira para removê-los completamente do dispositivo e liberar espaço. B, C e D não apagam nada: compactar não remove os itens, trocar a extensão não converte nem reduz o arquivo, e fixar no Acesso rápido só cria um acesso. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lixeira",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft (pt-BR), 'Libere espaço em disco no Windows'",
+    "url": "https://support.microsoft.com/pt-br/windows/esvaziar-a-lixeira-no-windows-10-d4c8f8ef-a12e-8250-b0cf-2311960a31f9",
+    "regra": "Ao excluir arquivos pessoais para liberar espaço, é preciso esvaziar a Lixeira para removê-los completamente do dispositivo e liberar espaço; o Sensor de Armazenamento pode, automaticamente, livrar-se de itens da Lixeira."
+   }
+  ]
+ }
+]

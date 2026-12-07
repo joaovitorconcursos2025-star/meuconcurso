@@ -1,0 +1,818 @@
+[
+ {
+  "id": "portugues07-01",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Leia o período: “O relatório da auditoria não apontou falhas graves, mas apenas pequenas inconsistências de digitação.” A segunda oração do período classifica-se como",
+  "options": [
+   "coordenada sindética aditiva, pois acrescenta uma informação à primeira.",
+   "subordinada adverbial concessiva, pois o verbo não aparece expresso.",
+   "coordenada sindética adversativa, com o verbo “apontou” subentendido.",
+   "coordenada sindética explicativa, pois justifica o que se afirma na primeira."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A segunda oração (“mas [apontou] apenas pequenas inconsistências”) é introduzida por “mas” e estabelece contraste com a primeira: é coordenada sindética adversativa, e o verbo “apontou” fica subentendido (elipse). A erra: não há simples soma, e sim contraste entre “falhas graves” e “pequenas inconsistências”. B erra: a omissão do verbo não transforma a oração em subordinada, e concessivas são introduzidas por “embora”, “ainda que” etc. D erra: as explicativas (pois, porque) trazem o motivo do que se disse, o que não ocorre aqui. Modelo: Câmara de Mariana/MG · Técnico em Segurança do Trabalho · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Coordenada adversativa (elipse)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico em Segurança do Trabalho",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ (Instituto de Aplicação Fernando Rodrigues da Silveira) — Material de Estágio V, orações coordenadas (Amanda Soares; refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "Orações coordenadas adversativas acrescentam uma ideia de contraste; conectivos: mas, porém, contudo, todavia, no entanto, entretanto."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-02",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "No período “Todos os prazos do edital foram cumpridos; portanto, a comissão já pode homologar o resultado.”, a conjunção “portanto” pode ser substituída, sem alteração do sentido original, por",
+  "options": [
+   "porque.",
+   "por conseguinte.",
+   "não obstante.",
+   "ou."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. “Portanto” introduz oração coordenada sindética conclusiva (exprime conclusão/consequência), e “por conseguinte” pertence ao mesmo grupo (logo, portanto, por conseguinte, por isso, assim). A erra: “porque” é explicativo e inverteria a relação (a homologação passaria a ser motivo do cumprimento dos prazos). C erra: “não obstante” exprime oposição (contraste), não conclusão. D erra: “ou” é alternativo. Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Conclusiva: substituição do conectivo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ (Instituto de Aplicação Fernando Rodrigues da Silveira) — Material de Estágio V, orações coordenadas (Amanda Soares; refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "Orações coordenadas conclusivas exprimem conclusão, consequência; conectivos: logo, pois, portanto, por conseguinte, por isso, assim."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-03",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Em “Ou o vereador apresenta a emenda até amanhã, ou perde o prazo regimental.”, as orações estão ligadas por relação de",
+  "options": [
+   "adição, pois os fatos se somam.",
+   "oposição, pois um fato contraria a expectativa criada pelo outro.",
+   "conclusão, pois o segundo fato decorre logicamente do primeiro.",
+   "alternância, pois os fatos se excluem."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O par “ou… ou” liga orações coordenadas sindéticas alternativas: os fatos se excluem (ou apresenta a emenda, ou perde o prazo). A erra: na aditiva (e, nem) os fatos se somam, e aqui um exclui o outro. B erra: o contraste é marca das adversativas (mas, porém…). C erra: a conclusão é expressa pelas conclusivas (logo, portanto…), não por “ou”. Modelo: Câmara de Mariana/MG · Técnico em Segurança do Trabalho · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Coordenada alternativa",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico em Segurança do Trabalho",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ (Instituto de Aplicação Fernando Rodrigues da Silveira) — Material de Estágio V, orações coordenadas (Amanda Soares; refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "A coordenada alternativa relaciona ideias que se excluem ou se alternam; conectivo típico: ou."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-04",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "No aviso “Feche a porta da sala de reuniões, pois a sessão já começou.”, a oração introduzida por “pois” expressa",
+  "options": [
+   "a explicação, o motivo da ordem dada na primeira oração.",
+   "uma conclusão tirada da primeira oração.",
+   "uma oposição à ideia da primeira oração.",
+   "uma alternativa à ação indicada na primeira oração."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A segunda oração apresenta o motivo do pedido feito antes (fechar a porta porque a sessão começou): é coordenada sindética explicativa, em que a segunda oração encerra o motivo ou a explicação; seus conectivos típicos são “pois” e “porque”. B erra: o início da sessão não é conclusão tirada do fechamento da porta, é a justificativa dele; “pois” só tem valor conclusivo quando vem depois do verbo da oração (“A sessão começou; feche, pois, a porta”). C erra: não há contraste. D erra: as ações não se excluem. Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Coordenada explicativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ (Instituto de Aplicação Fernando Rodrigues da Silveira) — Material de Estágio V, orações coordenadas (Amanda Soares; refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "Nas coordenadas explicativas, a segunda oração encerra o motivo ou explicação do que se disse na primeira; conectivos: pois, porque."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-05",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "No período “O servidor não só organizou os arquivos do setor, mas também digitalizou os processos antigos.”, a expressão “mas também” estabelece relação de",
+  "options": [
+   "oposição, já que contém a conjunção “mas”.",
+   "adição, compondo com “não só” uma correlação aditiva.",
+   "conclusão, já que a digitalização decorre da organização.",
+   "explicação, já que justifica a organização dos arquivos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. “Não só… mas também” é locução correlativa de valor aditivo: as duas ações do servidor se somam. É coordenação sindética aditiva, ao lado de “e” e “nem”. A erra pela pegadinha da banca: a presença de “mas” na correlação não indica contraste. C e D erram: não há conclusão nem justificativa; as duas ações são apenas acumuladas. Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Correlação aditiva “não só… mas também”",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ, Profª Angélica Castilho — Unidade 1: períodos compostos por coordenação e subordinação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/705520/2/UNIDADE%201_%20poema%20Quadrilha_de%20Carlos%20Drummond%20de%20Andrade_rela%C3%A7%C3%B5es%20entre%20leitura_interpreta%C3%A7%C3%A3o%20e%20per%C3%ADodos%20compostos%20por%20coordena%C3%A7%C3%A3o%20e%20subordina%C3%A7%C3%A3o.pdf",
+    "regra": "As coordenadas sindéticas aditivas são introduzidas por conectivos como e, nem e pela correlação não só… mas também, que somam as ideias."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-06",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que a conjunção “mas” foi empregada de forma INADEQUADA ao sentido do período.",
+  "options": [
+   "O projeto era bem fundamentado, mas não obteve votos suficientes.",
+   "A sessão estava marcada para as nove horas, mas só começou às onze.",
+   "Os documentos estavam completos e corretos, mas o pedido foi deferido sem exigências.",
+   "O prazo para a entrega era curto, mas a equipe concluiu tudo a tempo."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. “Mas” é conjunção coordenativa adversativa: introduz ideia de contraste. Em C não há contraste: documentos completos e corretos levam naturalmente ao deferimento sem exigências, e o contexto pede soma ou conclusão (“e”, “por isso”). Em A, B e D há quebra de expectativa (projeto bom × falta de votos; horário marcado × atraso; prazo curto × conclusão a tempo), por isso o “mas” está adequado. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "“Mas” inadequado ao sentido",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ (Instituto de Aplicação Fernando Rodrigues da Silveira) — Material de Estágio V, orações coordenadas (Amanda Soares; refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "As coordenadas adversativas acrescentam uma ideia de contraste em relação à oração anterior; conectivos: mas, porém, contudo, todavia, no entanto, entretanto."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-07",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Considere o período: “A servidora protocolou o pedido, conferiu os documentos e aguardou o despacho.”\nI. As três orações são coordenadas, pois são sintaticamente independentes entre si.\nII. A oração “conferiu os documentos” é coordenada assindética, por não ser introduzida por conectivo.\nIII. A oração “e aguardou o despacho” é coordenada sindética aditiva.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Todas as afirmativas estão corretas. I: as orações coordenadas são sintaticamente independentes (nenhuma exerce função sintática na outra), embora se relacionem pelo sentido. II: “conferiu os documentos” se liga à anterior apenas pela vírgula, sem conectivo, por isso é assindética. III: “e aguardou o despacho” é introduzida pela conjunção aditiva “e”, por isso é sindética aditiva. As alternativas A, B e C deixam de fora alguma afirmativa verdadeira. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Coordenadas assindéticas e sindéticas",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ, Profª Angélica Castilho — Unidade 1: períodos compostos por coordenação e subordinação",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/705520/2/UNIDADE%201_%20poema%20Quadrilha_de%20Carlos%20Drummond%20de%20Andrade_rela%C3%A7%C3%B5es%20entre%20leitura_interpreta%C3%A7%C3%A3o%20e%20per%C3%ADodos%20compostos%20por%20coordena%C3%A7%C3%A3o%20e%20subordina%C3%A7%C3%A3o.pdf",
+    "regra": "Orações coordenadas são independentes sintaticamente (com dependência semântica); as assindéticas não têm conectivo, as sindéticas são introduzidas por conjunção, e as aditivas usam e, nem, não só… mas também."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-08",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "As orações destacadas entre aspas foram corretamente classificadas, EXCETO em:",
+  "options": [
+   "Ou você revisa o ofício, “ou ele volta com erros para o gabinete”. (coordenada conclusiva)",
+   "O candidato estudou com disciplina, “logo foi aprovado”. (coordenada conclusiva)",
+   "Não falte à reunião, “porque haverá votação importante”. (coordenada explicativa)",
+   "O orçamento foi aprovado, “entretanto houve protestos na galeria”. (coordenada adversativa)"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Em A, o par “ou… ou” liga ideias que se excluem: a oração é coordenada alternativa, não conclusiva. As demais estão certas: “logo” é conjunção conclusiva (B); “porque”, depois de uma ordem, introduz o motivo dela, o que caracteriza a explicativa (C); “entretanto” é adversativo e marca contraste (D). Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Classificação de coordenadas (EXCETO)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ (Instituto de Aplicação Fernando Rodrigues da Silveira) — Material de Estágio V, orações coordenadas (Amanda Soares; refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "Alternativas: ideias que se excluem ou se alternam (ou). Conclusivas: logo, pois, portanto, por conseguinte, por isso, assim. Explicativas: pois, porque (motivo ou explicação). Adversativas: mas, porém, contudo, todavia, no entanto, entretanto."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-09",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas a seguir.\nI. Em “O secretário faltou à reunião, porém enviou o relatório por escrito”, a conjunção “porém” introduz oração coordenada adversativa.\nII. Em “O sistema ficou fora do ar; assim, o prazo de inscrição foi prorrogado”, a palavra “assim” introduz oração coordenada conclusiva.\nIII. Em “Ou o nomeado assina o termo de posse, ou a nomeação fica sem efeito”, as orações são coordenadas aditivas.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta: “porém” é conjunção adversativa e opõe a falta ao envio do relatório. II está correta: “assim” figura entre os conectivos conclusivos (logo, portanto, por conseguinte, por isso, assim), e a prorrogação é consequência da queda do sistema. III está incorreta: “ou… ou” introduz orações alternativas (ideias que se excluem), não aditivas. Por isso B, C e D erram. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Conectivos coordenativos (assertivas)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ (Instituto de Aplicação Fernando Rodrigues da Silveira) — Material de Estágio V, orações coordenadas (Amanda Soares; refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "Adversativas: mas, porém, contudo, todavia, no entanto, entretanto. Conclusivas: logo, pois, portanto, por conseguinte, por isso, assim. Alternativas: relacionam ideias que se excluem ou se alternam (ou)."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-10",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Em “A comissão rejeitou o recurso, todavia admitiu a revisão da nota de redação.”, a conjunção “todavia” poderia ser substituída, sem prejuízo do sentido, por",
+  "options": [
+   "portanto.",
+   "porque.",
+   "no entanto.",
+   "nem."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. “Todavia” é conjunção coordenativa adversativa (ideia de contraste: rejeitou o recurso × admitiu a revisão), equivalente a “mas”, “porém”, “contudo”, “no entanto”, “entretanto”. A erra: “portanto” é conclusivo. B erra: “porque” é explicativo. D erra: “nem” é aditivo e negativo (= e não), o que mudaria o sentido. Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Adversativa: substituição do conectivo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ (Instituto de Aplicação Fernando Rodrigues da Silveira) — Material de Estágio V, orações coordenadas (Amanda Soares; refs. Cunha & Cintra, Othon Garcia)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/870326/2/VFMATERIAL%20EST%c3%81GIO%20V%20-%20Amanda%20Soares.docx.pdf",
+    "regra": "Orações coordenadas adversativas acrescentam ideia de contraste; conectivos: mas, porém, contudo, todavia, no entanto, entretanto. Aditivas: e, nem (= e não). Conclusivas: portanto. Explicativas: pois, porque."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-11",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Em “A Câmara ampliou o horário de atendimento do protocolo para reduzir as filas.”, a oração “para reduzir as filas” expressa",
+  "options": [
+   "causa.",
+   "finalidade.",
+   "consequência.",
+   "condição."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A oração indica o objetivo da ampliação do horário: é adverbial final, introduzida por “para” (equivale a “a fim de que as filas fossem reduzidas”). A erra: a causa explica por que algo ocorreu (porque, já que, visto que). C erra: a consecutiva exprime resultado (de modo que; tão/tanto… que). D erra: a condicional traz a condição necessária (se, caso, contanto que). Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Adverbial final (reduzida de infinitivo)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "A oração subordinada adverbial final indica a finalidade do que se declara na principal; conectivos: a fim de que, para que, para (ex.: “para garantir o controle da região”)."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-12",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que a oração destacada entre aspas expressa um fato que NÃO impede a realização do que se afirma na oração principal (ideia de concessão).",
+  "options": [
+   "“Caso o parecer seja contrário”, o projeto será arquivado.",
+   "“Quando o parecer chegou”, o projeto foi incluído na pauta.",
+   "“Conforme o parecer recomendou”, o projeto foi aprovado.",
+   "“Embora o parecer fosse contrário”, o projeto foi aprovado."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A concessiva expressa um fato que não impede o que diz a principal: o parecer contrário não impediu a aprovação (“embora”). A erra: “caso” introduz condição. B erra: “quando” indica tempo. C erra: “conforme” é conformativa, ou seja, indica acordo com o parecer, e não um obstáculo superado. Modelo: Câmara de Mariana/MG · Técnico em Segurança do Trabalho · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Concessiva × outras adverbiais",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico em Segurança do Trabalho",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Concessiva: expressa um fato que não impede o que diz a principal (embora, ainda que, apesar de, conquanto, por mais que). Condicional: se, caso, contanto que, desde que. Temporal: quando… Conformativa: como, conforme, segundo, consoante."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-13",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "No período “À medida que o prazo final se aproxima, aumenta a procura pelo setor de protocolo.”, a oração iniciada por “À medida que” classifica-se como subordinada adverbial",
+  "options": [
+   "causal.",
+   "proporcional.",
+   "temporal.",
+   "condicional."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. “À medida que” é locução conjuntiva proporcional: a procura aumenta na mesma proporção em que o prazo se aproxima. A erra pela pegadinha comum: a locução não aponta a causa do fato, mas a progressão simultânea dos dois fatos. C erra: embora haja simultaneidade, “à medida que” figura entre as conjunções proporcionais, e o sentido é de progressão na mesma proporção, não de simples marcação de tempo. D erra: não há condição (se, caso). Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Adverbial proporcional",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "A oração subordinada adverbial proporcional expressa aumento ou diminuição na mesma proporção do fato da principal; conectivos: à medida que, à proporção que, ao passo que, quanto mais, quanto menos."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-14",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Em “Conforme determina o Regimento Interno, a votação do veto será nominal.”, a oração “Conforme determina o Regimento Interno” é subordinada adverbial",
+  "options": [
+   "conformativa.",
+   "comparativa.",
+   "concessiva.",
+   "consecutiva."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A oração apresenta o fato da principal em conformidade com o que o Regimento determina: é conformativa (como, conforme, segundo, consoante). B erra: não há comparação entre dois termos (tanto quanto, mais… do que). C erra: não há obstáculo que deixe de impedir a votação (embora, ainda que). D erra: a votação nominal não é consequência do texto da oração (tão… que, de modo que). Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Adverbial conformativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "A oração subordinada adverbial conformativa apresenta um fato em conformidade com o expresso na principal; conectivos: como, conforme, segundo, consoante."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-15",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "No período “A fila para a entrega dos títulos estava tão longa que muitos candidatos desistiram.”, a oração “que muitos candidatos desistiram” exprime ideia de",
+  "options": [
+   "causa.",
+   "finalidade.",
+   "consequência.",
+   "comparação."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A estrutura “tão… que” forma a oração subordinada adverbial consecutiva: a desistência é a consequência do tamanho da fila. A erra: a causa é a fila longa, que está na principal, e não na oração destacada. B erra: os candidatos não desistiram com o objetivo de algo. D erra: a comparativa usa “tanto quanto”, “mais… (do) que”, sem a relação de resultado. Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Adverbial consecutiva",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "A oração subordinada adverbial consecutiva indica a consequência do que se declara na principal; conectivos: de modo que, de forma que, ou tal, tanto, tão, tamanho na principal seguidos de “que” na subordinada."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-16",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que a classificação da oração destacada entre aspas está INCORRETA.",
+  "options": [
+   "“Se houver quórum”, a sessão será aberta. (condicional)",
+   "Os vereadores saíram do plenário “antes que a votação terminasse”. (temporal)",
+   "“Visto que o sistema estava fora do ar”, o prazo foi prorrogado. (causal)",
+   "“Ainda que chova”, a sessão itinerante será realizada. (condicional)"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Em D, “ainda que” introduz oração concessiva: a chuva não impede a realização da sessão. Ela não é condicional, porque a sessão não depende da chuva para ocorrer. As demais classificações estão corretas: “se” é condicional (A), “antes que” é temporal (B) e “visto que” é causal (C). Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Classificação de adverbiais (INCORRETA)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Condicional: se, caso, contanto que, desde que. Temporal: quando, depois que, antes que, enquanto, até que, sempre que. Causal: porque, pois, já que, visto que, uma vez que. Concessiva: embora, ainda que, apesar de, conquanto, por mais que (fato que não impede o da principal)."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-17",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Em “Os vereadores debatiam o parecer enquanto a assessoria redigia a ata da sessão.”, a conjunção “enquanto” estabelece entre as orações relação de",
+  "options": [
+   "tempo, indicando simultaneidade entre as ações.",
+   "oposição, contrastando as duas ações.",
+   "causa, explicando por que se debatia o parecer.",
+   "finalidade, indicando o objetivo do debate."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. “Enquanto” introduz oração subordinada adverbial temporal: o debate e a redação da ata ocorrem ao mesmo tempo. B erra: as ações não se opõem, apenas coexistem. C erra: a redação da ata não é causa do debate. D erra: não há objetivo expresso (para, a fim de que). Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Adverbial temporal",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "A oração subordinada adverbial temporal indica o tempo da ação da principal; conectivos: quando, depois que, antes que, enquanto, até que, cada vez que, sempre que (ex.: “Conversava enquanto o professor explicava”)."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-18",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "No período “Já que o relator faltou à reunião, a votação do projeto foi adiada.”, a locução “Já que” pode ser substituída, mantendo-se o sentido, por",
+  "options": [
+   "Embora.",
+   "Caso.",
+   "Uma vez que.",
+   "A fim de que."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. “Já que” introduz oração subordinada adverbial causal: a falta do relator é a causa do adiamento. “Uma vez que” tem o mesmo valor (porque, visto que, já que, uma vez que). A erra: “embora” é concessivo e criaria contradição. B erra: “caso” é condicional e transformaria um fato ocorrido em hipótese. D erra: “a fim de que” é final. Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Causal: substituição do conectivo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "A oração subordinada adverbial causal indica a causa do fato da principal; conectivos: porque, pois, já que, visto que, como, uma vez que. Concessiva: embora. Condicional: caso. Final: a fim de que."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-19",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas a seguir.\nI. Em “Por mais que se esforce, o estagiário ainda confunde os prazos”, a oração “Por mais que se esforce” é subordinada adverbial concessiva.\nII. Em “O novo servidor trabalha tanto quanto os colegas mais experientes”, há oração subordinada adverbial comparativa.\nIII. Em “Estudou com afinco, de modo que conquistou a vaga”, a oração “de modo que conquistou a vaga” é subordinada adverbial final.\nIV. As orações subordinadas adverbiais desempenham, em relação à oração principal, papel equivalente ao de adjunto adverbial.\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta: “por mais que” é locução concessiva (o esforço não impede a confusão). II está correta: “tanto quanto” introduz comparativa, com o verbo subentendido (“tanto quanto os colegas trabalham”). III está incorreta: “de modo que” indica consequência (consecutiva), não finalidade. IV está correta: as orações adverbiais atuam como adjunto adverbial da principal. A, C e D erram porque incluem III ou excluem afirmativa correta. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Adverbiais (assertivas)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 23: Orações subordinadas adverbiais (base: Bechara; Azeredo)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917110/2/23%29%20Ora%c3%a7%c3%b5es%20subordinadas%20adverbiais.docx.pdf",
+    "regra": "Concessiva: embora, ainda que, por mais que. Comparativa: como, assim como, tal qual, tanto quanto. Consecutiva: de modo que, de forma que, tão… que. As adverbiais atuam como adjunto adverbial da oração principal."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-20",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "No período “A secretária entregou ao vereador os relatórios que a comissão aprovou ontem.”, o pronome relativo “que” retoma o termo",
+  "options": [
+   "“A secretária”.",
+   "“ao vereador”.",
+   "“a comissão”.",
+   "“os relatórios”."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O pronome relativo liga a oração adjetiva ao seu referente (antecedente), que aqui é “os relatórios”: a comissão aprovou os relatórios. A e B erram: a secretária e o vereador não são o que foi aprovado. C erra: “a comissão” é o sujeito da própria oração adjetiva (quem aprovou), não o antecedente do relativo. Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Antecedente do pronome relativo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 22: Oração subordinada adjetiva",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/742302/2/22%29%20ora%c3%a7%c3%a3o%20subordinada%20adjetiva.pdf",
+    "regra": "O pronome relativo introduz a oração subordinada adjetiva e a liga ao seu referente (antecedente), retomando-o."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-21",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que apresenta oração subordinada adjetiva explicativa.",
+  "options": [
+   "Os processos que chegaram ontem ao protocolo serão analisados primeiro.",
+   "A Constituição Federal, que é a lei maior do país, exige concurso público.",
+   "O servidor que perdeu o prazo do recurso apresentou justificativa ao chefe.",
+   "Os candidatos que faltaram à prova objetiva foram eliminados do concurso."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A adjetiva explicativa acrescenta uma informação sobre o referente, sem restringi-lo, e vem entre vírgulas: em B, “que é a lei maior do país” apenas comenta “A Constituição Federal”, que já é um referente único. Em A, C e D, as orações vêm sem vírgulas e limitam o significado do referente (só os processos que chegaram ontem, só o servidor que perdeu o prazo, só os candidatos que faltaram): são restritivas. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Adjetiva explicativa (vírgulas)",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 22: Oração subordinada adjetiva",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/742302/2/22%29%20ora%c3%a7%c3%a3o%20subordinada%20adjetiva.pdf",
+    "regra": "As adjetivas restritivas limitam o significado do seu referente; as explicativas adicionam uma informação sobre ele e vêm entre vírgulas."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-22",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Em “O vereador cujo projeto foi aprovado concedeu entrevista à imprensa.”, o pronome relativo “cujo” estabelece entre “vereador” e “projeto” relação de",
+  "options": [
+   "posse.",
+   "lugar.",
+   "tempo.",
+   "causa."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. “Cujo” é pronome relativo que indica posse: o projeto pertence ao vereador (= o projeto do vereador). B erra: o relativo de lugar é “onde”. C e D erram: “cujo” não exprime tempo nem causa. Modelo: Câmara Municipal de Belo Horizonte/MG · Publicitário · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Pronome relativo “cujo”",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Publicitário",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108324/instituto-consulplan-2024-camara-de-belo-horizonte-mg-publicitario-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 22: Oração subordinada adjetiva",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/742302/2/22%29%20ora%c3%a7%c3%a3o%20subordinada%20adjetiva.pdf",
+    "regra": "O pronome relativo “cujo” indica posse entre o antecedente e o termo seguinte; “onde” só se emprega para lugar."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-23",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa em que o pronome relativo “onde” foi empregado de forma INADEQUADA, segundo a norma-padrão.",
+  "options": [
+   "A sala onde ocorrem as sessões foi reformada.",
+   "A cidade onde a servidora nasceu fica no interior de Goiás.",
+   "A reunião onde se discutiu o orçamento durou três horas.",
+   "O prédio onde funciona o arquivo municipal é antigo."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. “Onde” só se emprega com antecedente que indica lugar físico. “Reunião” é um evento, não um lugar; o adequado é “A reunião em que (na qual) se discutiu o orçamento…”. Em A (sala), B (cidade) e D (prédio), o antecedente é lugar, e o uso de “onde” está correto. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Pronome relativo “onde” (inadequado)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 22: Oração subordinada adjetiva",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/742302/2/22%29%20ora%c3%a7%c3%a3o%20subordinada%20adjetiva.pdf",
+    "regra": "O pronome relativo “onde” deve ser usado apenas para indicar lugar."
+   }
+  ]
+ },
+ {
+  "id": "portugues07-24",
+  "materiaRef": "mmat_33",
+  "topicoRef": "ttop_372",
+  "tipo": "abcd",
+  "text": "Considere o período: “Os projetos que tramitam em regime de urgência têm prioridade na pauta.”\nI. O “que” é pronome relativo e retoma “Os projetos”.\nII. A oração “que tramitam em regime de urgência” é subordinada adjetiva restritiva.\nIII. A oração adjetiva exerce, em relação ao seu referente, papel equivalente ao de adjunto adnominal.\nIV. Por ser restritiva, a oração adjetiva deveria vir isolada por vírgulas.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "II e IV, apenas.",
+   "I, II e IV, apenas.",
+   "I, II e III, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I está correta: o relativo “que” retoma o antecedente “Os projetos”. II está correta: a oração limita o significado do referente (só os projetos em urgência têm prioridade), por isso é restritiva. III está correta: a oração adjetiva funciona como adjunto adnominal do termo a que se refere. IV está incorreta: quem vem entre vírgulas é a explicativa, e a restritiva dispensa as vírgulas. Por isso A, B e C erram. Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Adjetiva restritiva: análise (assertivas)",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "eduCAPES (CAPES/MEC) · CAp-UERJ — Apostila 22: Oração subordinada adjetiva",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/742302/2/22%29%20ora%c3%a7%c3%a3o%20subordinada%20adjetiva.pdf",
+    "regra": "O pronome relativo liga a oração adjetiva ao referente; a adjetiva funciona como adjunto adnominal; a restritiva limita o significado do referente, e a explicativa adiciona informação e vem entre vírgulas."
+   }
+  ]
+ }
+]
