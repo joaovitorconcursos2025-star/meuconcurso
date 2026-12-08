@@ -1,0 +1,95 @@
+[
+ {
+  "materia": "Raciocínio Lógico Matemático",
+  "materiaRef": "mmat_34",
+  "slug": "rlm",
+  "pacote_materia": "raciocinio-logico",
+  "grupo": 1,
+  "item_edital": "\"Funções de 1º e 2° grau.\" (Quadros II e III)",
+  "cargos": "ambos",
+  "topicoRef": "ttop_391",
+  "topico_nome_exato": "Funções de 1º e 2º grau",
+  "questoes_no_app": 2,
+  "subtopicoRef": null,
+  "arquivo_banca": "equipe/banca/rlm-funcoes.md",
+  "arquivo_banca_existe": false,
+  "tipo_base": "conta",
+  "fontes": [
+   "equipe/banca/rlm-funcoes.md (CRIAR — Analista A1)",
+   "Conta: base {\"tipo\":\"conta\",\"expr\":...} em TODAS; o número da conta tem de ser o primeiro número da alternativa correta e de nenhuma errada. Para perguntas de classificação (crescente/decrescente, concavidade), transformar em pergunta numérica (valor de f(x), raiz, vértice, valor máximo/mínimo, coeficiente, ponto de corte, soma/produto das raízes)."
+  ],
+  "formato": "4 alternativas (A a D), uma única correta; 24 questões (mínimo 20 aprovadas); gabarito 6/6/6/6 (nenhuma letra > 7, sem ciclo); mistura de formatos como na banca (diretas, INCORRETA/EXCETO ~1/5, assertivas I–IV ~1/4, casos práticos); banca \"Inédita · gêmea de prova Consulplan\", ano \"2026\", nivel; modelo {orgao,cargo,ano,url} de prova Consulplan registrada no arquivo de banca (só caderno identificado: nada de Estude Grátis/órgão não informado); explanation com a regra, por que cada distrator erra e no fim \"Modelo: <órgão> · <cargo> · <ano> — <link>\"; ids \"<slug>08-01\" … \"<slug>08-24\"; pacote cristalina-<materia>-20261208, sem plano, materiaRef/topicoRef existentes, modelo/base/ausentes fora do pacote. nivel \"medio\". Distribuir: 1º grau — lei de formação a partir de dois pontos/tabela, valor de f(x), raiz, coeficiente angular e linear, caso prático (custo fixo + variável, tarifa de táxi, salário com comissão, ponto de equilíbrio receita = custo) (~11); 2º grau — raízes, vértice (xv, yv), valor máximo/mínimo em caso prático (lucro, área, altura de projétil), ponto de corte no eixo y, soma e produto das raízes, sinal/intervalos (~13). Pegadinha da banca: confundir xv com yv (pede o lucro máximo, não a quantidade), sinal de a.",
+  "criterio_aceite": "Mínimo 20 aprovadas (de 24); 0 reprovadas no confere_esteira.py; revisor às cegas confirma 100% dos gabaritos (duas defensáveis = sai); toda questão cabe no item_edital literal; topicoRef/subtopicoRef exatamente os indicados; não repete questão nem ideia já existente no tópico; modelo com link de prova Consulplan real (sem gabarito oficial conferido = só formato, e a explanation não cita \"gabarito oficial\"); base regra: a URL tem de conter de fato a regra citada (URL que não traz a regra = base fraca = veto); JSON válido, checa_scripts OK, aplicarPacote 2x sem duplicar, 0 tópicos novos. Questão de juízo/opinião sai. Conferir que a conta da base dá o primeiro número da correta e de nenhuma errada; dados suficientes e resposta única.",
+  "observacoes": "Menor contagem da matéria (empate em 2 com Trigonometria, Geometria analítica e Polinômios; nenhum tem arquivo de banca; escolhido por ser o mais cobrado em provas de nível médio). Sem relatório novo do mentor. Não repetir as 2 existentes (lucro −x²+40x−300; f(x)=−3x+9)."
+ },
+ {
+  "materia": "Informática Básica",
+  "materiaRef": "mmat_35",
+  "slug": "informatica",
+  "pacote_materia": "informatica",
+  "grupo": 1,
+  "item_edital": "\"Redes sociais.\" (Quadros II e III, Informática Básica)",
+  "cargos": "ambos",
+  "topicoRef": "ttop_400",
+  "topico_nome_exato": "Redes sociais",
+  "questoes_no_app": 3,
+  "subtopicoRef": null,
+  "arquivo_banca": "equipe/banca/informatica-redes-sociais.md",
+  "arquivo_banca_existe": false,
+  "tipo_base": "regra",
+  "fontes": [
+   "equipe/banca/informatica-redes-sociais.md (CRIAR — Analista A1)",
+   "Cartilha de Segurança para Internet do cert.br — fascículo 'Redes Sociais' e capítulo/livro (cartilha.cert.br), glossário; páginas oficiais gov.br sobre uso de redes sociais (ex.: orientações da Secom/governo para perfis institucionais), se a busca trouxer; central de ajuda oficial da própria plataforma (help.instagram.com, pt-br.facebook.com/help, faq.whatsapp.com, linkedin.com/help, support.google.com/youtube) só para conceito/recurso que ela descreva literalmente. Nada de cursinho nem blog."
+  ],
+  "formato": "4 alternativas (A a D), uma única correta; 24 questões (mínimo 20 aprovadas); gabarito 6/6/6/6 (nenhuma letra > 7, sem ciclo); mistura de formatos como na banca (diretas, INCORRETA/EXCETO ~1/5, assertivas I–IV ~1/4, casos práticos); banca \"Inédita · gêmea de prova Consulplan\", ano \"2026\", nivel; modelo {orgao,cargo,ano,url} de prova Consulplan registrada no arquivo de banca (só caderno identificado: nada de Estude Grátis/órgão não informado); explanation com a regra, por que cada distrator erra e no fim \"Modelo: <órgão> · <cargo> · <ano> — <link>\"; ids \"<slug>08-01\" … \"<slug>08-24\"; pacote cristalina-<materia>-20261208, sem plano, materiaRef/topicoRef existentes, modelo/base/ausentes fora do pacote. nivel \"medio\". Distribuir: conceitos (perfil × página, feed, seguidores, hashtag, menção, stories, compartilhar, mensagem direta, perfil público × privado) (~8); finalidade de cada rede (LinkedIn profissional, YouTube vídeo, WhatsApp/Telegram mensageiros) (~4); riscos e cuidados descritos na Cartilha do cert.br (privacidade, configurações de privacidade, perfil falso, golpes por mensagem, vazamento, localização, verificação em duas etapas, pensar antes de publicar, direitos de imagem de terceiros) (~12). Recurso de plataforma só se a página oficial o descrever; nada de detalhes que mudam com frequência (limite de caracteres, duração de vídeo).",
+  "criterio_aceite": "Mínimo 20 aprovadas (de 24); 0 reprovadas no confere_esteira.py; revisor às cegas confirma 100% dos gabaritos (duas defensáveis = sai); toda questão cabe no item_edital literal; topicoRef/subtopicoRef exatamente os indicados; não repete questão nem ideia já existente no tópico; modelo com link de prova Consulplan real (sem gabarito oficial conferido = só formato, e a explanation não cita \"gabarito oficial\"); base regra: a URL tem de conter de fato a regra citada (URL que não traz a regra = base fraca = veto); JSON válido, checa_scripts OK, aplicarPacote 2x sem duplicar, 0 tópicos novos. Questão de juízo/opinião sai. Questão que dependa de recurso que a página oficial não descreve = veto.",
+  "observacoes": "Menor contagem da matéria (empate em 3 com Sítios de busca; escolhido por ter fonte oficial forte, a Cartilha do cert.br). Não repetir as 3 existentes (hashtag; link de 'atualização cadastral' por mensagem; LinkedIn como rede profissional). Segurança pura (malware, antivírus) é outro item (ttop_402): só entra o risco ligado ao uso de rede social."
+ },
+ {
+  "materia": "Direito Administrativo e Constitucional",
+  "materiaRef": "mmat_36",
+  "slug": "direito",
+  "pacote_materia": "direito",
+  "grupo": 2,
+  "item_edital": "\"Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018).\" (Quadros II e III, Conhecimentos de Direito Administrativo e Constitucional)",
+  "cargos": "ambos",
+  "topicoRef": "ttop_415",
+  "topico_nome_exato": "LGPD (Lei 13.709/2018)",
+  "questoes_no_app": 3,
+  "subtopicoRef": null,
+  "arquivo_banca": "equipe/banca/direito-lgpd.md",
+  "arquivo_banca_existe": false,
+  "tipo_base": "lei",
+  "fontes": [
+   "equipe/banca/direito-lgpd.md (CRIAR — Analista A2)",
+   "Lei 13.709/2018 no Planalto (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm): o Elaborador CRIA equipe/fontes/federal/l13709.txt seguindo brief-lei-federal.md, com os arts. 1º a 7º, 11, 14, 15, 16, 17, 18, 23, 26, 37, 41, 46, 48, 52 e 55-J (redação vigente, com as alterações da Lei 13.853/2019 e posteriores; segunda leitura). Id da lei na base: \"l13709\"."
+  ],
+  "formato": "4 alternativas (A a D), uma única correta; 24 questões (mínimo 20 aprovadas); gabarito 6/6/6/6 (nenhuma letra > 7, sem ciclo); mistura de formatos como na banca (diretas, INCORRETA/EXCETO ~1/5, assertivas I–IV ~1/4, casos práticos); banca \"Inédita · gêmea de prova Consulplan\", ano \"2026\", nivel; modelo {orgao,cargo,ano,url} de prova Consulplan registrada no arquivo de banca (só caderno identificado: nada de Estude Grátis/órgão não informado); explanation com a regra, por que cada distrator erra e no fim \"Modelo: <órgão> · <cargo> · <ano> — <link>\"; ids \"<slug>08-01\" … \"<slug>08-24\"; pacote cristalina-<materia>-20261208, sem plano, materiaRef/topicoRef existentes, modelo/base/ausentes fora do pacote. nivel \"medio\". Distribuir: objetivo, aplicação e exceções (arts. 1º, 3º, 4º) (~3); fundamentos e princípios (arts. 2º e 6º — finalidade, adequação, necessidade, livre acesso, qualidade, transparência, segurança, prevenção, não discriminação, responsabilização) (~5); conceitos do art. 5º (dado pessoal, sensível, anonimizado, titular, controlador, operador, encarregado, tratamento, consentimento) (~5); bases legais (art. 7º) e dado sensível (art. 11) (~3); crianças e adolescentes (art. 14), término do tratamento (15-16) e direitos do titular (17-18) (~4); poder público (arts. 23 e 26), encarregado (41), segurança (46) e comunicação de incidente (48), sanções (52) e ANPD (55-J) (~4).",
+  "criterio_aceite": "Mínimo 20 aprovadas (de 24); 0 reprovadas no confere_esteira.py; revisor às cegas confirma 100% dos gabaritos (duas defensáveis = sai); toda questão cabe no item_edital literal; topicoRef/subtopicoRef exatamente os indicados; não repete questão nem ideia já existente no tópico; modelo com link de prova Consulplan real (sem gabarito oficial conferido = só formato, e a explanation não cita \"gabarito oficial\"); base regra: a URL tem de conter de fato a regra citada (URL que não traz a regra = base fraca = veto); JSON válido, checa_scripts OK, aplicarPacote 2x sem duplicar, 0 tópicos novos. Questão de juízo/opinião sai. Lei: trecho literal presente no artigo de l13709.txt; ausentes para distrator que troca número/órgão.",
+  "observacoes": "Menor contagem da matéria (3). Não repetir as 3 existentes (dado sensível; definição de controlador; bases legais/consentimento)."
+ },
+ {
+  "materia": "Conhecimentos do Cargo · Analista de RH",
+  "materiaRef": "mmat_38",
+  "slug": "rh",
+  "pacote_materia": "rh",
+  "grupo": 3,
+  "item_edital": "\"4. Psicodinâmica do trabalho e prevenção de saúde do trabalhador. Atuação dos profissionais de recursos humanos junto às equipes multidisciplinares e interdisciplinares voltadas para a saúde do trabalhador dentro e fora do mundo do trabalho.\" (Quadro III)",
+  "cargos": "só Analista de RH",
+  "topicoRef": "ttop_422",
+  "topico_nome_exato": "4 · Saúde do trabalhador",
+  "questoes_no_app": 9,
+  "subtopicoRef": "ssub_top_422_1 (Psicodinâmica do trabalho, 4) · ssub_top_422_2 (Prevenção de saúde do trabalhador, 3) · ssub_top_422_3 (RH em equipes multi e interdisciplinares de saúde do trabalhador, 2)",
+  "arquivo_banca": "equipe/banca/rh-mapa-itens.md (seção Item 4)",
+  "arquivo_banca_existe": true,
+  "tipo_base": "regra (e lei federal quando for lei/decreto)",
+  "fontes": [
+   "equipe/banca/rh-mapa-itens.md (Item 4: ARA 55/59 QVT e estresse, caso; COT 38 NRs, assertivas, gabarito D) — NÃO pesquisar de novo",
+   "Lei 8.080/1990, art. 6º, § 3º (saúde do trabalhador) e Decreto 6.833/2009 (SIASS/PASS: equipes multiprofissionais, vigilância e promoção) no Planalto: se usar como base lei, o Elaborador cria equipe/fontes/federal/l8080.txt e/ou d6833.txt seguindo brief-lei-federal.md",
+   "Normas Regulamentadoras oficiais do MTE (gov.br/trabalho-e-emprego): NR-1 (GRO/PGR), NR-4 (SESMT, equipe), NR-5 (CIPA), NR-7 (PCMSO), NR-17 (ergonomia); Portaria GM/MS 1.823/2012 (Política Nacional de Saúde do Trabalhador e da Trabalhadora); Política de Atenção à Saúde do Servidor (gov.br/servidor, SIASS); materiais da Enap ou da Fiocruz; artigos de revistas de universidades públicas/SciELO (ex.: Revista Psicologia: Ciência e Profissão, Cadernos de Psicologia Social do Trabalho/USP) que EXPONHAM Dejours (trabalho prescrito × real, prazer e sofrimento, estratégias defensivas, reconhecimento, mobilização subjetiva). Nada de cursinho."
+  ],
+  "formato": "4 alternativas (A a D), uma única correta; 24 questões (mínimo 20 aprovadas); gabarito 6/6/6/6 (nenhuma letra > 7, sem ciclo); mistura de formatos como na banca (diretas, INCORRETA/EXCETO ~1/5, assertivas I–IV ~1/4, casos práticos); banca \"Inédita · gêmea de prova Consulplan\", ano \"2026\", nivel; modelo {orgao,cargo,ano,url} de prova Consulplan registrada no arquivo de banca (só caderno identificado: nada de Estude Grátis/órgão não informado); explanation com a regra, por que cada distrator erra e no fim \"Modelo: <órgão> · <cargo> · <ano> — <link>\"; ids \"<slug>08-01\" … \"<slug>08-24\"; pacote cristalina-<materia>-20261208, sem plano, materiaRef/topicoRef existentes, modelo/base/ausentes fora do pacote. nivel \"superior\". Distribuir: ssub_top_422_1 Psicodinâmica (Dejours: prescrito × real, sofrimento criativo × patogênico, estratégias defensivas individuais e coletivas, reconhecimento — julgamento de utilidade e de beleza —, cooperação, espaço público de discussão) (~8); ssub_top_422_2 Prevenção (níveis de prevenção, PCMSO/NR-7, PGR/NR-1, ergonomia NR-17, CIPA NR-5, QVT/Walton só se a fonte trouxer, estresse e burnout, absenteísmo × presenteísmo, exames periódicos, Lei 8.080 art. 6º § 3º, PNSTT) (~9); ssub_top_422_3 Equipes multi/interdisciplinares (multi × inter × transdisciplinar, SESMT/NR-4 composição, SIASS/PASS — vigilância, promoção, perícia, assistência —, papel do RH no retorno ao trabalho e na reabilitação) (~7). Casos práticos de servidor como na banca.",
+  "criterio_aceite": "Mínimo 20 aprovadas (de 24); 0 reprovadas no confere_esteira.py; revisor às cegas confirma 100% dos gabaritos (duas defensáveis = sai); toda questão cabe no item_edital literal; topicoRef/subtopicoRef exatamente os indicados; não repete questão nem ideia já existente no tópico; modelo com link de prova Consulplan real (sem gabarito oficial conferido = só formato, e a explanation não cita \"gabarito oficial\"); base regra: a URL tem de conter de fato a regra citada (URL que não traz a regra = base fraca = veto); JSON válido, checa_scripts OK, aplicarPacote 2x sem duplicar, 0 tópicos novos. Questão de juízo/opinião sai.",
+  "observacoes": "RH: item 4 e item 5 empatados com 9; ambos usam rh-mapa-itens.md; escolhido o item 4 por ter fontes oficiais fortes (Lei 8.080, Decreto 6.833, NRs, PNSTT). Item 5 fica para a próxima noite. Não repetir as 9 existentes (Dejours prescrito×real, reconhecimento, estratégias coletivas, objeto; exames periódicos, Walton EXCETO, presenteísmo; equipe médico/psicólogo/AS; retorno de afastamento psíquico). Gabarito pela regra escrita, nunca por juízo."
+ }
+]
