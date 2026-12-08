@@ -1,0 +1,34 @@
+{
+ "aprovadas": [
+  "rh08-01",
+  "rh08-02",
+  "rh08-03",
+  "rh08-04",
+  "rh08-05",
+  "rh08-06",
+  "rh08-07",
+  "rh08-08",
+  "rh08-09",
+  "rh08-10",
+  "rh08-11",
+  "rh08-12",
+  "rh08-13",
+  "rh08-14",
+  "rh08-15",
+  "rh08-16",
+  "rh08-17",
+  "rh08-18",
+  "rh08-19",
+  "rh08-20",
+  "rh08-21",
+  "rh08-22",
+  "rh08-23",
+  "rh08-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rh08-14": "Base aponta NR-05 na redação da Portaria MTP 422/2021 (nome antigo 'Comissão Interna de Prevenção de Acidentes'). A Lei 14.457/2022 e a Portaria MTP 4.219/2022 mudaram o nome para '... e de Assédio' e acrescentaram atribuições sobre assédio, sem alterar os itens 5.4.4–5.4.6 usados. Enunciado já usa o nome vigente; sugerido anotar na fonte que a regra segue igual na redação vigente.",
+  "rh08-15": "Mesma observação de rh08-14 (item 5.4.12 inalterado; também ADCT art. 10, II, a).",
+  "rh08-09": "Fonte é cópia USP da NR-07 (Portaria SEPRT 6.734/2020, com atualizações de 2022); texto do item 7.5.9 confere."
+ }
+}

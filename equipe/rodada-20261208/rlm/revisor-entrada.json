@@ -1,0 +1,242 @@
+[
+ {
+  "id": "rlm08-01",
+  "text": "Um serviço de entregas cobra uma taxa fixa de R$ 12,00 por pedido, mais R$ 2,50 por quilômetro percorrido, de modo que o valor cobrado é uma função afim da distância. Para uma entrega a 14 km do ponto de partida, o valor cobrado será de",
+  "options": [
+   "R$ 12,00.",
+   "R$ 14,50.",
+   "R$ 35,00.",
+   "R$ 47,00."
+  ]
+ },
+ {
+  "id": "rlm08-02",
+  "text": "Um estacionamento cobra R$ 6,00 na entrada e mais R$ 4,00 a cada período completo de 30 minutos de permanência. Um motorista deixou o carro no local por exatamente 3 horas. Ele pagou",
+  "options": [
+   "R$ 10,00.",
+   "R$ 18,00.",
+   "R$ 24,00.",
+   "R$ 30,00."
+  ]
+ },
+ {
+  "id": "rlm08-03",
+  "text": "Em certa cidade, a tarifa de táxi é composta por uma bandeirada de R$ 5,50 mais R$ 3,20 por quilômetro rodado. Uma corrida de 12,5 km custa",
+  "options": [
+   "R$ 8,70.",
+   "R$ 40,00.",
+   "R$ 43,90.",
+   "R$ 45,50."
+  ]
+ },
+ {
+  "id": "rlm08-04",
+  "text": "Uma locadora cobra, pelo aluguel diário de um carro, R$ 90,00 fixos mais R$ 0,80 por quilômetro rodado. Um cliente alugou o carro por um dia e pagou R$ 218,00. Quantos quilômetros ele rodou?",
+  "options": [
+   "102,4 km.",
+   "160 km.",
+   "272,5 km.",
+   "385 km."
+  ]
+ },
+ {
+  "id": "rlm08-05",
+  "text": "Um vendedor recebe salário mensal composto de R$ 1.800,00 fixos mais comissão de 4% sobre o total que vende no mês. Para que o salário de um mês seja de R$ 3.000,00, o total de vendas nesse mês deverá ser de",
+  "options": [
+   "R$ 30.000,00.",
+   "R$ 45.000,00.",
+   "R$ 75.000,00.",
+   "R$ 120.000,00."
+  ]
+ },
+ {
+  "id": "rlm08-06",
+  "text": "Uma pequena fábrica de bolsas tem custo fixo mensal de R$ 4.800,00 e gasta R$ 8,00 de material em cada bolsa produzida. Cada bolsa é vendida por R$ 24,00 e toda a produção é vendida. A quantidade de bolsas no mês para a qual a receita é igual ao custo total é",
+  "options": [
+   "16.",
+   "150.",
+   "200.",
+   "300."
+  ]
+ },
+ {
+  "id": "rlm08-07",
+  "text": "Uma função afim f satisfaz f(2) = 11 e f(5) = 20. O valor de f(12) é",
+  "options": [
+   "36.",
+   "41.",
+   "47.",
+   "63."
+  ]
+ },
+ {
+  "id": "rlm08-08",
+  "text": "Uma função afim y = f(x) assume os seguintes valores: para x = 2, y = 7; para x = 6, y = 17; para x = 10, y = 27. O coeficiente angular de f é",
+  "options": [
+   "0,4.",
+   "2.",
+   "2,5.",
+   "3,5."
+  ]
+ },
+ {
+  "id": "rlm08-09",
+  "text": "O valor contábil de uma máquina, em reais, t anos após a compra, é dado por V(t) = 48.000 − 6.000t, até se anular. Considere as afirmativas: I. Na data da compra, a máquina valia R$ 48.000,00. II. A máquina perde R$ 6.000,00 de valor a cada ano. III. Cinco anos após a compra, a máquina vale R$ 18.000,00. IV. O valor da máquina se anula seis anos após a compra. Quantas dessas afirmativas são FALSAS?",
+  "options": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ]
+ },
+ {
+  "id": "rlm08-10",
+  "text": "Duas operadoras oferecem planos de telefonia. Na operadora X, paga-se R$ 40,00 fixos por mês mais R$ 0,25 por minuto; na operadora Y, R$ 70,00 fixos por mês mais R$ 0,10 por minuto. O consumo mensal, em minutos, para o qual os dois planos têm o mesmo custo é",
+  "options": [
+   "200.",
+   "280.",
+   "300.",
+   "440."
+  ]
+ },
+ {
+  "id": "rlm08-11",
+  "text": "Sobre a função f(x) = −4x + 12, com x real, considere as afirmativas: I. f é decrescente. II. A raiz de f é x = 3. III. O gráfico de f corta o eixo y no ponto (0, −4). IV. f(5) = −8. Quantas dessas afirmativas estão corretas?",
+  "options": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ]
+ },
+ {
+  "id": "rlm08-12",
+  "text": "A função f(x) = x² − 9x + 14 se anula para dois valores reais de x. O maior desses valores é",
+  "options": [
+   "2.",
+   "7.",
+   "9.",
+   "14."
+  ]
+ },
+ {
+  "id": "rlm08-13",
+  "text": "Um terreno retangular tem área de 160 m², e seu comprimento excede a largura em 6 m. A largura desse terreno mede",
+  "options": [
+   "10 m.",
+   "12,6 m.",
+   "16 m.",
+   "26 m."
+  ]
+ },
+ {
+  "id": "rlm08-14",
+  "text": "A função f(x) = 2x² − 14x + 9 tem discriminante positivo e, portanto, dois zeros reais. A soma desses zeros é",
+  "options": [
+   "-7.",
+   "4,5.",
+   "7.",
+   "14."
+  ]
+ },
+ {
+  "id": "rlm08-15",
+  "text": "Considere a função f(x) = 4x² − 20x + 9 e as afirmativas: I. A soma das raízes de f é 5. II. O produto das raízes de f é −9/4. III. As raízes de f são 0,5 e 4,5. IV. O gráfico de f é uma parábola com concavidade voltada para cima. Quantas dessas afirmativas estão corretas?",
+  "options": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ]
+ },
+ {
+  "id": "rlm08-16",
+  "text": "O vértice da parábola que representa a função f(x) = x² − 10x + 21 tem abscissa igual a",
+  "options": [
+   "-5.",
+   "-4.",
+   "5.",
+   "10."
+  ]
+ },
+ {
+  "id": "rlm08-17",
+  "text": "O valor mínimo assumido pela função f(x) = x² − 12x + 40, com x real, é",
+  "options": [
+   "4.",
+   "6.",
+   "40.",
+   "148."
+  ]
+ },
+ {
+  "id": "rlm08-18",
+  "text": "O lucro mensal L, em reais, de uma confeitaria com a venda de q tortas é dado por L(q) = −q² + 60q − 500. O lucro máximo que a confeitaria pode obter no mês é de",
+  "options": [
+   "R$ 30,00.",
+   "R$ 400,00.",
+   "R$ 900,00.",
+   "R$ 1.400,00."
+  ]
+ },
+ {
+  "id": "rlm08-19",
+  "text": "Uma lanchonete estima que, cobrando p reais por lanche, vende (200 − 4p) lanches por dia, de modo que a receita diária é R(p) = p·(200 − 4p). O preço que maximiza a receita diária é",
+  "options": [
+   "R$ 25,00.",
+   "R$ 50,00.",
+   "R$ 100,00.",
+   "R$ 2.500,00."
+  ]
+ },
+ {
+  "id": "rlm08-20",
+  "text": "Com 120 m de tela, um sitiante vai cercar um galinheiro retangular aproveitando um muro já existente como um dos lados; a tela será usada apenas nos outros três lados. A maior área que ele consegue cercar é",
+  "options": [
+   "900 m².",
+   "1.600 m².",
+   "1.800 m².",
+   "3.600 m²."
+  ]
+ },
+ {
+  "id": "rlm08-21",
+  "text": "Uma bola é lançada verticalmente para cima, e sua altura h, em metros, t segundos após o lançamento, é dada por h(t) = −5t² + 40t. A altura máxima atingida pela bola é",
+  "options": [
+   "4 m.",
+   "8 m.",
+   "40 m.",
+   "80 m."
+  ]
+ },
+ {
+  "id": "rlm08-22",
+  "text": "O custo C, em reais, para produzir x unidades de uma peça é dado por C(x) = 2x² − 16x + 50. O gráfico de C intercepta o eixo das ordenadas (eixo vertical) no ponto cuja ordenada é",
+  "options": [
+   "4.",
+   "18.",
+   "36.",
+   "50."
+  ]
+ },
+ {
+  "id": "rlm08-23",
+  "text": "Quantos números inteiros x tornam negativo o valor de f(x) = x² − 8x + 12?",
+  "options": [
+   "2.",
+   "3.",
+   "4.",
+   "5."
+  ]
+ },
+ {
+  "id": "rlm08-24",
+  "text": "Considere a função f(x) = −x² + 4x + 5 e as afirmativas: I. O gráfico de f tem concavidade voltada para baixo. II. As raízes de f são 1 e −5. III. O valor máximo de f é 9. IV. O gráfico de f corta o eixo y no ponto (0, −5). Quantas dessas afirmativas são FALSAS?",
+  "options": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ]
+ }
+]

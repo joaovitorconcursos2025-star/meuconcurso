@@ -1,0 +1,1105 @@
+[
+ {
+  "id": "direito08-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "De acordo com o art. 1º da Lei nº 13.709/2018 (LGPD), a lei dispõe sobre o tratamento de dados pessoais",
+  "options": [
+   "apenas nos meios digitais, quando realizado por pessoa jurídica de direito privado.",
+   "inclusive nos meios digitais, por pessoa natural ou por pessoa jurídica de direito público ou privado.",
+   "somente em arquivos físicos, quando realizado por pessoa jurídica de direito público.",
+   "inclusive nos meios digitais, desde que realizado exclusivamente por pessoa jurídica."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 1º diz que a lei dispõe sobre o tratamento de dados pessoais, \"inclusive nos meios digitais, por pessoa natural ou por pessoa jurídica de direito público ou privado\". A erra ao limitar aos meios digitais e ao setor privado. C erra ao restringir a arquivos físicos e ao setor público. D erra ao excluir a pessoa natural, que a lei inclui expressamente. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 1º",
+    "trecho": "inclusive nos meios digitais, por pessoa natural ou por pessoa jurídica de direito público ou privado"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 1º",
+    "termo": "apenas"
+   },
+   {
+    "lei": "l13709",
+    "artigo": "Art. 1º",
+    "termo": "exclusivamente"
+   }
+  ]
+ },
+ {
+  "id": "direito08-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Uma empresa sediada em outro país presta serviço de recepção eletrônica a um órgão de Cristalina-GO: os dados pessoais dos visitantes são coletados no prédio, em Cristalina, e armazenados em servidor localizado no exterior. À luz do art. 3º da LGPD, é correto afirmar que",
+  "options": [
+   "a LGPD não se aplica, porque os dados ficam armazenados em servidor situado fora do Brasil.",
+   "a LGPD só se aplicaria se a empresa contratada tivesse sede no território nacional.",
+   "a LGPD não se aplica, porque o tratamento feito para órgão público é regido só pela Lei de Acesso à Informação.",
+   "a LGPD se aplica, pois os dados foram coletados no território nacional, independentemente do país onde estejam localizados."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 3º aplica a LGPD a qualquer operação de tratamento \"independentemente do meio, do país de sua sede ou do país onde estejam localizados os dados\", desde que, entre outras hipóteses, os dados tenham sido coletados no território nacional (inciso III); e o § 1º considera coletados no Brasil os dados cujo titular nele se encontre no momento da coleta. A erra: a localização do servidor é irrelevante. B erra: o país da sede também é irrelevante. C erra: o art. 1º, parágrafo único, e o art. 23 sujeitam o poder público à LGPD. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 3º",
+    "trecho": "independentemente do meio, do país de sua sede ou do país onde estejam localizados os dados"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 3º",
+    "trecho": "os dados pessoais objeto do tratamento tenham sido coletados no território nacional"
+   }
+  ]
+ },
+ {
+  "id": "direito08-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "O art. 4º da LGPD enumera situações em que a lei não se aplica ao tratamento de dados pessoais. São hipóteses previstas nesse artigo, EXCETO o tratamento realizado",
+  "options": [
+   "por microempresa, com o fim de divulgar seus produtos aos clientes cadastrados.",
+   "por pessoa natural para fins exclusivamente particulares e não econômicos.",
+   "para fins exclusivamente jornalísticos e artísticos.",
+   "para fins exclusivos de defesa nacional."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 4º afasta a LGPD do tratamento realizado por pessoa natural para fins exclusivamente particulares e não econômicos (I), para fins exclusivamente jornalístico e artísticos ou acadêmicos (II) e para fins exclusivos de segurança pública, defesa nacional, segurança do Estado ou investigação e repressão de infrações penais (III), além dos dados do inciso IV. O porte da empresa não é exceção: o tratamento com finalidade comercial por microempresa está sujeito à lei. B, C e D reproduzem os incisos I, II, a, e III, b. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 4º",
+    "trecho": "realizado por pessoa natural para fins exclusivamente particulares e não econômicos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 4º",
+    "trecho": "b) defesa nacional;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 4º",
+    "termo": "microempresa"
+   }
+  ]
+ },
+ {
+  "id": "direito08-04",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "O art. 2º da LGPD indica os fundamentos da disciplina da proteção de dados pessoais. Constitui um desses fundamentos",
+  "options": [
+   "a adequação.",
+   "a necessidade.",
+   "a autodeterminação informativa.",
+   "a qualidade dos dados."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 2º lista como fundamentos o respeito à privacidade, a autodeterminação informativa, a liberdade de expressão, de informação, de comunicação e de opinião, a inviolabilidade da intimidade, da honra e da imagem, o desenvolvimento econômico e tecnológico e a inovação, a livre iniciativa, a livre concorrência e a defesa do consumidor, e os direitos humanos. Adequação, necessidade e qualidade dos dados (A, B e D) são princípios do art. 6º, não fundamentos do art. 2º. Modelo: Câmara de Mariana/MG · Técnico de Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico de Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 2º",
+    "trecho": "II - a autodeterminação informativa;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 6º",
+    "trecho": "II - adequação:"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 2º",
+    "termo": "adequação"
+   },
+   {
+    "lei": "l13709",
+    "artigo": "Art. 2º",
+    "termo": "necessidade"
+   },
+   {
+    "lei": "l13709",
+    "artigo": "Art. 2º",
+    "termo": "qualidade dos dados"
+   }
+  ]
+ },
+ {
+  "id": "direito08-05",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Relacione os princípios do art. 6º da LGPD às respectivas definições.\n1. Finalidade\n2. Adequação\n3. Necessidade\n( ) Limitação do tratamento ao mínimo necessário para a realização de suas finalidades.\n( ) Compatibilidade do tratamento com as finalidades informadas ao titular, de acordo com o contexto do tratamento.\n( ) Realização do tratamento para propósitos legítimos, específicos, explícitos e informados ao titular.\nA sequência correta, de cima para baixo, é",
+  "options": [
+   "1, 2, 3.",
+   "2, 3, 1.",
+   "3, 2, 1.",
+   "3, 1, 2."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 6º: necessidade é a \"limitação do tratamento ao mínimo necessário para a realização de suas finalidades\" (III); adequação é a \"compatibilidade do tratamento com as finalidades informadas ao titular\" (II); finalidade é a realização do tratamento \"para propósitos legítimos, específicos, explícitos e informados ao titular\" (I). Logo, 3, 2, 1. As demais sequências trocam pelo menos dois desses conceitos. Modelo: Câmara de Mariana/MG · Técnico de Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico de Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 6º",
+    "trecho": "necessidade: limitação do tratamento ao mínimo necessário para a realização de suas finalidades"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 6º",
+    "trecho": "adequação: compatibilidade do tratamento com as finalidades informadas ao titular"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 6º",
+    "trecho": "finalidade: realização do tratamento para propósitos legítimos, específicos, explícitos e informados ao titular"
+   }
+  ]
+ },
+ {
+  "id": "direito08-06",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Para emitir um simples crachá de acesso a visitantes, a recepção de um órgão público passou a exigir de cada visitante, além do nome e do documento de identidade, a religião e a renda mensal. Entre os princípios do art. 6º da LGPD, o que é mais diretamente desrespeitado por essa prática é o da",
+  "options": [
+   "necessidade.",
+   "qualidade dos dados.",
+   "livre acesso.",
+   "responsabilização e prestação de contas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O princípio da necessidade (art. 6º, III) limita o tratamento ao mínimo necessário, \"com abrangência dos dados pertinentes, proporcionais e não excessivos em relação às finalidades\"; religião e renda são excessivas para emitir crachá. B erra: qualidade dos dados trata de exatidão, clareza, relevância e atualização. C erra: livre acesso é a consulta facilitada e gratuita do titular sobre o tratamento. D erra: responsabilização é a demonstração, pelo agente, das medidas adotadas; não é o princípio que proíbe coletar dados excessivos. Modelo: Câmara de Mariana/MG · Técnico de Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico de Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 6º",
+    "trecho": "com abrangência dos dados pertinentes, proporcionais e não excessivos em relação às finalidades do tratamento de dados"
+   }
+  ]
+ },
+ {
+  "id": "direito08-07",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Segundo o art. 6º da LGPD, o princípio do livre acesso consiste na garantia, aos titulares, de",
+  "options": [
+   "acesso de qualquer cidadão aos dados pessoais de terceiros mantidos em bancos de dados públicos.",
+   "informações claras, precisas e facilmente acessíveis sobre a realização do tratamento e os agentes.",
+   "exatidão, clareza, relevância e atualização dos dados, de acordo com a necessidade do tratamento.",
+   "consulta facilitada e gratuita sobre a forma e a duração do tratamento e a integralidade de seus dados."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 6º, IV: livre acesso é a \"garantia, aos titulares, de consulta facilitada e gratuita sobre a forma e a duração do tratamento, bem como sobre a integralidade de seus dados pessoais\". A erra: o princípio favorece o próprio titular, não qualquer pessoa sobre dados de terceiros. B descreve a transparência (VI). C descreve a qualidade dos dados (V). Modelo: Câmara de Mariana/MG · Técnico de Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico de Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 6º",
+    "trecho": "livre acesso: garantia, aos titulares, de consulta facilitada e gratuita sobre a forma e a duração do tratamento"
+   }
+  ]
+ },
+ {
+  "id": "direito08-08",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Acerca dos princípios que devem ser observados nas atividades de tratamento de dados pessoais (art. 6º da LGPD), assinale a afirmativa INCORRETA.",
+  "options": [
+   "Segurança: utilização de medidas técnicas e administrativas aptas a proteger os dados pessoais de acessos não autorizados.",
+   "Não discriminação: proibição de qualquer tratamento diferenciado entre titulares, ainda que lícito e não abusivo.",
+   "Prevenção: adoção de medidas para prevenir a ocorrência de danos em virtude do tratamento de dados pessoais.",
+   "Responsabilização e prestação de contas: demonstração, pelo agente, da adoção de medidas eficazes de proteção."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pelo art. 6º, IX, não discriminação é a \"impossibilidade de realização do tratamento para fins discriminatórios ilícitos ou abusivos\"; a lei não proíbe todo tratamento diferenciado, só o ilícito ou abusivo. A, C e D reproduzem, em resumo fiel, os incisos VII (segurança), VIII (prevenção) e X (responsabilização e prestação de contas). Modelo: Câmara de Mariana/MG · Técnico de Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico de Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 6º",
+    "trecho": "impossibilidade de realização do tratamento para fins discriminatórios ilícitos ou abusivos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 6º",
+    "trecho": "prevenção: adoção de medidas para prevenir a ocorrência de danos em virtude do tratamento de dados pessoais"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 6º",
+    "termo": "qualquer tratamento diferenciado"
+   }
+  ]
+ },
+ {
+  "id": "direito08-09",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Considere as definições a seguir, previstas no art. 5º da LGPD.\nI. Informação relacionada a pessoa natural identificada ou identificável.\nII. Dado relativo a titular que não possa ser identificado, considerando a utilização de meios técnicos razoáveis e disponíveis na ocasião de seu tratamento.\nIII. Conjunto estruturado de dados pessoais, estabelecido em um ou em vários locais, em suporte eletrônico ou físico.\nAs definições I, II e III correspondem, respectivamente, a",
+  "options": [
+   "dado pessoal, dado anonimizado e banco de dados.",
+   "dado pessoal sensível, dado anonimizado e banco de dados.",
+   "dado pessoal, dado pseudonimizado e relatório de impacto.",
+   "dado anonimizado, dado pessoal e uso compartilhado de dados."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 5º: I - dado pessoal; III - dado anonimizado; IV - banco de dados, com as definições transcritas nas assertivas. B erra: dado sensível é o dado pessoal sobre origem racial ou étnica, convicção religiosa, saúde etc. (II). C erra: \"dado pseudonimizado\" não é definido no art. 5º, e relatório de impacto é documentação do controlador (XVII). D inverte os dois primeiros e troca banco de dados por uso compartilhado (XVI). Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 5º",
+    "trecho": "dado pessoal: informação relacionada a pessoa natural identificada ou identificável"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 5º",
+    "trecho": "dado anonimizado: dado relativo a titular que não possa ser identificado"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 5º",
+    "trecho": "banco de dados: conjunto estruturado de dados pessoais"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 5º",
+    "termo": "pseudonimizado"
+   }
+  ]
+ },
+ {
+  "id": "direito08-10",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Uma clínica contrata uma empresa de tecnologia que, seguindo exclusivamente as instruções e decisões da clínica, armazena e processa os dados pessoais dos pacientes em nome dela. Conforme as definições do art. 5º da LGPD, a clínica e a empresa contratada são, respectivamente,",
+  "options": [
+   "operador e controlador.",
+   "encarregado e operador.",
+   "controlador e operador.",
+   "controlador e encarregado."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 5º: controlador é a pessoa natural ou jurídica \"a quem competem as decisões referentes ao tratamento de dados pessoais\" (VI) — a clínica; operador é quem \"realiza o tratamento de dados pessoais em nome do controlador\" (VII) — a empresa. A inverte os papéis. B e D erram porque o encarregado é a pessoa indicada para atuar como canal de comunicação entre o controlador, os titulares e a ANPD (VIII), papel que nenhuma das duas exerce no caso. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 5º",
+    "trecho": "a quem competem as decisões referentes ao tratamento de dados pessoais"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 5º",
+    "trecho": "que realiza o tratamento de dados pessoais em nome do controlador"
+   }
+  ]
+ },
+ {
+  "id": "direito08-11",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "De acordo com o art. 5º da LGPD, consentimento é a",
+  "options": [
+   "manifestação tácita pela qual o titular admite o tratamento de seus dados para quaisquer finalidades futuras.",
+   "manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento para uma finalidade determinada.",
+   "autorização genérica, dada uma única vez ao operador, que vale para todos os tratamentos realizados pelo controlador.",
+   "comunicação feita pelo controlador ao titular, informando que seus dados passarão a ser tratados para fins diversos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 5º, XII: consentimento é a \"manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento de seus dados pessoais para uma finalidade determinada\". A erra (tácita e para quaisquer finalidades). C erra (genérica; a lei exige finalidade determinada). D erra: mera comunicação do controlador não é manifestação de vontade do titular. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 5º",
+    "trecho": "manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento de seus dados pessoais para uma finalidade determinada"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 5º",
+    "termo": "tácita"
+   },
+   {
+    "lei": "l13709",
+    "artigo": "Art. 5º",
+    "termo": "genérica"
+   }
+  ]
+ },
+ {
+  "id": "direito08-12",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre conceitos da LGPD (art. 5º).\nI. Titular é a pessoa natural a quem se referem os dados pessoais que são objeto de tratamento.\nII. Pessoa jurídica de direito privado pode figurar como titular de dados pessoais.\nIII. Anonimização é a utilização de meios técnicos razoáveis e disponíveis no momento do tratamento, por meio dos quais um dado perde a possibilidade de associação, direta ou indireta, a um indivíduo.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I está correta: art. 5º, V (titular é a \"pessoa natural a quem se referem os dados pessoais que são objeto de tratamento\"). II está errada: a lei define titular como pessoa natural, e não pessoa jurídica. III está correta: reproduz o art. 5º, XI. Portanto, I e III. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 5º",
+    "trecho": "titular: pessoa natural a quem se referem os dados pessoais que são objeto de tratamento"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 5º",
+    "trecho": "por meio dos quais um dado perde a possibilidade de associação, direta ou indireta, a um indivíduo"
+   }
+  ]
+ },
+ {
+  "id": "direito08-13",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Nos termos do art. 5º da LGPD, a suspensão temporária de qualquer operação de tratamento, mediante guarda do dado pessoal ou do banco de dados, denomina-se",
+  "options": [
+   "eliminação.",
+   "anonimização.",
+   "transferência internacional de dados.",
+   "bloqueio."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 5º, XIII: bloqueio é a \"suspensão temporária de qualquer operação de tratamento, mediante guarda do dado pessoal ou do banco de dados\". A erra: eliminação é a exclusão do dado ou do conjunto de dados (XIV), definitiva e não temporária. B erra: anonimização faz o dado perder a possibilidade de associação a um indivíduo (XI). C erra: transferência internacional é a transferência para país estrangeiro ou organismo internacional (XV). Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 5º",
+    "trecho": "bloqueio: suspensão temporária de qualquer operação de tratamento, mediante guarda do dado pessoal ou do banco de dados"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 5º",
+    "trecho": "eliminação: exclusão de dado ou de conjunto de dados armazenados em banco de dados"
+   }
+  ]
+ },
+ {
+  "id": "direito08-14",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Sobre as hipóteses de tratamento de dados pessoais disciplinadas no art. 7º da LGPD, é correto afirmar que",
+  "options": [
+   "a dispensa do consentimento desobriga os agentes de tratamento de observar os princípios gerais e os direitos do titular.",
+   "é dispensado o consentimento para os dados tornados manifestamente públicos pelo titular, resguardados os direitos dele.",
+   "quem obteve o consentimento pode compartilhar os dados com outros controladores sem novo consentimento, em qualquer caso.",
+   "o tratamento para a proteção do crédito só é permitido mediante consentimento específico e destacado do titular."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 7º, § 4º: \"É dispensada a exigência do consentimento previsto no caput deste artigo para os dados tornados manifestamente públicos pelo titular, resguardados os direitos do titular e os princípios previstos nesta Lei.\" A erra: o § 6º diz que a dispensa \"não desobriga\" os agentes das demais obrigações, especialmente dos princípios e dos direitos do titular. C erra: o § 5º exige consentimento específico para comunicar ou compartilhar com outros controladores, ressalvadas as hipóteses de dispensa. D erra: a proteção do crédito é hipótese autônoma (inciso X), que não depende de consentimento. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 7º",
+    "trecho": "dispensada a exigência do consentimento previsto no caput deste artigo para os dados tornados manifestamente públicos pelo titular"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 7º",
+    "trecho": "A eventual dispensa da exigência do consentimento não desobriga os agentes de tratamento das demais obrigações"
+   }
+  ]
+ },
+ {
+  "id": "direito08-15",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "O art. 7º da LGPD enumera as hipóteses em que o tratamento de dados pessoais pode ser realizado. NÃO corresponde a uma dessas hipóteses o tratamento",
+  "options": [
+   "para atender a interesse de terceiro, mesmo quando prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados.",
+   "para o cumprimento de obrigação legal ou regulatória pelo controlador.",
+   "para a proteção da vida ou da incolumidade física do titular ou de terceiro.",
+   "para a proteção do crédito, inclusive quanto ao disposto na legislação pertinente."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 7º, IX, admite o tratamento para atender aos interesses legítimos do controlador ou de terceiro, \"exceto no caso de prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados pessoais\"; a alternativa A afirma justamente a situação excluída pela lei. B, C e D correspondem aos incisos II, VII e X. Modelo: Câmara de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 7º",
+    "trecho": "exceto no caso de prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados pessoais"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 7º",
+    "trecho": "para a proteção da vida ou da incolumidade física do titular ou de terceiro"
+   }
+  ]
+ },
+ {
+  "id": "direito08-16",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Em um hospital, profissionais de saúde precisam registrar e consultar dados sobre a saúde de um paciente durante o atendimento. Considerando o art. 11 da LGPD, que trata dos dados pessoais sensíveis, é correto afirmar que",
+  "options": [
+   "dados sensíveis nunca podem ser tratados sem o consentimento específico e destacado do próprio titular.",
+   "o tratamento de dados sensíveis sem consentimento depende sempre de prévia autorização judicial.",
+   "sem consentimento, o tratamento é possível se indispensável à tutela da saúde, em procedimento feito por profissionais de saúde.",
+   "dados de saúde só podem ser tratados depois de anonimizados, mesmo quando indispensáveis ao atendimento."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 11, II, f: o tratamento de dados sensíveis pode ocorrer sem fornecimento de consentimento quando indispensável para a \"tutela da saúde, exclusivamente, em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária\". A erra: o inciso II traz hipóteses sem consentimento. B erra: a lei não exige autorização judicial. D erra: a anonimização é exigida, sempre que possível, para estudos por órgão de pesquisa (alínea c), não para o atendimento. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 11",
+    "trecho": "sem fornecimento de consentimento do titular, nas hipóteses em que for indispensável para"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 11",
+    "trecho": "tutela da saúde, exclusivamente, em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 11",
+    "termo": "autorização judicial"
+   }
+  ]
+ },
+ {
+  "id": "direito08-17",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Uma empresa lança um aplicativo de jogos educativos voltado a crianças e passa a coletar dados pessoais dos pequenos usuários. Segundo o art. 14 da LGPD, é correto afirmar que",
+  "options": [
+   "o tratamento deve atender, prioritariamente, ao melhor interesse da empresa que mantém o aplicativo.",
+   "o consentimento é dispensado sempre que o aplicativo for oferecido gratuitamente às crianças.",
+   "o tratamento deve ocorrer no melhor interesse da criança, com consentimento específico e em destaque de um dos pais ou do responsável.",
+   "a empresa pode condicionar a participação no jogo ao fornecimento de dados além dos necessários, se avisar os pais."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 14: o tratamento de dados de crianças e adolescentes \"deverá ser realizado em seu melhor interesse\" (caput) e, para crianças, \"com o consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal\" (§ 1º). A erra: o melhor interesse é do titular, não da empresa. B erra: a gratuidade não está entre as exceções (o § 3º só admite coleta sem consentimento para contatar os pais ou para proteção da criança). D erra: o § 4º proíbe condicionar a participação em jogos ao fornecimento de informações além das estritamente necessárias. Modelo: Câmara de Mariana/MG · Técnico de Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico de Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 14",
+    "trecho": "deverá ser realizado em seu melhor interesse"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 14",
+    "trecho": "com o consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 14",
+    "trecho": "Os controladores não deverão condicionar a participação dos titulares"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 14",
+    "termo": "gratuit"
+   }
+  ]
+ },
+ {
+  "id": "direito08-18",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Conforme o art. 15 da LGPD, o término do tratamento de dados pessoais ocorrerá, entre outras hipóteses, na",
+  "options": [
+   "verificação de que a finalidade foi alcançada ou de que os dados deixaram de ser necessários ou pertinentes à finalidade.",
+   "solicitação de qualquer pessoa interessada, ainda que não seja o titular e não haja violação à lei.",
+   "decisão do operador, sempre que este entender conveniente, independentemente da vontade do controlador.",
+   "passagem de cinco anos contados da coleta, prazo fixado na própria lei para todos os tratamentos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 15: o término ocorre na verificação de que a finalidade foi alcançada ou de que os dados deixaram de ser necessários ou pertinentes (I), no fim do período de tratamento (II), na comunicação do titular, inclusive revogando o consentimento (III), ou por determinação da autoridade nacional, quando houver violação à lei (IV). B erra: a comunicação que encerra o tratamento é a do titular. C erra: o operador age em nome do controlador e não está no art. 15. D erra: a lei não fixa prazo geral de cinco anos. Modelo: Câmara de Mariana/MG · Técnico de Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico de Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 15",
+    "trecho": "verificação de que a finalidade foi alcançada ou de que os dados deixaram de ser necessários ou pertinentes"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 15",
+    "termo": "operador"
+   },
+   {
+    "lei": "l13709",
+    "artigo": "Art. 15",
+    "termo": "cinco anos"
+   }
+  ]
+ },
+ {
+  "id": "direito08-19",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Pelo art. 16 da LGPD, os dados pessoais serão eliminados após o término de seu tratamento, autorizada a conservação para determinadas finalidades. NÃO é finalidade que autoriza a conservação:",
+  "options": [
+   "cumprimento de obrigação legal ou regulatória pelo controlador.",
+   "estudo por órgão de pesquisa, garantida, sempre que possível, a anonimização dos dados pessoais.",
+   "transferência a terceiro, desde que respeitados os requisitos de tratamento de dados dispostos na lei.",
+   "uso do controlador com acesso liberado a terceiros parceiros, mantidos os dados identificados."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 16: a conservação é autorizada para obrigação legal ou regulatória (I), estudo por órgão de pesquisa (II), transferência a terceiro respeitados os requisitos legais (III) e \"uso exclusivo do controlador, vedado seu acesso por terceiro, e desde que anonimizados os dados\" (IV). D inverte as duas condições do inciso IV (libera terceiros e mantém os dados identificados). A, B e C reproduzem os incisos I a III. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 16",
+    "trecho": "uso exclusivo do controlador, vedado seu acesso por terceiro, e desde que anonimizados os dados"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 16",
+    "trecho": "transferência a terceiro, desde que respeitados os requisitos de tratamento de dados dispostos nesta Lei"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 16",
+    "termo": "parceiros"
+   },
+   {
+    "lei": "l13709",
+    "artigo": "Art. 16",
+    "termo": "identificados"
+   }
+  ]
+ },
+ {
+  "id": "direito08-20",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Um cliente de uma loja on-line descobriu que seu endereço está desatualizado no cadastro e quer saber quais dados a loja guarda sobre ele. Segundo o art. 18 da LGPD, esse cliente",
+  "options": [
+   "só pode obter acesso aos seus dados e a correção deles mediante ordem judicial.",
+   "pode obter do controlador, a qualquer momento e mediante requisição, o acesso aos dados e a correção dos desatualizados.",
+   "pode pedir o acesso aos dados uma vez por ano, mediante o pagamento de taxa fixada pelo controlador.",
+   "pode obter a confirmação da existência de tratamento, mas não a correção, que depende de autorização da ANPD."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 18: o titular tem direito a obter do controlador, \"a qualquer momento e mediante requisição\", entre outros, o acesso aos dados (II) e a \"correção de dados incompletos, inexatos ou desatualizados\" (III); o § 5º diz que o requerimento será atendido sem custos para o titular. A erra (não exige ordem judicial). C erra (não há limite anual nem taxa). D erra (a correção é direito do titular, exercido perante o agente de tratamento, sem autorização prévia da ANPD). Modelo: Câmara de Mariana/MG · Técnico de Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico de Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 18",
+    "trecho": "a qualquer momento e mediante requisição"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 18",
+    "trecho": "correção de dados incompletos, inexatos ou desatualizados"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 18",
+    "trecho": "será atendido sem custos para o titular"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 18",
+    "termo": "ordem judicial"
+   },
+   {
+    "lei": "l13709",
+    "artigo": "Art. 18",
+    "termo": "taxa"
+   }
+  ]
+ },
+ {
+  "id": "direito08-21",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Nos termos do art. 23 da LGPD, o tratamento de dados pessoais pelas pessoas jurídicas de direito público referidas na Lei de Acesso à Informação deverá ser realizado",
+  "options": [
+   "somente mediante consentimento expresso e por escrito de cada titular, qualquer que seja a finalidade pública envolvida.",
+   "para o atendimento de sua finalidade pública, na persecução do interesse público, para executar competências legais.",
+   "livremente, pois as pessoas jurídicas de direito público estão fora do alcance da LGPD em todas as suas atividades.",
+   "apenas por empresas privadas contratadas, sendo vedado ao próprio ente público realizar operações de tratamento."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 23, caput: o tratamento pelo poder público \"deverá ser realizado para o atendimento de sua finalidade pública, na persecução do interesse público, com o objetivo de executar as competências legais ou cumprir as atribuições legais do serviço público\", informando as hipóteses de tratamento (I) e indicando encarregado (III). A erra: o art. 23 não condiciona o tratamento ao consentimento, e o art. 7º, III, admite que a administração pública trate dados necessários à execução de políticas públicas, hipótese distinta do consentimento (inciso I). C erra: o art. 1º alcança pessoa jurídica de direito público. D erra: a lei não proíbe o próprio ente de tratar dados. Modelo: Câmara de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 23",
+    "trecho": "deverá ser realizado para o atendimento de sua finalidade pública, na persecução do interesse público"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 23",
+    "termo": "por escrito"
+   }
+  ]
+ },
+ {
+  "id": "direito08-22",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "A respeito do encarregado pelo tratamento de dados pessoais, o art. 41 da LGPD estabelece que",
+  "options": [
+   "o encarregado é escolhido pelos titulares dos dados, em votação organizada pela autoridade nacional.",
+   "a identidade do encarregado deve ser mantida em sigilo, para protegê-lo de pressões dos titulares.",
+   "cabe ao encarregado aplicar as sanções administrativas aos agentes que descumprirem a lei.",
+   "a identidade e o contato do encarregado devem ser divulgados publicamente, preferencialmente no sítio do controlador."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 41: \"O controlador deverá indicar encarregado\" (caput) e \"A identidade e as informações de contato do encarregado deverão ser divulgadas publicamente, de forma clara e objetiva, preferencialmente no sítio eletrônico do controlador\" (§ 1º). A erra: quem indica é o controlador. B contraria o § 1º. C erra: suas atividades são aceitar reclamações e comunicações dos titulares, receber comunicações da autoridade, orientar funcionários e executar atribuições do controlador (§ 2º); as sanções são aplicadas pela autoridade nacional (art. 52). Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 41",
+    "trecho": "O controlador deverá indicar encarregado pelo tratamento de dados pessoais."
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 41",
+    "trecho": "deverão ser divulgadas publicamente, de forma clara e objetiva, preferencialmente no sítio eletrônico do controlador"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 41",
+    "termo": "sigilo"
+   },
+   {
+    "lei": "l13709",
+    "artigo": "Art. 41",
+    "termo": "sanções"
+   }
+  ]
+ },
+ {
+  "id": "direito08-23",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Uma autarquia municipal identificou acesso não autorizado ao seu banco de dados, com exposição de CPF e endereço de milhares de cidadãos, situação que pode acarretar dano relevante aos titulares. De acordo com o art. 48 da LGPD, a autarquia, como controladora, deverá",
+  "options": [
+   "comunicar à autoridade nacional e aos titulares a ocorrência do incidente de segurança.",
+   "comunicar o incidente apenas se houver determinação judicial nesse sentido.",
+   "comunicar o incidente somente à polícia, mantendo sigilo perante os titulares.",
+   "deixar de comunicar o incidente, se a falha tiver sido causada pelo operador."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 48: \"O controlador deverá comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares\", em prazo razoável e com o conteúdo mínimo do § 1º. B, C e D criam condições ou destinatários que a lei não prevê e afastam a comunicação ao titular e à autoridade nacional. Modelo: Câmara de Mariana/MG · Técnico de Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Técnico de Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 48",
+    "trecho": "O controlador deverá comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 48",
+    "termo": "judicial"
+   },
+   {
+    "lei": "l13709",
+    "artigo": "Art. 48",
+    "termo": "polícia"
+   }
+  ]
+ },
+ {
+  "id": "direito08-24",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "O art. 52 da LGPD prevê sanções administrativas aplicáveis pela autoridade nacional aos agentes de tratamento. Assinale a alternativa INCORRETA.",
+  "options": [
+   "Advertência, com indicação de prazo para adoção de medidas corretivas.",
+   "Multa simples de até 2% do faturamento no Brasil, limitada, no total, a R$ 50 milhões por infração.",
+   "Multa simples de até 10% do faturamento no Brasil, sem limite total de valor por infração.",
+   "Bloqueio dos dados pessoais a que se refere a infração até a sua regularização."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 52, II: multa simples \"de até 2% (dois por cento) do faturamento\" da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil no último exercício, excluídos os tributos, \"limitada, no total, a R$ 50.000.000,00 (cinquenta milhões de reais) por infração\". C erra o percentual e nega o limite. A e D correspondem aos incisos I e V; B resume corretamente o inciso II. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "LGPD (Lei 13.709/2018)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 52",
+    "trecho": "multa simples, de até 2% (dois por cento) do faturamento"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 52",
+    "trecho": "limitada, no total, a R$ 50.000.000,00 (cinquenta milhões de reais) por infração"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 52",
+    "trecho": "advertência, com indicação de prazo para adoção de medidas corretivas"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13709",
+    "artigo": "Art. 52",
+    "termo": "10%"
+   },
+   {
+    "lei": "l13709",
+    "artigo": "Art. 52",
+    "termo": "sem limite"
+   }
+  ]
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "id": "direito08-01",
+  "text": "De acordo com o art. 1º da Lei nº 13.709/2018 (LGPD), a lei dispõe sobre o tratamento de dados pessoais",
+  "options": [
+   "apenas nos meios digitais, quando realizado por pessoa jurídica de direito privado.",
+   "inclusive nos meios digitais, por pessoa natural ou por pessoa jurídica de direito público ou privado.",
+   "somente em arquivos físicos, quando realizado por pessoa jurídica de direito público.",
+   "inclusive nos meios digitais, desde que realizado exclusivamente por pessoa jurídica."
+  ]
+ },
+ {
+  "id": "direito08-02",
+  "text": "Uma empresa sediada em outro país presta serviço de recepção eletrônica a um órgão de Cristalina-GO: os dados pessoais dos visitantes são coletados no prédio, em Cristalina, e armazenados em servidor localizado no exterior. À luz do art. 3º da LGPD, é correto afirmar que",
+  "options": [
+   "a LGPD não se aplica, porque os dados ficam armazenados em servidor situado fora do Brasil.",
+   "a LGPD só se aplicaria se a empresa contratada tivesse sede no território nacional.",
+   "a LGPD não se aplica, porque o tratamento feito para órgão público é regido só pela Lei de Acesso à Informação.",
+   "a LGPD se aplica, pois os dados foram coletados no território nacional, independentemente do país onde estejam localizados."
+  ]
+ },
+ {
+  "id": "direito08-03",
+  "text": "O art. 4º da LGPD enumera situações em que a lei não se aplica ao tratamento de dados pessoais. São hipóteses previstas nesse artigo, EXCETO o tratamento realizado",
+  "options": [
+   "por microempresa, com o fim de divulgar seus produtos aos clientes cadastrados.",
+   "por pessoa natural para fins exclusivamente particulares e não econômicos.",
+   "para fins exclusivamente jornalísticos e artísticos.",
+   "para fins exclusivos de defesa nacional."
+  ]
+ },
+ {
+  "id": "direito08-04",
+  "text": "O art. 2º da LGPD indica os fundamentos da disciplina da proteção de dados pessoais. Constitui um desses fundamentos",
+  "options": [
+   "a adequação.",
+   "a necessidade.",
+   "a autodeterminação informativa.",
+   "a qualidade dos dados."
+  ]
+ },
+ {
+  "id": "direito08-05",
+  "text": "Relacione os princípios do art. 6º da LGPD às respectivas definições.\n1. Finalidade\n2. Adequação\n3. Necessidade\n( ) Limitação do tratamento ao mínimo necessário para a realização de suas finalidades.\n( ) Compatibilidade do tratamento com as finalidades informadas ao titular, de acordo com o contexto do tratamento.\n( ) Realização do tratamento para propósitos legítimos, específicos, explícitos e informados ao titular.\nA sequência correta, de cima para baixo, é",
+  "options": [
+   "1, 2, 3.",
+   "2, 3, 1.",
+   "3, 2, 1.",
+   "3, 1, 2."
+  ]
+ },
+ {
+  "id": "direito08-06",
+  "text": "Para emitir um simples crachá de acesso a visitantes, a recepção de um órgão público passou a exigir de cada visitante, além do nome e do documento de identidade, a religião e a renda mensal. Entre os princípios do art. 6º da LGPD, o que é mais diretamente desrespeitado por essa prática é o da",
+  "options": [
+   "necessidade.",
+   "qualidade dos dados.",
+   "livre acesso.",
+   "responsabilização e prestação de contas."
+  ]
+ },
+ {
+  "id": "direito08-07",
+  "text": "Segundo o art. 6º da LGPD, o princípio do livre acesso consiste na garantia, aos titulares, de",
+  "options": [
+   "acesso de qualquer cidadão aos dados pessoais de terceiros mantidos em bancos de dados públicos.",
+   "informações claras, precisas e facilmente acessíveis sobre a realização do tratamento e os agentes.",
+   "exatidão, clareza, relevância e atualização dos dados, de acordo com a necessidade do tratamento.",
+   "consulta facilitada e gratuita sobre a forma e a duração do tratamento e a integralidade de seus dados."
+  ]
+ },
+ {
+  "id": "direito08-08",
+  "text": "Acerca dos princípios que devem ser observados nas atividades de tratamento de dados pessoais (art. 6º da LGPD), assinale a afirmativa INCORRETA.",
+  "options": [
+   "Segurança: utilização de medidas técnicas e administrativas aptas a proteger os dados pessoais de acessos não autorizados.",
+   "Não discriminação: proibição de qualquer tratamento diferenciado entre titulares, ainda que lícito e não abusivo.",
+   "Prevenção: adoção de medidas para prevenir a ocorrência de danos em virtude do tratamento de dados pessoais.",
+   "Responsabilização e prestação de contas: demonstração, pelo agente, da adoção de medidas eficazes de proteção."
+  ]
+ },
+ {
+  "id": "direito08-09",
+  "text": "Considere as definições a seguir, previstas no art. 5º da LGPD.\nI. Informação relacionada a pessoa natural identificada ou identificável.\nII. Dado relativo a titular que não possa ser identificado, considerando a utilização de meios técnicos razoáveis e disponíveis na ocasião de seu tratamento.\nIII. Conjunto estruturado de dados pessoais, estabelecido em um ou em vários locais, em suporte eletrônico ou físico.\nAs definições I, II e III correspondem, respectivamente, a",
+  "options": [
+   "dado pessoal, dado anonimizado e banco de dados.",
+   "dado pessoal sensível, dado anonimizado e banco de dados.",
+   "dado pessoal, dado pseudonimizado e relatório de impacto.",
+   "dado anonimizado, dado pessoal e uso compartilhado de dados."
+  ]
+ },
+ {
+  "id": "direito08-10",
+  "text": "Uma clínica contrata uma empresa de tecnologia que, seguindo exclusivamente as instruções e decisões da clínica, armazena e processa os dados pessoais dos pacientes em nome dela. Conforme as definições do art. 5º da LGPD, a clínica e a empresa contratada são, respectivamente,",
+  "options": [
+   "operador e controlador.",
+   "encarregado e operador.",
+   "controlador e operador.",
+   "controlador e encarregado."
+  ]
+ },
+ {
+  "id": "direito08-11",
+  "text": "De acordo com o art. 5º da LGPD, consentimento é a",
+  "options": [
+   "manifestação tácita pela qual o titular admite o tratamento de seus dados para quaisquer finalidades futuras.",
+   "manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento para uma finalidade determinada.",
+   "autorização genérica, dada uma única vez ao operador, que vale para todos os tratamentos realizados pelo controlador.",
+   "comunicação feita pelo controlador ao titular, informando que seus dados passarão a ser tratados para fins diversos."
+  ]
+ },
+ {
+  "id": "direito08-12",
+  "text": "Analise as afirmativas sobre conceitos da LGPD (art. 5º).\nI. Titular é a pessoa natural a quem se referem os dados pessoais que são objeto de tratamento.\nII. Pessoa jurídica de direito privado pode figurar como titular de dados pessoais.\nIII. Anonimização é a utilização de meios técnicos razoáveis e disponíveis no momento do tratamento, por meio dos quais um dado perde a possibilidade de associação, direta ou indireta, a um indivíduo.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas."
+  ]
+ },
+ {
+  "id": "direito08-13",
+  "text": "Nos termos do art. 5º da LGPD, a suspensão temporária de qualquer operação de tratamento, mediante guarda do dado pessoal ou do banco de dados, denomina-se",
+  "options": [
+   "eliminação.",
+   "anonimização.",
+   "transferência internacional de dados.",
+   "bloqueio."
+  ]
+ },
+ {
+  "id": "direito08-14",
+  "text": "Sobre as hipóteses de tratamento de dados pessoais disciplinadas no art. 7º da LGPD, é correto afirmar que",
+  "options": [
+   "a dispensa do consentimento desobriga os agentes de tratamento de observar os princípios gerais e os direitos do titular.",
+   "é dispensado o consentimento para os dados tornados manifestamente públicos pelo titular, resguardados os direitos dele.",
+   "quem obteve o consentimento pode compartilhar os dados com outros controladores sem novo consentimento, em qualquer caso.",
+   "o tratamento para a proteção do crédito só é permitido mediante consentimento específico e destacado do titular."
+  ]
+ },
+ {
+  "id": "direito08-15",
+  "text": "O art. 7º da LGPD enumera as hipóteses em que o tratamento de dados pessoais pode ser realizado. NÃO corresponde a uma dessas hipóteses o tratamento",
+  "options": [
+   "para atender a interesse de terceiro, mesmo quando prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados.",
+   "para o cumprimento de obrigação legal ou regulatória pelo controlador.",
+   "para a proteção da vida ou da incolumidade física do titular ou de terceiro.",
+   "para a proteção do crédito, inclusive quanto ao disposto na legislação pertinente."
+  ]
+ },
+ {
+  "id": "direito08-16",
+  "text": "Em um hospital, profissionais de saúde precisam registrar e consultar dados sobre a saúde de um paciente durante o atendimento. Considerando o art. 11 da LGPD, que trata dos dados pessoais sensíveis, é correto afirmar que",
+  "options": [
+   "dados sensíveis nunca podem ser tratados sem o consentimento específico e destacado do próprio titular.",
+   "o tratamento de dados sensíveis sem consentimento depende sempre de prévia autorização judicial.",
+   "sem consentimento, o tratamento é possível se indispensável à tutela da saúde, em procedimento feito por profissionais de saúde.",
+   "dados de saúde só podem ser tratados depois de anonimizados, mesmo quando indispensáveis ao atendimento."
+  ]
+ },
+ {
+  "id": "direito08-17",
+  "text": "Uma empresa lança um aplicativo de jogos educativos voltado a crianças e passa a coletar dados pessoais dos pequenos usuários. Segundo o art. 14 da LGPD, é correto afirmar que",
+  "options": [
+   "o tratamento deve atender, prioritariamente, ao melhor interesse da empresa que mantém o aplicativo.",
+   "o consentimento é dispensado sempre que o aplicativo for oferecido gratuitamente às crianças.",
+   "o tratamento deve ocorrer no melhor interesse da criança, com consentimento específico e em destaque de um dos pais ou do responsável.",
+   "a empresa pode condicionar a participação no jogo ao fornecimento de dados além dos necessários, se avisar os pais."
+  ]
+ },
+ {
+  "id": "direito08-18",
+  "text": "Conforme o art. 15 da LGPD, o término do tratamento de dados pessoais ocorrerá, entre outras hipóteses, na",
+  "options": [
+   "verificação de que a finalidade foi alcançada ou de que os dados deixaram de ser necessários ou pertinentes à finalidade.",
+   "solicitação de qualquer pessoa interessada, ainda que não seja o titular e não haja violação à lei.",
+   "decisão do operador, sempre que este entender conveniente, independentemente da vontade do controlador.",
+   "passagem de cinco anos contados da coleta, prazo fixado na própria lei para todos os tratamentos."
+  ]
+ },
+ {
+  "id": "direito08-19",
+  "text": "Pelo art. 16 da LGPD, os dados pessoais serão eliminados após o término de seu tratamento, autorizada a conservação para determinadas finalidades. NÃO é finalidade que autoriza a conservação:",
+  "options": [
+   "cumprimento de obrigação legal ou regulatória pelo controlador.",
+   "estudo por órgão de pesquisa, garantida, sempre que possível, a anonimização dos dados pessoais.",
+   "transferência a terceiro, desde que respeitados os requisitos de tratamento de dados dispostos na lei.",
+   "uso do controlador com acesso liberado a terceiros parceiros, mantidos os dados identificados."
+  ]
+ },
+ {
+  "id": "direito08-20",
+  "text": "Um cliente de uma loja on-line descobriu que seu endereço está desatualizado no cadastro e quer saber quais dados a loja guarda sobre ele. Segundo o art. 18 da LGPD, esse cliente",
+  "options": [
+   "só pode obter acesso aos seus dados e a correção deles mediante ordem judicial.",
+   "pode obter do controlador, a qualquer momento e mediante requisição, o acesso aos dados e a correção dos desatualizados.",
+   "pode pedir o acesso aos dados uma vez por ano, mediante o pagamento de taxa fixada pelo controlador.",
+   "pode obter a confirmação da existência de tratamento, mas não a correção, que depende de autorização da ANPD."
+  ]
+ },
+ {
+  "id": "direito08-21",
+  "text": "Nos termos do art. 23 da LGPD, o tratamento de dados pessoais pelas pessoas jurídicas de direito público referidas na Lei de Acesso à Informação deverá ser realizado",
+  "options": [
+   "somente mediante consentimento expresso e por escrito de cada titular, qualquer que seja a finalidade pública envolvida.",
+   "para o atendimento de sua finalidade pública, na persecução do interesse público, para executar competências legais.",
+   "livremente, pois as pessoas jurídicas de direito público estão fora do alcance da LGPD em todas as suas atividades.",
+   "apenas por empresas privadas contratadas, sendo vedado ao próprio ente público realizar operações de tratamento."
+  ]
+ },
+ {
+  "id": "direito08-22",
+  "text": "A respeito do encarregado pelo tratamento de dados pessoais, o art. 41 da LGPD estabelece que",
+  "options": [
+   "o encarregado é escolhido pelos titulares dos dados, em votação organizada pela autoridade nacional.",
+   "a identidade do encarregado deve ser mantida em sigilo, para protegê-lo de pressões dos titulares.",
+   "cabe ao encarregado aplicar as sanções administrativas aos agentes que descumprirem a lei.",
+   "a identidade e o contato do encarregado devem ser divulgados publicamente, preferencialmente no sítio do controlador."
+  ]
+ },
+ {
+  "id": "direito08-23",
+  "text": "Uma autarquia municipal identificou acesso não autorizado ao seu banco de dados, com exposição de CPF e endereço de milhares de cidadãos, situação que pode acarretar dano relevante aos titulares. De acordo com o art. 48 da LGPD, a autarquia, como controladora, deverá",
+  "options": [
+   "comunicar à autoridade nacional e aos titulares a ocorrência do incidente de segurança.",
+   "comunicar o incidente apenas se houver determinação judicial nesse sentido.",
+   "comunicar o incidente somente à polícia, mantendo sigilo perante os titulares.",
+   "deixar de comunicar o incidente, se a falha tiver sido causada pelo operador."
+  ]
+ },
+ {
+  "id": "direito08-24",
+  "text": "O art. 52 da LGPD prevê sanções administrativas aplicáveis pela autoridade nacional aos agentes de tratamento. Assinale a alternativa INCORRETA.",
+  "options": [
+   "Advertência, com indicação de prazo para adoção de medidas corretivas.",
+   "Multa simples de até 2% do faturamento no Brasil, limitada, no total, a R$ 50 milhões por infração.",
+   "Multa simples de até 10% do faturamento no Brasil, sem limite total de valor por infração.",
+   "Bloqueio dos dados pessoais a que se refere a infração até a sua regularização."
+  ]
+ }
+]

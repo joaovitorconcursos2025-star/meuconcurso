@@ -1,0 +1,854 @@
+[
+ {
+  "id": "informatica08-01",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Um servidor da Câmara Municipal recebe, em uma rede social, pedido para segui-lo feito por um perfil que usa o nome e o brasão da Câmara, mas que ele não reconhece como oficial. De acordo com as recomendações da Cartilha de Segurança para Internet do CERT.br, a conduta adequada é:",
+  "options": [
+   "aceitar o pedido, pois perfis com nome de órgão público são verificados automaticamente pela plataforma.",
+   "confirmar a identidade de quem pede a conexão antes de aceitar e bloquear o perfil caso seja falso.",
+   "aceitar o pedido e, depois, verificar se o perfil publica conteúdos relacionados à Câmara.",
+   "aceitar sem restrição, já que uma rede de contatos maior reduz a exposição dos dados pessoais."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A Cartilha recomenda ser seletivo ao aceitar seguidores: confirmar a identidade de quem quer se conectar e bloquear perfis falsos; qualquer pessoa pode criar um perfil falso. A erra: não há verificação automática de perfis só por usarem nome de órgão. C erra porque aceita antes de conferir, expondo os dados. D inverte a regra: quanto maior a rede, maior a exposição. Modelo (formato): Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — aceitar contatos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br) — fascículo Redes Sociais: Curta com Moderação (2023)",
+    "url": "https://cartilha.cert.br/guardiao/fasciculo-redes-sociais-egc.pdf",
+    "regra": "Ser seletivo ao aceitar seguidores: confirmar a identidade de quem pede conexão e bloquear perfis falsos; quanto maior a rede, maior a exposição."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Entre os riscos está o contato com perfis falsos, que qualquer pessoa pode criar para se aproximar de outros usuários."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-02",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Segundo a Cartilha de Segurança para Internet do CERT.br, o risco que ocorre quando alguém cria um perfil usando o nome e as fotos de outra pessoa para se passar por ela é denominado:",
+  "options": [
+   "invasão de perfil.",
+   "conteúdo impróprio.",
+   "uso indevido de informações.",
+   "furto de identidade."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Na Cartilha, furto de identidade é o risco de alguém se passar por você, por exemplo criando um perfil em seu nome. A erra: invasão de perfil é tomar o controle da conta que já existe (força bruta, página falsa, computador infectado). B trata de pornografia, violência e ódio exibidos sem aviso. C é o uso, contra o próprio usuário, de informações que ele mesmo publicou. Modelo (formato): Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — furto de identidade",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Furto de identidade: alguém pode se passar por você nas redes (por exemplo, com perfil em seu nome); invasão de perfil é a tomada da conta existente."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-03",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "De acordo com a Cartilha de Segurança para Internet do CERT.br, a invasão de perfil, situação em que um atacante passa a controlar a conta de um usuário em rede social, pode ocorrer por meio de:",
+  "options": [
+   "ataques de força bruta, acesso a páginas falsas e uso de computadores infectados.",
+   "ativação da verificação em duas etapas e dos alertas de acesso à conta do usuário.",
+   "uso de senhas longas, diferentes em cada site e sem nenhum dado pessoal do titular.",
+   "acesso à rede social apenas por conexões seguras, com o protocolo HTTPS ativo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A Cartilha lista como formas de invasão de perfil os ataques de força bruta, as páginas falsas e os computadores infectados. B, C e D descrevem justamente cuidados que a Cartilha recomenda para proteger a conta (verificação em duas etapas e alertas, senhas fortes e distintas, conexão HTTPS), e não meios de invasão. Modelo (formato): Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — invasão de perfil",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Invasão de perfil pode ocorrer por ataques de força bruta, páginas falsas ou computadores infectados; verificação em duas etapas, senhas fortes e HTTPS são cuidados recomendados."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-04",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Um setor da Câmara elaborou orientações aos servidores sobre o uso de senhas nas redes sociais, com base na Cartilha de Segurança para Internet do CERT.br. Assinale a orientação INCORRETA.",
+  "options": [
+   "Usar senhas longas, formadas por diferentes tipos de caracteres.",
+   "Não repetir a mesma senha em sites e serviços diferentes.",
+   "Usar a própria data de nascimento na senha, para facilitar a memorização.",
+   "Cadastrar um e-mail de recuperação que seja acessado com frequência."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A Cartilha manda usar senhas longas e variadas, sem dados pessoais, e não repetir senhas entre sites; também recomenda e-mail de recuperação que o usuário acesse com frequência. Por isso A, B e D estão corretas. C é a incorreta: data de nascimento é dado pessoal e torna a senha fácil de descobrir. Modelo (formato): Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — senhas",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Senhas devem ser longas e variadas, sem dados pessoais, diferentes em cada site; cadastrar e-mail de recuperação que se acesse com frequência."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-05",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Ana percebeu que sua conta em uma rede social foi invadida e está sendo usada para pedir dinheiro aos contatos dela. Segundo o fascículo Redes Sociais da Cartilha do CERT.br, a medida mais adequada é:",
+  "options": [
+   "trocar a senha, seguir os procedimentos de recuperação da plataforma e avisar os contatos.",
+   "criar um novo perfil com outro nome e abandonar o antigo, sem comunicar nada à plataforma.",
+   "aguardar alguns dias, pois o invasor costuma devolver o acesso depois de aplicar o golpe.",
+   "apagar todas as postagens antigas do perfil, mantendo a mesma senha de acesso à conta."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O fascículo orienta que, em caso de invasão, se troque a senha e se sigam os procedimentos de recuperação da plataforma, e que se avisem os contatos quando alguém estiver se passando pelo usuário. B deixa a conta nas mãos do invasor, que continua aplicando golpes. C não tem amparo na Cartilha. D mantém a senha comprometida e não recupera o acesso. Modelo (formato): Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — conta invadida",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br) — fascículo Redes Sociais: Curta com Moderação (2023)",
+    "url": "https://cartilha.cert.br/guardiao/fasciculo-redes-sociais-egc.pdf",
+    "regra": "Se a conta for invadida, trocar a senha e seguir os procedimentos de recuperação; avisar os contatos se alguém estiver se passando por você."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-06",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Sobre a proteção do acesso à conta em redes sociais, conforme a Cartilha de Segurança para Internet do CERT.br, analise as afirmativas.\nI. A verificação em duas etapas deve ser ativada quando estiver disponível.\nII. A notificação de login (alerta de acesso) deve ser ativada quando estiver disponível.\nIII. Com a verificação em duas etapas ativada, a senha pode ser simples e repetida em outros sites.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e III.",
+   "II e III, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I e II estão corretas: a Cartilha recomenda ativar a verificação em duas etapas e a notificação de login (alertas de acesso) quando disponíveis. III está errada: a Cartilha continua exigindo senhas fortes e diferentes por site; a segunda etapa é proteção adicional, não substituta da senha. Por isso A, B e D, que incluem III, estão erradas. Modelo (formato): Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — verificação em duas etapas",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Ativar notificação de login e verificação em duas etapas quando disponíveis; usar senhas longas, sem dados pessoais e diferentes por site."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br) — fascículo Redes Sociais: Curta com Moderação (2023)",
+    "url": "https://cartilha.cert.br/guardiao/fasciculo-redes-sociais-egc.pdf",
+    "regra": "Proteja o acesso: senha forte, verificação em duas etapas e alertas de acesso."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-07",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Carlos vai viajar com a família por quinze dias e pretende usar suas redes sociais durante o período. Segundo a Cartilha de Segurança para Internet do CERT.br, é conduta recomendada:",
+  "options": [
+   "anunciar, antes da viagem, as datas de saída e de retorno, para que os amigos acompanhem o roteiro.",
+   "fazer check-in na própria casa no momento da saída, informando o período em que ficará fora.",
+   "publicar fotos do hotel em tempo real, com a localização ativada e o perfil configurado como público.",
+   "não divulgar a viagem nem o tempo fora de casa e, se fizer check-in, fazê-lo ao deixar o local."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A Cartilha orienta não divulgar viagens nem o tempo de ausência de casa e, ao usar check-in, fazê-lo de preferência ao sair do local e em lugares movimentados; lembra ainda que fotos podem revelar onde foram tiradas. A e B informam justamente o período em que a casa estará vazia. C expõe a localização em tempo real para qualquer pessoa. Modelo (formato): Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — localização",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Não divulgar viagens nem o tempo fora de casa; check-in de preferência em local movimentado e ao sair; fotos podem revelar o local."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-08",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Considerando os cuidados com localização em redes sociais descritos na Cartilha de Segurança para Internet do CERT.br, analise as afirmativas.\nI. Fotos publicadas podem revelar o local onde foram tiradas.\nII. Ao fazer check-in, deve-se dar preferência a locais movimentados.\nIII. O check-in deve ser feito ao chegar ao local, para registrar o horário exato da presença.\nIV. Divulgar o tempo em que se ficará fora de casa é seguro quando o perfil tem muitos seguidores.\nEstá correto apenas o que se afirma em",
+  "options": [
+   "I, II e III.",
+   "I e II.",
+   "II e IV.",
+   "I, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I e II estão corretas: a Cartilha alerta que fotos podem revelar o local e recomenda check-in em locais movimentados. III erra o momento: a recomendação é fazer o check-in ao sair do local. IV contraria a Cartilha, que manda não divulgar o tempo de ausência de casa; muitos seguidores aumentam a exposição. Modelo (formato): Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — localização e fotos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Fotos podem revelar o local; check-in em locais movimentados e de preferência ao sair; não divulgar o tempo fora de casa."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-09",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Após uma confraternização da Câmara, uma servidora quer publicar em seu perfil fotos em que aparecem vários colegas. Conforme a Cartilha de Segurança para Internet do CERT.br, antes de publicar ela deve:",
+  "options": [
+   "publicar normalmente, pois quem aparece em foto de evento coletivo autoriza a divulgação de forma tácita.",
+   "publicar e marcar todos os colegas, para que cada um apague a foto depois se não concordar.",
+   "pedir autorização às pessoas que aparecem nas fotos antes de publicá-las.",
+   "publicar somente para um grupo restrito, o que dispensa qualquer autorização dos colegas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Respeitar a privacidade alheia, para a Cartilha, inclui não publicar imagens de outras pessoas sem autorização e pedir permissão antes. A cria uma autorização tácita que a Cartilha não prevê. B publica primeiro e transfere o problema aos colegas. D erra porque o público restrito não substitui a autorização de quem aparece. Modelo (formato): Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — imagem de terceiros",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Não publicar imagens de outras pessoas sem autorização."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br) — fascículo Redes Sociais: Curta com Moderação (2023)",
+    "url": "https://cartilha.cert.br/guardiao/fasciculo-redes-sociais-egc.pdf",
+    "regra": "Peça autorização antes de publicar imagens em que outras pessoas aparecem."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-10",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "No fascículo Redes Sociais da Cartilha do CERT.br, a recomendação de pensar bem antes de postar é resumida na frase \"uma vez postado, sempre postado\". Essa frase significa que:",
+  "options": [
+   "o conteúdo publicado pode se espalhar e continuar disponível mesmo depois de apagado.",
+   "toda publicação fica fixada no topo do perfil até que o autor decida editá-la.",
+   "as redes sociais impedem o autor de excluir qualquer conteúdo que já publicou.",
+   "as postagens apagadas são restauradas pela própria plataforma após 24 horas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O fascículo explica que o que é publicado se espalha rapidamente e dificilmente é apagado por completo, podendo permanecer disponível para sempre (por cópias e compartilhamentos). B inventa uma fixação automática no perfil. C erra porque o autor pode excluir a postagem; o problema é que cópias continuam circulando. D inventa uma restauração automática. Modelo (formato): Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — pensar antes de postar",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br) — fascículo Redes Sociais: Curta com Moderação (2023)",
+    "url": "https://cartilha.cert.br/guardiao/fasciculo-redes-sociais-egc.pdf",
+    "regra": "Pense antes de postar: o conteúdo se espalha rapidamente e dificilmente é apagado por completo; 'uma vez postado, sempre postado'."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-11",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "São cuidados recomendados pela Cartilha de Segurança para Internet do CERT.br para preservar a privacidade nas redes sociais, EXCETO:",
+  "options": [
+   "configurar as opções de privacidade no nível mais restritivo possível.",
+   "evitar divulgar no perfil dados pessoais, como o número de telefone.",
+   "considerar que tudo o que se publica pode ser visto por qualquer pessoa.",
+   "manter o perfil público, já que essa configuração torna a conta mais protegida."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A Cartilha recomenda privacidade no nível mais restritivo (A), não divulgar dados pessoais como telefone (B) e agir como se tudo o que se publica fosse público e permanente (C). D é a exceção: a Cartilha recomenda preferir contas privadas; perfil público expõe mais o usuário. Modelo (formato): Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — configurações de privacidade",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Configurar a privacidade no nível mais restritivo e agir como se tudo o que se publica fosse público."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br) — fascículo Redes Sociais: Curta com Moderação (2023)",
+    "url": "https://cartilha.cert.br/guardiao/fasciculo-redes-sociais-egc.pdf",
+    "regra": "Prefira contas privadas e não divulgue dados pessoais, como telefone, no perfil."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-12",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Segundo o fascículo Redes Sociais da Cartilha do CERT.br, para controlar quem pode ver as próprias postagens, o usuário pode:",
+  "options": [
+   "ativar a verificação em duas etapas separadamente para cada publicação feita.",
+   "definir o público de cada postagem e usar listas de contatos, se a plataforma oferecer.",
+   "incluir hashtags na publicação, o que limita a sua exibição apenas aos seguidores.",
+   "marcar alguns contatos na publicação, o que a torna invisível para os demais usuários."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O fascículo recomenda escolher o público de cada publicação e usar listas personalizadas de contatos, quando a plataforma permitir. A confunde: verificação em duas etapas protege o acesso à conta, não define o público da postagem. C erra porque a hashtag serve para agrupar publicações por assunto, não para restringi-las. D erra porque marcar pessoas não esconde a postagem dos demais. Modelo (formato): Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — público das postagens",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br) — fascículo Redes Sociais: Curta com Moderação (2023)",
+    "url": "https://cartilha.cert.br/guardiao/fasciculo-redes-sociais-egc.pdf",
+    "regra": "Controle quem pode ver suas postagens: escolha o público de cada publicação e use listas de contatos, quando disponíveis."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-13",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Maria encontrou em uma rede social o teste \"Descubra qual personagem você é\", que pede autorização para acessar suas fotos e sua lista de amigos. De acordo com o fascículo Redes Sociais da Cartilha do CERT.br, é correto afirmar que:",
+  "options": [
+   "aplicativos de terceiros podem coletar dados; convém ler os termos antes e revogar acessos sem uso.",
+   "como o teste funciona dentro da rede social, ele não consegue acessar nenhum dado do perfil.",
+   "a autorização concedida expira sozinha quando o teste termina, sem precisar de revisão.",
+   "o risco só existe no computador, pois no celular esses aplicativos não coletam dados."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O fascículo alerta que jogos, testes de personalidade e editores de imagem podem coletar dados pessoais, fotos e contatos, e recomenda ler os termos antes de autorizar e revogar periodicamente os acessos que não se usam mais. B e C contrariam esse alerta (o acesso existe e precisa ser revogado). D cria uma distinção por dispositivo que a Cartilha não faz. Modelo (formato): Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — aplicativos de terceiros",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br) — fascículo Redes Sociais: Curta com Moderação (2023)",
+    "url": "https://cartilha.cert.br/guardiao/fasciculo-redes-sociais-egc.pdf",
+    "regra": "Jogos, testes de personalidade e editores de imagem podem coletar dados, fotos e contatos; leia os termos e revogue acessos que não usa."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-14",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "João recebe, pelo chat de uma rede social, mensagem de um colega de trabalho dizendo: \"Você foi sorteado! Clique no link para resgatar seu prêmio\". Considerando a Cartilha de Segurança para Internet do CERT.br, João deve:",
+  "options": [
+   "clicar no link, porque a mensagem foi enviada por um contato conhecido e confiável.",
+   "repassar a mensagem aos demais contatos, para que eles também possam concorrer.",
+   "desconfiar do link, mesmo vindo de conhecido, e não clicar antes de confirmar a mensagem.",
+   "responder à mensagem informando seus dados pessoais, para agilizar o resgate do prêmio."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A Cartilha manda desconfiar de mensagens e links, inclusive os enviados por conhecidos (a conta do colega pode ter sido invadida), e alerta para mensagens maliciosas com links. A erra justamente por confiar no remetente. B espalha a mensagem maliciosa. D entrega dados pessoais ao possível golpista. Modelo (formato): Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — mensagens com links",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Desconfiar de mensagens recebidas, mesmo de conhecidos; mensagens maliciosas trazem links para códigos maliciosos ou páginas falsas."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br) — fascículo Redes Sociais: Curta com Moderação (2023)",
+    "url": "https://cartilha.cert.br/guardiao/fasciculo-redes-sociais-egc.pdf",
+    "regra": "Tenha cuidado com links, inclusive os enviados por conhecidos, e com mensagens recebidas em chats."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-15",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Segundo a Cartilha de Segurança para Internet do CERT.br, em relação aos links encurtados recebidos em redes sociais, recomenda-se:",
+  "options": [
+   "clicar sem receio, pois links encurtados são gerados pelas próprias redes e são sempre seguros.",
+   "expandir o link antes de clicar, para conhecer o endereço de destino.",
+   "tratá-los com cuidado apenas quando chegarem por e-mail, e não pelas redes sociais.",
+   "abri-los em janela anônima do navegador, o que elimina qualquer risco de golpe."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A Cartilha recomenda cuidado com links encurtados e orienta expandi-los antes de clicar, pois o endereço curto não mostra para onde leva. A erra: o link encurtado não é sempre seguro. C limita indevidamente o cuidado ao e-mail. D erra porque a navegação anônima não impede o acesso a página falsa ou maliciosa. Modelo (formato): Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — links encurtados",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Cuidado com links encurtados: expandir o link antes de clicar."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-16",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Uma servidora recebe, em um grupo de uma rede social, uma notícia alarmante sobre o suposto fechamento da Câmara Municipal. De acordo com o fascículo Redes Sociais da Cartilha do CERT.br, ela deve:",
+  "options": [
+   "compartilhar imediatamente, pois o assunto é de interesse público e precisa circular.",
+   "compartilhar somente se a notícia já tiver recebido muitas curtidas de outros usuários.",
+   "curtir a notícia, pois a curtida não indica apoio ao conteúdo nem tem repercussão.",
+   "confirmar a informação em outras fontes antes de compartilhá-la."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O fascículo orienta não acreditar em tudo o que se vê nas redes e confirmar as informações em outras fontes. A e B espalham conteúdo sem checagem (curtidas não comprovam veracidade). C erra porque, segundo o mesmo fascículo, curtir e compartilhar demonstram apoio ao conteúdo. Modelo (formato): Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — checar antes de compartilhar",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br) — fascículo Redes Sociais: Curta com Moderação (2023)",
+    "url": "https://cartilha.cert.br/guardiao/fasciculo-redes-sociais-egc.pdf",
+    "regra": "Não acredite em tudo que vê: confirme as informações em outras fontes; curtir e compartilhar demonstram apoio ao conteúdo."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-17",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Considerando o fascículo Redes Sociais da Cartilha do CERT.br, analise as afirmativas sobre curtidas e compartilhamentos.\nI. Curtir uma publicação demonstra apoio ao conteúdo.\nII. Compartilhar conteúdo com calúnia ou difamação pode trazer consequências, inclusive judiciais, a quem compartilha.\nIII. Como só o autor original responde pelo conteúdo, compartilhar material discriminatório não traz consequências.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I e II estão corretas: o fascículo diz que curtidas e compartilhamentos demonstram apoio e que interagir com conteúdo de violência, calúnia, difamação ou discriminação pode trazer consequências, inclusive judiciais. III está errada pelo mesmo motivo: quem compartilha também pode responder. A deixa de fora II; B e D incluem III. Modelo (formato): Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — curtir e compartilhar",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br) — fascículo Redes Sociais: Curta com Moderação (2023)",
+    "url": "https://cartilha.cert.br/guardiao/fasciculo-redes-sociais-egc.pdf",
+    "regra": "Curtidas e compartilhamentos demonstram apoio; interagir com violência, calúnia, difamação ou discriminação pode ter consequências, inclusive judiciais."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-18",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Paulo, servidor da Câmara, descobriu um perfil com seu nome e suas fotos pedindo dinheiro emprestado a conhecidos dele. Segundo o fascículo Redes Sociais da Cartilha do CERT.br, Paulo deve:",
+  "options": [
+   "denunciar o perfil na plataforma, bloqueá-lo e avisar seus contatos sobre o golpe.",
+   "criar outro perfil, também com seu nome, para desmentir o primeiro.",
+   "ignorar o caso, pois as plataformas removem perfis falsos de forma automática.",
+   "enviar sua senha ao suporte por mensagem direta, para provar que é o titular."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O fascículo recomenda usar as ferramentas de denúncia, bloquear perfis falsos e avisar os contatos se alguém estiver se passando por você. B não resolve e confunde ainda mais os contatos. C erra porque a Cartilha manda denunciar, não esperar. D expõe a senha, o que contraria os cuidados de proteção da conta. Modelo (formato): Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — perfil falso em nome do usuário",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br) — fascículo Redes Sociais: Curta com Moderação (2023)",
+    "url": "https://cartilha.cert.br/guardiao/fasciculo-redes-sociais-egc.pdf",
+    "regra": "Denuncie perfis falsos pelas ferramentas da plataforma, bloqueie-os e avise seus contatos se alguém estiver se passando por você."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-19",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Sobre as marcações e menções feitas por outras pessoas em redes sociais, de acordo com o fascículo Redes Sociais da Cartilha do CERT.br, é correto afirmar:",
+  "options": [
+   "Depois de marcado por outra pessoa, o usuário não pode pedir a remoção da marcação.",
+   "Marcações feitas por terceiros ficam visíveis apenas para quem fez a postagem.",
+   "O usuário só pode ser marcado ou mencionado por perfis que ele mesmo segue.",
+   "O usuário pode configurar o perfil para revisar marcações e pedir a remoção delas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O fascículo recomenda saber o que postam sobre você: configurar o perfil para revisar marcações e menções antes que apareçam e, se não estiver confortável, pedir a remoção da marcação ou da postagem. A contraria essa orientação. B erra porque a marcação expõe o usuário a outras pessoas. C cria uma restrição que o fascículo não menciona. Modelo (formato): Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — marcações e menções",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br) — fascículo Redes Sociais: Curta com Moderação (2023)",
+    "url": "https://cartilha.cert.br/guardiao/fasciculo-redes-sociais-egc.pdf",
+    "regra": "Outras pessoas podem marcar ou mencionar você; configure o perfil para revisar essas postagens e peça remoção da marcação ou da postagem."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-20",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Um servidor da Câmara pretende publicar em seu perfil pessoal detalhes de um processo interno ainda em andamento no órgão. Segundo a Cartilha de Segurança para Internet do CERT.br, a orientação adequada é:",
+  "options": [
+   "publicar livremente, pois o perfil pessoal não tem relação com o ambiente de trabalho.",
+   "evitar divulgar detalhes do trabalho e respeitar a política de uso de redes do órgão.",
+   "publicar apenas em rede profissional, onde não há limite para assuntos do trabalho.",
+   "publicar e apagar em seguida, o que elimina qualquer efeito sobre a carreira."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A Cartilha orienta cuidado com informações profissionais, não divulgar detalhes do trabalho, avaliar se a publicação pode prejudicar a carreira e respeitar as políticas de uso de redes da organização. A ignora essa relação. C erra porque nas redes profissionais a Cartilha pede ainda mais formalidade. D erra porque o conteúdo pode se espalhar e permanecer mesmo após apagado. Modelo (formato): Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — vida profissional",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Funcionários devem ter cuidado com informações profissionais e não divulgar detalhes do trabalho; em redes profissionais, ser formal e avaliar efeitos na carreira."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br) — fascículo Redes Sociais: Curta com Moderação (2023)",
+    "url": "https://cartilha.cert.br/guardiao/fasciculo-redes-sociais-egc.pdf",
+    "regra": "Avalie se as postagens podem prejudicar sua imagem profissional e respeite as políticas de uso de redes da empresa."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-21",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Segundo a Cartilha de Segurança para Internet do CERT.br, analise as medidas que uma organização, como uma Câmara Municipal, deve adotar em relação às redes sociais.\nI. Criar um código de conduta para o uso das redes sociais.\nII. Orientar e treinar os funcionários sobre o uso das redes.\nIII. Monitorar a imagem da organização nas redes sociais.\nIV. Proibir a organização de manter qualquer perfil institucional nas redes.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e III, apenas.",
+   "I e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A Cartilha recomenda que as empresas tenham código de conduta, orientem/treinem os funcionários e monitorem a imagem institucional nas redes (I, II e III). IV não consta: a Cartilha não proíbe perfis institucionais. Por isso B, C e D, que incluem IV, estão erradas. Modelo (formato): Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — redes sociais na organização",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Empresas devem ter código de conduta, treinar os funcionários e monitorar a imagem institucional nas redes sociais."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-22",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "De acordo com a página oficial do Instagram para pais e responsáveis, a diferença entre conta privada e conta pública é que, na conta:",
+  "options": [
+   "pública, apenas seguidores previamente aprovados podem ver as fotos e os vídeos.",
+   "privada, qualquer pessoa pode ver as fotos e os vídeos, mas não pode comentar.",
+   "privada, quem pede para seguir precisa ser aprovado antes de ver as fotos e os vídeos.",
+   "privada, as fotos e os vídeos ficam ocultos até mesmo para os seguidores aprovados."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A página do Instagram explica que, em conta privada, o titular precisa aprovar as solicitações para seguir antes que outras pessoas vejam suas fotos e vídeos; em conta pública, qualquer pessoa pode vê-los. A troca as definições. B descreve a privada como se fosse pública. D erra porque os seguidores aprovados veem o conteúdo da conta privada. Modelo (formato): Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — conta privada × pública",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Instagram — página oficial Pais e responsáveis",
+    "url": "https://about.instagram.com/pt-br/community/parents",
+    "regra": "Em conta privada, é preciso aprovar as solicitações para seguir antes que outras pessoas vejam fotos e vídeos; em conta pública, qualquer pessoa pode vê-los."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-23",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Sobre as características e os riscos das redes sociais apresentados na Cartilha de Segurança para Internet do CERT.br, assinale a afirmativa INCORRETA.",
+  "options": [
+   "As redes sociais concentram grande quantidade de dados pessoais dos usuários.",
+   "As informações publicadas ficam disponíveis por pouco tempo, o que reduz os riscos.",
+   "Há o risco de contato com perfis falsos, criados para enganar outros usuários.",
+   "Calúnias e difamações se espalham rapidamente e podem causar dano à reputação."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A Cartilha aponta que as redes concentram muitos dados pessoais (A), que existe o risco de contato com perfis falsos (C) e que calúnias e difamações se espalham rapidamente, causando dano à reputação (D). B é a incorreta: segundo a Cartilha, as informações ficam disponíveis por muito tempo. Modelo (formato): Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — características e riscos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Redes sociais concentram muitos dados pessoais e mantêm a informação disponível por muito tempo; riscos incluem perfis falsos e dano à reputação."
+   }
+  ]
+ },
+ {
+  "id": "informatica08-24",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_400",
+  "tipo": "abcd",
+  "text": "Considerando as recomendações de privacidade da Cartilha de Segurança para Internet do CERT.br, analise as afirmativas.\nI. Deve-se agir como se o que se publica fosse público e permanente.\nII. Promessas de anonimato não são confiáveis, pois informações combinadas podem revelar a identidade do usuário.\nIII. Deve-se ter cautela ao aceitar contatos e ao entrar em grupos.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. As três afirmativas reproduzem, com outras palavras, as recomendações de privacidade da Cartilha: considerar público e permanente o que se publica (I), não confiar em promessas de anonimato, porque dados combinados identificam o usuário (II), e ser criterioso ao aceitar contatos e grupos (III). A, B e C deixam de fora afirmativas corretas. Modelo (formato): Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Redes sociais — privacidade e anonimato",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Cartilha de Segurança para Internet (CERT.br/NIC.br) — fascículo Redes Sociais (2017)",
+    "url": "https://www.nic.br/media/docs/publicacoes/13/fasciculo-redes-sociais.pdf",
+    "regra": "Agir como se o que publica fosse público e permanente; ser criterioso ao aceitar contatos e grupos; não confiar em promessas de anonimato, pois informações combinadas revelam a identidade."
+   }
+  ]
+ }
+]

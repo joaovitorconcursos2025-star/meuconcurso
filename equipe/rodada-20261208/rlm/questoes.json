@@ -1,0 +1,770 @@
+[
+ {
+  "id": "rlm08-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Um serviço de entregas cobra uma taxa fixa de R$ 12,00 por pedido, mais R$ 2,50 por quilômetro percorrido, de modo que o valor cobrado é uma função afim da distância. Para uma entrega a 14 km do ponto de partida, o valor cobrado será de",
+  "options": [
+   "R$ 12,00.",
+   "R$ 14,50.",
+   "R$ 35,00.",
+   "R$ 47,00."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A função é f(x) = 12 + 2,50x; para x = 14, f(14) = 12 + 35 = 47, ou seja, R$ 47,00. R$ 12,00 é só a taxa fixa, sem os quilômetros; R$ 14,50 é a taxa somada a um único quilômetro (12 + 2,50); R$ 35,00 é só a parte variável (2,50 × 14), esquecendo a taxa fixa. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função afim: tarifa fixa + por km",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12+2.5*14"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Um estacionamento cobra R$ 6,00 na entrada e mais R$ 4,00 a cada período completo de 30 minutos de permanência. Um motorista deixou o carro no local por exatamente 3 horas. Ele pagou",
+  "options": [
+   "R$ 10,00.",
+   "R$ 18,00.",
+   "R$ 24,00.",
+   "R$ 30,00."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. 3 horas = 180 minutos = 6 períodos de 30 minutos; valor = 6 + 4 × 6 = 30, ou seja, R$ 30,00. R$ 10,00 cobra a entrada e um só período (6 + 4); R$ 18,00 conta períodos de 1 hora em vez de 30 minutos (6 + 4 × 3); R$ 24,00 cobra só os períodos (4 × 6), sem a entrada. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função afim: cobrança por blocos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6+4*(180/30)"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Em certa cidade, a tarifa de táxi é composta por uma bandeirada de R$ 5,50 mais R$ 3,20 por quilômetro rodado. Uma corrida de 12,5 km custa",
+  "options": [
+   "R$ 8,70.",
+   "R$ 40,00.",
+   "R$ 43,90.",
+   "R$ 45,50."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O preço é f(x) = 5,50 + 3,20x; f(12,5) = 5,50 + 40,00 = 45,50, ou seja, R$ 45,50. R$ 8,70 é a bandeirada mais um único quilômetro (5,50 + 3,20); R$ 40,00 é só a parte variável (3,20 × 12,5), sem a bandeirada; R$ 43,90 despreza o meio quilômetro (5,50 + 3,20 × 12 = 5,50 + 38,40). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função afim: tarifa de táxi",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "5.5+3.2*12.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Uma locadora cobra, pelo aluguel diário de um carro, R$ 90,00 fixos mais R$ 0,80 por quilômetro rodado. Um cliente alugou o carro por um dia e pagou R$ 218,00. Quantos quilômetros ele rodou?",
+  "options": [
+   "102,4 km.",
+   "160 km.",
+   "272,5 km.",
+   "385 km."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Resolve-se 90 + 0,80x = 218: 0,80x = 128 e x = 128 / 0,80 = 160 km. 102,4 km multiplica 128 por 0,80 em vez de dividir; 272,5 km divide 218 por 0,80 sem tirar a parte fixa; 385 km soma a parte fixa ao total ((218 + 90) / 0,80 = 308 / 0,80) em vez de subtraí-la. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função afim: valor de x a partir de f(x)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(218-90)/0.8"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Um vendedor recebe salário mensal composto de R$ 1.800,00 fixos mais comissão de 4% sobre o total que vende no mês. Para que o salário de um mês seja de R$ 3.000,00, o total de vendas nesse mês deverá ser de",
+  "options": [
+   "R$ 30.000,00.",
+   "R$ 45.000,00.",
+   "R$ 75.000,00.",
+   "R$ 120.000,00."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O salário é S(v) = 1.800 + 0,04v; de 1.800 + 0,04v = 3.000 vem 0,04v = 1.200 e v = 1.200 / 0,04 = 30.000, ou seja, R$ 30.000,00. R$ 45.000,00 divide o fixo (1.800 / 0,04); R$ 75.000,00 divide o salário inteiro (3.000 / 0,04) sem tirar o fixo; R$ 120.000,00 soma o fixo em vez de subtraí-lo ((3.000 + 1.800) / 0,04 = 4.800 / 0,04). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função afim: salário com comissão",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(3000-1800)/0.04"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Uma pequena fábrica de bolsas tem custo fixo mensal de R$ 4.800,00 e gasta R$ 8,00 de material em cada bolsa produzida. Cada bolsa é vendida por R$ 24,00 e toda a produção é vendida. A quantidade de bolsas no mês para a qual a receita é igual ao custo total é",
+  "options": [
+   "16.",
+   "150.",
+   "200.",
+   "300."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Receita R(x) = 24x; custo C(x) = 4.800 + 8x. De 24x = 4.800 + 8x vem 16x = 4.800 e x = 300 bolsas. 16 é a margem por bolsa (24 − 8), não a quantidade; 150 divide o custo fixo pela soma de preço e custo unitário (4.800 / 32); 200 divide o custo fixo só pelo preço (4.800 / 24), esquecendo o custo de cada bolsa. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função afim: ponto de equilíbrio",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4800/(24-8)"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Uma função afim f satisfaz f(2) = 11 e f(5) = 20. O valor de f(12) é",
+  "options": [
+   "36.",
+   "41.",
+   "47.",
+   "63."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Coeficiente angular a = (20 − 11) / (5 − 2) = 3; coeficiente linear b = 11 − 3 × 2 = 5; logo f(x) = 3x + 5 e f(12) = 36 + 5 = 41. 36 esquece o coeficiente linear (3 × 12); 47 usa f(2) = 11 como se fosse o coeficiente linear (3 × 12 + 11); 63 troca os coeficientes (5 × 12 + 3). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função afim: lei a partir de dois pontos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "((20-11)/(5-2))*12+(11-2*(20-11)/(5-2))"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Uma função afim y = f(x) assume os seguintes valores: para x = 2, y = 7; para x = 6, y = 17; para x = 10, y = 27. O coeficiente angular de f é",
+  "options": [
+   "0,4.",
+   "2.",
+   "2,5.",
+   "3,5."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O coeficiente angular é a taxa de variação: (17 − 7) / (6 − 2) = 10 / 4 = 2,5 (o mesmo que (27 − 17) / (10 − 6)). 0,4 inverte a razão (variação de x sobre variação de y); 2 é o coeficiente linear (7 − 2,5 × 2 = 2), não o angular; 3,5 é a simples razão y/x do primeiro par (7 / 2), que só valeria se o coeficiente linear fosse zero. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função afim: coeficiente angular por tabela",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(17-7)/(6-2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "O valor contábil de uma máquina, em reais, t anos após a compra, é dado por V(t) = 48.000 − 6.000t, até se anular. Considere as afirmativas: I. Na data da compra, a máquina valia R$ 48.000,00. II. A máquina perde R$ 6.000,00 de valor a cada ano. III. Cinco anos após a compra, a máquina vale R$ 18.000,00. IV. O valor da máquina se anula seis anos após a compra. Quantas dessas afirmativas são FALSAS?",
+  "options": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Só a IV é falsa, portanto 1. I é verdadeira: V(0) = 48.000. II é verdadeira: o coeficiente angular é −6.000, perda de 6.000 por ano. III é verdadeira: V(5) = 48.000 − 30.000 = 18.000. IV é falsa: 48.000 − 6.000t = 0 dá t = 8 anos, não 6. As respostas 2, 3 e 4 resultam de julgar falsa alguma das afirmativas verdadeiras I, II ou III. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função afim: assertivas (depreciação)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "0+0+0+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Duas operadoras oferecem planos de telefonia. Na operadora X, paga-se R$ 40,00 fixos por mês mais R$ 0,25 por minuto; na operadora Y, R$ 70,00 fixos por mês mais R$ 0,10 por minuto. O consumo mensal, em minutos, para o qual os dois planos têm o mesmo custo é",
+  "options": [
+   "200.",
+   "280.",
+   "300.",
+   "440."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. De 40 + 0,25m = 70 + 0,10m vem 0,15m = 30 e m = 200 minutos; nesse consumo, os dois planos custam R$ 90,00 (40 + 50 e 70 + 20) e, acima dele, Y fica mais barato. 280 divide o fixo de Y pela tarifa de X (70 / 0,25); 300 divide a diferença dos fixos só pela tarifa de Y (30 / 0,10); 440 soma os fixos e divide pela tarifa de X (110 / 0,25). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função afim: comparação de planos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(70-40)/(0.25-0.10)"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Sobre a função f(x) = −4x + 12, com x real, considere as afirmativas: I. f é decrescente. II. A raiz de f é x = 3. III. O gráfico de f corta o eixo y no ponto (0, −4). IV. f(5) = −8. Quantas dessas afirmativas estão corretas?",
+  "options": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Estão corretas I, II e IV, portanto 3. I: o coeficiente angular −4 é negativo, então f é decrescente. II: −4x + 12 = 0 dá x = 3. III está errada: o gráfico corta o eixo y em (0, 12), pois f(0) = 12; −4 é o coeficiente angular. IV: f(5) = −20 + 12 = −8. A resposta 4 aceita a III; 1 e 2 rejeitam afirmativas corretas. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função afim: assertivas",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+0+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "A função f(x) = x² − 9x + 14 se anula para dois valores reais de x. O maior desses valores é",
+  "options": [
+   "2.",
+   "7.",
+   "9.",
+   "14."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Δ = 81 − 56 = 25; x = (9 ± 5) / 2, ou seja, x = 7 ou x = 2; a maior raiz é 7. 2 é a menor raiz; 9 é a soma das raízes (−b/a); 14 é o produto das raízes (c/a). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função quadrática: raízes",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(9+(81-56)**0.5)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Um terreno retangular tem área de 160 m², e seu comprimento excede a largura em 6 m. A largura desse terreno mede",
+  "options": [
+   "10 m.",
+   "12,6 m.",
+   "16 m.",
+   "26 m."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Com largura x, x(x + 6) = 160, isto é, x² + 6x − 160 = 0; Δ = 36 + 640 = 676 e √Δ = 26; x = (−6 + 26) / 2 = 10 m (a raiz −16 é descartada, pois medida não é negativa). 12,6 m é aproximadamente √160, lado de um quadrado de mesma área; 16 m é o comprimento (10 + 6), que também aparece como o valor da raiz negativa sem o sinal; 26 m é √Δ, que também é a soma largura + comprimento. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação de 2º grau: área do retângulo",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(-6+(36+640)**0.5)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "A função f(x) = 2x² − 14x + 9 tem discriminante positivo e, portanto, dois zeros reais. A soma desses zeros é",
+  "options": [
+   "-7.",
+   "4,5.",
+   "7.",
+   "14."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A soma das raízes é −b/a = −(−14) / 2 = 7 (Δ = 196 − 72 = 124 > 0). −7 troca o sinal (usa b/a); 4,5 é o produto das raízes (c/a = 9/2); 14 é −b sem dividir pelo coeficiente a. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função quadrática: soma das raízes",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "14/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Considere a função f(x) = 4x² − 20x + 9 e as afirmativas: I. A soma das raízes de f é 5. II. O produto das raízes de f é −9/4. III. As raízes de f são 0,5 e 4,5. IV. O gráfico de f é uma parábola com concavidade voltada para cima. Quantas dessas afirmativas estão corretas?",
+  "options": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Estão corretas I, III e IV, portanto 3. I: soma = −b/a = 20/4 = 5. II está errada: o produto é c/a = 9/4, positivo. III: Δ = 400 − 144 = 256, √Δ = 16, x = (20 ± 16) / 8, ou seja, 4,5 e 0,5. IV: a = 4 > 0, concavidade para cima. A resposta 4 aceita a II; 1 e 2 rejeitam afirmativas corretas. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função quadrática: assertivas (soma, produto, raízes)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+1+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "O vértice da parábola que representa a função f(x) = x² − 10x + 21 tem abscissa igual a",
+  "options": [
+   "-5.",
+   "-4.",
+   "5.",
+   "10."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. xv = −b/(2a) = 10/2 = 5. −5 troca o sinal; −4 é a ordenada do vértice, yv = f(5) = 25 − 50 + 21 = −4; 10 é −b/a, a soma das raízes (3 e 7), sem dividir por 2. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função quadrática: abscissa do vértice",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "10/(2*1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "O valor mínimo assumido pela função f(x) = x² − 12x + 40, com x real, é",
+  "options": [
+   "4.",
+   "6.",
+   "40.",
+   "148."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. a = 1 > 0, então f tem mínimo no vértice: xv = 12/2 = 6 e yv = f(6) = 36 − 72 + 40 = 4 (ou −Δ/4a = 16/4, com Δ = 144 − 160 = −16). 6 é a abscissa do vértice (onde o mínimo ocorre), não o valor mínimo; 40 é f(0); 148 é f(−6) = 36 + 72 + 40, com o sinal do xv trocado. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função quadrática: valor mínimo",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "40-12**2/4"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "O lucro mensal L, em reais, de uma confeitaria com a venda de q tortas é dado por L(q) = −q² + 60q − 500. O lucro máximo que a confeitaria pode obter no mês é de",
+  "options": [
+   "R$ 30,00.",
+   "R$ 400,00.",
+   "R$ 900,00.",
+   "R$ 1.400,00."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. a = −1 < 0, então há máximo no vértice: qv = −60/(2 × (−1)) = 30 tortas e L(30) = −900 + 1.800 − 500 = 400, ou seja, R$ 400,00. 30 é a quantidade que dá o lucro máximo, não o lucro; 900 esquece o termo −500; 1.400 troca o sinal de −500 (−900 + 1.800 + 500). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função quadrática: lucro máximo",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-30**2+60*30-500"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Uma lanchonete estima que, cobrando p reais por lanche, vende (200 − 4p) lanches por dia, de modo que a receita diária é R(p) = p·(200 − 4p). O preço que maximiza a receita diária é",
+  "options": [
+   "R$ 25,00.",
+   "R$ 50,00.",
+   "R$ 100,00.",
+   "R$ 2.500,00."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. R(p) = −4p² + 200p; o máximo está no vértice, pv = −200/(2 × (−4)) = 25, ou seja, R$ 25,00. 50 é a raiz não nula de R (a esse preço nada se vende: 200 − 4 × 50 = 0); 100 é a quantidade vendida ao preço de R$ 25,00 (200 − 100); 2.500 é a receita máxima (25 × 100), não o preço. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função quadrática: preço que maximiza a receita",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "200/(2*4)"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Com 120 m de tela, um sitiante vai cercar um galinheiro retangular aproveitando um muro já existente como um dos lados; a tela será usada apenas nos outros três lados. A maior área que ele consegue cercar é",
+  "options": [
+   "900 m².",
+   "1.600 m².",
+   "1.800 m².",
+   "3.600 m²."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Com x nos dois lados perpendiculares ao muro, o lado paralelo mede 120 − 2x e A(x) = x(120 − 2x) = −2x² + 120x; xv = −120/(2 × (−2)) = 30 e A = 30 × 60 = 1.800 m². 900 m² é o quadrado de lado 30 cercado nos quatro lados (sem aproveitar o muro); 1.600 m² divide a tela em três lados iguais de 40 m (40 × 40); 3.600 m² é um quadrado de lado 60, que exigiria 180 m de tela. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função quadrática: área máxima",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "30*(120-2*30)"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Uma bola é lançada verticalmente para cima, e sua altura h, em metros, t segundos após o lançamento, é dada por h(t) = −5t² + 40t. A altura máxima atingida pela bola é",
+  "options": [
+   "4 m.",
+   "8 m.",
+   "40 m.",
+   "80 m."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. tv = −40/(2 × (−5)) = 4 s e h(4) = −80 + 160 = 80 m. 4 é o instante do máximo (tv), não a altura; 8 é o instante em que a bola volta ao chão (raiz não nula de h); 40 é o coeficiente b da função. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função quadrática: altura máxima",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-5*4**2+40*4"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "O custo C, em reais, para produzir x unidades de uma peça é dado por C(x) = 2x² − 16x + 50. O gráfico de C intercepta o eixo das ordenadas (eixo vertical) no ponto cuja ordenada é",
+  "options": [
+   "4.",
+   "18.",
+   "36.",
+   "50."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O gráfico corta o eixo das ordenadas quando x = 0: C(0) = 50, o termo independente c. 4 é a abscissa do vértice (16/4); 18 é o custo mínimo, C(4) = 32 − 64 + 50; 36 é C(1) = 2 − 16 + 50. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função quadrática: corte no eixo y",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*0**2-16*0+50"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Quantos números inteiros x tornam negativo o valor de f(x) = x² − 8x + 12?",
+  "options": [
+   "2.",
+   "3.",
+   "4.",
+   "5."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Δ = 64 − 48 = 16 e as raízes são 2 e 6; como a = 1 > 0, f é negativa apenas entre as raízes, 2 < x < 6, ou seja, para x = 3, 4 e 5: três inteiros. 4 é a diferença entre as raízes (6 − 2); 5 inclui as raízes 2 e 6, onde f vale zero e não é negativa; 2 conta apenas as raízes, justamente os pontos em que f é nula. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função quadrática: estudo do sinal",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6-2-1"
+   }
+  ]
+ },
+ {
+  "id": "rlm08-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Considere a função f(x) = −x² + 4x + 5 e as afirmativas: I. O gráfico de f tem concavidade voltada para baixo. II. As raízes de f são 1 e −5. III. O valor máximo de f é 9. IV. O gráfico de f corta o eixo y no ponto (0, −5). Quantas dessas afirmativas são FALSAS?",
+  "options": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. São falsas II e IV, portanto 2. I é verdadeira: a = −1 < 0. II é falsa: as raízes são −1 e 5 (f(−1) = −1 − 4 + 5 = 0 e f(5) = −25 + 20 + 5 = 0), e f(1) = 8. III é verdadeira: xv = 2 e f(2) = −4 + 8 + 5 = 9. IV é falsa: f(0) = 5, então o corte é em (0, 5). A resposta 1 deixa passar uma das falsas; 3 e 4 rejeitam afirmativas verdadeiras. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função quadrática: assertivas",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "0+1+0+1"
+   }
+  ]
+ }
+]

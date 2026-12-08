@@ -1,0 +1,242 @@
+[
+ {
+  "id": "informatica08-01",
+  "text": "Um servidor da Câmara Municipal recebe, em uma rede social, pedido para segui-lo feito por um perfil que usa o nome e o brasão da Câmara, mas que ele não reconhece como oficial. De acordo com as recomendações da Cartilha de Segurança para Internet do CERT.br, a conduta adequada é:",
+  "options": [
+   "aceitar o pedido, pois perfis com nome de órgão público são verificados automaticamente pela plataforma.",
+   "confirmar a identidade de quem pede a conexão antes de aceitar e bloquear o perfil caso seja falso.",
+   "aceitar o pedido e, depois, verificar se o perfil publica conteúdos relacionados à Câmara.",
+   "aceitar sem restrição, já que uma rede de contatos maior reduz a exposição dos dados pessoais."
+  ]
+ },
+ {
+  "id": "informatica08-02",
+  "text": "Segundo a Cartilha de Segurança para Internet do CERT.br, o risco que ocorre quando alguém cria um perfil usando o nome e as fotos de outra pessoa para se passar por ela é denominado:",
+  "options": [
+   "invasão de perfil.",
+   "conteúdo impróprio.",
+   "uso indevido de informações.",
+   "furto de identidade."
+  ]
+ },
+ {
+  "id": "informatica08-03",
+  "text": "De acordo com a Cartilha de Segurança para Internet do CERT.br, a invasão de perfil, situação em que um atacante passa a controlar a conta de um usuário em rede social, pode ocorrer por meio de:",
+  "options": [
+   "ataques de força bruta, acesso a páginas falsas e uso de computadores infectados.",
+   "ativação da verificação em duas etapas e dos alertas de acesso à conta do usuário.",
+   "uso de senhas longas, diferentes em cada site e sem nenhum dado pessoal do titular.",
+   "acesso à rede social apenas por conexões seguras, com o protocolo HTTPS ativo."
+  ]
+ },
+ {
+  "id": "informatica08-04",
+  "text": "Um setor da Câmara elaborou orientações aos servidores sobre o uso de senhas nas redes sociais, com base na Cartilha de Segurança para Internet do CERT.br. Assinale a orientação INCORRETA.",
+  "options": [
+   "Usar senhas longas, formadas por diferentes tipos de caracteres.",
+   "Não repetir a mesma senha em sites e serviços diferentes.",
+   "Usar a própria data de nascimento na senha, para facilitar a memorização.",
+   "Cadastrar um e-mail de recuperação que seja acessado com frequência."
+  ]
+ },
+ {
+  "id": "informatica08-05",
+  "text": "Ana percebeu que sua conta em uma rede social foi invadida e está sendo usada para pedir dinheiro aos contatos dela. Segundo o fascículo Redes Sociais da Cartilha do CERT.br, a medida mais adequada é:",
+  "options": [
+   "trocar a senha, seguir os procedimentos de recuperação da plataforma e avisar os contatos.",
+   "criar um novo perfil com outro nome e abandonar o antigo, sem comunicar nada à plataforma.",
+   "aguardar alguns dias, pois o invasor costuma devolver o acesso depois de aplicar o golpe.",
+   "apagar todas as postagens antigas do perfil, mantendo a mesma senha de acesso à conta."
+  ]
+ },
+ {
+  "id": "informatica08-06",
+  "text": "Sobre a proteção do acesso à conta em redes sociais, conforme a Cartilha de Segurança para Internet do CERT.br, analise as afirmativas.\nI. A verificação em duas etapas deve ser ativada quando estiver disponível.\nII. A notificação de login (alerta de acesso) deve ser ativada quando estiver disponível.\nIII. Com a verificação em duas etapas ativada, a senha pode ser simples e repetida em outros sites.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e III.",
+   "II e III, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas."
+  ]
+ },
+ {
+  "id": "informatica08-07",
+  "text": "Carlos vai viajar com a família por quinze dias e pretende usar suas redes sociais durante o período. Segundo a Cartilha de Segurança para Internet do CERT.br, é conduta recomendada:",
+  "options": [
+   "anunciar, antes da viagem, as datas de saída e de retorno, para que os amigos acompanhem o roteiro.",
+   "fazer check-in na própria casa no momento da saída, informando o período em que ficará fora.",
+   "publicar fotos do hotel em tempo real, com a localização ativada e o perfil configurado como público.",
+   "não divulgar a viagem nem o tempo fora de casa e, se fizer check-in, fazê-lo ao deixar o local."
+  ]
+ },
+ {
+  "id": "informatica08-08",
+  "text": "Considerando os cuidados com localização em redes sociais descritos na Cartilha de Segurança para Internet do CERT.br, analise as afirmativas.\nI. Fotos publicadas podem revelar o local onde foram tiradas.\nII. Ao fazer check-in, deve-se dar preferência a locais movimentados.\nIII. O check-in deve ser feito ao chegar ao local, para registrar o horário exato da presença.\nIV. Divulgar o tempo em que se ficará fora de casa é seguro quando o perfil tem muitos seguidores.\nEstá correto apenas o que se afirma em",
+  "options": [
+   "I, II e III.",
+   "I e II.",
+   "II e IV.",
+   "I, III e IV."
+  ]
+ },
+ {
+  "id": "informatica08-09",
+  "text": "Após uma confraternização da Câmara, uma servidora quer publicar em seu perfil fotos em que aparecem vários colegas. Conforme a Cartilha de Segurança para Internet do CERT.br, antes de publicar ela deve:",
+  "options": [
+   "publicar normalmente, pois quem aparece em foto de evento coletivo autoriza a divulgação de forma tácita.",
+   "publicar e marcar todos os colegas, para que cada um apague a foto depois se não concordar.",
+   "pedir autorização às pessoas que aparecem nas fotos antes de publicá-las.",
+   "publicar somente para um grupo restrito, o que dispensa qualquer autorização dos colegas."
+  ]
+ },
+ {
+  "id": "informatica08-10",
+  "text": "No fascículo Redes Sociais da Cartilha do CERT.br, a recomendação de pensar bem antes de postar é resumida na frase \"uma vez postado, sempre postado\". Essa frase significa que:",
+  "options": [
+   "o conteúdo publicado pode se espalhar e continuar disponível mesmo depois de apagado.",
+   "toda publicação fica fixada no topo do perfil até que o autor decida editá-la.",
+   "as redes sociais impedem o autor de excluir qualquer conteúdo que já publicou.",
+   "as postagens apagadas são restauradas pela própria plataforma após 24 horas."
+  ]
+ },
+ {
+  "id": "informatica08-11",
+  "text": "São cuidados recomendados pela Cartilha de Segurança para Internet do CERT.br para preservar a privacidade nas redes sociais, EXCETO:",
+  "options": [
+   "configurar as opções de privacidade no nível mais restritivo possível.",
+   "evitar divulgar no perfil dados pessoais, como o número de telefone.",
+   "considerar que tudo o que se publica pode ser visto por qualquer pessoa.",
+   "manter o perfil público, já que essa configuração torna a conta mais protegida."
+  ]
+ },
+ {
+  "id": "informatica08-12",
+  "text": "Segundo o fascículo Redes Sociais da Cartilha do CERT.br, para controlar quem pode ver as próprias postagens, o usuário pode:",
+  "options": [
+   "ativar a verificação em duas etapas separadamente para cada publicação feita.",
+   "definir o público de cada postagem e usar listas de contatos, se a plataforma oferecer.",
+   "incluir hashtags na publicação, o que limita a sua exibição apenas aos seguidores.",
+   "marcar alguns contatos na publicação, o que a torna invisível para os demais usuários."
+  ]
+ },
+ {
+  "id": "informatica08-13",
+  "text": "Maria encontrou em uma rede social o teste \"Descubra qual personagem você é\", que pede autorização para acessar suas fotos e sua lista de amigos. De acordo com o fascículo Redes Sociais da Cartilha do CERT.br, é correto afirmar que:",
+  "options": [
+   "aplicativos de terceiros podem coletar dados; convém ler os termos antes e revogar acessos sem uso.",
+   "como o teste funciona dentro da rede social, ele não consegue acessar nenhum dado do perfil.",
+   "a autorização concedida expira sozinha quando o teste termina, sem precisar de revisão.",
+   "o risco só existe no computador, pois no celular esses aplicativos não coletam dados."
+  ]
+ },
+ {
+  "id": "informatica08-14",
+  "text": "João recebe, pelo chat de uma rede social, mensagem de um colega de trabalho dizendo: \"Você foi sorteado! Clique no link para resgatar seu prêmio\". Considerando a Cartilha de Segurança para Internet do CERT.br, João deve:",
+  "options": [
+   "clicar no link, porque a mensagem foi enviada por um contato conhecido e confiável.",
+   "repassar a mensagem aos demais contatos, para que eles também possam concorrer.",
+   "desconfiar do link, mesmo vindo de conhecido, e não clicar antes de confirmar a mensagem.",
+   "responder à mensagem informando seus dados pessoais, para agilizar o resgate do prêmio."
+  ]
+ },
+ {
+  "id": "informatica08-15",
+  "text": "Segundo a Cartilha de Segurança para Internet do CERT.br, em relação aos links encurtados recebidos em redes sociais, recomenda-se:",
+  "options": [
+   "clicar sem receio, pois links encurtados são gerados pelas próprias redes e são sempre seguros.",
+   "expandir o link antes de clicar, para conhecer o endereço de destino.",
+   "tratá-los com cuidado apenas quando chegarem por e-mail, e não pelas redes sociais.",
+   "abri-los em janela anônima do navegador, o que elimina qualquer risco de golpe."
+  ]
+ },
+ {
+  "id": "informatica08-16",
+  "text": "Uma servidora recebe, em um grupo de uma rede social, uma notícia alarmante sobre o suposto fechamento da Câmara Municipal. De acordo com o fascículo Redes Sociais da Cartilha do CERT.br, ela deve:",
+  "options": [
+   "compartilhar imediatamente, pois o assunto é de interesse público e precisa circular.",
+   "compartilhar somente se a notícia já tiver recebido muitas curtidas de outros usuários.",
+   "curtir a notícia, pois a curtida não indica apoio ao conteúdo nem tem repercussão.",
+   "confirmar a informação em outras fontes antes de compartilhá-la."
+  ]
+ },
+ {
+  "id": "informatica08-17",
+  "text": "Considerando o fascículo Redes Sociais da Cartilha do CERT.br, analise as afirmativas sobre curtidas e compartilhamentos.\nI. Curtir uma publicação demonstra apoio ao conteúdo.\nII. Compartilhar conteúdo com calúnia ou difamação pode trazer consequências, inclusive judiciais, a quem compartilha.\nIII. Como só o autor original responde pelo conteúdo, compartilhar material discriminatório não traz consequências.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ]
+ },
+ {
+  "id": "informatica08-18",
+  "text": "Paulo, servidor da Câmara, descobriu um perfil com seu nome e suas fotos pedindo dinheiro emprestado a conhecidos dele. Segundo o fascículo Redes Sociais da Cartilha do CERT.br, Paulo deve:",
+  "options": [
+   "denunciar o perfil na plataforma, bloqueá-lo e avisar seus contatos sobre o golpe.",
+   "criar outro perfil, também com seu nome, para desmentir o primeiro.",
+   "ignorar o caso, pois as plataformas removem perfis falsos de forma automática.",
+   "enviar sua senha ao suporte por mensagem direta, para provar que é o titular."
+  ]
+ },
+ {
+  "id": "informatica08-19",
+  "text": "Sobre as marcações e menções feitas por outras pessoas em redes sociais, de acordo com o fascículo Redes Sociais da Cartilha do CERT.br, é correto afirmar:",
+  "options": [
+   "Depois de marcado por outra pessoa, o usuário não pode pedir a remoção da marcação.",
+   "Marcações feitas por terceiros ficam visíveis apenas para quem fez a postagem.",
+   "O usuário só pode ser marcado ou mencionado por perfis que ele mesmo segue.",
+   "O usuário pode configurar o perfil para revisar marcações e pedir a remoção delas."
+  ]
+ },
+ {
+  "id": "informatica08-20",
+  "text": "Um servidor da Câmara pretende publicar em seu perfil pessoal detalhes de um processo interno ainda em andamento no órgão. Segundo a Cartilha de Segurança para Internet do CERT.br, a orientação adequada é:",
+  "options": [
+   "publicar livremente, pois o perfil pessoal não tem relação com o ambiente de trabalho.",
+   "evitar divulgar detalhes do trabalho e respeitar a política de uso de redes do órgão.",
+   "publicar apenas em rede profissional, onde não há limite para assuntos do trabalho.",
+   "publicar e apagar em seguida, o que elimina qualquer efeito sobre a carreira."
+  ]
+ },
+ {
+  "id": "informatica08-21",
+  "text": "Segundo a Cartilha de Segurança para Internet do CERT.br, analise as medidas que uma organização, como uma Câmara Municipal, deve adotar em relação às redes sociais.\nI. Criar um código de conduta para o uso das redes sociais.\nII. Orientar e treinar os funcionários sobre o uso das redes.\nIII. Monitorar a imagem da organização nas redes sociais.\nIV. Proibir a organização de manter qualquer perfil institucional nas redes.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e III, apenas.",
+   "I e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ]
+ },
+ {
+  "id": "informatica08-22",
+  "text": "De acordo com a página oficial do Instagram para pais e responsáveis, a diferença entre conta privada e conta pública é que, na conta:",
+  "options": [
+   "pública, apenas seguidores previamente aprovados podem ver as fotos e os vídeos.",
+   "privada, qualquer pessoa pode ver as fotos e os vídeos, mas não pode comentar.",
+   "privada, quem pede para seguir precisa ser aprovado antes de ver as fotos e os vídeos.",
+   "privada, as fotos e os vídeos ficam ocultos até mesmo para os seguidores aprovados."
+  ]
+ },
+ {
+  "id": "informatica08-23",
+  "text": "Sobre as características e os riscos das redes sociais apresentados na Cartilha de Segurança para Internet do CERT.br, assinale a afirmativa INCORRETA.",
+  "options": [
+   "As redes sociais concentram grande quantidade de dados pessoais dos usuários.",
+   "As informações publicadas ficam disponíveis por pouco tempo, o que reduz os riscos.",
+   "Há o risco de contato com perfis falsos, criados para enganar outros usuários.",
+   "Calúnias e difamações se espalham rapidamente e podem causar dano à reputação."
+  ]
+ },
+ {
+  "id": "informatica08-24",
+  "text": "Considerando as recomendações de privacidade da Cartilha de Segurança para Internet do CERT.br, analise as afirmativas.\nI. Deve-se agir como se o que se publica fosse público e permanente.\nII. Promessas de anonimato não são confiáveis, pois informações combinadas podem revelar a identidade do usuário.\nIII. Deve-se ter cautela ao aceitar contatos e ao entrar em grupos.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ }
+]
