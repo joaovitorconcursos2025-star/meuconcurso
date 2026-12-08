@@ -1,6 +1,6 @@
 {
  "prova": "2026-12-20",
- "atualizado": "2026-12-07",
+ "atualizado": "2026-12-08",
  "regras": {
   "min_questoes_por_materia_por_noite": 20,
   "materias_objetivas": [
@@ -643,7 +643,8 @@
     "Raciocínio Lógico Matemático › Sequências lógicas (números, letras, figuras)",
     "Raciocínio Lógico Matemático › Lógica dedutiva, argumentativa e quantitativa"
    ],
-   "status": "em andamento · 07/12: 7 matérias, 165 questões (Port 24 Sintaxe ttop_372 3→27; RLM 23 Sequências ttop_381 3→26; Info 23 Arquivos e pastas ttop_401 3→26; Dir 24 LAI ttop_414 3→27; LE 24 RI 105→129; RH 24 item 3 ttop_421 13→37; TP 23 tp4 39→62), nenhuma falta. Sem relatório novo do mentor. Próximos sugeridos: Português › Classes de palavras (ttop_371, 3) ou Interpretação (ttop_365, 3); a sintaxe ficou sem termos da oração e sem substantivas (falta fonte pública aberta) — completar quando houver fonte; RLM › Lógica dedutiva (ttop_379, 4) ou PA/PG (ttop_385, 3); Informática › Busca (ttop_399, 3) ou Redes sociais (ttop_400, 3); Direito › LGPD (ttop_415, 3); LE › Estatuto (rodízio, artigos sem questão); RH › item 6 (ttop_424) pela ordem de rh-mapa-itens.md; TP › tp3 (36) ou tp5 (55). TP tp4: faltaram métodos de arquivamento (sem fonte oficial aberta) e protocolo ficou com poucas. · 07/12 (pedido do João): foco só nos tópicos com menos de 30 questões (equipe/mapa-menos-30.md). LE e TP sem pacote; RH só itens 4 (ttop_422, 9) e 5 (ttop_423, 9). · 07/12 tarde: Português completo (14 tópicos levados a 30+, 286 questões). Próximo: RLM (11 tópicos), Direito (10), Informática (2), RH itens 4 e 5."
+   "status": "em andamento · 07/12: 7 matérias, 165 questões (Port 24 Sintaxe ttop_372 3→27; RLM 23 Sequências ttop_381 3→26; Info 23 Arquivos e pastas ttop_401 3→26; Dir 24 LAI ttop_414 3→27; LE 24 RI 105→129; RH 24 item 3 ttop_421 13→37; TP 23 tp4 39→62), nenhuma falta. Sem relatório novo do mentor. Próximos sugeridos: Português › Classes de palavras (ttop_371, 3) ou Interpretação (ttop_365, 3); a sintaxe ficou sem termos da oração e sem substantivas (falta fonte pública aberta) — completar quando houver fonte; RLM › Lógica dedutiva (ttop_379, 4) ou PA/PG (ttop_385, 3); Informática › Busca (ttop_399, 3) ou Redes sociais (ttop_400, 3); Direito › LGPD (ttop_415, 3); LE › Estatuto (rodízio, artigos sem questão); RH › item 6 (ttop_424) pela ordem de rh-mapa-itens.md; TP › tp3 (36) ou tp5 (55). TP tp4: faltaram métodos de arquivamento (sem fonte oficial aberta) e protocolo ficou com poucas. · 07/12 (pedido do João): foco só nos tópicos com menos de 30 questões (equipe/mapa-menos-30.md). LE e TP sem pacote; RH só itens 4 (ttop_422, 9) e 5 (ttop_423, 9). · 07/12 tarde: Português completo (14 tópicos levados a 30+, 286 questões). Próximo: RLM (11 tópicos), Direito (10), Informática (2), RH itens 4 e 5.",
+   "status_0812": "Foco < 30: RLM ttop_391 2→26, Informática ttop_400 3→27, Direito ttop_415 3→27, RH ttop_422 9→33. 38 tópicos ainda abaixo de 30 (mapa-menos-30.md). Próxima: RLM (trigonometria/geom. analítica/polinômios, 2), Informática busca (3), Direito CF/organização adm./improbidade/9.784 (4), RH item 5 (9); e completar 391, 400, 415 até 30."
   },
   {
    "id": "BANCA-RH",
@@ -801,6 +802,18 @@
   "cristalina-legislacao-especifica-20261207",
   "cristalina-rh-20261207",
   "cristalina-tecnico-parlamentar-20261207",
-  "cristalina-portugues-30-20261207"
- ]
+  "cristalina-portugues-30-20261207",
+  "cristalina-raciocinio-logico-20261208",
+  "cristalina-informatica-20261208",
+  "cristalina-direito-20261208",
+  "cristalina-rh-20261208"
+ ],
+ "fontes_federais": {
+  "l13709": {
+   "arquivo": "equipe/fontes/federal/l13709.txt",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+   "artigos": "1º-7º, 11, 14-18, 23, 41, 46, 48, 52 (faltam 26, 37, 55-J)",
+   "nota": "Lei 15.352/2026 mudou o art. 5º, VIII e XIX: ANPD = Agência Nacional de Proteção de Dados"
+  }
+ }
 }
