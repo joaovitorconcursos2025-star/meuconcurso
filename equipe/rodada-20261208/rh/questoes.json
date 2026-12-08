@@ -1,0 +1,860 @@
+[
+ {
+  "id": "rh08-01",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_1",
+  "tipo": "abcd",
+  "text": "Márcia, servidora do setor de atendimento ao cidadão de uma Câmara Municipal, reorganizou por iniciativa própria o fluxo de protocolos. O presidente da Casa elogiou a medida e os munícipes passaram a relatar que o serviço ficou mais rápido. Na psicodinâmica do trabalho, o reconhecimento recebido por Márcia, por vir da hierarquia e dos beneficiários do serviço, corresponde ao julgamento de:",
+  "options": [
+   "beleza.",
+   "utilidade.",
+   "estética do ofício.",
+   "conformidade disciplinar."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Na psicodinâmica do trabalho, o reconhecimento se dá por dois julgamentos: o de utilidade, emitido pela hierarquia e pelos beneficiários do trabalho (utilidade técnica, econômica ou social), e o de beleza, emitido pelos pares, ligado às regras e artes do ofício. A erra porque o julgamento de beleza vem dos colegas de ofício, não da chefia nem dos usuários. C erra porque 'estética do ofício' remete à dimensão avaliada pelos pares (beleza), não à utilidade. D erra porque conformidade disciplinar não é um dos julgamentos do reconhecimento. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Psicodinâmica: julgamento de utilidade",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "AREOSA, J. Ensaio sobre psicodinâmica do trabalho. Revista Katálysis (UFSC), 2021 — SciELO",
+    "url": "https://www.scielo.br/j/rk/a/JdZkgTRMT3sdTcLwL9M8Bsh/",
+    "regra": "O reconhecimento passa por dois julgamentos: o de utilidade, feito pela hierarquia ou pelos beneficiários do trabalho, numa perspectiva utilitária (técnica, econômica ou social); e o de beleza, feito pelos pares, ligado às artes do ofício."
+   }
+  ]
+ },
+ {
+  "id": "rh08-02",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_1",
+  "tipo": "abcd",
+  "text": "Segundo a psicodinâmica do trabalho, quando o trabalhador consegue mobilizar inteligência prática, estratégias defensivas e a busca de sentido diante das dificuldades do trabalho real, o sofrimento pode ser transformado:",
+  "options": [
+   "de sofrimento criativo em sofrimento patogênico, o que reforça a identidade.",
+   "de prazer em sofrimento ético, o que reduz o risco de adoecimento.",
+   "de normalidade em alienação, o que fortalece o coletivo.",
+   "de sofrimento patogênico em sofrimento criativo, o que fortalece a identidade."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A psicodinâmica distingue o sofrimento patogênico, que desestabiliza e adoece, do sofrimento criativo, que se converte em engenhosidade e sentido; quando os recursos do trabalhador funcionam, o patogênico se transforma em criativo, com fortalecimento da identidade e resistência à desestabilização psíquica. A inverte a direção da transformação. B erra porque a transformação descrita não é de prazer em sofrimento. C erra porque alienação não é o resultado descrito; o que se fortalece é a identidade. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Psicodinâmica: sofrimento patogênico e criativo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ALBARELLO, B. A.; FREITAS, L. G. A clínica do trabalho na universidade. Cadernos de Psicologia Social do Trabalho (USP), v. 27, 2024",
+    "url": "https://revistas.usp.br/cpst/article/download/200159/211025/736778",
+    "regra": "Ao lidar com a atividade usando estratégias defensivas e inteligência, o trabalhador busca sentido; quando isso funciona, o sofrimento patogênico é transformado em sofrimento criativo, com fortalecimento da identidade e resistência à desestabilização psíquica."
+   }
+  ]
+ },
+ {
+  "id": "rh08-03",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_1",
+  "tipo": "abcd",
+  "text": "Na psicodinâmica do trabalho, a mobilização subjetiva — modo de pensar, sentir e agir do trabalhador diante do coletivo — apoia-se, entre outros elementos, em:",
+  "options": [
+   "inteligência prática, cooperação e espaço público de discussão.",
+   "prescrição detalhada, supervisão direta e controle de ponto.",
+   "metas individuais, remuneração variável e ranking de desempenho.",
+   "padronização de tarefas, rodízio de funções e normas disciplinares."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A mobilização subjetiva se sustenta na inteligência prática (que corrige falhas da organização do trabalho), na cooperação (construída com confiança recíproca) e no espaço público de discussão, onde os trabalhadores debatem o trabalho. B, C e D listam instrumentos de controle e gestão (prescrição, supervisão, metas, ranking, normas disciplinares) que não são os pilares da mobilização subjetiva na abordagem de Dejours. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Psicodinâmica: mobilização subjetiva",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ALBARELLO, B. A.; FREITAS, L. G. A clínica do trabalho na universidade. Cadernos de Psicologia Social do Trabalho (USP), v. 27, 2024",
+    "url": "https://revistas.usp.br/cpst/article/download/200159/211025/736778",
+    "regra": "A mobilização subjetiva é um modo de pensar, sentir e agir diante do coletivo, apoiado na inteligência prática, na cooperação e no espaço público de discussão."
+   }
+  ]
+ },
+ {
+  "id": "rh08-04",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_1",
+  "tipo": "abcd",
+  "text": "A respeito da cooperação no trabalho, segundo a psicodinâmica do trabalho, é correto afirmar que ela:",
+  "options": [
+   "decorre automaticamente da coordenação prescrita, desde que as normas estejam bem redigidas.",
+   "torna-se dispensável quando a organização define com detalhe as tarefas de cada um.",
+   "apoia-se na confiança recíproca e permite ao coletivo corrigir falhas da coordenação prescrita.",
+   "confunde-se com a obediência hierárquica, pois depende apenas das ordens da chefia."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Para a psicodinâmica, 'trabalhar é também cooperar': os coletivos corrigem as deficiências da coordenação prescrita, e as regras de trabalho construídas pelo coletivo nascem da confiança recíproca. A erra porque a cooperação não é produto automático da prescrição; ela existe justamente porque a prescrição é insuficiente. B erra pelo mesmo motivo: nenhuma prescrição dispensa a cooperação. D erra porque cooperação não se reduz a obediência à chefia. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Psicodinâmica: cooperação",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "AREOSA, J. Ensaio sobre psicodinâmica do trabalho. Revista Katálysis (UFSC), 2021 — SciELO",
+    "url": "https://www.scielo.br/j/rk/a/JdZkgTRMT3sdTcLwL9M8Bsh/",
+    "regra": "Trabalhar é também cooperar: os coletivos de trabalho corrigem as deficiências da coordenação prescrita."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ALBARELLO, B. A.; FREITAS, L. G. A clínica do trabalho na universidade. Cadernos de Psicologia Social do Trabalho (USP), v. 27, 2024",
+    "url": "https://revistas.usp.br/cpst/article/download/200159/211025/736778",
+    "regra": "As regras de trabalho do coletivo são construídas a partir da confiança recíproca, e a cooperação sustenta a ação coletiva."
+   }
+  ]
+ },
+ {
+  "id": "rh08-05",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_1",
+  "tipo": "abcd",
+  "text": "A pesquisa em psicodinâmica do trabalho segue procedimentos próprios. Assinale a alternativa que NÃO corresponde ao método descrito para essa abordagem.",
+  "options": [
+   "Realização de um pré-inquérito para chegar a uma formulação adequada da demanda.",
+   "Sessões coletivas de reflexão com grupos de trabalhadores voluntários.",
+   "Aplicação individual de questionário padronizado, sem devolução dos resultados aos trabalhadores.",
+   "Devolução oral aos participantes e validação do relatório por eles."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O método descrito para a psicodinâmica inclui pré-inquérito para formular a demanda, visitas aos locais, grupos de voluntários em sessões coletivas (de duas a quatro, espaçadas) e devolução oral, com relatório validado pelos participantes. A, B e D descrevem esses passos. C não corresponde: a abordagem é coletiva e prevê a devolução e a validação pelos próprios trabalhadores. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Psicodinâmica: método de pesquisa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "AREOSA, J. Ensaio sobre psicodinâmica do trabalho. Revista Katálysis (UFSC), 2021 — SciELO",
+    "url": "https://www.scielo.br/j/rk/a/JdZkgTRMT3sdTcLwL9M8Bsh/",
+    "regra": "No método da psicodinâmica há pré-inquérito para formular a demanda, visitas, grupos de voluntários em sessões coletivas, devolução oral e relatório validado pelos participantes."
+   }
+  ]
+ },
+ {
+  "id": "rh08-06",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_1",
+  "tipo": "abcd",
+  "text": "Em entrevista de acompanhamento, um servidor afirma que sua remuneração é adequada, mas que sente o esforço que faz no setor ser ignorado por todos. À luz da psicodinâmica do trabalho, a queixa deve ser compreendida considerando que o reconhecimento:",
+  "options": [
+   "é uma retribuição simbólica esperada pelo trabalhador, que pode transformar sofrimento em prazer e fortalecer a identidade.",
+   "só produz efeito sobre a saúde psíquica quando convertido em gratificação financeira.",
+   "é irrelevante para a saúde mental quando a remuneração está compatível com o mercado.",
+   "deve partir exclusivamente da chefia imediata, pois a avaliação dos colegas não tem valor."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Para a psicodinâmica, o trabalhador espera, além da retribuição material, uma retribuição simbólica: o reconhecimento, que dá sentido ao esforço, fortalece a identidade e a saúde e pode transformar o sofrimento em prazer. B e C erram porque reduzem o reconhecimento ao dinheiro, quando ele é justamente simbólico. D erra porque o reconhecimento também vem dos pares (julgamento de beleza), não só da hierarquia. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Psicodinâmica: reconhecimento e identidade",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ALBARELLO, B. A.; FREITAS, L. G. A clínica do trabalho na universidade. Cadernos de Psicologia Social do Trabalho (USP), v. 27, 2024",
+    "url": "https://revistas.usp.br/cpst/article/download/200159/211025/736778",
+    "regra": "Os trabalhadores esperam retribuição simbólica, além da material; o reconhecimento fortalece a identidade, a saúde e o bem-estar e dá sentido aos esforços."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "AREOSA, J. Ensaio sobre psicodinâmica do trabalho. Revista Katálysis (UFSC), 2021 — SciELO",
+    "url": "https://www.scielo.br/j/rk/a/JdZkgTRMT3sdTcLwL9M8Bsh/",
+    "regra": "O reconhecimento pode transformar o sofrimento em prazer e consolidar a identidade; o julgamento de beleza é feito pelos pares."
+   }
+  ]
+ },
+ {
+  "id": "rh08-07",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_1",
+  "tipo": "abcd",
+  "text": "Sobre as estratégias defensivas na psicodinâmica do trabalho, analise as afirmativas.\nI. Funcionam como um escudo protetor do trabalhador contra o sofrimento.\nII. As estratégias coletivas tendem a ser mais eficazes que as individuais.\nIII. Eliminam o sofrimento na origem, porque modificam a organização do trabalho.\nEstá correto o que se afirma em:",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta: as estratégias defensivas são descritas como escudo protetor contra o sofrimento. II está correta: as estratégias coletivas tendem a ser mais eficazes (exemplos: escárnio, coesão, interajuda, solidariedade). III está errada: as defesas protegem o trabalhador, mas não transformam a organização do trabalho; podem até insensibilizá-lo e levá-lo a tolerar o que seria intolerável. Por isso, A omite II, e C e D incluem a III. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Psicodinâmica: estratégias defensivas",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "AREOSA, J. Ensaio sobre psicodinâmica do trabalho. Revista Katálysis (UFSC), 2021 — SciELO",
+    "url": "https://www.scielo.br/j/rk/a/JdZkgTRMT3sdTcLwL9M8Bsh/",
+    "regra": "As estratégias defensivas funcionam como escudo protetor; as coletivas tendem a ser mais eficazes; podem virar armadilha que insensibiliza o trabalhador, levando-o a tolerar o intolerável."
+   }
+  ]
+ },
+ {
+  "id": "rh08-08",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_1",
+  "tipo": "abcd",
+  "text": "Sobre a relação entre trabalho prescrito e trabalho real na psicodinâmica do trabalho, assinale a afirmativa INCORRETA.",
+  "options": [
+   "O trabalho prescrito corresponde à concepção do trabalho pela organização: tarefas, tempos, normas e procedimentos.",
+   "Nenhuma prescrição consegue prever todas as circunstâncias que surgem na atividade concreta.",
+   "Todo trabalho prescrito resultou, em algum momento, do trabalho real de alguém.",
+   "Quando as normas são bem redigidas, o trabalho real passa a coincidir integralmente com o prescrito."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O prescrito é o que a organização concebe (tarefas, tempos, normas, procedimentos); o real é a atividade concreta, e nenhum desenho prevê todas as circunstâncias, de modo que o real acaba transformando o prescrito; lembra-se ainda que todo prescrito nasceu do trabalho real de alguém (Clot). A, B e C estão corretas. D é a incorreta: a distância entre prescrito e real nunca desaparece, por melhor que seja a norma. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Psicodinâmica: trabalho prescrito e real",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "AREOSA, J. Ensaio sobre psicodinâmica do trabalho. Revista Katálysis (UFSC), 2021 — SciELO",
+    "url": "https://www.scielo.br/j/rk/a/JdZkgTRMT3sdTcLwL9M8Bsh/",
+    "regra": "O prescrito é a concepção do trabalho pela organização (tarefas, tempos, normas); o real é a atividade concreta; nenhum desenho prevê todas as circunstâncias; todo trabalho prescrito resultou do trabalho real de alguém."
+   }
+  ]
+ },
+ {
+  "id": "rh08-09",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_2",
+  "tipo": "abcd",
+  "text": "Um empregado público regido pela CLT ficou afastado 35 dias para recuperar-se de uma cirurgia sem relação com o trabalho. De acordo com a NR-07 (PCMSO), antes de ele reassumir suas funções:",
+  "options": [
+   "deve ser realizado o exame de retorno ao trabalho, ainda que a doença não seja ocupacional.",
+   "o exame de retorno só é exigido se a doença tiver relação com o trabalho.",
+   "o exame de retorno só é exigido em afastamentos de 60 dias ou mais.",
+   "o empregado reassume e faz o exame clínico em até 10 dias após o retorno."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pela NR-07, o exame de retorno ao trabalho deve ser feito antes que o empregado reassuma suas funções quando ausente por período igual ou superior a 30 dias por doença ou acidente, de natureza ocupacional ou não. B erra porque a norma alcança também a doença não ocupacional. C erra o prazo (são 30 dias). D erra porque o exame é anterior ao retorno; o prazo de 10 dias é do exame demissional, contado do término do contrato. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "NR-07: exame de retorno ao trabalho",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "NR-07 (PCMSO), texto atualizado 2022 — cópia publicada pela Superintendência de Saúde da USP",
+    "url": "https://sau.usp.br/wp-content/uploads/sites/646/2024/09/nr-07-atualizada-2022-1.pdf",
+    "regra": "Item 7.5.9: o exame de retorno deve ser realizado antes de o empregado reassumir as funções, após ausência de 30 dias ou mais por doença ou acidente, ocupacional ou não. Item 7.5.11: o demissional ocorre em até 10 dias após o término do contrato."
+   }
+  ]
+ },
+ {
+  "id": "rh08-10",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_2",
+  "tipo": "abcd",
+  "text": "De acordo com a NR-07, a cada exame clínico ocupacional é emitido o Atestado de Saúde Ocupacional (ASO). NÃO consta entre as informações mínimas exigidas no ASO:",
+  "options": [
+   "nome, CPF e função do empregado.",
+   "os perigos identificados no PGR que exigem controle médico.",
+   "a definição de apto ou inapto para a função.",
+   "o código da doença diagnosticada e o histórico clínico detalhado do empregado."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A NR-07 exige, no mínimo, no ASO: razão social e CNPJ/CAEPF; nome, CPF e função do empregado; perigos do PGR que exigem controle médico; datas dos exames; definição de apto ou inapto; nome e registro do médico responsável pelo PCMSO; e data, registro e assinatura do médico examinador. A, B e C estão na lista. D não consta: diagnóstico codificado e histórico clínico não fazem parte do conteúdo mínimo do ASO. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "NR-07: Atestado de Saúde Ocupacional",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "NR-07 (PCMSO), texto atualizado 2022 — cópia publicada pela Superintendência de Saúde da USP",
+    "url": "https://sau.usp.br/wp-content/uploads/sites/646/2024/09/nr-07-atualizada-2022-1.pdf",
+    "regra": "Itens 7.5.19 e 7.5.19.1: o ASO contém no mínimo razão social e CNPJ/CAEPF; nome, CPF e função; perigos do PGR que exigem controle médico; datas dos exames; apto ou inapto; nome e registro do médico responsável pelo PCMSO; data, registro e assinatura do médico examinador."
+   }
+  ]
+ },
+ {
+  "id": "rh08-11",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_2",
+  "tipo": "abcd",
+  "text": "Sobre o Programa de Controle Médico de Saúde Ocupacional (PCMSO), regulado pela NR-07, é correto afirmar que ele:",
+  "options": [
+   "serve para selecionar, entre os candidatos à vaga, aqueles que apresentem a melhor condição física e mental.",
+   "tem por base apenas o histórico médico pessoal do empregado, sem qualquer relação com os riscos identificados no PGR.",
+   "visa rastrear e detectar precocemente os agravos à saúde relacionados ao trabalho e não tem caráter de seleção de pessoal.",
+   "é elaborado e coordenado pelo profissional de recursos humanos, dispensada a participação de médico responsável."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A NR-07 define que o PCMSO deve rastrear e detectar precocemente os agravos à saúde relacionados ao trabalho e detectar exposições excessivas a agentes nocivos, tendo por base a avaliação de riscos do PGR; e afirma que o programa não tem caráter de seleção de pessoal. A contraria esse ponto. B erra porque o PCMSO se vincula aos riscos do PGR. D erra porque a organização indica médico do trabalho responsável pelo PCMSO. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "NR-07: caráter do PCMSO",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "NR-07 (PCMSO), texto atualizado 2022 — cópia publicada pela Superintendência de Saúde da USP",
+    "url": "https://sau.usp.br/wp-content/uploads/sites/646/2024/09/nr-07-atualizada-2022-1.pdf",
+    "regra": "Item 7.3.2, a: rastrear e detectar precocemente os agravos à saúde relacionados ao trabalho. Item 7.3.2.2: o PCMSO não tem caráter de seleção de pessoal. Itens 7.1.1 e 7.4.1: base no PGR e médico do trabalho responsável."
+   }
+  ]
+ },
+ {
+  "id": "rh08-12",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_2",
+  "tipo": "abcd",
+  "text": "No Gerenciamento de Riscos Ocupacionais (GRO) previsto na NR-01, o Programa de Gerenciamento de Riscos (PGR) deve conter, no mínimo, os seguintes documentos:",
+  "options": [
+   "inventário de riscos e plano de ação.",
+   "laudo de insalubridade e mapa de riscos.",
+   "Atestado de Saúde Ocupacional e plano de cargos.",
+   "Comunicação de Acidente de Trabalho e ata da CIPA."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pela NR-01, conforme as orientações do MTE, o inventário de riscos e o plano de ação são documentos obrigatórios do PGR, que é um programa de gestão dos perigos e riscos (e não um simples documento). B, C e D citam documentos de outras normas ou rotinas (insalubridade, ASO da NR-07, CAT, atas da CIPA) que não são o conteúdo mínimo do PGR. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "NR-01: PGR",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "MTE — Perguntas e respostas GRO/PGR (NR-01), maio de 2026, gov.br",
+    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/manuais-e-publicacoes/2026/perguntas-e-respostas-gro-pgr-maio-2026",
+    "regra": "O inventário de riscos e o plano de ação são documentos obrigatórios do PGR; o PGR é um programa de gestão dos perigos e riscos ocupacionais, e não um documento."
+   }
+  ]
+ },
+ {
+  "id": "rh08-13",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_2",
+  "tipo": "abcd",
+  "text": "Sobre os fatores de risco psicossociais relacionados ao trabalho no Gerenciamento de Riscos Ocupacionais (NR-01), conforme orientações do Ministério do Trabalho e Emprego, analise as afirmativas.\nI. As organizações devem considerá-los nas ações de prevenção, no contexto do GRO.\nII. A Avaliação Ergonômica Preliminar segue a NR-17 e abrange fatores ergonômicos e psicossociais.\nIII. A NR-01 impõe um questionário oficial único, de aplicação obrigatória a todos os trabalhadores.\nIV. O PGR é um programa de gestão de perigos e riscos, e não apenas um documento.\nEstá correto o que se afirma em:",
+  "options": [
+   "I e III, apenas.",
+   "II e IV, apenas.",
+   "I, II e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I e II estão corretas: as organizações devem prevenir riscos psicossociais pela Avaliação Ergonômica Preliminar no contexto do GRO, e a AEP segue a NR-17, incluindo fatores ergonômicos e psicossociais. IV está correta: o PGR é um programa, e não um documento. III está errada: questionários não são obrigatórios, e a NR-01 não define instrumento oficial único. Assim, A e D incluem a III, e B omite a I. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "NR-01: riscos psicossociais no GRO",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "MTE — Perguntas e respostas GRO/PGR (NR-01), maio de 2026, gov.br",
+    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/manuais-e-publicacoes/2026/perguntas-e-respostas-gro-pgr-maio-2026",
+    "regra": "Todas as empresas devem prevenir riscos psicossociais pela AEP no contexto do GRO; a AEP segue a NR-17 e inclui fatores ergonômicos e psicossociais; questionários não são obrigatórios e não há instrumento oficial único; o PGR é um programa, e não um documento."
+   }
+  ]
+ },
+ {
+  "id": "rh08-14",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_2",
+  "tipo": "abcd",
+  "text": "Sobre a Comissão Interna de Prevenção de Acidentes e de Assédio (CIPA), disciplinada pela NR-05, é correto afirmar:",
+  "options": [
+   "O presidente da CIPA é eleito pelos empregados, e o vice-presidente é designado pela organização.",
+   "O mandato dos membros eleitos é de um ano, permitida uma reeleição.",
+   "Os representantes dos empregados são escolhidos em votação aberta, exigida filiação sindical.",
+   "Os representantes da organização são eleitos pelos empregados, por voto secreto."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A NR-05 fixa mandato de um ano, permitida uma reeleição. A inverte as regras: a organização designa o presidente entre seus representantes, e o vice é escolhido pelos representantes eleitos dos empregados. C erra porque a votação é secreta e não se exige filiação sindical. D erra porque os representantes da organização são designados, não eleitos. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "NR-05: CIPA",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "NR-05 (CIPA), texto atualizado 2021 — CIPA da Reitoria da USP",
+    "url": "https://sites.usp.br/cipareitoria/wp-content/uploads/sites/1143/2022/10/NR-05-atualizada-2021.pdf",
+    "regra": "Itens 5.4.3 a 5.4.6: representantes da organização são designados; os dos empregados são eleitos em votação secreta, sem exigência de filiação sindical; a organização designa o presidente e os eleitos escolhem o vice; mandato de um ano, permitida uma reeleição."
+   }
+  ]
+ },
+ {
+  "id": "rh08-15",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_2",
+  "tipo": "abcd",
+  "text": "Rodrigo, empregado regido pela CLT, registrou candidatura e foi eleito para cargo de direção da CIPA. Segundo a NR-05, é vedada a sua dispensa arbitrária ou sem justa causa:",
+  "options": [
+   "apenas durante o mandato.",
+   "desde a posse até seis meses após o final do mandato.",
+   "desde a eleição até o final do mandato.",
+   "desde o registro da candidatura até um ano após o final do mandato."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A NR-05 veda a dispensa arbitrária ou sem justa causa do empregado eleito para cargo de direção da CIPA desde o registro de sua candidatura até um ano após o final do mandato. A, B e C reduzem o período protegido (marco inicial ou final errados). Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "NR-05: estabilidade do cipeiro",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "NR-05 (CIPA), texto atualizado 2021 — CIPA da Reitoria da USP",
+    "url": "https://sites.usp.br/cipareitoria/wp-content/uploads/sites/1143/2022/10/NR-05-atualizada-2021.pdf",
+    "regra": "Item 5.4.12: vedada a dispensa arbitrária ou sem justa causa do empregado eleito para cargo de direção da CIPA desde o registro da candidatura até um ano após o final do mandato."
+   }
+  ]
+ },
+ {
+  "id": "rh08-16",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_2",
+  "tipo": "abcd",
+  "text": "A Política Nacional de Saúde do Trabalhador e da Trabalhadora (Portaria GM/MS nº 1.823/2012) define seus destinatários de forma ampla. Assinale a alternativa INCORRETA sobre essa abrangência.",
+  "options": [
+   "Alcança trabalhadores urbanos e rurais, independentemente de sua localização.",
+   "Alcança trabalhadores do setor público e do setor privado.",
+   "Restringe-se aos trabalhadores com vínculo formal de emprego, excluídos os autônomos e os desempregados.",
+   "Alcança trabalhadores inseridos no mercado formal e no informal."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 3º da PNSTT alcança todos os trabalhadores, independentemente de localização (urbana ou rural), de forma de inserção no mercado (formal ou informal) e de vínculo (público ou privado), incluindo autônomos, temporários, cooperativados, aprendizes, estagiários, domésticos, aposentados e desempregados. A, B e D reproduzem essa amplitude. C é a incorreta, pois restringe a política ao vínculo formal. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "PNSTT: abrangência",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Portaria GM/MS nº 1.823/2012 (PNSTT) — Saúde Legis/BVS Ministério da Saúde",
+    "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2012/prt1823_23_08_2012.html",
+    "regra": "Art. 3º: a política alcança todos os trabalhadores, urbanos ou rurais, do mercado formal ou informal, com vínculo público ou privado, inclusive autônomos, temporários, cooperativados, aprendizes, estagiários, domésticos, aposentados e desempregados."
+   }
+  ]
+ },
+ {
+  "id": "rh08-17",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_2",
+  "tipo": "abcd",
+  "text": "A Lei nº 8.080/1990 (art. 6º, § 3º) inclui no campo de atuação do SUS a saúde do trabalhador, que abrange, entre outras ações:",
+  "options": [
+   "a revisão periódica da listagem oficial de doenças originadas no processo de trabalho.",
+   "o pagamento do adicional de insalubridade aos trabalhadores expostos.",
+   "a homologação das rescisões de contrato de trabalho.",
+   "a concessão de aposentadoria especial pelo regime geral de previdência."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 6º, § 3º, da Lei 8.080/1990 define a saúde do trabalhador como conjunto de atividades de vigilância epidemiológica e sanitária voltadas à promoção, proteção, recuperação e reabilitação da saúde dos trabalhadores, abrangendo, entre outras, a assistência ao trabalhador vítima de acidente ou doença do trabalho, estudos e avaliação de riscos, informação ao trabalhador e aos sindicatos, a revisão periódica da listagem oficial de doenças originadas no processo de trabalho e a garantia ao sindicato de requerer a interdição de máquina, setor ou ambiente de trabalho em caso de risco iminente. B, C e D são temas trabalhistas ou previdenciários que a lei não inclui entre as ações de saúde do trabalhador do SUS. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Lei 8.080: saúde do trabalhador",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Lei nº 8.080/1990, art. 6º, § 3º — Planalto",
+    "url": "https://planalto.gov.br/ccivil_03/leis/l8080.htm",
+    "regra": "Art. 6º, § 3º: a saúde do trabalhador no SUS abrange, entre outras ações, assistência ao trabalhador acidentado ou doente, estudos de risco, informação aos trabalhadores e sindicatos, revisão periódica da listagem oficial de doenças originadas no processo de trabalho e direito do sindicato de requerer interdição de ambiente com risco iminente."
+   }
+  ]
+ },
+ {
+  "id": "rh08-18",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_3",
+  "tipo": "abcd",
+  "text": "Segundo a NR-04, os Serviços Especializados em Segurança e em Medicina do Trabalho (SESMT) são compostos pelos seguintes profissionais, EXCETO:",
+  "options": [
+   "médico do trabalho.",
+   "enfermeiro do trabalho.",
+   "técnico de segurança do trabalho.",
+   "psicólogo organizacional."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A NR-04 relaciona como integrantes do SESMT o médico do trabalho, o engenheiro de segurança do trabalho, o técnico de segurança do trabalho, o enfermeiro do trabalho e o auxiliar/técnico em enfermagem do trabalho. A, B e C estão na lista. D não integra o SESMT previsto na norma, ainda que possa compor outras equipes de saúde do trabalhador. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "NR-04: composição do SESMT",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "NR-04 (SESMT), redação da Portaria MTP 2.318/2022 — Secretaria da Saúde de SP",
+    "url": "https://saude.sp.gov.br/resources/crh/qualidade-de-vida/saude-e-seguranca/normas-regulamentadoras/nr04_-_servicos_especializados_em_seguranca_e_em_medicina_do_trabalho.pdf",
+    "regra": "Item 4.3.2 e Anexo II: integram o SESMT médico do trabalho, engenheiro de segurança do trabalho, técnico de segurança do trabalho, enfermeiro do trabalho e auxiliar/técnico em enfermagem do trabalho."
+   }
+  ]
+ },
+ {
+  "id": "rh08-19",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_3",
+  "tipo": "abcd",
+  "text": "O Decreto nº 6.833/2009, que institui o Subsistema Integrado de Atenção à Saúde do Servidor Público Federal (SIASS), define a perícia oficial como:",
+  "options": [
+   "o conjunto de ações que visam intervir no processo de adoecimento, individual e coletivamente.",
+   "a ação médica ou odontológica com o objetivo de avaliar o estado de saúde do servidor para o exercício de suas atividades laborais.",
+   "as ações de prevenção, detecção precoce e tratamento de doenças e de reabilitação da saúde do servidor.",
+   "a fiscalização dos ambientes de trabalho pelos auditores fiscais do trabalho."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 3º do Decreto 6.833/2009 define perícia oficial como a ação médica ou odontológica para avaliar o estado de saúde do servidor para o exercício de suas atividades laborais. A descreve a promoção, prevenção e acompanhamento da saúde. C descreve a assistência à saúde. D não é conceito do decreto. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "SIASS: perícia oficial",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 6.833/2009 (SIASS) — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6833.htm",
+    "regra": "Art. 3º: assistência à saúde = prevenção, detecção precoce, tratamento de doenças e reabilitação; perícia oficial = ação médica ou odontológica para avaliar o estado de saúde do servidor para o exercício das atividades laborais; promoção, prevenção e acompanhamento = ações que intervêm no processo de adoecimento, individual e nas relações coletivas."
+   }
+  ]
+ },
+ {
+  "id": "rh08-20",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_3",
+  "tipo": "abcd",
+  "text": "O SIASS (Decreto nº 6.833/2009) tem por objetivo coordenar e integrar ações e programas voltados à saúde dos servidores da administração federal direta, autárquica e fundacional. NÃO se inclui entre as áreas dessas ações e programas:",
+  "options": [
+   "a assistência à saúde.",
+   "a perícia oficial.",
+   "a concessão de benefícios do regime geral de previdência social.",
+   "a promoção, prevenção e acompanhamento da saúde."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 2º do Decreto 6.833/2009 indica como objetivo do SIASS coordenar e integrar ações e programas nas áreas de assistência à saúde, perícia oficial, promoção, prevenção e acompanhamento da saúde dos servidores. A, B e D estão nessa lista. C não: benefícios do regime geral de previdência não são área de atuação do SIASS. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "SIASS: objetivo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Decreto nº 6.833/2009 (SIASS) — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6833.htm",
+    "regra": "Art. 2º: o SIASS coordena e integra ações e programas de assistência à saúde, perícia oficial, promoção, prevenção e acompanhamento da saúde dos servidores da administração federal direta, autárquica e fundacional."
+   }
+  ]
+ },
+ {
+  "id": "rh08-21",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_3",
+  "tipo": "abcd",
+  "text": "A Norma Operacional de Saúde do Servidor (Portaria Normativa SRH/MP nº 3/2010) conceitua equipe multiprofissional como o conjunto de profissionais de diferentes formações que atuam:",
+  "options": [
+   "de forma interdependente e complementar, sob a dimensão biopsicossocial.",
+   "de modo isolado, cada um restrito ao próprio atendimento clínico.",
+   "sob a coordenação exclusiva do setor de recursos humanos, sem autonomia técnica.",
+   "apenas na perícia médica para concessão de licenças."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 4º da NOSS define equipe multiprofissional como profissionais de formações distintas que atuam com interdependência e complementaridade, considerando a dimensão biopsicossocial. B contraria a interdependência. C e D restringem indevidamente a atuação da equipe, que não depende de coordenação exclusiva do RH nem se limita à perícia. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "NOSS: equipe multiprofissional",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Portaria Normativa SRH/MP nº 3/2010 (NOSS) — publicada pela Divisão de Saúde do Servidor da UFV",
+    "url": "https://dss.ufv.br/wp-content/uploads/2025/01/PORTARIA-NORMATIVA-No-03-DE-07-DE-MAIO-2010.pdf",
+    "regra": "Art. 4º: equipe multiprofissional é o conjunto de profissionais de formações distintas que atuam com interdependência e complementaridade, sob a dimensão biopsicossocial."
+   }
+  ]
+ },
+ {
+  "id": "rh08-22",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_3",
+  "tipo": "abcd",
+  "text": "Na Norma Operacional de Saúde do Servidor (Portaria Normativa SRH/MP nº 3/2010), cada ator tem responsabilidades próprias. Ao Gestor de Pessoas ou de Recursos Humanos do órgão cabe:",
+  "options": [
+   "emitir laudos e documentos técnicos para estabelecer o nexo das doenças e acidentes com o trabalho.",
+   "normatizar e supervisionar a política de atenção à saúde do servidor em âmbito nacional.",
+   "elaborar o perfil epidemiológico da saúde dos servidores e notificar os agravos.",
+   "assegurar o cumprimento da norma e promover formação e capacitação, conforme orientações das equipes técnicas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Pelo art. 6º, IV, da NOSS, o Gestor de Pessoas ou de RH deve assegurar o cumprimento da norma e promover formação e capacitação, segundo as orientações das equipes técnicas. A e C são atribuições das equipes de vigilância e promoção (art. 6º, V e VI). B é atribuição do órgão central (DESAP), que normatiza e supervisiona a política (art. 6º, II). Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "NOSS: papel do gestor de pessoas",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Portaria Normativa SRH/MP nº 3/2010 (NOSS) — publicada pela Divisão de Saúde do Servidor da UFV",
+    "url": "https://dss.ufv.br/wp-content/uploads/2025/01/PORTARIA-NORMATIVA-No-03-DE-07-DE-MAIO-2010.pdf",
+    "regra": "Art. 6º: II – o DESAP normatiza e supervisiona a política; IV – o Gestor de Pessoas/RH assegura o cumprimento da norma e promove formação e capacitação conforme orientações das equipes técnicas; V e VI – as equipes de vigilância e promoção emitem laudos, estabelecem nexo, notificam agravos e elaboram o perfil epidemiológico."
+   }
+  ]
+ },
+ {
+  "id": "rh08-23",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_3",
+  "tipo": "abcd",
+  "text": "Sobre a Norma Operacional de Saúde do Servidor (Portaria Normativa SRH/MP nº 3/2010), analise as afirmativas.\nI. A participação dos servidores em todas as etapas das ações, valorizando seu saber sobre o trabalho, é uma de suas diretrizes.\nII. A integralidade envolve ações individuais e coletivas articuladas de promoção, proteção, recuperação e reabilitação.\nIII. A vigilância em saúde do servidor compreende ações contínuas e sistemáticas para detectar, analisar e monitorar determinantes da saúde ligados aos ambientes e processos de trabalho.\nIV. As ações previstas restringem-se à perícia individual, excluídas as intervenções coletivas nos ambientes de trabalho.\nEstá correto o que se afirma em:",
+  "options": [
+   "I e IV, apenas.",
+   "I, II e III, apenas.",
+   "II e III, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I e II reproduzem diretrizes do art. 5º da NOSS (participação dos servidores, valorizando o saber sobre o trabalho; integralidade de ações individuais e coletivas). III reproduz o conceito de vigilância do art. 4º. IV está errada: a norma prevê ações coletivas de vigilância e promoção nos ambientes e processos de trabalho, não só perícia individual. A e D incluem a IV; C omite a I. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "NOSS: diretrizes e vigilância",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Portaria Normativa SRH/MP nº 3/2010 (NOSS) — publicada pela Divisão de Saúde do Servidor da UFV",
+    "url": "https://dss.ufv.br/wp-content/uploads/2025/01/PORTARIA-NORMATIVA-No-03-DE-07-DE-MAIO-2010.pdf",
+    "regra": "Art. 4º: vigilância em saúde do servidor = ações contínuas e sistemáticas para detectar, analisar e monitorar determinantes ligados aos ambientes e processos de trabalho. Art. 5º: diretrizes de integralidade (ações individuais e coletivas de promoção, proteção, recuperação e reabilitação) e participação dos servidores em todas as etapas."
+   }
+  ]
+ },
+ {
+  "id": "rh08-24",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_422",
+  "subtopicoRef": "ssub_top_422_3",
+  "tipo": "abcd",
+  "text": "Na Política Nacional de Saúde do Trabalhador e da Trabalhadora (Portaria GM/MS nº 1.823/2012), os Centros de Referência em Saúde do Trabalhador (CEREST), integrantes da RENAST, têm como uma de suas funções:",
+  "options": [
+   "realizar a perícia médica para concessão de benefícios previdenciários aos trabalhadores.",
+   "oferecer suporte técnico e apoio matricial aos serviços de atenção básica, especializada e de urgência.",
+   "substituir a atenção básica no atendimento de todos os trabalhadores adoecidos.",
+   "constituir e manter o SESMT das empresas privadas da região."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pela PNSTT, os CEREST prestam suporte técnico, educação permanente e coordenação de projetos e oferecem apoio matricial aos serviços de atenção básica, especializada e de urgência, articulando as ações de saúde do trabalhador entre setores. A é atribuição da previdência, não do CEREST. C erra porque o apoio matricial apoia a rede, não a substitui. D erra porque o SESMT é constituído e mantido pela própria organização empregadora (NR-04). Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "PNSTT: apoio matricial dos CEREST",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Portaria GM/MS nº 1.823/2012 (PNSTT) — Saúde Legis/BVS Ministério da Saúde",
+    "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2012/prt1823_23_08_2012.html",
+    "regra": "Art. 14: os CEREST prestam suporte técnico, educação permanente e coordenação de projetos e oferecem apoio matricial à atenção básica, especializada e de urgência."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "NR-04 (SESMT), redação da Portaria MTP 2.318/2022 — Secretaria da Saúde de SP",
+    "url": "https://saude.sp.gov.br/resources/crh/qualidade-de-vida/saude-e-seguranca/normas-regulamentadoras/nr04_-_servicos_especializados_em_seguranca_e_em_medicina_do_trabalho.pdf",
+    "regra": "Item 4.2.1: as organizações com empregados regidos pela CLT devem constituir e manter o SESMT."
+   }
+  ]
+ }
+]
