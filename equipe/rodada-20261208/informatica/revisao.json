@@ -1,0 +1,33 @@
+{
+ "aprovadas": [
+  "informatica08-01",
+  "informatica08-02",
+  "informatica08-03",
+  "informatica08-04",
+  "informatica08-05",
+  "informatica08-06",
+  "informatica08-07",
+  "informatica08-08",
+  "informatica08-09",
+  "informatica08-10",
+  "informatica08-11",
+  "informatica08-12",
+  "informatica08-13",
+  "informatica08-14",
+  "informatica08-15",
+  "informatica08-16",
+  "informatica08-17",
+  "informatica08-18",
+  "informatica08-19",
+  "informatica08-20",
+  "informatica08-21",
+  "informatica08-22",
+  "informatica08-23",
+  "informatica08-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "informatica08-05": "O fascículo 2023 manda trocar a senha e seguir a recuperação; avisar contatos aparece no caso de perfil falso se passando pelo usuário. Gabarito se mantém (distratores absurdos); se quiser, trocar na explanation para \"avisar os contatos, já que alguém está se passando por você\".",
+  "informatica08-11": "Explanation diz que a Cartilha \"recomenda preferir contas privadas\"; o texto literal é \"seja o mais restritivo possível\". Sugestão: reescrever como \"perfil público é o oposto da configuração mais restritiva recomendada\"."
+ }
+}

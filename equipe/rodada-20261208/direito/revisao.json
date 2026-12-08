@@ -1,0 +1,32 @@
+{
+ "aprovadas": [
+  "direito08-01",
+  "direito08-02",
+  "direito08-03",
+  "direito08-04",
+  "direito08-05",
+  "direito08-06",
+  "direito08-07",
+  "direito08-08",
+  "direito08-09",
+  "direito08-10",
+  "direito08-11",
+  "direito08-12",
+  "direito08-13",
+  "direito08-14",
+  "direito08-15",
+  "direito08-16",
+  "direito08-17",
+  "direito08-18",
+  "direito08-19",
+  "direito08-20",
+  "direito08-21",
+  "direito08-22",
+  "direito08-23",
+  "direito08-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "direito08-06": "Opcional: o enunciado já diz 'mais diretamente'; manter. Finalidade/adequação são tocadas de leve, mas necessidade é a resposta unívoca."
+ }
+}

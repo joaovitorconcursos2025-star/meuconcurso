@@ -1,0 +1,36 @@
+# Revisor 1 · informatica · fase 1 (às cegas)
+- 01: B. Única.
+- 02: D (furto de identidade). Dúvida leve: "invasão de perfil" é outro risco da cartilha (controle da conta), não criação de perfil falso; conferir na fase 2.
+- 03: A. Única.
+- 04: C (data de nascimento). Única.
+- 05: A. Única.
+- 06: C (III falsa). Única.
+- 07: D. Única.
+- 08: B (I e II; check-in ao sair; tempo fora nunca). Conferir II e III no fascículo.
+- 09: C. Única.
+- 10: A. Única.
+- 11: D. Única.
+- 12: B. Única.
+- 13: A. Única.
+- 14: C. Única.
+- 15: B. Única.
+- 16: D. Única.
+- 17: C. Conferir se a cartilha diz que curtir demonstra apoio.
+- 18: A. Única.
+- 19: D. Única.
+- 20: B. Única.
+- 21: A. Única.
+- 22: C. Única.
+- 23: B. Única.
+- 24: D. Única.
+
+# Fase 2 (conferência)
+- Conferidor: "24 questões · reprovadas 0 · gabarito A-D [6, 6, 6, 6]". Às cegas 24/24 iguais ao gabarito.
+- curl bloqueado pelo proxy (403); URLs abertas via WebFetch (3 aberturas):
+  - nic.br fascículo 2017: confirma furto de identidade ("se passar por você e criar um perfil falso"), invasão por força bruta/páginas falsas/computadores infectados, senhas sem dados pessoais e distintas, e-mail de recuperação, notificação de login + 2 etapas, check-in em locais movimentados e ao sair, não divulgar viagens/tempo fora, fotos revelam local, imagens de outros sem autorização, privacidade mais restritiva, desconfiar de mensagens de conhecidos, expandir link encurtado, não divulgar detalhes do trabalho/código de conduta, empresas: código de conduta, treinamento, cuidar da imagem; anonimato e inferência de identidade; cuidado com contatos e grupos.
+  - cartilha.cert.br fascículo 2023: seletividade/identidade/bloquear falsos/rede maior = maior exposição; trocar senha + recuperação; "uma vez postado, sempre postado"; público de cada postagem e listas; apps/testes coletam dados, ler termos, revogar; buscar outras fontes; curtir/compartilhar = apoio, calúnia/difamação/discriminação com consequências judiciais; denunciar/bloquear/avisar contatos; revisar marcações e pedir remoção; tudo pode ser visto agora e no futuro.
+  - about.instagram.com/pt-br/community/parents: conta privada exige aprovar solicitações para ver fotos e vídeos; pública, qualquer pessoa vê. OK.
+- Item "Redes sociais": todas ligadas a uso de rede social (03, 04, 06, 14, 15 são de segurança, mas situadas em conta/mensagem/link de rede social e vindas do fascículo Redes Sociais). Nenhuma fora do item.
+- Modelos (136760, 136781, 123201) registrados em equipe/banca/informatica-redes-sociais.md; explanations dizem "Modelo (formato)" e não citam gabarito oficial.
+- Ressalvas leves (ajuste sugerido, não veto): 05 (avisar contatos está no contexto de perfil falso), 11 ("preferir contas privadas" é paráfrase de "o mais restritivo possível").
+- Resultado: 24 aprovadas, 0 vetadas.

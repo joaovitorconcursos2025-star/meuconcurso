@@ -1,0 +1,33 @@
+# Revisor 1 · rlm · fase 1 (às cegas)
+- rlm08-01: D (12+2,5·14=47). Única.
+- rlm08-02: D (3h=6 períodos; 6+24=30). Única.
+- rlm08-03: D (5,50+3,20·12,5=45,50). Única.
+- rlm08-04: B ((218−90)/0,8=160). Única.
+- rlm08-05: A (1200/0,04=30.000). Única.
+- rlm08-06: D (16x=4800 → 300). Única.
+- rlm08-07: B (a=3, b=5; f(12)=41). Única.
+- rlm08-08: C (10/4=2,5). Única.
+- rlm08-09: A (só IV falsa: anula em 8 anos). Única.
+- rlm08-10: A (0,15m=30 → 200). Única.
+- rlm08-11: C (III falsa: corta em (0,12)). Única.
+- rlm08-12: B (raízes 2 e 7). Única.
+- rlm08-13: A (x(x+6)=160 → 10). Única.
+- rlm08-14: C (14/2=7). Única.
+- rlm08-15: C (II falsa: produto 9/4). Única.
+- rlm08-16: C (xv=5). Única.
+- rlm08-17: A (f(6)=4). Única.
+- rlm08-18: B (L(30)=400). Única.
+- rlm08-19: A (p=25). Única.
+- rlm08-20: C (30·60=1800). Única.
+- rlm08-21: D (h(4)=80). Única.
+- rlm08-22: D (C(0)=50). Única.
+- rlm08-23: B (3,4,5). Única.
+- rlm08-24: B (II e IV falsas; raízes 5 e −1; corta em (0,5)). Única.
+
+# Fase 2 (conferência)
+- Conferidor: "24 questões · reprovadas 0 · gabarito A-D [6, 6, 6, 6]". Gabarito às cegas = gabarito da questão em 24/24.
+- Todas as expr da base recalculadas: dão o 1º número da correta e de nenhuma errada.
+- Todos os números das explanations (inclusive distratores) refeitos à mão: nenhum erro (ex.: 13: √160≈12,65 dito "aproximadamente 12,6"; 17: f(−6)=148; 20: quadrado 60 exigiria 180 m; 22: C(4)=18, C(1)=36).
+- Item do edital "Funções de 1º e 2° grau" (ambos os cargos): todas cabem.
+- Modelo: Vermelho Novo/MG 2025 Agente Administrativo, registrado em equipe/banca/rlm-funcoes.md (sem gabarito oficial; as explanations não citam "gabarito oficial"). OK.
+- Resultado: 24 aprovadas, 0 vetadas.
