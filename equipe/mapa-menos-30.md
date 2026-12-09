@@ -1,31 +1,13 @@
-# Assuntos com menos de 30 questões no app (atualizado 09/12/2026)
+# Assuntos com menos de 30 questões no app (atualizado 09/12/2026, depois do RLM completo)
 
-Pedido do João em 07/12. Contagem no conteudo.json (72 pacotes; Redação, mmat_39, fora por não ser prova objetiva). Acerto < 50% no próximo relatório do mentor fura a fila; senão, menor contagem.
-Total: 37 tópicos abaixo de 30.
+Pedido do João em 07/12. Contagem no conteudo.json (73 pacotes; Redação, mmat_39, fora por não ser prova objetiva). Acerto < 50% no próximo relatório do mentor fura a fila; senão, menor contagem.
+Total: 20 tópicos abaixo de 30.
 
 ## Língua Portuguesa
 Todos os tópicos com 30 ou mais.
 
 ## Raciocínio Lógico
-| Tópico | ref | Questões | faltam |
-|---|---|---|---|
-| Geometria analítica | `ttop_392` | 2 | 28 |
-| Polinômios | `ttop_394` | 2 | 28 |
-| Lógica matemática qualitativa | `ttop_380` | 3 | 27 |
-| Progressões aritmética e geométrica | `ttop_385` | 3 | 27 |
-| Conjuntos: pertinência, inclusão, operações | `ttop_386` | 3 | 27 |
-| Geometria plana e espacial | `ttop_387` | 3 | 27 |
-| Equações e inequações de 1º e 2º grau | `ttop_390` | 3 | 27 |
-| Matrizes, determinantes e sistemas lineares | `ttop_393` | 3 | 27 |
-| Lógica dedutiva, argumentativa e quantitativa | `ttop_379` | 4 | 26 |
-| Conjuntos numéricos | `ttop_389` | 23 | 7 |
-| Sequências lógicas (números, letras, figuras) | `ttop_381` | 26 | 4 |
-| Regra de três simples e composta | `ttop_382` | 26 | 4 |
-| Razões especiais | `ttop_383` | 26 | 4 |
-| Trigonometria | `ttop_388` | 26 | 4 |
-| Funções de 1º e 2º grau | `ttop_391` | 26 | 4 |
-| Princípio da regressão ou reversão | `ttop_378` | 27 | 3 |
-| Análise combinatória e probabilidade | `ttop_384` | 27 | 3 |
+Todos os tópicos com 30 ou mais.
 
 ## Informática
 | Tópico | ref | Questões | faltam |
