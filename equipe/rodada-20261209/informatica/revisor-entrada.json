@@ -1,0 +1,242 @@
+[
+ {
+  "id": "informatica09-01",
+  "text": "Um servidor da Câmara precisa encontrar, pelo Google, apenas planilhas no formato XLSX que tratem de \"folha de pagamento\". A consulta adequada é",
+  "options": [
+   "folha de pagamento site:xlsx",
+   "folha de pagamento filetype:xlsx",
+   "folha de pagamento -xlsx",
+   "\"folha de pagamento xlsx\""
+  ]
+ },
+ {
+  "id": "informatica09-02",
+  "text": "Uma servidora quer que o Google mostre somente páginas do portal da Câmara, cujo endereço hipotético é exemplo.leg.br, que contenham a palavra audiência. A consulta correta é",
+  "options": [
+   "audiência site:exemplo.leg.br",
+   "audiência filetype:exemplo.leg.br",
+   "audiência -exemplo.leg.br",
+   "audiência site: exemplo.leg.br"
+  ]
+ },
+ {
+  "id": "informatica09-03",
+  "text": "Para que o Google retorne páginas que contenham exatamente a expressão processo seletivo simplificado, com as palavras juntas e nessa ordem, o usuário deve digitar",
+  "options": [
+   "(processo seletivo simplificado)",
+   "processo -seletivo -simplificado",
+   "\"processo seletivo simplificado\"",
+   "site:processo seletivo simplificado"
+  ]
+ },
+ {
+  "id": "informatica09-04",
+  "text": "Um usuário quer pesquisar a fruta manga, mas sem resultados que contenham a palavra camisa. Segundo a ajuda oficial do Google, a consulta escrita corretamente é",
+  "options": [
+   "manga - camisa",
+   "\"manga camisa\"",
+   "manga site:camisa",
+   "manga -camisa"
+  ]
+ },
+ {
+  "id": "informatica09-05",
+  "text": "Um servidor digitou no Google a consulta site: exemplo.leg.br audiência pública, mas o operador não funcionou como esperado. De acordo com a ajuda oficial do Google, o problema é que",
+  "options": [
+   "há um espaço entre o operador site: e o domínio.",
+   "o operador site: só funciona escrito em letras maiúsculas.",
+   "o termo de pesquisa deveria ser escrito entre parênteses.",
+   "o operador site: só aceita domínios terminados em .com."
+  ]
+ },
+ {
+  "id": "informatica09-06",
+  "text": "Uma servidora precisa localizar, no Google, documentos sobre reforma administrativa que tenham sido atualizados ANTES do ano de 2020. A consulta indicada é",
+  "options": [
+   "reforma administrativa after:2020",
+   "reforma administrativa filetype:2020",
+   "reforma administrativa -2020",
+   "reforma administrativa before:2020"
+  ]
+ },
+ {
+  "id": "informatica09-07",
+  "text": "Para encontrar no Google páginas sobre licitação atualizadas no período de 1º a 28 de fevereiro de 2025, a consulta que combina corretamente os operadores de data é",
+  "options": [
+   "licitação before:01/02/2025 after:28/02/2025",
+   "licitação site:01/02/2025 filetype:28/02/2025",
+   "licitação after:01/02/2025 before:28/02/2025",
+   "licitação -01/02/2025 -28/02/2025"
+  ]
+ },
+ {
+  "id": "informatica09-08",
+  "text": "Um servidor quer encontrar arquivos em PDF, publicados apenas no portal hipotético exemplo.leg.br, que contenham exatamente a expressão plano de cargos. A consulta que atende a todos esses requisitos é",
+  "options": [
+   "\"plano de cargos\" filetype:exemplo.leg.br site:pdf",
+   "\"plano de cargos\" site:exemplo.leg.br filetype:pdf",
+   "plano de cargos -exemplo.leg.br filetype:pdf",
+   "\"plano de cargos\" site:exemplo.leg.br -pdf"
+  ]
+ },
+ {
+  "id": "informatica09-09",
+  "text": "Sobre os operadores de pesquisa descritos na Central de Ajuda do Google, assinale a afirmativa INCORRETA.",
+  "options": [
+   "site: retorna resultados de um site ou domínio específico.",
+   "O hífen colocado antes de uma palavra a exclui dos resultados.",
+   "before: retorna documentos atualizados depois da data informada.",
+   "filetype: retorna resultados de um tipo específico de arquivo."
+  ]
+ },
+ {
+  "id": "informatica09-10",
+  "text": "Um servidor pesquisou no Google CÂMARA MUNICIPAL DE CRISTALINA e, em seguida, câmara municipal de cristalina. Segundo a ajuda oficial do Google, é correto afirmar que",
+  "options": [
+   "a pesquisa em maiúsculas retorna apenas títulos de páginas.",
+   "a pesquisa em minúsculas ignora nomes próprios.",
+   "o uso de maiúsculas ou minúsculas não altera o resultado da pesquisa.",
+   "a pesquisa em maiúsculas funciona como se a frase estivesse entre aspas."
+  ]
+ },
+ {
+  "id": "informatica09-11",
+  "text": "De acordo com as dicas da Central de Ajuda do Google para pesquisar melhor, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Maiúsculas e minúsculas não fazem diferença na pesquisa.",
+   "O corretor ortográfico usa a grafia mais comum da palavra.",
+   "É recomendável começar com termos simples e acrescentar palavras descritivas depois.",
+   "O Google mostra apenas páginas que contenham todas as palavras digitadas."
+  ]
+ },
+ {
+  "id": "informatica09-12",
+  "text": "Um cidadão quer descobrir, pelo Google, como emitir a segunda via do IPTU de Cristalina. Seguindo as dicas oficiais do Google (termos simples, com as palavras que um site usaria), a consulta mais adequada é",
+  "options": [
+   "eu preciso saber como é que eu faço para tirar meu IPTU de novo",
+   "IPTU -segunda -via Cristalina",
+   "site:IPTU segunda via Cristalina",
+   "segunda via IPTU Cristalina"
+  ]
+ },
+ {
+  "id": "informatica09-13",
+  "text": "Ao pesquisar imagens no Google para um material da Câmara, um servidor quer ver apenas imagens que tenham informações de licença anexadas. Ele deve usar, em Imagens > Ferramentas, o filtro",
+  "options": [
+   "Direitos de uso.",
+   "Tamanho.",
+   "Cor.",
+   "Tipo."
+  ]
+ },
+ {
+  "id": "informatica09-14",
+  "text": "Uma servidora pesquisou vídeos no Google sobre um treinamento e quer limitar os resultados pelo tamanho (tempo de exibição) de cada vídeo. A ferramenta adequada é",
+  "options": [
+   "Tempo.",
+   "Duração.",
+   "Direitos de uso.",
+   "Ao pé da letra."
+  ]
+ },
+ {
+  "id": "informatica09-15",
+  "text": "Sobre os filtros da Pesquisa Google, analise as afirmativas. I. Usar um filtro das Ferramentas não altera as configurações de pesquisa. II. Para mudar o SafeSearch, é preciso acessar as Configurações de pesquisa. III. O idioma dos resultados é escolhido por um filtro do menu Ferramentas, que fica salvo nas configurações. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ]
+ },
+ {
+  "id": "informatica09-16",
+  "text": "Um servidor quer usar o Google para comparar preços de cadeiras de escritório antes de abrir uma cotação. O tipo de resultado, exibido junto à caixa de pesquisa, que a ajuda do Google indica para compras é",
+  "options": [
+   "Notícias.",
+   "Livros.",
+   "Vídeos.",
+   "Shopping."
+  ]
+ },
+ {
+  "id": "informatica09-17",
+  "text": "Além das aspas, a Pesquisa Google oferece, entre as Ferramentas dos resultados da Web, um recurso para pesquisar palavras ou frases exatas. Esse recurso é",
+  "options": [
+   "Data de publicação.",
+   "Ao pé da letra.",
+   "Direitos de uso.",
+   "Duração."
+  ]
+ },
+ {
+  "id": "informatica09-18",
+  "text": "No buscador Bing, um servidor quer receber apenas páginas em inglês sobre gestão de pessoas. Segundo a ajuda oficial da Microsoft, ele deve acrescentar à pesquisa a palavra-chave",
+  "options": [
+   "language:en",
+   "loc:en",
+   "ext:en",
+   "url:en"
+  ]
+ },
+ {
+  "id": "informatica09-19",
+  "text": "No Bing, para obter páginas de um país específico, como o Brasil, a palavra-chave descrita na ajuda oficial da Microsoft é",
+  "options": [
+   "loc:BR",
+   "language:BR",
+   "contains:BR",
+   "ext:BR"
+  ]
+ },
+ {
+  "id": "informatica09-20",
+  "text": "Uma servidora quer, no Bing, resultados em que a palavra regimento apareça no TÍTULO da página. A palavra-chave adequada é",
+  "options": [
+   "intitle:regimento",
+   "inbody:regimento",
+   "contains:regimento",
+   "url:regimento"
+  ]
+ },
+ {
+  "id": "informatica09-21",
+  "text": "Sobre as palavras-chave de pesquisa avançada descritas na ajuda oficial do Bing, assinale a afirmativa INCORRETA.",
+  "options": [
+   "ext: retorna páginas com a extensão de nome de arquivo indicada.",
+   "contains: retorna somente páginas que tenham o termo no título.",
+   "filetype: retorna páginas criadas no tipo de arquivo indicado.",
+   "url: verifica se o domínio ou endereço indicado está no índice do Bing."
+  ]
+ },
+ {
+  "id": "informatica09-22",
+  "text": "No Bing, um servidor quer pesquisar sobre turismo rural restringindo os resultados a páginas do Brasil OU de Portugal. Conforme os exemplos da ajuda oficial da Microsoft, a forma adequada é",
+  "options": [
+   "turismo rural (loc: BR OR loc: PT)",
+   "turismo rural (loc:BR OR loc:PT)",
+   "turismo rural (language:BR OR language:PT)",
+   "turismo rural (ext:BR OR ext:PT)"
+  ]
+ },
+ {
+  "id": "informatica09-23",
+  "text": "Sobre a Pesquisa Google, analise as afirmativas. I. Uma frase entre aspas é buscada como correspondência exata. II. O hífen antes de uma palavra a exclui dos resultados. III. Digitar a pesquisa em maiúsculas altera os resultados. IV. filetype: restringe os resultados a um site ou domínio. Está correto o que se afirma em",
+  "options": [
+   "I, II e III, apenas.",
+   "II e IV, apenas.",
+   "III e IV, apenas.",
+   "I e II, apenas."
+  ]
+ },
+ {
+  "id": "informatica09-24",
+  "text": "Comparando as páginas oficiais de ajuda da Pesquisa Google (\"Refinar pesquisas\") e do Bing (\"palavras-chave de pesquisa avançadas\"), é correto afirmar que",
+  "options": [
+   "site: aparece apenas na ajuda do Bing, que permite espaço depois dos dois-pontos.",
+   "filetype: aparece apenas na ajuda do Google e serve para excluir palavras.",
+   "site: e filetype: aparecem nas duas páginas, e ambas pedem que não haja espaço depois dos dois-pontos.",
+   "language: aparece na ajuda do Google e serve para buscar frases exatas."
+  ]
+ }
+]

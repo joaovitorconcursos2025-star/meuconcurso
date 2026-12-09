@@ -1,0 +1,33 @@
+{
+ "aprovadas": [
+  "rh09-01",
+  "rh09-02",
+  "rh09-03",
+  "rh09-04",
+  "rh09-05",
+  "rh09-06",
+  "rh09-07",
+  "rh09-08",
+  "rh09-09",
+  "rh09-10",
+  "rh09-11",
+  "rh09-12",
+  "rh09-13",
+  "rh09-14",
+  "rh09-15",
+  "rh09-16",
+  "rh09-17",
+  "rh09-18",
+  "rh09-19",
+  "rh09-20",
+  "rh09-21",
+  "rh09-22",
+  "rh09-23",
+  "rh09-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rh09-19": "A fonte (UFC) chama o experimento de estudo de Iowa, relatado por Bowditch e Buono; opcional citar White e Lippitt na explicação.",
+  "rh09-23": "Base UFMS não aberta nesta revisão; a base UTFPR já prova o gabarito sozinha."
+ }
+}

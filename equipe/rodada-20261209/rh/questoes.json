@@ -1,0 +1,848 @@
+[
+ {
+  "id": "rh09-01",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_1",
+  "tipo": "abcd",
+  "text": "A Câmara Municipal decidiu adotar, como referência para o seu planejamento de pessoal, a metodologia de Dimensionamento da Força de Trabalho (DFT) usada na Administração Pública federal, que divide a coleta de dados em uma etapa qualitativa e outra quantitativa. Segundo essa metodologia, na coleta qualitativa",
+  "options": [
+   "apura-se o número de entregas concluídas no período.",
+   "identificam-se as entregas de cada unidade.",
+   "calcula-se a média mensal da rotatividade de pessoal.",
+   "define-se quantos cargos serão providos por concurso."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. No material de perguntas e respostas do DFT (gov.br/servidor), a coleta qualitativa identifica as entregas de cada unidade, e a coleta quantitativa apura o número de entregas concluídas e os dados de pessoal. A erra: apurar o número de entregas concluídas e os dados de pessoal é tarefa da coleta quantitativa. C erra: a rotatividade é um indicador de pessoal, número apurado, e não o objeto da coleta qualitativa. D erra: a metodologia não define provimento por concurso; ela estima a quantidade de pessoas para as entregas. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Planejamento de pessoal · DFT (coleta)",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Dimensionamento da Força de Trabalho na Administração Pública Federal: Perguntas e respostas — Britto e Rodrigues (Projectum/UnB) com a Equipe DFT do MGI, publicado em gov.br/servidor",
+    "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/dimensionamento-da-forca-de-trabalho/FAQcompletoMEeUnB.pdf",
+    "regra": "Na coleta qualitativa são identificadas as entregas de cada unidade; na coleta quantitativa são apurados o número de entregas concluídas e os dados de pessoal."
+   }
+  ]
+ },
+ {
+  "id": "rh09-02",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_1",
+  "tipo": "abcd",
+  "text": "Aplicada a metodologia de Dimensionamento da Força de Trabalho a uma unidade da Câmara, a quantidade estimada de pessoas resultou inferior ao número de servidores que lá atuam. De acordo com o material oficial da metodologia, esse resultado indica",
+  "options": [
+   "déficit de pessoal, a ser suprido pela nomeação imediata de aprovados em concurso.",
+   "excesso de pessoal, o que obriga à exoneração dos servidores mais recentes da unidade.",
+   "erro de coleta, pois o modelo não admite estimativa inferior ao quadro existente.",
+   "excesso de pessoal, cabendo à administração decidir após considerar o contexto da unidade."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O material do DFT diz que, se a estimativa for inferior ao quadro, a metodologia indica excesso de pessoal; mas, como considera todos os servidores substitutos entre si, isso não define por si só quem sai, e a administração decide considerando o contexto da unidade. A erra: estimativa inferior ao quadro existente indica excesso, e não déficit. B erra: o material afirma que o resultado não leva necessariamente a essa conclusão: todos são considerados substitutos entre si e a decisão depende do contexto. C erra: o próprio material prevê a estimativa inferior e diz o que ela indica. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Planejamento de pessoal · DFT (excesso de pessoal)",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Dimensionamento da Força de Trabalho na Administração Pública Federal: Perguntas e respostas — Britto e Rodrigues (Projectum/UnB) com a Equipe DFT do MGI, publicado em gov.br/servidor",
+    "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/dimensionamento-da-forca-de-trabalho/FAQcompletoMEeUnB.pdf",
+    "regra": "Se a quantidade estimada for inferior à existente, a metodologia indica excesso de pessoal; como todos os servidores são considerados substitutos entre si, a decisão cabe à administração após considerar o contexto da unidade."
+   }
+  ]
+ },
+ {
+  "id": "rh09-03",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_1",
+  "tipo": "abcd",
+  "text": "Na metodologia de Dimensionamento da Força de Trabalho adotada pelo governo federal, participam do levantamento de dados de uma unidade as pessoas que atuaram diretamente nas suas entregas técnicas no período selecionado. Estão entre esses participantes, EXCETO:",
+  "options": [
+   "Os cidadãos atendidos, convidados a avaliar as entregas.",
+   "Os gestores titulares da unidade.",
+   "Os gestores substitutos da unidade.",
+   "Os terceirizados que atuaram diretamente nas entregas técnicas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O material do DFT aponta como participantes os gestores titulares e substitutos, além dos servidores e colaboradores terceirizados que atuaram diretamente nas entregas técnicas da unidade no período. Usuários externos não estão nessa lista. B erra: os gestores titulares estão expressamente entre os participantes. C erra: os gestores substitutos também estão entre os participantes. D erra: os colaboradores terceirizados que atuaram diretamente nas entregas técnicas participam. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Recursos Humanos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134761/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-recursos-humanos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Planejamento de pessoal · DFT (participantes)",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Recursos Humanos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134761/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-recursos-humanos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Dimensionamento da Força de Trabalho na Administração Pública Federal: Perguntas e respostas — Britto e Rodrigues (Projectum/UnB) com a Equipe DFT do MGI, publicado em gov.br/servidor",
+    "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/dimensionamento-da-forca-de-trabalho/FAQcompletoMEeUnB.pdf",
+    "regra": "Participam os gestores titulares e substitutos, bem como os servidores e colaboradores terceirizados que atuaram diretamente nas entregas técnicas da unidade no período selecionado."
+   }
+  ]
+ },
+ {
+  "id": "rh09-04",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_1",
+  "tipo": "abcd",
+  "text": "Entre os indicadores de pessoal utilizados na metodologia federal de Dimensionamento da Força de Trabalho, a rotatividade de pessoal corresponde",
+  "options": [
+   "ao percentual das horas não trabalhadas que afetaram a produtividade.",
+   "ao número de aposentadorias previstas para os anos seguintes.",
+   "à média dos indicadores mensais de rotatividade do período.",
+   "à soma das horas registradas no questionário de esforço."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo o material de perguntas e respostas do DFT, a rotatividade de pessoal é a média dos indicadores mensais de rotatividade, e o indicador de ausências é o percentual das horas não trabalhadas que impactaram a produtividade. A erra: esse é o indicador de ausências, não o de rotatividade. B erra: aposentadorias aparecem como fator a ponderar diante de lacuna de pessoal, não como cálculo da rotatividade. D erra: as horas do questionário de esforço servem para os parâmetros do modelo, não para medir rotatividade. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Planejamento de pessoal · indicadores (rotatividade)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Dimensionamento da Força de Trabalho na Administração Pública Federal: Perguntas e respostas — Britto e Rodrigues (Projectum/UnB) com a Equipe DFT do MGI, publicado em gov.br/servidor",
+    "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/dimensionamento-da-forca-de-trabalho/FAQcompletoMEeUnB.pdf",
+    "regra": "A rotatividade de pessoal é a média dos indicadores mensais de rotatividade; o indicador de ausências é o percentual das horas não trabalhadas que impactaram a produtividade."
+   }
+  ]
+ },
+ {
+  "id": "rh09-05",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_1",
+  "tipo": "abcd",
+  "text": "Sobre a metodologia de Dimensionamento da Força de Trabalho (DFT) adotada na Administração Pública federal, analise as afirmativas.\nI. Busca estimar a quantidade ideal de pessoas para uma dada unidade organizacional.\nII. Considera, entre os indicadores de pessoal, as ausências que impactaram a produtividade.\nIII. Na coleta quantitativa, identificam-se quais são as entregas de cada unidade.\nIV. Diante de lacuna de pessoal, a possibilidade de aposentadorias ou desligamentos é fator a ser ponderado.\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I está correta: o DFT estima a quantidade ideal de pessoas para uma unidade. II está correta: há o indicador de ausências que impactaram a produtividade. III está errada: identificar as entregas é tarefa da coleta qualitativa. IV está correta: o material lista aposentadorias ou desligamentos entre os fatores a ponderar diante de lacuna. A erra: exclui II e IV, que estão corretas, e inclui III, que está errada. B erra: inclui III, errada (identificar as entregas é da coleta qualitativa), e exclui I, correta. D erra: III está errada: na coleta quantitativa se apuram números de entregas e de pessoal; identificar as entregas é da coleta qualitativa. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Recursos Humanos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134761/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-recursos-humanos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Planejamento de pessoal · DFT (assertivas)",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Recursos Humanos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134761/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-recursos-humanos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Dimensionamento da Força de Trabalho na Administração Pública Federal: Perguntas e respostas — Britto e Rodrigues (Projectum/UnB) com a Equipe DFT do MGI, publicado em gov.br/servidor",
+    "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/dimensionamento-da-forca-de-trabalho/FAQcompletoMEeUnB.pdf",
+    "regra": "O DFT estima a quantidade ideal de pessoas para uma unidade; usa indicador de ausências que impactaram a produtividade; a coleta qualitativa identifica as entregas e a quantitativa apura números; diante de lacuna, pondera-se a possibilidade de aposentadorias ou desligamentos."
+   }
+  ]
+ },
+ {
+  "id": "rh09-06",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_1",
+  "tipo": "abcd",
+  "text": "Uma servidora do setor de pessoal da Câmara explicou à Mesa Diretora para que serve o Dimensionamento da Força de Trabalho (DFT), segundo o material oficial do governo federal. Ela acertou ao dizer que o DFT",
+  "options": [
+   "é uma ferramenta útil à gestão de pessoas e ao planejamento da força de trabalho.",
+   "é um instrumento de avaliação individual de desempenho para fins de progressão.",
+   "é um processo de seleção que substitui o concurso público na escolha de servidores.",
+   "é um cálculo restrito ao custo da folha, sem relação com as entregas da unidade."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O material do DFT o define como ferramenta útil à gestão de pessoas e ao planejamento da força de trabalho, que estima a quantidade de pessoas a partir das entregas da unidade. B erra: o DFT estima a necessidade de pessoal da unidade, não avalia individualmente o servidor. C erra: o DFT não seleciona pessoas nem substitui o concurso. D erra: o DFT parte justamente das entregas da unidade e das horas de esforço, não do custo da folha. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Planejamento de pessoal · DFT como ferramenta",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Dimensionamento da Força de Trabalho na Administração Pública Federal: Perguntas e respostas — Britto e Rodrigues (Projectum/UnB) com a Equipe DFT do MGI, publicado em gov.br/servidor",
+    "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/dimensionamento-da-forca-de-trabalho/FAQcompletoMEeUnB.pdf",
+    "regra": "O DFT consiste em uma ferramenta útil à gestão de pessoas e ao planejamento da força de trabalho, estimando a quantidade de pessoas a partir das entregas da unidade."
+   }
+  ]
+ },
+ {
+  "id": "rh09-07",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_2",
+  "tipo": "abcd",
+  "text": "No estudo da estrutura das organizações públicas, o organograma é definido como",
+  "options": [
+   "a representação das etapas sequenciais de um processo, com símbolos de início, decisão e fim.",
+   "o documento escrito que relaciona tarefas, deveres e responsabilidades de um único cargo.",
+   "o cronograma que distribui no tempo as metas físicas e financeiras de um plano de ação.",
+   "a representação gráfica da estrutura, que mostra a hierarquia e os órgãos que compõem as atividades."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Segundo Souza (PNAP/CAPES), o organograma é uma representação gráfica da estrutura organizacional e tem por finalidade apresentar a hierarquia e as funções (ou órgãos) que compõem as atividades. A erra: isso descreve o fluxograma, que representa processos, não a estrutura. B erra: isso é a descrição de cargo. C erra: cronograma organiza prazos, não a estrutura organizacional. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Organograma · conceito",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "SOUZA, A. A. Organização, Processos e Tomada de Decisão. Bacharelado em Administração Pública (PNAP), CAPES/UAB, 2021 — eduCAPES",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/643256/2/Organiza%C3%A7%C3%A3o,%20Processos%20e%20Tomada%20de%20Decis%C3%A3o.pdf",
+    "regra": "O organograma é uma representação gráfica da estrutura organizacional e tem por finalidade apresentar a hierarquia e as funções ou órgãos que compõem as atividades."
+   }
+  ]
+ },
+ {
+  "id": "rh09-08",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_2",
+  "tipo": "abcd",
+  "text": "Para a cartilha de boas-vindas, a Câmara Municipal desenhou um organograma em que a Presidência ocupa o centro e as demais unidades aparecem em círculos ao redor, sem preocupação em destacar a hierarquização. Esse tipo de organograma é denominado",
+  "options": [
+   "vertical.",
+   "circular ou radial.",
+   "horizontal.",
+   "funcional."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Segundo Souza (PNAP/CAPES), o organograma circular, também conhecido como radial, é pouco utilizado e nele não há preocupação com a hierarquização. A erra: no vertical a hierarquia é lida de cima para baixo, o oposto do desenho descrito. C erra: o horizontal considera a hierarquia, apenas lida lateralmente. D erra: o funcional é parecido com o vertical e mostra as funções de cada integrante. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Organograma · circular ou radial",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "SOUZA, A. A. Organização, Processos e Tomada de Decisão. Bacharelado em Administração Pública (PNAP), CAPES/UAB, 2021 — eduCAPES",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/643256/2/Organiza%C3%A7%C3%A3o,%20Processos%20e%20Tomada%20de%20Decis%C3%A3o.pdf",
+    "regra": "O organograma circular, também chamado de radial, é pouco usado e não se preocupa com a hierarquização."
+   }
+  ]
+ },
+ {
+  "id": "rh09-09",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_2",
+  "tipo": "abcd",
+  "text": "Em um organograma, a hierarquia é considerada, mas o nível de gestão não é lido de cima para baixo, e sim lateralmente, da esquerda para a direita. Trata-se do organograma",
+  "options": [
+   "horizontal.",
+   "vertical.",
+   "circular.",
+   "matricial."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Segundo Souza (PNAP/CAPES), o organograma horizontal considera a hierarquia, mas o nível de gestão é visto lateralmente, e não de cima para baixo. B erra: o vertical, clássico, apresenta a hierarquia de cima para baixo. C erra: o circular não se preocupa com a hierarquização. D erra: o matricial sobrepõe estruturas para executar projetos, com flexibilidade nas hierarquias. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Organograma · horizontal",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "SOUZA, A. A. Organização, Processos e Tomada de Decisão. Bacharelado em Administração Pública (PNAP), CAPES/UAB, 2021 — eduCAPES",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/643256/2/Organiza%C3%A7%C3%A3o,%20Processos%20e%20Tomada%20de%20Decis%C3%A3o.pdf",
+    "regra": "O organograma horizontal considera a hierarquia, mas o nível de gestão é visto lateralmente, e não de cima para baixo."
+   }
+  ]
+ },
+ {
+  "id": "rh09-10",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_2",
+  "tipo": "abcd",
+  "text": "Sobre os tipos de organograma, analise as afirmativas.\nI. O organograma vertical é o clássico e mais conhecido, com a hierarquia lida de cima para baixo.\nII. No organograma circular ou radial, há forte preocupação em evidenciar a hierarquização.\nIII. O organograma matricial proporciona certa flexibilidade quanto às atividades e às hierarquias, com setores que se organizam para executar determinado projeto.\nIV. O organograma funcional é bem parecido com o vertical e permite ver as funções de cada integrante.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I, III e IV reproduzem as características descritas por Souza (PNAP/CAPES). II está errada: no circular ou radial não há preocupação com a hierarquização. A erra: inclui II, errada, e exclui III e IV, corretas. B erra: inclui II, errada, e exclui I e IV, corretas. C erra: inclui II, errada, e exclui I, correta. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Organograma · tipos (assertivas)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "SOUZA, A. A. Organização, Processos e Tomada de Decisão. Bacharelado em Administração Pública (PNAP), CAPES/UAB, 2021 — eduCAPES",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/643256/2/Organiza%C3%A7%C3%A3o,%20Processos%20e%20Tomada%20de%20Decis%C3%A3o.pdf",
+    "regra": "Vertical: clássico e mais conhecido, hierarquia de cima para baixo; circular/radial: sem preocupação com a hierarquização; matricial: flexibilidade nas atividades e hierarquias, setores organizados para um projeto; funcional: parecido com o vertical, mostra as funções de cada integrante."
+   }
+  ]
+ },
+ {
+  "id": "rh09-11",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_2",
+  "tipo": "abcd",
+  "text": "Para digitalizar o arquivo legislativo, a Câmara formou uma equipe com servidores de vários setores, que continuaram ligados às suas unidades de origem. Essa sobreposição de dois tipos de estrutura caracteriza a estrutura matricial, cuja vantagem e desvantagem apontadas pela literatura são, respectivamente,",
+  "options": [
+   "estabilidade garantida pelo projeto; lentidão da comunicação.",
+   "equipe coesa e integrada; duplicidade de comando sobre o servidor.",
+   "separação nítida entre setores; excesso de flexibilidade.",
+   "unidade de comando preservada; equipe pouco integrada."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Segundo Souza (PNAP/CAPES), a estrutura matricial é a sobreposição de dois tipos de estrutura; oferece como vantagem o desenvolvimento de uma equipe coesa e integrada e tem como desvantagem a duplicidade de comando. A erra: a instabilidade, e não a estabilidade, é apontada como desvantagem da estrutura por projeto. C erra: a separação entre setores é desvantagem citada para a departamentalização por clientes, não vantagem da matricial. D erra: inverte a lógica: a matricial compromete a unidade de comando e tem como vantagem a integração da equipe. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Organograma · estrutura matricial",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "SOUZA, A. A. Organização, Processos e Tomada de Decisão. Bacharelado em Administração Pública (PNAP), CAPES/UAB, 2021 — eduCAPES",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/643256/2/Organiza%C3%A7%C3%A3o,%20Processos%20e%20Tomada%20de%20Decis%C3%A3o.pdf",
+    "regra": "A estrutura matricial é a sobreposição de dois tipos de estrutura; vantagem: equipe coesa e integrada; desvantagem: duplicidade na unidade de comando."
+   }
+  ]
+ },
+ {
+  "id": "rh09-12",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_2",
+  "tipo": "abcd",
+  "text": "No organograma da Câmara, a Diretoria-Geral passou a contar com uma Assessoria de Planejamento, ligada a ela para dar suporte, sem comandar os setores operacionais. Sobre esse tipo de estrutura, de linha e assessoria, é correto afirmar que",
+  "options": [
+   "elimina a hierarquia, pois a assessoria passa a comandar diretamente os órgãos de linha.",
+   "dispensa unidades de suporte e concentra todo o assessoramento na própria direção.",
+   "insere uma unidade de suporte à direção e pode gerar conflitos entre órgãos de assessoria e de linha.",
+   "afasta qualquer conflito, já que assessoria e linha passam a ter a mesma autoridade."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo Souza (PNAP/CAPES), essa estrutura se diferencia pela inserção de uma unidade que dá suporte à diretoria, e uma de suas dificuldades é a possibilidade de conflitos entre órgãos de assessoria e órgãos de linha. A erra: a assessoria dá suporte; a hierarquia e o comando continuam nos órgãos de linha. B erra: é o contrário: a estrutura se diferencia justamente pela inserção da unidade de suporte. D erra: a literatura aponta a possibilidade de conflitos entre assessoria e linha. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Organograma · linha e assessoria",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "SOUZA, A. A. Organização, Processos e Tomada de Decisão. Bacharelado em Administração Pública (PNAP), CAPES/UAB, 2021 — eduCAPES",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/643256/2/Organiza%C3%A7%C3%A3o,%20Processos%20e%20Tomada%20de%20Decis%C3%A3o.pdf",
+    "regra": "A estrutura linha-assessoria se diferencia pela inserção de uma unidade de suporte à diretoria, havendo possibilidade de conflitos entre órgãos de assessoria e órgãos de linha."
+   }
+  ]
+ },
+ {
+  "id": "rh09-13",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_3",
+  "tipo": "abcd",
+  "text": "Para Chiavenato, a descrição de cargo consiste em",
+  "options": [
+   "um relato dos requisitos intelectuais e físicos que o ocupante deve possuir para o cargo.",
+   "um processo de atração de candidatos com o perfil exigido para o preenchimento do cargo.",
+   "uma comparação entre o salário do cargo e os valores praticados no mercado de trabalho.",
+   "uma definição escrita do que o ocupante faz, como faz e em que condições o cargo é exercido."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Chiavenato (1999), citado na monografia da UFMG, define a descrição do cargo como uma definição escrita do que o ocupante faz, como faz e em que condições o cargo é desempenhado. Os requisitos do ocupante pertencem à especificação. A erra: isso é a especificação de cargo, que trata dos requisitos do ocupante. B erra: isso é recrutamento, não descrição de cargo. C erra: isso é pesquisa salarial. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Descrição de cargo · conceito",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório institucional da UFMG — monografia 'Implementação da administração salarial', cap. 2 (cita Chiavenato, 1999 e 2002; Paschoal, 2001)",
+    "url": "https://repositorio.ufmg.br/bitstream/1843/BUOS-9B3GAJ/2/implementa__o_da_administra__o_salarial.pdf",
+    "regra": "Descrição de cargo (Chiavenato, 1999): definição escrita do que o ocupante faz, como faz e em que condições o cargo é desempenhado; a especificação trata dos requisitos intelectuais e físicos do ocupante."
+   }
+  ]
+ },
+ {
+  "id": "rh09-14",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_3",
+  "tipo": "abcd",
+  "text": "No plano de cargos da Câmara, a equipe de RH separou dois documentos. Enquanto a descrição de cargo relaciona ________, a especificação de cargo se preocupa com ________. Assinale a alternativa que completa corretamente as lacunas.",
+  "options": [
+   "as tarefas, os deveres e as responsabilidades do cargo / os requisitos necessários ao ocupante",
+   "os requisitos necessários ao ocupante / as tarefas, os deveres e as responsabilidades do cargo",
+   "o salário e os benefícios do cargo / a posição do cargo no organograma",
+   "as metas de desempenho do ocupante / o histórico funcional do servidor"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Na monografia da UFMG, a descrição relaciona de maneira breve as tarefas, deveres e responsabilidades do cargo (Chiavenato, 1999), e as especificações se preocupam com os requisitos necessários ao ocupante (Paschoal, 2001). B erra: inverte os conceitos. C erra: nenhum dos dois documentos se define por salário nem por posição no organograma. D erra: metas e histórico funcional são assuntos de avaliação e de assentamento, não de descrição nem de especificação. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Descrição × especificação de cargo",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório institucional da UFMG — monografia 'Implementação da administração salarial', cap. 2 (cita Chiavenato, 1999 e 2002; Paschoal, 2001)",
+    "url": "https://repositorio.ufmg.br/bitstream/1843/BUOS-9B3GAJ/2/implementa__o_da_administra__o_salarial.pdf",
+    "regra": "A descrição do cargo relaciona as tarefas, deveres e responsabilidades do cargo (Chiavenato, 1999); as especificações de cargos se preocupam com os requisitos necessários ao ocupante (Paschoal, 2001)."
+   }
+  ]
+ },
+ {
+  "id": "rh09-15",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_3",
+  "tipo": "abcd",
+  "text": "São métodos amplamente utilizados para coletar as informações necessárias à análise de cargos, EXCETO:",
+  "options": [
+   "Entrevista.",
+   "Questionário.",
+   "Avaliação 360 graus.",
+   "Observação."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Bes e Oliveira (2018), citados no TCC da UFFS, apontam três métodos amplamente utilizados para coletar as informações dos cargos: entrevista, questionário e observação. A avaliação 360 graus é técnica de avaliação de desempenho, não de coleta para análise de cargos. A erra: é um dos três métodos amplamente utilizados. B erra: é um dos três métodos amplamente utilizados. D erra: é um dos três métodos amplamente utilizados. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Análise de cargos · métodos de coleta",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "RIBEIRO, B. Plano de cargos e salários para uma empresa de vidros automotivos. TCC, Administração, Universidade Federal da Fronteira Sul (UFFS), 2023 (cita Pontes, 2013; Bes e Oliveira, 2018)",
+    "url": "https://rd.uffs.edu.br/bitstream/prefix/7127/1/RIBEIRO.pdf",
+    "regra": "Três métodos são amplamente utilizados para coletar as informações para análise de cargos: entrevista, questionário e observação (Bes e Oliveira, 2018)."
+   }
+  ]
+ },
+ {
+  "id": "rh09-16",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_3",
+  "tipo": "abcd",
+  "text": "No planejamento de pessoal, o desenho de cargos corresponde à definição",
+  "options": [
+   "da remuneração, das gratificações e dos benefícios pagos ao ocupante do cargo.",
+   "do conteúdo do cargo, dos métodos de trabalho e das relações com os demais cargos.",
+   "dos requisitos físicos exigidos do candidato no momento do ingresso.",
+   "da escolha do candidato aprovado e de sua integração à unidade de lotação."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A monografia da UFMG apresenta o desenho de cargos como a descrição do teor (conteúdo), dos métodos de trabalho e das relações com os outros cargos. A erra: remuneração e benefícios são objeto da administração salarial. C erra: requisitos do ocupante são objeto da especificação de cargo. D erra: escolha e integração são seleção e socialização, não desenho do cargo. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Desenho de cargos · conceito",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Repositório institucional da UFMG — monografia 'Implementação da administração salarial', cap. 2 (cita Chiavenato, 1999 e 2002; Paschoal, 2001)",
+    "url": "https://repositorio.ufmg.br/bitstream/1843/BUOS-9B3GAJ/2/implementa__o_da_administra__o_salarial.pdf",
+    "regra": "Desenho de cargos é a descrição do teor (conteúdo), dos métodos de trabalho e das relações com os outros cargos."
+   }
+  ]
+ },
+ {
+  "id": "rh09-17",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_3",
+  "tipo": "abcd",
+  "text": "Ao levantar dados de um cargo, a servidora do RH anotou: \"o ocupante recebe e registra documentos no sistema eletrônico, todos os dias, no setor de Protocolo, conferindo a numeração antes do envio às comissões\". Essas informações, que dizem quais tarefas são executadas, quando, como e onde, compõem",
+  "options": [
+   "a especificação do cargo.",
+   "a descrição do cargo.",
+   "a avaliação de desempenho.",
+   "o organograma da Câmara."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Bes e Oliveira (2018), citados no TCC da UFFS, indicam que a descrição de cargos informa quais tarefas executar, quando devem ser realizadas, como são feitas e em que locais ocorre a execução; a especificação verifica os requisitos mentais e físicos. A erra: a especificação trata dos requisitos mentais e físicos do ocupante, não das tarefas. C erra: a avaliação mede como o servidor desempenha, não lista as tarefas do cargo. D erra: o organograma representa a estrutura e a hierarquia, não as tarefas de um cargo. Modelo: CISBAF/RJ · Assistente Técnico Administrativo II – Desenvolvimento Pessoal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Descrição de cargo · caso",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Técnico Administrativo II – Desenvolvimento Pessoal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134758/instituto-consulplan-2025-cisbaf-rj-assistente-tecnico-adm-ii-desenvolvimento-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "RIBEIRO, B. Plano de cargos e salários para uma empresa de vidros automotivos. TCC, Administração, Universidade Federal da Fronteira Sul (UFFS), 2023 (cita Pontes, 2013; Bes e Oliveira, 2018)",
+    "url": "https://rd.uffs.edu.br/bitstream/prefix/7127/1/RIBEIRO.pdf",
+    "regra": "A descrição de cargos informa quais tarefas executar, quando devem ser realizadas, como são feitas e em que locais ocorre a execução; na especificação verificam-se os requisitos mentais e físicos (Bes e Oliveira, 2018)."
+   }
+  ]
+ },
+ {
+  "id": "rh09-18",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_4",
+  "tipo": "abcd",
+  "text": "O chefe do Departamento Legislativo da Câmara centraliza o poder e todas as decisões do setor, comunicando à equipe apenas o que deve ser feito. Esse comportamento caracteriza a liderança",
+  "options": [
+   "democrática.",
+   "liberal.",
+   "transformacional.",
+   "autocrática."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Conforme Chiavenato (2010), citado no TCC da UFC, a liderança autocrática caracteriza-se pela centralização do poder e das tomadas de decisão por parte do líder; a democrática, pela descentralização; e a liberal, pelo pouquíssimo envolvimento do líder. A erra: a democrática caracteriza-se pela descentralização e pelo incentivo à participação. B erra: a liberal (laissez-faire) caracteriza-se pelo pouquíssimo envolvimento do líder. C erra: o líder transformacional articula uma visão e inspira as pessoas, não centraliza decisões. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Liderança · autocrática",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ALBUQUERQUE, M. N. Estudo da liderança em embarcações de guerra e a contribuição de suas práticas para as organizações. TCC, Universidade Federal do Ceará (UFC), 2014 (cita Chiavenato, 2010; Bowditch e Buono, 2006; Blanchard, 2011; Robbins, 2009)",
+    "url": "https://repositorio.ufc.br/bitstream/riufc/27452/1/2014_tcc_mnalbuquerque.pdf",
+    "regra": "Autocrática: centralização do poder e das decisões pelo líder; democrática: descentralização e incentivos; liberal ou laissez-faire: pouquíssimo envolvimento do líder (Chiavenato, 2010)."
+   }
+  ]
+ },
+ {
+  "id": "rh09-19",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_4",
+  "tipo": "abcd",
+  "text": "Em experiência clássica, grupos foram acompanhados sob três estilos de liderança. Sobre os resultados relatados por Bowditch e Buono, analise as afirmativas.\nI. O grupo sob liderança autocrática teve a maior produção.\nII. O grupo sob liderança democrática fez produtos de melhor qualidade.\nIII. O grupo sob liderança liberal teve o melhor desempenho em quantidade.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Segundo Bowditch e Buono (2006), citados no TCC da UFC, o grupo com liderança autocrática teve a maior produção, o democrático fez produtos de melhor qualidade e o liberal acabou com o pior desempenho em quantidade e qualidade. B erra: inclui III, errada, e exclui II, correta. C erra: inclui III, errada, e exclui I, correta. D erra: III está errada: o grupo liberal teve o pior desempenho em quantidade e em qualidade. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Liderança · estilos e resultados",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ALBUQUERQUE, M. N. Estudo da liderança em embarcações de guerra e a contribuição de suas práticas para as organizações. TCC, Universidade Federal do Ceará (UFC), 2014 (cita Chiavenato, 2010; Bowditch e Buono, 2006; Blanchard, 2011; Robbins, 2009)",
+    "url": "https://repositorio.ufc.br/bitstream/riufc/27452/1/2014_tcc_mnalbuquerque.pdf",
+    "regra": "Na experiência relatada por Bowditch e Buono (2006): grupo autocrático com maior produção; democrático com produtos de melhor qualidade; liberal com o pior desempenho em quantidade e qualidade."
+   }
+  ]
+ },
+ {
+  "id": "rh09-20",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_4",
+  "tipo": "abcd",
+  "text": "Uma servidora do setor de Compras domina as tarefas do pregão e tornou-se peça-chave da equipe. Segundo o modelo de liderança situacional na versão de Blanchard, com quatro estilos, o estilo indicado para ela nessa tarefa é o de",
+  "options": [
+   "direção (E1).",
+   "treinamento ou coaching (E2).",
+   "delegação (E4).",
+   "apoio (E3)."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. No modelo de Blanchard (2011), citado no TCC da UFC, os estilos são direção (E1), treinamento ou coaching (E2), apoio (E3) e delegação (E4); a delegação é o estilo final, destinado aos colaboradores que passaram a ser peças-chave da equipe, e o nível de desenvolvimento se relaciona à tarefa, não ao indivíduo em si. A erra: a direção é o estilo inicial, para quem ainda está no começo do desenvolvimento na tarefa. B erra: o treinamento é estilo intermediário, não o final, destinado às peças-chave. D erra: o apoio antecede a delegação; não é o estilo final do modelo. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Liderança situacional · delegação",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ALBUQUERQUE, M. N. Estudo da liderança em embarcações de guerra e a contribuição de suas práticas para as organizações. TCC, Universidade Federal do Ceará (UFC), 2014 (cita Chiavenato, 2010; Bowditch e Buono, 2006; Blanchard, 2011; Robbins, 2009)",
+    "url": "https://repositorio.ufc.br/bitstream/riufc/27452/1/2014_tcc_mnalbuquerque.pdf",
+    "regra": "Liderança situacional (Blanchard, 2011): direção (E1), treinamento ou coaching (E2), apoio (E3) e delegação (E4); a delegação é o estilo final, para colaboradores que passaram a ser peças-chave da equipe; o nível de desenvolvimento se refere à tarefa."
+   }
+  ]
+ },
+ {
+  "id": "rh09-21",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_4",
+  "tipo": "abcd",
+  "text": "A teoria dos traços, uma das primeiras abordagens sobre liderança, partia da premissa de que",
+  "options": [
+   "as pessoas que nascessem com traços de liderança seriam sempre líderes.",
+   "o estilo eficaz depende do nível de desenvolvimento dos liderados na tarefa.",
+   "a liderança depende da capacidade de articular uma visão que inspire a equipe.",
+   "o melhor líder é o que se envolve muito pouco, deixando o grupo decidir sozinho."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Vergara (2012), citada no TCC da UFC, resume a teoria dos traços: quem nascesse com os traços de liderança seria sempre líder. Chiavenato (2010) critica: não existe um traço capaz de prever a liderança em qualquer ocasião. B erra: essa é a premissa da liderança situacional, não da teoria dos traços. C erra: isso descreve o líder transformacional. D erra: isso descreve o estilo liberal, não uma premissa dos traços. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Liderança · teoria dos traços",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ALBUQUERQUE, M. N. Estudo da liderança em embarcações de guerra e a contribuição de suas práticas para as organizações. TCC, Universidade Federal do Ceará (UFC), 2014 (cita Chiavenato, 2010; Bowditch e Buono, 2006; Blanchard, 2011; Robbins, 2009)",
+    "url": "https://repositorio.ufc.br/bitstream/riufc/27452/1/2014_tcc_mnalbuquerque.pdf",
+    "regra": "Teoria dos traços: os indivíduos que nascessem com traços de liderança seriam sempre líderes (Vergara, 2012); crítica: não existe traço capaz de prever a liderança em qualquer ocasião (Chiavenato, 2010)."
+   }
+  ]
+ },
+ {
+  "id": "rh09-22",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_4",
+  "tipo": "abcd",
+  "text": "Durante a implantação do processo legislativo eletrônico, a diretora-geral da Câmara apresentou à equipe uma visão clara de como o trabalho seria no futuro e conseguiu inspirar os servidores, causando efeito profundo no engajamento deles. Essa atuação corresponde à liderança",
+  "options": [
+   "transacional.",
+   "transformacional.",
+   "liberal.",
+   "autocrática."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Segundo Bowditch e Buono (2006), citados no TCC da UFC, os líderes transformacionais têm maior capacidade de articular uma visão que norteie a organização; Robbins (2009) descreve-os como capazes de inspirar e causar efeito profundo sobre seu pessoal. A liderança transacional é apresentada como visão limitada da gestão e do líder. A erra: a transacional é descrita como de visão limitada da gestão e do líder, baseada em trocas, sem a visão inspiradora do caso. C erra: a liberal implica pouquíssimo envolvimento do líder, o oposto do caso. D erra: a autocrática centraliza poder e decisões, sem foco em inspirar pela visão. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Liderança · transformacional",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ALBUQUERQUE, M. N. Estudo da liderança em embarcações de guerra e a contribuição de suas práticas para as organizações. TCC, Universidade Federal do Ceará (UFC), 2014 (cita Chiavenato, 2010; Bowditch e Buono, 2006; Blanchard, 2011; Robbins, 2009)",
+    "url": "https://repositorio.ufc.br/bitstream/riufc/27452/1/2014_tcc_mnalbuquerque.pdf",
+    "regra": "Líderes transformacionais articulam uma visão que norteia a organização (Bowditch e Buono, 2006) e inspiram, causando efeito profundo sobre seu pessoal (Robbins, 2009); a liderança transacional transmite visão limitada da gestão e do líder."
+   }
+  ]
+ },
+ {
+  "id": "rh09-23",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_4",
+  "tipo": "abcd",
+  "text": "A Câmara concluiu a implantação de um novo sistema de protocolo e passou a adotar medidas para fixar a organização no novo nível de desempenho, garantindo que os novos processos fossem institucionalizados. No modelo de mudança de Kurt Lewin, essa etapa é o",
+  "options": [
+   "descongelamento.",
+   "movimento.",
+   "diagnóstico.",
+   "recongelamento."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O modelo de Lewin tem três etapas: descongelar (pré-condições e planejamento), mover (executar a transformação) e recongelar (fixar a organização no novo nível de desempenho, institucionalizando os novos processos). A erra: no descongelamento se estabelecem as pré-condições e o planejamento da mudança, antes da transformação. B erra: o movimento (mudança) é a execução da transformação, não sua fixação. C erra: diagnóstico não é uma das três etapas do modelo de Lewin. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Mudança organizacional · Lewin (etapas)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "OLIVEIRA, R. A. Diagnóstico de mudança organizacional na Secretaria de Estado da Fazenda do Paraná. Produto técnico, PROFIAP, Universidade Tecnológica Federal do Paraná (UTFPR), p. 5",
+    "url": "https://riut.utfpr.edu.br/jspui/bitstream/1/27693/2/mudancaorganizacionalprojetosistema_produto.pdf",
+    "regra": "Lewin: descongelar (estabelecer pré-condições e planejamento), mover (executar a transformação) e recongelar (fixar o novo nível de desempenho, institucionalizando os novos processos)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ALEXANDRE, A. L.; EUFLAUSINO, M. A. Mudança organizacional: revisão narrativa no contexto temporal de 2021-2023. Universidade Federal de Mato Grosso do Sul (UFMS), p. 4",
+    "url": "https://repositorio.ufms.br/retrieve/1adb0ec2-d0e4-4475-a530-29a1532cef74/4360.pdf",
+    "regra": "O modelo de Lewin tem três etapas: descongelamento, implementação da mudança e recongelamento."
+   }
+  ]
+ },
+ {
+  "id": "rh09-24",
+  "materiaRef": "mmat_38",
+  "topicoRef": "ttop_423",
+  "subtopicoRef": "ssub_top_423_4",
+  "tipo": "abcd",
+  "text": "Ao saber que o ponto eletrônico seria substituído por novo sistema, um servidor reagiu: \"Não vai dar certo\". Segundo a apostila da Enap sobre gestão de pessoas, essa reação, que geralmente expressa o medo do novo, é chamada de",
+  "options": [
+   "passividade.",
+   "proatividade.",
+   "reatividade.",
+   "negociação."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A apostila da Enap (Módulo 5, Gestão de Pessoas) classifica as reações à mudança em passividade (\"sempre foi feito assim, por que mudar agora?\"), reatividade (expressa, em geral, o medo do novo: \"não vai dar certo\") e proatividade (quem promove as transformações). A erra: a passividade é a atitude do \"sempre foi feito assim\", que paralisa as pessoas diante da mudança. B erra: proativas são as pessoas que promovem as transformações. D erra: negociação e acordo é uma estratégia de mudança, não uma reação a ela. Modelo: Câmara Municipal de Araraquara/SP · Analista em Gestão de Pessoas · 2025 — https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "superior",
+  "assunto": "Mudança organizacional · reações",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista em Gestão de Pessoas",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd5c3de0fe763ab610093b/instituto-consulplan-2025-camara-de-araraquara-sp-analista-em-gestao-de-pessoas-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Enap — Apostila do Módulo 5 'Gestão de Pessoas', seções 9.1 (Reações às mudanças) e 9.2 (Estratégias de mudança), repositório Enap",
+    "url": "https://repositorio.enap.gov.br:443/bitstream/1/2263/1/1.%20Apostila%20-%20M%c3%b3dulo%205%20-%20Gest%c3%a3o%20Pessoas.pdf",
+    "regra": "Reações à mudança: passividade ('sempre foi feito assim'), que paralisa; reatividade, que expressa o medo do novo ('não vai dar certo'); proatividade, de quem promove transformações. Negociação e acordo figura entre as estratégias de mudança."
+   }
+  ]
+ }
+]

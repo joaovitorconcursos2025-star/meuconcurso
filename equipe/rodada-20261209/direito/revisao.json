@@ -1,0 +1,33 @@
+{
+ "aprovadas": [
+  "direito09-01",
+  "direito09-02",
+  "direito09-03",
+  "direito09-04",
+  "direito09-05",
+  "direito09-06",
+  "direito09-07",
+  "direito09-08",
+  "direito09-09",
+  "direito09-10",
+  "direito09-11",
+  "direito09-12",
+  "direito09-13",
+  "direito09-14",
+  "direito09-15",
+  "direito09-16",
+  "direito09-17",
+  "direito09-18",
+  "direito09-19",
+  "direito09-20",
+  "direito09-21",
+  "direito09-22",
+  "direito09-23",
+  "direito09-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "direito09-16": "Opcional: a explanation diz 'irmão é parente em segundo grau (linha colateral)' sem citar fonte; está certo (CC art. 1.594), mas não é provado pela base da 9.784. Não altera o gabarito.",
+  "direito09-15": "Opcional: assunto próximo de questão existente (amizade íntima = suspeição); aqui o foco é o grau (terceiro × quarto), ideia diferente."
+ }
+}

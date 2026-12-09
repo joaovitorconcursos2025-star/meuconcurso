@@ -1,0 +1,1226 @@
+[
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 9.784/1999, os preceitos dessa lei também se aplicam aos órgãos dos Poderes Legislativo e Judiciário da União",
+  "options": [
+   "em qualquer hipótese, inclusive no exercício da função legislativa típica.",
+   "quando no desempenho de função administrativa.",
+   "somente quando houver regulamento próprio editado por cada Poder.",
+   "apenas nos processos disciplinares contra os seus servidores."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 1º, § 1º, estende os preceitos da lei aos órgãos dos Poderes Legislativo e Judiciário da União \"quando no desempenho de função administrativa\". A erra ao incluir a função legislativa típica; C inventa a exigência de regulamento próprio; D restringe a aplicação a processos disciplinares, limite que a lei não faz. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — abrangência (art. 1º)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "trecho": "aplicam aos órgãos dos Poderes Legislativo e Judiciário da União, quando no desempenho de função administrativa"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "termo": "regulamento"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "termo": "disciplinar"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "termo": "função legislativa"
+   }
+  ],
+  "id": "direito09-01"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Para os fins da Lei nº 9.784/1999, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Órgão é a unidade de atuação integrante da estrutura da Administração direta e da indireta.",
+   "Entidade é a unidade de atuação dotada de personalidade jurídica.",
+   "Autoridade é o servidor ou agente público dotado de poder de decisão.",
+   "Órgão é a unidade de atuação dotada de personalidade jurídica própria e autônoma."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 1º, § 2º, define órgão como a unidade de atuação integrante da estrutura da Administração direta e da indireta (A, correta); entidade como a unidade dotada de personalidade jurídica (B, correta); e autoridade como o servidor ou agente público dotado de poder de decisão (C, correta). D troca os conceitos: quem tem personalidade jurídica é a entidade, não o órgão. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — órgão, entidade e autoridade (art. 1º, § 2º)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "trecho": "I - órgão - a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "trecho": "II - entidade - a unidade de atuação dotada de personalidade jurídica"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "trecho": "III - autoridade - o servidor ou agente público dotado de poder de decisão"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "termo": "autônoma"
+   }
+  ],
+  "id": "direito09-02"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Entre os princípios expressamente listados no caput do art. 2º da Lei nº 9.784/1999, aos quais a Administração Pública obedecerá, estão:",
+  "options": [
+   "finalidade, motivação, razoabilidade e segurança jurídica.",
+   "publicidade, impessoalidade, hierarquia e autotutela.",
+   "continuidade, impessoalidade, motivação e eficiência.",
+   "autotutela, legalidade, publicidade e razoabilidade."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O caput do art. 2º lista legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência; todos os de A estão lá. B, C e D trazem princípios que não constam dessa lista (publicidade, impessoalidade, hierarquia, autotutela, continuidade), embora alguns estejam no art. 37 da Constituição. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — princípios (art. 2º)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 2º",
+    "trecho": "aos princípios da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 2º",
+    "termo": "publicidade"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 2º",
+    "termo": "impessoalidade"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 2º",
+    "termo": "hierarquia"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 2º",
+    "termo": "autotutela"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 2º",
+    "termo": "continuidade"
+   }
+  ],
+  "id": "direito09-03"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Considere os critérios a serem observados nos processos administrativos, conforme a Lei nº 9.784/1999.\nI. É proibida a cobrança de despesas processuais, ressalvadas as previstas em lei.\nII. A impulsão do processo depende de requerimento dos interessados, vedada a atuação de ofício.\nIII. Admite-se a aplicação retroativa de nova interpretação da norma administrativa, se mais favorável ao fim público.\nEstá correto o que se afirma em",
+  "options": [
+   "II e III, apenas.",
+   "I e II, apenas.",
+   "I, apenas.",
+   "I e III, apenas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Só I está certa: o art. 2º, parágrafo único, XI, proíbe a cobrança de despesas processuais, ressalvadas as previstas em lei. II erra porque o inciso XII manda impulsionar o processo de ofício, sem prejuízo da atuação dos interessados. III erra porque o inciso XIII veda a aplicação retroativa de nova interpretação. Por isso A, B e D, que incluem II ou III, estão erradas. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — critérios do processo (art. 2º, parágrafo único)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 2º",
+    "trecho": "proibição de cobrança de despesas processuais, ressalvadas as previstas em lei"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 2º",
+    "trecho": "impulsão, de ofício, do processo administrativo, sem prejuízo da atuação dos interessados"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 2º",
+    "trecho": "vedada aplicação retroativa de nova interpretação"
+   }
+  ],
+  "id": "direito09-04"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Em processo administrativo, a autoridade impôs a um particular restrição em medida superior à estritamente necessária para atender ao interesse público. Essa conduta contraria, especificamente, o critério previsto na Lei nº 9.784/1999 de",
+  "options": [
+   "objetividade no atendimento do interesse público, vedada a promoção pessoal.",
+   "divulgação oficial dos atos, ressalvadas as hipóteses de sigilo constitucional.",
+   "adequação entre meios e fins, vedada a imposição de restrição além do necessário.",
+   "adoção de formas simples, suficientes para propiciar adequado grau de certeza."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 2º, parágrafo único, VI, exige adequação entre meios e fins, vedada a imposição de obrigações, restrições e sanções em medida superior às estritamente necessárias ao interesse público, que é exatamente o caso. A (inciso III) trata da vedação à promoção pessoal; B (inciso V), da publicidade dos atos; D (inciso IX), da simplicidade das formas. São critérios reais, mas não descrevem a falha do caso. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — critérios do processo (art. 2º, parágrafo único)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 2º",
+    "trecho": "adequação entre meios e fins, vedada a imposição de obrigações, restrições e sanções em medida superior àquelas estritamente necessárias ao atendimento do interesse público"
+   }
+  ],
+  "id": "direito09-05"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Conforme a Lei nº 9.784/1999, a competência administrativa",
+  "options": [
+   "é irrenunciável, ressalvados os casos de delegação e avocação legalmente admitidos.",
+   "pode ser renunciada pelo titular, por ato motivado publicado no meio oficial.",
+   "é irrenunciável e não admite delegação nem avocação em nenhuma hipótese.",
+   "pode ser renunciada em parte, por conveniência técnica ou territorial."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 11 diz que a competência é irrenunciável e se exerce pelos órgãos a que foi atribuída como própria, salvo os casos de delegação e avocação legalmente admitidos. B e D admitem renúncia, total ou parcial, que a lei proíbe (ver também o art. 2º, parágrafo único, II). C erra ao excluir a delegação e a avocação, que a lei admite. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — competência (art. 11)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 11.",
+    "trecho": "A competência é irrenunciável e se exerce pelos órgãos administrativos a que foi atribuída como própria, salvo os casos de delegação e avocação legalmente admitidos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 11.",
+    "termo": "nenhuma hipótese"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 11.",
+    "termo": "publicado"
+   }
+  ],
+  "id": "direito09-06"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "O diretor de um órgão federal pretende delegar parte de sua competência ao titular de outro órgão, que não lhe é hierarquicamente subordinado, por razões de índole técnica. À luz da Lei nº 9.784/1999, essa delegação",
+  "options": [
+   "é vedada, pois só se delega a órgão ou titular hierarquicamente subordinado.",
+   "depende de autorização prévia do Poder Legislativo para produzir efeitos.",
+   "só é válida se transferir a integralidade da competência do delegante.",
+   "é possível, se não houver impedimento legal, ainda que não haja subordinação."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 12 permite que órgão e titular deleguem parte da sua competência a outros órgãos ou titulares, \"ainda que estes não lhe sejam hierarquicamente subordinados\", se não houver impedimento legal e por conveniência técnica, social, econômica, jurídica ou territorial. A nega o que a lei admite; B inventa autorização legislativa; C contraria a lei, que fala em delegar \"parte\" da competência. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — delegação (art. 12)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 12.",
+    "trecho": "ainda que estes não lhe sejam hierarquicamente subordinados"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 12.",
+    "trecho": "poderão, se não houver impedimento legal, delegar parte da sua competência"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 12.",
+    "termo": "Poder Legislativo"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 12.",
+    "termo": "integralidade"
+   }
+  ],
+  "id": "direito09-07"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 9.784/1999, o ato de delegação de competência",
+  "options": [
+   "dispensa publicação, bastando a ciência pessoal do delegado.",
+   "especifica as matérias e poderes transferidos e é revogável a qualquer tempo.",
+   "deve ter prazo mínimo de um ano e só é revogável ao seu término.",
+   "não pode conter ressalva de exercício da atribuição pelo delegante."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 14, § 1º, manda o ato de delegação especificar as matérias e poderes transferidos, os limites, a duração, os objetivos e o recurso cabível, e o § 2º diz que ele é revogável a qualquer tempo pela autoridade delegante. A erra: o caput exige publicação no meio oficial. C inventa prazo mínimo e contraria a revogabilidade a qualquer tempo. D erra porque o § 1º permite ressalva de exercício da atribuição delegada. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — ato de delegação (art. 14)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 14.",
+    "trecho": "O ato de delegação especificará as matérias e poderes transferidos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 14.",
+    "trecho": "O ato de delegação é revogável a qualquer tempo pela autoridade delegante"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 14.",
+    "trecho": "podendo conter ressalva de exercício da atribuição delegada"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 14.",
+    "termo": "dispensa"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 14.",
+    "termo": "prazo mínimo"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 14.",
+    "termo": "ciência pessoal"
+   }
+  ],
+  "id": "direito09-08"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "De acordo com a Lei nº 9.784/1999, a decisão administrativa adotada por delegação",
+  "options": [
+   "deve mencionar explicitamente essa qualidade e considera-se editada pelo delegado.",
+   "considera-se editada pela autoridade delegante, que responde exclusivamente por ela.",
+   "dispensa menção à delegação, desde que o ato delegatório tenha sido publicado.",
+   "considera-se editada em conjunto pelo delegante e pelo delegado, solidariamente."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 14, § 3º, determina que as decisões adotadas por delegação mencionem explicitamente essa qualidade e considera-as editadas pelo delegado. B atribui a autoria ao delegante; C dispensa a menção que a lei exige; D cria uma autoria conjunta que a lei não prevê. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — decisão por delegação (art. 14, § 3º)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 14.",
+    "trecho": "As decisões adotadas por delegação devem mencionar explicitamente esta qualidade e considerar-se-ão editadas pelo delegado"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 14.",
+    "termo": "exclusivamente"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 14.",
+    "termo": "em conjunto"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 14.",
+    "termo": "solidariamente"
+   }
+  ],
+  "id": "direito09-09"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Nos termos da Lei nº 9.784/1999, a avocação temporária de competência atribuída a órgão hierarquicamente inferior será permitida",
+  "options": [
+   "como regra geral, sempre que a autoridade superior a entender conveniente.",
+   "por prazo indeterminado, independentemente de justificativa expressa.",
+   "somente em relação a órgãos que não tenham subordinação hierárquica.",
+   "em caráter excepcional e por motivos relevantes devidamente justificados."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 15 só permite a avocação temporária de competência de órgão hierarquicamente inferior \"em caráter excepcional e por motivos relevantes devidamente justificados\". A trata a exceção como regra; B contraria o caráter temporário e a exigência de justificativa; C inverte a lei, que exige órgão hierarquicamente inferior (a delegação, art. 12, é que dispensa subordinação). Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — avocação (art. 15)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 15.",
+    "trecho": "em caráter excepcional e por motivos relevantes devidamente justificados, a avocação temporária de competência atribuída a órgão hierarquicamente inferior"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 15.",
+    "termo": "regra geral"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 15.",
+    "termo": "indeterminado"
+   }
+  ],
+  "id": "direito09-10"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Conforme a Lei nº 9.784/1999, o órgão competente para decidir o recurso administrativo, se a matéria for de sua competência, poderá",
+  "options": [
+   "somente confirmar ou anular a decisão recorrida, vedada a sua modificação.",
+   "modificar a decisão recorrida apenas em benefício do recorrente, nunca em prejuízo.",
+   "confirmar, modificar, anular ou revogar, total ou parcialmente, a decisão recorrida.",
+   "anular a decisão recorrida, devolvendo sempre os autos à autoridade de origem."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 64 permite ao órgão competente confirmar, modificar, anular ou revogar, total ou parcialmente, a decisão recorrida. A limita os poderes do órgão; B erra porque o parágrafo único admite decisão que cause gravame ao recorrente, desde que ele seja cientificado para formular alegações antes; D inventa a devolução obrigatória dos autos. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — decisão do recurso (art. 64)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 64.",
+    "trecho": "poderá confirmar, modificar, anular ou revogar, total ou parcialmente, a decisão recorrida"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 64.",
+    "trecho": "Se da aplicação do disposto neste artigo puder decorrer gravame à situação do recorrente"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 64.",
+    "termo": "vedada"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 64.",
+    "termo": "nunca"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 64.",
+    "termo": "devolvendo"
+   }
+  ],
+  "id": "direito09-11"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Inexistindo competência legal específica, o processo administrativo, segundo a Lei nº 9.784/1999, deverá ser iniciado perante a autoridade",
+  "options": [
+   "de maior grau hierárquico do órgão.",
+   "de menor grau hierárquico para decidir.",
+   "escolhida livremente pelo interessado.",
+   "indicada pelo chefe do Poder Executivo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 17 manda iniciar o processo, se não houver competência legal específica, perante a autoridade de menor grau hierárquico para decidir. A inverte a regra (a troca menor × maior é a pegadinha clássica); C e D criam critérios de escolha que a lei não prevê. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — início do processo (art. 17)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 17.",
+    "trecho": "deverá ser iniciado perante a autoridade de menor grau hierárquico para decidir"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 17.",
+    "termo": "maior grau"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 17.",
+    "termo": "livremente"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 17.",
+    "termo": "Poder Executivo"
+   }
+  ],
+  "id": "direito09-12"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "O servidor designado para atuar em um processo administrativo está litigando judicialmente com o cônjuge do interessado. Segundo a Lei nº 9.784/1999, trata-se de",
+  "options": [
+   "suspeição, que depende de arguição do interessado para ser reconhecida.",
+   "mera irregularidade, sanável pela ratificação do superior hierárquico.",
+   "impedimento apenas se o litígio for de natureza administrativa.",
+   "impedimento, devendo o servidor comunicar o fato e abster-se de atuar."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 18, III, torna impedido o servidor que esteja litigando judicial ou administrativamente com o interessado ou com o respectivo cônjuge ou companheiro, e o art. 19 obriga quem está impedido a comunicar o fato à autoridade competente e a abster-se de atuar. A confunde com a suspeição (art. 20, amizade íntima ou inimizade notória); B ignora o impedimento; C erra porque o litígio judicial também gera impedimento. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — impedimento (arts. 18 e 19)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 18.",
+    "trecho": "esteja litigando judicial ou administrativamente com o interessado ou respectivo cônjuge ou companheiro"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 19.",
+    "trecho": "deve comunicar o fato à autoridade competente, abstendo-se de atuar"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 18.",
+    "termo": "ratificação"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 18.",
+    "termo": "apenas"
+   }
+  ],
+  "id": "direito09-13"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Nos termos da Lei nº 9.784/1999, a omissão do dever de comunicar o impedimento constitui",
+  "options": [
+   "falta grave, para efeitos disciplinares.",
+   "falta leve, punível apenas com advertência.",
+   "mera irregularidade, sem reflexo disciplinar.",
+   "crime de responsabilidade do servidor."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 19, parágrafo único, diz que a omissão do dever de comunicar o impedimento constitui falta grave, para efeitos disciplinares. B rebaixa a gravidade; C afasta o efeito disciplinar que a lei prevê; D cria um crime que a lei não tipifica. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — omissão do impedimento (art. 19)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 19.",
+    "trecho": "A omissão do dever de comunicar o impedimento constitui falta grave, para efeitos disciplinares"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 19.",
+    "termo": "leve"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 19.",
+    "termo": "advertência"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 19.",
+    "termo": "irregularidade"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 19.",
+    "termo": "crime"
+   }
+  ],
+  "id": "direito09-14"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre impedimento e suspeição na Lei nº 9.784/1999.\nI. É impedido de atuar o servidor que tenha participado como perito no processo.\nII. Pode ser arguida a suspeição de servidor que tenha inimizade notória com parente do interessado até o quarto grau.\nIII. É impedido de atuar o servidor que tenha interesse direto ou indireto na matéria.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I e III estão certas: o art. 18 torna impedido quem tenha interesse direto ou indireto na matéria (inciso I) e quem tenha participado como perito, testemunha ou representante (inciso II). II erra no grau: o art. 20 permite arguir a suspeição por amizade íntima ou inimizade notória com parentes e afins até o terceiro grau, não até o quarto. Por isso A (incompleta), B e D (com II) estão erradas. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — impedimento e suspeição (arts. 18 e 20)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 18.",
+    "trecho": "tenha participado ou venha a participar como perito, testemunha ou representante"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 18.",
+    "trecho": "tenha interesse direto ou indireto na matéria"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 20.",
+    "trecho": "parentes e afins até o terceiro grau"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 20.",
+    "termo": "quarto"
+   }
+  ],
+  "id": "direito09-15"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Em um processo administrativo, foi arrolado como testemunha o irmão do servidor que conduz a instrução. Conforme a Lei nº 9.784/1999, esse servidor",
+  "options": [
+   "pode atuar, pois a testemunha é o parente, e não o próprio servidor.",
+   "está impedido, pois a situação alcança parentes e afins até o terceiro grau.",
+   "é suspeito, cabendo ao interessado arguir a suspeição, se quiser.",
+   "só ficaria impedido se o parentesco fosse em linha reta."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 18, II, torna impedido o servidor que tenha participado ou venha a participar como perito, testemunha ou representante, \"ou se tais situações ocorrem quanto ao cônjuge, companheiro ou parente e afins até o terceiro grau\". O irmão é parente em segundo grau (linha colateral), dentro do limite. A ignora a extensão aos parentes; C confunde com suspeição (art. 20, amizade íntima ou inimizade notória); D cria restrição à linha reta que a lei não faz. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — impedimento por parente (art. 18, II)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 18.",
+    "trecho": "ou se tais situações ocorrem quanto ao cônjuge, companheiro ou parente e afins até o terceiro grau"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 18.",
+    "termo": "linha reta"
+   }
+  ],
+  "id": "direito09-16"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "A Lei nº 9.784/1999 exige que sejam motivados, com indicação dos fatos e dos fundamentos jurídicos, os atos administrativos que tratem das situações a seguir, EXCETO os que",
+  "options": [
+   "decidam recursos administrativos.",
+   "dispensem ou declarem a inexigibilidade de processo licitatório.",
+   "importem anulação, revogação, suspensão ou convalidação de ato.",
+   "defiram integralmente o requerimento formulado pelo interessado."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 50 lista os atos que devem ser motivados; entre eles estão os que decidam recursos administrativos (V), os que dispensem ou declarem a inexigibilidade de licitação (IV) e os que importem anulação, revogação, suspensão ou convalidação de ato (VIII). O deferimento integral de pedido do interessado não está no rol: a lei exige motivação, entre outros, quando o ato nega, limita ou afeta direitos ou interesses (I). Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — motivação (art. 50)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 50.",
+    "trecho": "V - decidam recursos administrativos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 50.",
+    "trecho": "IV - dispensem ou declarem a inexigibilidade de processo licitatório"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 50.",
+    "trecho": "VIII - importem anulação, revogação, suspensão ou convalidação de ato administrativo"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 50.",
+    "termo": "defiram"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 50.",
+    "termo": "requerimento"
+   }
+  ],
+  "id": "direito09-17"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Julgue as afirmativas sobre a motivação dos atos na Lei nº 9.784/1999 e marque V (verdadeira) ou F (falsa).\n( ) A motivação pode consistir em declaração de concordância com fundamentos de pareceres anteriores, que passam a integrar o ato.\n( ) Na solução de vários assuntos da mesma natureza, é vedado o uso de meio mecânico que reproduza os fundamentos das decisões.\n( ) A motivação de decisões orais constará da respectiva ata ou de termo escrito.\nA sequência correta é",
+  "options": [
+   "V, F, V.",
+   "F, F, V.",
+   "V, V, F.",
+   "F, V, V."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. 1ª V: o art. 50, § 1º, admite motivação por concordância com fundamentos de pareceres, informações, decisões ou propostas anteriores, que integram o ato. 2ª F: o § 2º permite o meio mecânico, desde que não prejudique direito ou garantia dos interessados. 3ª V: o § 3º manda registrar a motivação das decisões orais em ata ou termo escrito. Só A traz V, F, V. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — motivação (art. 50, §§ 1º a 3º)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 50.",
+    "trecho": "podendo consistir em declaração de concordância com fundamentos de anteriores pareceres"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 50.",
+    "trecho": "pode ser utilizado meio mecânico que reproduza os fundamentos das decisões"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 50.",
+    "trecho": "ou de decisões orais constará da respectiva ata ou de termo escrito"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 50.",
+    "termo": "vedado"
+   }
+  ],
+  "id": "direito09-18"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Nos termos do art. 53 da Lei nº 9.784/1999, a Administração",
+  "options": [
+   "pode anular seus atos por conveniência e deve revogá-los se forem ilegais.",
+   "deve revogar seus atos ilegais, respeitados os direitos adquiridos.",
+   "deve anular seus atos ilegais e pode revogá-los por conveniência ou oportunidade.",
+   "só pode anular seus atos ilegais mediante prévia autorização judicial."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 53 diz que a Administração deve anular seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos. A e B trocam as causas (ilegalidade leva à anulação; conveniência, à revogação); D erra porque a Administração anula seus atos por si mesma, sem autorização judicial. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — anulação e revogação (art. 53)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 53.",
+    "trecho": "deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 53.",
+    "termo": "autorização judicial"
+   }
+  ],
+  "id": "direito09-19"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Um servidor recebe, de boa-fé, gratificação mensal concedida por ato ilegal. Para a decadência do direito de anular prevista na Lei nº 9.784/1999, no caso de efeitos patrimoniais contínuos, o prazo conta-se",
+  "options": [
+   "da data em que a Administração tomou ciência do vício.",
+   "da percepção do primeiro pagamento.",
+   "da percepção do último pagamento.",
+   "da publicação do ato no meio oficial."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 54, § 1º, diz que, no caso de efeitos patrimoniais contínuos, o prazo de decadência (cinco anos, salvo comprovada má-fé, conforme o caput) conta-se da percepção do primeiro pagamento. A usa um termo inicial que a lei não adota; C troca primeiro por último; D adota a publicação, que a lei não menciona. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — decadência e efeitos patrimoniais (art. 54, § 1º)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 54.",
+    "trecho": "No caso de efeitos patrimoniais contínuos, o prazo de decadência contar-se-á da percepção do primeiro pagamento"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 54.",
+    "termo": "ciência"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 54.",
+    "termo": "último"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 54.",
+    "termo": "publicação"
+   }
+  ],
+  "id": "direito09-20"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Para os fins do prazo decadencial do art. 54 da Lei nº 9.784/1999, considera-se exercício do direito de anular",
+  "options": [
+   "apenas a decisão final que declara a nulidade do ato.",
+   "somente o ajuizamento de ação judicial pela Administração.",
+   "exclusivamente a publicação do ato anulatório no meio oficial.",
+   "qualquer medida de autoridade administrativa que impugne a validade do ato."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 54, § 2º, considera exercício do direito de anular \"qualquer medida de autoridade administrativa que importe impugnação à validade do ato\". A, B e C restringem indevidamente esse conceito a uma decisão final, a uma ação judicial ou a uma publicação. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — exercício do direito de anular (art. 54, § 2º)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 54.",
+    "trecho": "Considera-se exercício do direito de anular qualquer medida de autoridade administrativa que importe impugnação à validade do ato"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 54.",
+    "termo": "ação judicial"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 54.",
+    "termo": "decisão final"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 54.",
+    "termo": "exclusivamente"
+   }
+  ],
+  "id": "direito09-21"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "De acordo com a Lei nº 9.784/1999, os atos administrativos que apresentarem defeitos sanáveis",
+  "options": [
+   "devem ser obrigatoriamente anulados, ainda que não haja prejuízo a terceiros.",
+   "só podem ser convalidados pelo Poder Judiciário, a pedido do interessado.",
+   "poderão ser convalidados pela própria Administração, sem lesão ao interesse público.",
+   "poderão ser convalidados mesmo que acarretem prejuízo a terceiros."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 55 permite que os atos com defeitos sanáveis sejam convalidados pela própria Administração, em decisão na qual se evidencie que não acarretam lesão ao interesse público nem prejuízo a terceiros. A impõe uma anulação obrigatória que a lei não exige; B transfere ao Judiciário o que a lei atribui à Administração; D contraria a condição de não haver prejuízo a terceiros. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — convalidação (art. 55)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 55.",
+    "trecho": "não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 55.",
+    "termo": "Judiciário"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 55.",
+    "termo": "obrigatoriamente"
+   }
+  ],
+  "id": "direito09-22"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Um interessado foi cientificado de decisão administrativa desfavorável e quer recorrer. Não havendo disposição legal específica, segundo a Lei nº 9.784/1999, ele deve interpor o recurso no prazo de",
+  "options": [
+   "10 dias, dirigido à autoridade que decidiu, a qual pode reconsiderar em 5 dias.",
+   "15 dias, dirigido diretamente à autoridade superior, sem reconsideração.",
+   "10 dias, dirigido diretamente à autoridade máxima do órgão, sem reconsideração.",
+   "5 dias, dirigido à autoridade que decidiu, a qual pode reconsiderar em 10 dias."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 59 fixa em dez dias o prazo para recorrer, contado da ciência ou divulgação oficial da decisão, salvo disposição legal específica. O art. 56, § 1º, manda dirigir o recurso à autoridade que proferiu a decisão, que, se não a reconsiderar em cinco dias, o encaminhará à autoridade superior. B erra o prazo e o destinatário; C acerta o prazo, mas erra o destinatário; D inverte os prazos. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — recurso: prazo e reconsideração (arts. 56 e 59)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 59.",
+    "trecho": "é de dez dias o prazo para interposição de recurso administrativo, contado a partir da ciência ou divulgação oficial da decisão recorrida"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 56.",
+    "trecho": "O recurso será dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar no prazo de cinco dias"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 56.",
+    "termo": "autoridade máxima"
+   },
+   {
+    "lei": "l9784",
+    "artigo": "Art. 59.",
+    "termo": "quinze"
+   }
+  ],
+  "id": "direito09-23"
+ },
+ {
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre o recurso administrativo na Lei nº 9.784/1999.\nI. Salvo exigência legal, a interposição de recurso administrativo independe de caução.\nII. O recurso tramitará no máximo por duas instâncias administrativas, salvo disposição legal diversa.\nIII. Interposto perante órgão incompetente, o recurso não será conhecido, mas será indicada ao recorrente a autoridade competente e devolvido o prazo.\nIV. Se da decisão do recurso puder decorrer gravame ao recorrente, ele deverá ser cientificado para formular alegações antes da decisão.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, III e IV, apenas.",
+   "II, III e IV, apenas.",
+   "III e IV, apenas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está certa (art. 56, § 2º). II erra: o art. 57 fala em no máximo três instâncias, não duas. III está certa (art. 63, II e § 1º). IV está certa (art. 64, parágrafo único). Logo, só B reúne I, III e IV; A e C incluem II, e D omite I. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lei 9.784/1999 — recurso administrativo (arts. 56, 57, 63 e 64)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 56.",
+    "trecho": "Salvo exigência legal, a interposição de recurso administrativo independe de caução"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 57.",
+    "trecho": "O recurso administrativo tramitará no máximo por três instâncias administrativas, salvo disposição legal diversa"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 63.",
+    "trecho": "será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 64.",
+    "trecho": "este deverá ser cientificado para que formule suas alegações antes da decisão"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l9784",
+    "artigo": "Art. 57.",
+    "termo": "duas"
+   }
+  ],
+  "id": "direito09-24"
+ }
+]

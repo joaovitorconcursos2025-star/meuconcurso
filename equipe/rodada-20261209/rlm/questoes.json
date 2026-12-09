@@ -1,0 +1,770 @@
+[
+ {
+  "id": "rlm09-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Um servidor apoia uma escada de 8 m em uma parede vertical, e a escada forma com o chão plano um ângulo de 60°. Considerando √3 ≈ 1,73, a distância entre o pé da escada e a parede é de",
+  "options": [
+   "4 m.",
+   "6,92 m.",
+   "16 m.",
+   "4,62 m."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A distância até a parede é o cateto ADJACENTE ao ângulo de 60°: d = 8 · cos 60° = 8 · 0,5 = 4 m. B (6,92 m.) erra: usa o seno (8 · sen 60° ≈ 6,92 m), que dá a altura atingida na parede, e não a distância ao pé. C (16 m.) erra: divide o comprimento por cos 60°, como se a escada fosse um cateto. D (4,62 m.) erra: calcula 8/√3, confundindo a razão com a tangente. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · razões no triângulo retângulo",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "8*0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Uma rampa de acesso ao plenário tem 12 m de comprimento e forma com o piso horizontal um ângulo de 30°. A altura vencida pela rampa é de",
+  "options": [
+   "10,38 m.",
+   "24 m.",
+   "20,76 m.",
+   "6 m."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A altura é o cateto OPOSTO ao ângulo de 30° e a rampa é a hipotenusa: h = 12 · sen 30° = 12 · 0,5 = 6 m. A (10,38 m.) erra: usa o cosseno (12 · cos 30° ≈ 10,38 m), que dá a projeção horizontal da rampa. B (24 m.) erra: divide por sen 30° em vez de multiplicar. C (20,76 m.) erra: multiplica por √3 (≈ 1,73), sem relação com a razão do ângulo de 30°. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · razões no triângulo retângulo",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12*0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Em certo horário, os raios solares formam um ângulo de 45° com o solo plano, e um poste vertical projeta uma sombra de 9 m. Considerando √2 ≈ 1,41, a altura do poste é de",
+  "options": [
+   "4,5 m.",
+   "9 m.",
+   "12,69 m.",
+   "18 m."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. tg 45° = altura/sombra e tg 45° = 1; logo a altura é igual à sombra: h = 9 · 1 = 9 m. A (4,5 m.) erra: usa 0,5 como se fosse o valor de tg 45°. C (12,69 m.) erra: multiplica a sombra por √2, que daria o comprimento do raio até a ponta da sombra (hipotenusa), e não a altura. D (18 m.) erra: dobra a sombra sem justificativa trigonométrica. Modelo: SEED-PR · Professor – Matemática (Edital 138/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · razões no triângulo retângulo",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (Edital 138/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "9*1"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Uma pessoa está a 30 m da base de um prédio, em terreno plano, e vê o topo dele sob um ângulo de elevação cuja tangente é 0,8. Desprezando a altura dos olhos, a altura do prédio é de",
+  "options": [
+   "24 m.",
+   "37,5 m.",
+   "18 m.",
+   "30 m."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. tg = cateto oposto (altura) / cateto adjacente (distância): h = 30 · 0,8 = 24 m. B (37,5 m.) erra: divide 30 por 0,8, invertendo a razão (oposto e adjacente trocados). C (18 m.) erra: usa 0,6 no lugar da tangente dada. D (30 m.) erra: trata a tangente como se valesse 1 (ângulo de 45°). Modelo: SEED-PR · Professor – Matemática (Edital 138/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · razões no triângulo retângulo",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (Edital 138/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "30*0.8"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Em um triângulo retângulo, a hipotenusa mede 25 cm e um dos ângulos agudos, α, tem cotangente igual a 4/3. O perímetro desse triângulo é de",
+  "options": [
+   "35 cm.",
+   "45 cm.",
+   "60 cm.",
+   "75 cm."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. cotg α = adjacente/oposto = 4/3; os catetos são 4k e 3k e a hipotenusa 5k = 25, logo k = 5: catetos 20 cm e 15 cm. Perímetro = 25 + 20 + 15 = 60 cm. A (35 cm.) erra: soma só os catetos e esquece a hipotenusa. B (45 cm.) erra: soma a hipotenusa com apenas um dos catetos (25 + 20). D (75 cm.) erra: multiplica a hipotenusa por 3, sem achar os catetos. Modelo: SEED-PR · Professor – Matemática (Edital 138/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · razões no triângulo retângulo",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (Edital 138/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "25+25*4/5+25*3/5"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Em um triângulo retângulo, o ângulo agudo α tem tangente igual a 5/12, e o cateto oposto a α mede 10 cm. Sobre a medida da hipotenusa, é correto afirmar que ela vale",
+  "options": [
+   "24 cm, número múltiplo de 6.",
+   "26 cm, número múltiplo de 13.",
+   "13 cm, número primo.",
+   "25 cm, número quadrado perfeito."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. tg α = oposto/adjacente = 5/12; com oposto = 10, o adjacente é 24. Pelo teorema de Pitágoras, a hipotenusa é √(10² + 24²) = √676 = 26 cm, e 26 = 2 · 13. A (24 cm, número múltiplo de 6.) erra: 24 cm é o cateto adjacente, não a hipotenusa. C (13 cm, número primo.) erra: 13 é a hipotenusa do triângulo 5-12-13 sem a ampliação (fator 2). D (25 cm, número quadrado perfeito.) erra: não resulta de nenhuma relação do triângulo dado. Modelo: SEED-PR · Professor – Matemática (Edital 138/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · razões no triângulo retângulo",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (Edital 138/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(10**2+24**2)**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Uma pipa está presa a uma linha esticada de 50 m, que forma com o chão um ângulo θ tal que sen θ = 0,6. Desprezando a altura da mão de quem segura a linha, a pipa está a uma altura de",
+  "options": [
+   "40 m.",
+   "83,3 m.",
+   "20 m.",
+   "30 m."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A altura é o cateto oposto a θ e a linha é a hipotenusa: h = 50 · sen θ = 50 · 0,6 = 30 m. A (40 m.) erra: usa cos θ = 0,8, que dá a distância horizontal. B (83,3 m.) erra: divide 50 por 0,6, invertendo a razão. C (20 m.) erra: subtrai 50 − 30, sem sentido geométrico. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · razões no triângulo retângulo",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "50*0.6"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Um poste vertical tem dois cabos presos ao topo e fixados no chão plano, em lados opostos do poste. O cabo A mede 12 m e forma 30° com o chão; o cabo B forma 45° com o chão. Considerando √3 ≈ 1,73, a distância entre os pontos de fixação dos dois cabos no chão é de",
+  "options": [
+   "4,38 m.",
+   "12 m.",
+   "22,38 m.",
+   "16,38 m."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Cabo A: altura = 12 · sen 30° = 6 m e projeção = 12 · cos 30° ≈ 12 · 0,865 = 10,38 m. Cabo B: com 45°, projeção = altura = 6 m. Em lados opostos, as projeções se somam: 10,38 + 6 = 16,38 m. A (4,38 m.) erra: subtrai as projeções, como se os cabos estivessem do mesmo lado. B (12 m.) erra: usa o comprimento do cabo A como distância. C (22,38 m.) erra: soma a projeção do cabo A com o comprimento do cabo A, e não com a projeção do cabo B. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · razões no triângulo retângulo",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12*1.73/2+6"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Analise as igualdades. I. sen 30° = cos 60°. II. tg 45° = 1. III. sen 60° = 0,5. IV. cos 0° = 0. A quantidade de igualdades INCORRETAS é",
+  "options": [
+   "1 afirmativa.",
+   "2 afirmativas.",
+   "3 afirmativas.",
+   "4 afirmativas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I e II estão corretas (sen 30° = cos 60° = 0,5 e tg 45° = 1). III está incorreta, pois sen 60° = √3/2 (0,5 é sen 30°). IV está incorreta, pois cos 0° = 1. São 2 incorretas. A (1 afirmativa.) erra: deixa de perceber um dos dois erros (III ou IV). C (3 afirmativas.) erra: considera errada uma igualdade correta (I ou II). D (4 afirmativas.) erra: considera todas erradas, mas I e II estão corretas. Modelo: SEED-PR · Professor – Matemática (Edital 138/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · ângulos notáveis",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (Edital 138/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "0+0+1+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "O valor da expressão (sen 60°)² + (cos 30°)² é",
+  "options": [
+   "1,5.",
+   "1.",
+   "0,75.",
+   "3."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. sen 60° = cos 30° = √3/2, cujo quadrado é 3/4 = 0,75. A soma é 0,75 + 0,75 = 1,5. A relação sen² + cos² = 1 só vale para o MESMO ângulo. B (1.) erra: aplica a relação fundamental a ângulos diferentes (60° e 30°). C (0,75.) erra: calcula só uma das parcelas. D (3.) erra: esquece de elevar o denominador 2 ao quadrado. Modelo: SEED-PR · Professor – Matemática (Edital 138/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · ângulos notáveis",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (Edital 138/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "0.75+0.75"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Sabendo que x é um ângulo agudo e que cos x = 5/13, o valor de tg x é",
+  "options": [
+   "0,42.",
+   "2,4.",
+   "0,92.",
+   "2,6."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. sen²x = 1 − 25/169 = 144/169, e sen x = 12/13 (positivo no ângulo agudo). tg x = sen x / cos x = (12/13)/(5/13) = 12/5 = 2,4. A (0,42.) erra: inverte a razão (5/12 ≈ 0,42), que é a cotangente. C (0,92.) erra: para em sen x = 12/13 ≈ 0,92. D (2,6.) erra: divide 13 por 5, que é a secante (1/cos x). Modelo: SEED-PR · Professor – Matemática (Edital 138/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · relação fundamental",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (Edital 138/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(12/13)/(5/13)"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Se sen x = 0,6 e x é um ângulo do 2º quadrante, então cos x é igual a",
+  "options": [
+   "0,8.",
+   "-0,6.",
+   "0,4.",
+   "-0,8."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. cos²x = 1 − 0,36 = 0,64, então |cos x| = 0,8. No 2º quadrante o cosseno é negativo: cos x = −0,8. A (0,8.) erra: esquece o sinal do cosseno no 2º quadrante. B (-0,6.) erra: repete o valor do seno com sinal trocado. C (0,4.) erra: faz 1 − 0,6, sem elevar ao quadrado. Modelo: SEED-PR · Professor – Matemática (Edital 138/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · relação fundamental e quadrantes",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (Edital 138/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-(1-0.6**2)**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Considere a expressão E = 3·sen²x + 7·cos²x, em que x é um número real qualquer. O produto entre o maior e o menor valor que E pode assumir é",
+  "options": [
+   "10.",
+   "4.",
+   "9.",
+   "21."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Como sen²x = 1 − cos²x, E = 3 + 4·cos²x. Como cos²x varia de 0 a 1, E varia de 3 a 7. Produto: 3 · 7 = 21. A (10.) erra: é a soma (3 + 7), e não o produto. B (4.) erra: é a diferença entre o maior e o menor valor. C (9.) erra: toma 3 como maior e menor valor, ignorando a variação de cos²x. Modelo: SEED-PR · Professor – Matemática (Edital 138/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · relação fundamental",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (Edital 138/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3*7"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Um ângulo de 150°, expresso em radianos, é igual a k·π rad. O valor de k é",
+  "options": [
+   "5/6",
+   "6/5",
+   "5/3",
+   "1/6"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. 180° equivalem a π rad; logo 150° = (150/180)·π = (5/6)·π rad, e k = 5/6. B (6/5) erra: inverte a proporção (180/150). C (5/3) erra: usa 90° no lugar de 180° como equivalente a π. D (1/6) erra: converte só os 30° que faltam para 180°. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · graus e radianos",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "150/180"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "O ângulo de 3π/4 rad, convertido em graus, mede",
+  "options": [
+   "270°.",
+   "45°.",
+   "135°.",
+   "240°."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. π rad = 180°, logo 3π/4 = 3 · 180°/4 = 135°. A (270°.) erra: troca π por 360°. B (45°.) erra: converte só π/4. D (240°.) erra: inverte a fração (4/3 · 180°). Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · graus e radianos",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3*180/4"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Em uma circunferência de raio 12 cm, um ângulo central de 2,5 rad determina um arco de comprimento igual a",
+  "options": [
+   "4,8 cm.",
+   "15 cm.",
+   "30 cm.",
+   "60 cm."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Com o ângulo em radianos, o comprimento do arco é ℓ = α · r = 2,5 · 12 = 30 cm. A (4,8 cm.) erra: divide o raio pelo ângulo. B (15 cm.) erra: divide o resultado por 2 sem justificativa; a fórmula do arco é apenas α·r. D (60 cm.) erra: usa o diâmetro (24 cm) no lugar do raio. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · comprimento de arco",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12*2.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Uma roda de raio 30 cm gira 60° em torno do seu centro, sem deslizar. Considerando π ≈ 3,14, um ponto da borda da roda percorre um arco de",
+  "options": [
+   "31,4 cm.",
+   "1800 cm.",
+   "62,8 cm.",
+   "15,7 cm."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. 60° correspondem a 1/6 da volta: ℓ = 2πr · 60/360 = 2 · 3,14 · 30 / 6 = 31,4 cm (o mesmo que (π/3) · 30). B (1800 cm.) erra: multiplica o raio pelo ângulo em GRAUS (30 · 60); a fórmula ℓ = α·r exige radianos. C (62,8 cm.) erra: corresponde a 120°, o dobro do giro. D (15,7 cm.) erra: corresponde a 30°, a metade do giro. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · comprimento de arco",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*3.14*30*60/360"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Sobre o ângulo de 210°, analise as afirmativas. I. sen 210° é negativo. II. cos 210° é positivo. III. tg 210° é positiva. IV. sen 210° = −0,5. A quantidade de afirmativas corretas é",
+  "options": [
+   "1 afirmativa.",
+   "2 afirmativas.",
+   "3 afirmativas.",
+   "4 afirmativas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. 210° está no 3º quadrante, onde seno e cosseno são negativos e a tangente é positiva. Reduzindo ao 1º quadrante, 210° − 180° = 30°, logo sen 210° = −sen 30° = −0,5. Corretas: I, III e IV (3). II é falsa. A (1 afirmativa.) erra: deixa de reconhecer duas afirmativas corretas. B (2 afirmativas.) erra: erra o sinal da tangente ou o valor de sen 210°. D (4 afirmativas.) erra: aceita II, mas o cosseno é negativo no 3º quadrante. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · ciclo trigonométrico",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+1+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "O valor de sen 150° − cos 120° é",
+  "options": [
+   "1.",
+   "0.",
+   "-1.",
+   "0,5."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. sen 150° = sen 30° = 0,5 (2º quadrante, seno positivo) e cos 120° = −cos 60° = −0,5 (2º quadrante, cosseno negativo). Então 0,5 − (−0,5) = 1. B (0.) erra: usa cos 120° = +0,5, esquecendo o sinal no 2º quadrante. C (-1.) erra: troca os dois sinais. D (0,5.) erra: considera apenas sen 150°. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · redução ao 1º quadrante",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "0.5-(-0.5)"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "O valor da expressão sen 90° + cos 180° + sen 270° + cos 0° é",
+  "options": [
+   "2",
+   "0",
+   "-2",
+   "4"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. No ciclo trigonométrico: sen 90° = 1, cos 180° = −1, sen 270° = −1 e cos 0° = 1. Soma: 1 − 1 − 1 + 1 = 0. A (2) erra: toma sen 270° = 1. C (-2) erra: toma cos 0° = −1. D (4) erra: considera todas as parcelas iguais a 1. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · ciclo trigonométrico",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1-1-1+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Considere a função f(x) = 3·sen x + 1, com x em radianos. O valor de f(π/2) − f(3π/2) é",
+  "options": [
+   "0",
+   "2",
+   "6",
+   "-6"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. sen(π/2) = 1 e sen(3π/2) = −1. f(π/2) = 3 + 1 = 4 e f(3π/2) = −3 + 1 = −2. Diferença: 4 − (−2) = 6. A (0) erra: toma sen(3π/2) = 1. B (2) erra: calcula 4 − 2, sem o sinal negativo de f(3π/2). D (-6) erra: inverte a ordem da subtração, calculando f(3π/2) − f(π/2). Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · função seno",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(3*1+1)-(3*(-1)+1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Um terreno triangular tem dois lados de 5 m e 8 m, que formam entre si um ângulo de 60°. O terceiro lado desse terreno mede",
+  "options": [
+   "9,43 m.",
+   "13 m.",
+   "3 m.",
+   "7 m."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Lei dos cossenos: a² = 5² + 8² − 2 · 5 · 8 · cos 60° = 25 + 64 − 40 = 49, logo a = 7 m. A (9,43 m.) erra: esquece o termo −2·b·c·cos 60° (√89 ≈ 9,43). B (13 m.) erra: soma os dois lados. C (3 m.) erra: subtrai os dois lados, como se cos 60° valesse 1. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · lei dos cossenos",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(25+64-2*5*8*0.5)**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Em um triângulo, o lado oposto ao ângulo de 30° mede 10 m. Considerando √2 ≈ 1,41, o lado oposto ao ângulo de 45° mede",
+  "options": [
+   "7,09 m.",
+   "20 m.",
+   "14,1 m.",
+   "15 m."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Lei dos senos: b / sen 45° = 10 / sen 30°, então b = 10 · (√2/2) / 0,5 = 10 · 0,705 / 0,5 = 14,1 m. A (7,09 m.) erra: inverte a proporção (10 · sen 30° / sen 45°). B (20 m.) erra: usa sen 90° = 1 no lugar de sen 45°. D (15 m.) erra: faz a proporção com os ângulos (10 · 45/30), e não com os senos. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · lei dos senos",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "10*(1.41/2)/0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm09-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas. I. π rad equivalem a 180°. II. sen²x + cos²x = 1 para qualquer número real x. III. tg 60° = 1. IV. No 3º quadrante, o seno é positivo. A quantidade de afirmativas corretas é",
+  "options": [
+   "1 afirmativa.",
+   "2 afirmativas.",
+   "3 afirmativas.",
+   "4 afirmativas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I e II estão corretas. III está errada: tg 60° = √3 (tg 45° = 1). IV está errada: no 3º quadrante o seno é negativo. São 2 corretas. A (1 afirmativa.) erra: rejeita uma das corretas (I ou II). C (3 afirmativas.) erra: aceita III ou IV, que são falsas. D (4 afirmativas.) erra: aceita todas, mas III e IV são falsas. Modelo: SEED-PR · Professor – Matemática (Edital 138/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · conceitos gerais",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (Edital 138/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+0+0"
+   }
+  ]
+ }
+]

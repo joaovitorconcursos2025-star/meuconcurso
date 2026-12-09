@@ -1,0 +1,242 @@
+[
+ {
+  "id": "rlm09-01",
+  "text": "Um servidor apoia uma escada de 8 m em uma parede vertical, e a escada forma com o chão plano um ângulo de 60°. Considerando √3 ≈ 1,73, a distância entre o pé da escada e a parede é de",
+  "options": [
+   "4 m.",
+   "6,92 m.",
+   "16 m.",
+   "4,62 m."
+  ]
+ },
+ {
+  "id": "rlm09-02",
+  "text": "Uma rampa de acesso ao plenário tem 12 m de comprimento e forma com o piso horizontal um ângulo de 30°. A altura vencida pela rampa é de",
+  "options": [
+   "10,38 m.",
+   "24 m.",
+   "20,76 m.",
+   "6 m."
+  ]
+ },
+ {
+  "id": "rlm09-03",
+  "text": "Em certo horário, os raios solares formam um ângulo de 45° com o solo plano, e um poste vertical projeta uma sombra de 9 m. Considerando √2 ≈ 1,41, a altura do poste é de",
+  "options": [
+   "4,5 m.",
+   "9 m.",
+   "12,69 m.",
+   "18 m."
+  ]
+ },
+ {
+  "id": "rlm09-04",
+  "text": "Uma pessoa está a 30 m da base de um prédio, em terreno plano, e vê o topo dele sob um ângulo de elevação cuja tangente é 0,8. Desprezando a altura dos olhos, a altura do prédio é de",
+  "options": [
+   "24 m.",
+   "37,5 m.",
+   "18 m.",
+   "30 m."
+  ]
+ },
+ {
+  "id": "rlm09-05",
+  "text": "Em um triângulo retângulo, a hipotenusa mede 25 cm e um dos ângulos agudos, α, tem cotangente igual a 4/3. O perímetro desse triângulo é de",
+  "options": [
+   "35 cm.",
+   "45 cm.",
+   "60 cm.",
+   "75 cm."
+  ]
+ },
+ {
+  "id": "rlm09-06",
+  "text": "Em um triângulo retângulo, o ângulo agudo α tem tangente igual a 5/12, e o cateto oposto a α mede 10 cm. Sobre a medida da hipotenusa, é correto afirmar que ela vale",
+  "options": [
+   "24 cm, número múltiplo de 6.",
+   "26 cm, número múltiplo de 13.",
+   "13 cm, número primo.",
+   "25 cm, número quadrado perfeito."
+  ]
+ },
+ {
+  "id": "rlm09-07",
+  "text": "Uma pipa está presa a uma linha esticada de 50 m, que forma com o chão um ângulo θ tal que sen θ = 0,6. Desprezando a altura da mão de quem segura a linha, a pipa está a uma altura de",
+  "options": [
+   "40 m.",
+   "83,3 m.",
+   "20 m.",
+   "30 m."
+  ]
+ },
+ {
+  "id": "rlm09-08",
+  "text": "Um poste vertical tem dois cabos presos ao topo e fixados no chão plano, em lados opostos do poste. O cabo A mede 12 m e forma 30° com o chão; o cabo B forma 45° com o chão. Considerando √3 ≈ 1,73, a distância entre os pontos de fixação dos dois cabos no chão é de",
+  "options": [
+   "4,38 m.",
+   "12 m.",
+   "22,38 m.",
+   "16,38 m."
+  ]
+ },
+ {
+  "id": "rlm09-09",
+  "text": "Analise as igualdades. I. sen 30° = cos 60°. II. tg 45° = 1. III. sen 60° = 0,5. IV. cos 0° = 0. A quantidade de igualdades INCORRETAS é",
+  "options": [
+   "1 afirmativa.",
+   "2 afirmativas.",
+   "3 afirmativas.",
+   "4 afirmativas."
+  ]
+ },
+ {
+  "id": "rlm09-10",
+  "text": "O valor da expressão (sen 60°)² + (cos 30°)² é",
+  "options": [
+   "1,5.",
+   "1.",
+   "0,75.",
+   "3."
+  ]
+ },
+ {
+  "id": "rlm09-11",
+  "text": "Sabendo que x é um ângulo agudo e que cos x = 5/13, o valor de tg x é",
+  "options": [
+   "0,42.",
+   "2,4.",
+   "0,92.",
+   "2,6."
+  ]
+ },
+ {
+  "id": "rlm09-12",
+  "text": "Se sen x = 0,6 e x é um ângulo do 2º quadrante, então cos x é igual a",
+  "options": [
+   "0,8.",
+   "-0,6.",
+   "0,4.",
+   "-0,8."
+  ]
+ },
+ {
+  "id": "rlm09-13",
+  "text": "Considere a expressão E = 3·sen²x + 7·cos²x, em que x é um número real qualquer. O produto entre o maior e o menor valor que E pode assumir é",
+  "options": [
+   "10.",
+   "4.",
+   "9.",
+   "21."
+  ]
+ },
+ {
+  "id": "rlm09-14",
+  "text": "Um ângulo de 150°, expresso em radianos, é igual a k·π rad. O valor de k é",
+  "options": [
+   "5/6",
+   "6/5",
+   "5/3",
+   "1/6"
+  ]
+ },
+ {
+  "id": "rlm09-15",
+  "text": "O ângulo de 3π/4 rad, convertido em graus, mede",
+  "options": [
+   "270°.",
+   "45°.",
+   "135°.",
+   "240°."
+  ]
+ },
+ {
+  "id": "rlm09-16",
+  "text": "Em uma circunferência de raio 12 cm, um ângulo central de 2,5 rad determina um arco de comprimento igual a",
+  "options": [
+   "4,8 cm.",
+   "15 cm.",
+   "30 cm.",
+   "60 cm."
+  ]
+ },
+ {
+  "id": "rlm09-17",
+  "text": "Uma roda de raio 30 cm gira 60° em torno do seu centro, sem deslizar. Considerando π ≈ 3,14, um ponto da borda da roda percorre um arco de",
+  "options": [
+   "31,4 cm.",
+   "1800 cm.",
+   "62,8 cm.",
+   "15,7 cm."
+  ]
+ },
+ {
+  "id": "rlm09-18",
+  "text": "Sobre o ângulo de 210°, analise as afirmativas. I. sen 210° é negativo. II. cos 210° é positivo. III. tg 210° é positiva. IV. sen 210° = −0,5. A quantidade de afirmativas corretas é",
+  "options": [
+   "1 afirmativa.",
+   "2 afirmativas.",
+   "3 afirmativas.",
+   "4 afirmativas."
+  ]
+ },
+ {
+  "id": "rlm09-19",
+  "text": "O valor de sen 150° − cos 120° é",
+  "options": [
+   "1.",
+   "0.",
+   "-1.",
+   "0,5."
+  ]
+ },
+ {
+  "id": "rlm09-20",
+  "text": "O valor da expressão sen 90° + cos 180° + sen 270° + cos 0° é",
+  "options": [
+   "2",
+   "0",
+   "-2",
+   "4"
+  ]
+ },
+ {
+  "id": "rlm09-21",
+  "text": "Considere a função f(x) = 3·sen x + 1, com x em radianos. O valor de f(π/2) − f(3π/2) é",
+  "options": [
+   "0",
+   "2",
+   "6",
+   "-6"
+  ]
+ },
+ {
+  "id": "rlm09-22",
+  "text": "Um terreno triangular tem dois lados de 5 m e 8 m, que formam entre si um ângulo de 60°. O terceiro lado desse terreno mede",
+  "options": [
+   "9,43 m.",
+   "13 m.",
+   "3 m.",
+   "7 m."
+  ]
+ },
+ {
+  "id": "rlm09-23",
+  "text": "Em um triângulo, o lado oposto ao ângulo de 30° mede 10 m. Considerando √2 ≈ 1,41, o lado oposto ao ângulo de 45° mede",
+  "options": [
+   "7,09 m.",
+   "20 m.",
+   "14,1 m.",
+   "15 m."
+  ]
+ },
+ {
+  "id": "rlm09-24",
+  "text": "Analise as afirmativas. I. π rad equivalem a 180°. II. sen²x + cos²x = 1 para qualquer número real x. III. tg 60° = 1. IV. No 3º quadrante, o seno é positivo. A quantidade de afirmativas corretas é",
+  "options": [
+   "1 afirmativa.",
+   "2 afirmativas.",
+   "3 afirmativas.",
+   "4 afirmativas."
+  ]
+ }
+]

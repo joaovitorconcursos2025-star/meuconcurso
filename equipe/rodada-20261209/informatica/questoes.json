@@ -1,0 +1,830 @@
+[
+ {
+  "id": "informatica09-01",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Um servidor da Câmara precisa encontrar, pelo Google, apenas planilhas no formato XLSX que tratem de \"folha de pagamento\". A consulta adequada é",
+  "options": [
+   "folha de pagamento site:xlsx",
+   "folha de pagamento filetype:xlsx",
+   "folha de pagamento -xlsx",
+   "\"folha de pagamento xlsx\""
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Segundo a Central de Ajuda do Google, filetype: seguido do tipo (sem espaço) mostra só arquivos daquele tipo. A (folha de pagamento site:xlsx) erra: site: restringe a um site ou domínio, não a um tipo de arquivo. C (folha de pagamento -xlsx) erra: o hífen EXCLUI a palavra xlsx dos resultados. D (\"folha de pagamento xlsx\") erra: as aspas procuram a frase exata \"folha de pagamento xlsx\", sem filtrar o tipo de arquivo. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · operadores do Google",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Refinar pesquisas do Google",
+    "url": "https://support.google.com/websearch/answer/2466433?hl=pt-BR",
+    "regra": "O operador filetype:, colado ao tipo, restringe os resultados a um tipo de arquivo específico."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-02",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Uma servidora quer que o Google mostre somente páginas do portal da Câmara, cujo endereço hipotético é exemplo.leg.br, que contenham a palavra audiência. A consulta correta é",
+  "options": [
+   "audiência site:exemplo.leg.br",
+   "audiência filetype:exemplo.leg.br",
+   "audiência -exemplo.leg.br",
+   "audiência site: exemplo.leg.br"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O operador site: limita os resultados a um site ou domínio, e a ajuda do Google orienta a não colocar espaço entre o operador e o termo. B (audiência filetype:exemplo.leg.br) erra: filetype: indica tipo de arquivo, não endereço de site. C (audiência -exemplo.leg.br) erra: o hífen exclui o termo, em vez de restringir ao site. D (audiência site: exemplo.leg.br) erra: há espaço depois dos dois-pontos; a ajuda do Google diz que, assim, o operador não funciona. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · operadores do Google",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Refinar pesquisas do Google",
+    "url": "https://support.google.com/websearch/answer/2466433?hl=pt-BR",
+    "regra": "site: restringe os resultados a um site ou domínio específico, e não pode haver espaço entre o operador e o termo."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-03",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Para que o Google retorne páginas que contenham exatamente a expressão processo seletivo simplificado, com as palavras juntas e nessa ordem, o usuário deve digitar",
+  "options": [
+   "(processo seletivo simplificado)",
+   "processo -seletivo -simplificado",
+   "\"processo seletivo simplificado\"",
+   "site:processo seletivo simplificado"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Aspas pedem ao Google a correspondência exata da frase. A ((processo seletivo simplificado)) erra: parênteses não são o recurso que a ajuda do Google indica para frase exata. B (processo -seletivo -simplificado) erra: o hífen exclui \"seletivo\" e \"simplificado\" dos resultados. D (site:processo seletivo simplificado) erra: site: espera um site ou domínio, e \"processo\" não é um domínio. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · operadores do Google",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Refinar pesquisas do Google",
+    "url": "https://support.google.com/websearch/answer/2466433?hl=pt-BR",
+    "regra": "Colocar a palavra ou frase entre aspas faz o Google buscar a correspondência exata."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-04",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Um usuário quer pesquisar a fruta manga, mas sem resultados que contenham a palavra camisa. Segundo a ajuda oficial do Google, a consulta escrita corretamente é",
+  "options": [
+   "manga - camisa",
+   "\"manga camisa\"",
+   "manga site:camisa",
+   "manga -camisa"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O sinal de menos (hífen) antes da palavra a exclui dos resultados, e não deve haver espaço entre o operador e o termo. A (manga - camisa) erra: há espaço entre o hífen e a palavra, o que a ajuda do Google manda evitar. B (\"manga camisa\") erra: as aspas buscam a frase exata, incluindo camisa. C (manga site:camisa) erra: site: restringe a um site ou domínio, e \"camisa\" não é domínio. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · operadores do Google",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Refinar pesquisas do Google",
+    "url": "https://support.google.com/websearch/answer/2466433?hl=pt-BR",
+    "regra": "O hífen colocado antes de uma palavra a exclui dos resultados; não se coloca espaço entre o operador e o termo."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-05",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Um servidor digitou no Google a consulta site: exemplo.leg.br audiência pública, mas o operador não funcionou como esperado. De acordo com a ajuda oficial do Google, o problema é que",
+  "options": [
+   "há um espaço entre o operador site: e o domínio.",
+   "o operador site: só funciona escrito em letras maiúsculas.",
+   "o termo de pesquisa deveria ser escrito entre parênteses.",
+   "o operador site: só aceita domínios terminados em .com."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A Central de Ajuda do Google avisa que não se deve colocar espaço entre o operador e o termo; com espaço, o operador não funciona. B (o operador site: só funciona escrito em letras maiúsculas.) erra: a ajuda mostra o operador em minúsculas (site:). C (o termo de pesquisa deveria ser escrito entre parênteses.) erra: a ajuda põe o termo depois do operador, sem parênteses. D (o operador site: só aceita domínios terminados em .com.) erra: site: aceita qualquer site ou domínio, como .leg.br. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · operadores do Google",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Refinar pesquisas do Google",
+    "url": "https://support.google.com/websearch/answer/2466433?hl=pt-BR",
+    "regra": "A ajuda do Google orienta a não colocar espaços entre o operador e o termo de pesquisa (site:exemplo.com funciona; site: exemplo.com não)."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-06",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Uma servidora precisa localizar, no Google, documentos sobre reforma administrativa que tenham sido atualizados ANTES do ano de 2020. A consulta indicada é",
+  "options": [
+   "reforma administrativa after:2020",
+   "reforma administrativa filetype:2020",
+   "reforma administrativa -2020",
+   "reforma administrativa before:2020"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O operador before: mostra resultados atualizados antes da data ou do ano informado. A (reforma administrativa after:2020) erra: after: traz o oposto: documentos atualizados depois de 2020. B (reforma administrativa filetype:2020) erra: filetype: indica tipo de arquivo, e 2020 não é tipo de arquivo. C (reforma administrativa -2020) erra: o hífen só exclui páginas que contenham o número 2020. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · operadores do Google",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Refinar pesquisas do Google",
+    "url": "https://support.google.com/websearch/answer/2466433?hl=pt-BR",
+    "regra": "before: retorna documentos atualizados antes de uma data ou de um ano; after:, depois."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-07",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Para encontrar no Google páginas sobre licitação atualizadas no período de 1º a 28 de fevereiro de 2025, a consulta que combina corretamente os operadores de data é",
+  "options": [
+   "licitação before:01/02/2025 after:28/02/2025",
+   "licitação site:01/02/2025 filetype:28/02/2025",
+   "licitação after:01/02/2025 before:28/02/2025",
+   "licitação -01/02/2025 -28/02/2025"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A ajuda do Google mostra que after: e before: podem ser usados juntos para delimitar um período: after: marca o início e before:, o fim. A (licitação before:01/02/2025 after:28/02/2025) erra: inverte as datas: pede antes de 1º/02 e depois de 28/02, período que não existe. B (licitação site:01/02/2025 filetype:28/02/2025) erra: site: e filetype: não tratam de datas. D (licitação -01/02/2025 -28/02/2025) erra: o hífen exclui as datas do texto; não filtra período de atualização. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · operadores do Google",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Refinar pesquisas do Google",
+    "url": "https://support.google.com/websearch/answer/2466433?hl=pt-BR",
+    "regra": "after: (depois de uma data) e before: (antes de uma data) podem ser combinados para pesquisar um período."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-08",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Um servidor quer encontrar arquivos em PDF, publicados apenas no portal hipotético exemplo.leg.br, que contenham exatamente a expressão plano de cargos. A consulta que atende a todos esses requisitos é",
+  "options": [
+   "\"plano de cargos\" filetype:exemplo.leg.br site:pdf",
+   "\"plano de cargos\" site:exemplo.leg.br filetype:pdf",
+   "plano de cargos -exemplo.leg.br filetype:pdf",
+   "\"plano de cargos\" site:exemplo.leg.br -pdf"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Aspas garantem a frase exata, site: limita ao portal e filetype:pdf limita a PDFs, como descreve a ajuda do Google. A (\"plano de cargos\" filetype:exemplo.leg.br site:pdf) erra: troca as funções: filetype: recebe o domínio e site: recebe o tipo. C (plano de cargos -exemplo.leg.br filetype:pdf) erra: sem aspas não há frase exata, e o hífen exclui o portal em vez de restringir a ele. D (\"plano de cargos\" site:exemplo.leg.br -pdf) erra: o hífen exclui a palavra pdf; não restringe ao tipo PDF. Modelo: Prefeitura de Vermelho Novo/MG · Recepcionista · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · operadores do Google",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Recepcionista",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136766/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-recepcionista-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Refinar pesquisas do Google",
+    "url": "https://support.google.com/websearch/answer/2466433?hl=pt-BR",
+    "regra": "Aspas: frase exata; site: restringe ao site; filetype: restringe ao tipo de arquivo."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-09",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Sobre os operadores de pesquisa descritos na Central de Ajuda do Google, assinale a afirmativa INCORRETA.",
+  "options": [
+   "site: retorna resultados de um site ou domínio específico.",
+   "O hífen colocado antes de uma palavra a exclui dos resultados.",
+   "before: retorna documentos atualizados depois da data informada.",
+   "filetype: retorna resultados de um tipo específico de arquivo."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A afirmativa incorreta troca before: por after:. before: traz documentos atualizados antes da data. A (site: retorna resultados de um site ou domínio específico.) erra: está correta, conforme a ajuda do Google. B (O hífen colocado antes de uma palavra a exclui dos resultados.) erra: está correta, conforme a ajuda do Google. D (filetype: retorna resultados de um tipo específico de arquivo.) erra: está correta, conforme a ajuda do Google. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · operadores do Google",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Refinar pesquisas do Google",
+    "url": "https://support.google.com/websearch/answer/2466433?hl=pt-BR",
+    "regra": "before: retorna documentos atualizados ANTES de uma data; é after: que retorna os atualizados depois."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-10",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Um servidor pesquisou no Google CÂMARA MUNICIPAL DE CRISTALINA e, em seguida, câmara municipal de cristalina. Segundo a ajuda oficial do Google, é correto afirmar que",
+  "options": [
+   "a pesquisa em maiúsculas retorna apenas títulos de páginas.",
+   "a pesquisa em minúsculas ignora nomes próprios.",
+   "o uso de maiúsculas ou minúsculas não altera o resultado da pesquisa.",
+   "a pesquisa em maiúsculas funciona como se a frase estivesse entre aspas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A ajuda do Google diz que letras maiúsculas e minúsculas não fazem diferença na pesquisa. A (a pesquisa em maiúsculas retorna apenas títulos de páginas.) erra: maiúsculas não mudam o resultado nem restringem a títulos. B (a pesquisa em minúsculas ignora nomes próprios.) erra: a grafia em minúsculas não muda o resultado. D (a pesquisa em maiúsculas funciona como se a frase estivesse entre aspas.) erra: só as aspas pedem correspondência exata; maiúsculas não mudam nada. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · dicas de pesquisa",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — dicas para pesquisar no Google",
+    "url": "https://support.google.com/websearch/answer/134479?hl=pt-BR",
+    "regra": "Na Pesquisa Google, maiúsculas e minúsculas não importam: o resultado é o mesmo."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-11",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "De acordo com as dicas da Central de Ajuda do Google para pesquisar melhor, assinale a afirmativa INCORRETA.",
+  "options": [
+   "Maiúsculas e minúsculas não fazem diferença na pesquisa.",
+   "O corretor ortográfico usa a grafia mais comum da palavra.",
+   "É recomendável começar com termos simples e acrescentar palavras descritivas depois.",
+   "O Google mostra apenas páginas que contenham todas as palavras digitadas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A ajuda do Google explica que ele tenta combinar todas as palavras, mas pode mostrar resultados com apenas alguns termos ou com palavras relacionadas; não é verdade que só aparecem páginas com todas. A (Maiúsculas e minúsculas não fazem diferença na pesquisa.) erra: está correta, conforme as dicas do Google. B (O corretor ortográfico usa a grafia mais comum da palavra.) erra: está correta, conforme as dicas do Google. C (É recomendável começar com termos simples e acrescentar palavras descritivas depois.) erra: está correta, conforme as dicas do Google. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · dicas de pesquisa",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — dicas para pesquisar no Google",
+    "url": "https://support.google.com/websearch/answer/134479?hl=pt-BR",
+    "regra": "O Google tenta combinar todas as palavras, mas pode mostrar páginas com só alguns termos ou com palavras relacionadas."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-12",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Um cidadão quer descobrir, pelo Google, como emitir a segunda via do IPTU de Cristalina. Seguindo as dicas oficiais do Google (termos simples, com as palavras que um site usaria), a consulta mais adequada é",
+  "options": [
+   "eu preciso saber como é que eu faço para tirar meu IPTU de novo",
+   "IPTU -segunda -via Cristalina",
+   "site:IPTU segunda via Cristalina",
+   "segunda via IPTU Cristalina"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. As dicas do Google mandam começar com uma pesquisa simples e usar as palavras que um site provavelmente usaria. A (eu preciso saber como é que eu faço para tirar meu IPTU de novo) erra: é uma frase longa, em linguagem falada, contrária às dicas. B (IPTU -segunda -via Cristalina) erra: o hífen exclui justamente \"segunda\" e \"via\". C (site:IPTU segunda via Cristalina) erra: site: espera um domínio, e \"IPTU\" não é domínio. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · dicas de pesquisa",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — dicas para pesquisar no Google",
+    "url": "https://support.google.com/websearch/answer/134479?hl=pt-BR",
+    "regra": "Comece com termos simples e use as palavras que provavelmente aparecem no site procurado, e não frases do jeito que se fala."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-13",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Ao pesquisar imagens no Google para um material da Câmara, um servidor quer ver apenas imagens que tenham informações de licença anexadas. Ele deve usar, em Imagens > Ferramentas, o filtro",
+  "options": [
+   "Direitos de uso.",
+   "Tamanho.",
+   "Cor.",
+   "Tipo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Segundo a ajuda do Google, o filtro Direitos de uso, nas ferramentas de Imagens, mostra imagens com informações de licença. B (Tamanho.) erra: filtra grande, média ou ícone. C (Cor.) erra: filtra por cor, preto e branco ou transparente. D (Tipo.) erra: restringe a clip-art, desenho linear ou GIF animado. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · filtros e ferramentas",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Restringir os resultados da pesquisa com filtros",
+    "url": "https://support.google.com/websearch/answer/142143?hl=pt-BR",
+    "regra": "Em Imagens, a ferramenta Direitos de uso mostra imagens com informações de licença anexadas."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-14",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Uma servidora pesquisou vídeos no Google sobre um treinamento e quer limitar os resultados pelo tamanho (tempo de exibição) de cada vídeo. A ferramenta adequada é",
+  "options": [
+   "Tempo.",
+   "Duração.",
+   "Direitos de uso.",
+   "Ao pé da letra."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Na ajuda do Google, Duração restringe os vídeos pelo tamanho deles. A (Tempo.) erra: filtra pela data (conteúdo recente ou de uma data específica), não pelo tamanho do vídeo. C (Direitos de uso.) erra: é filtro de Imagens sobre licença. D (Ao pé da letra.) erra: busca palavras ou frases exatas. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · filtros e ferramentas",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Restringir os resultados da pesquisa com filtros",
+    "url": "https://support.google.com/websearch/answer/142143?hl=pt-BR",
+    "regra": "Em Vídeos, a ferramenta Duração restringe pelo tamanho do vídeo; Tempo busca conteúdo recente ou de uma data."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-15",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Sobre os filtros da Pesquisa Google, analise as afirmativas. I. Usar um filtro das Ferramentas não altera as configurações de pesquisa. II. Para mudar o SafeSearch, é preciso acessar as Configurações de pesquisa. III. O idioma dos resultados é escolhido por um filtro do menu Ferramentas, que fica salvo nas configurações. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A ajuda do Google diz que os filtros não alteram as configurações e que SafeSearch e idiomas se mudam nas Configurações de pesquisa. I e II estão corretas; III está errada, pois o idioma não é filtro de Ferramentas. A (I, apenas.) erra: deixa de fora a II, que também está correta. B (II e III, apenas.) erra: inclui a III (errada) e exclui a I (correta). D (I, II e III.) erra: inclui a III, que está errada. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · filtros e ferramentas",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Restringir os resultados da pesquisa com filtros",
+    "url": "https://support.google.com/websearch/answer/142143?hl=pt-BR",
+    "regra": "Os filtros não alteram as configurações; SafeSearch, resultados por página e idiomas são mudados nas Configurações de pesquisa."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-16",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Um servidor quer usar o Google para comparar preços de cadeiras de escritório antes de abrir uma cotação. O tipo de resultado, exibido junto à caixa de pesquisa, que a ajuda do Google indica para compras é",
+  "options": [
+   "Notícias.",
+   "Livros.",
+   "Vídeos.",
+   "Shopping."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A ajuda do Google dá o exemplo: para fazer compras, selecione Shopping entre os tipos de resultado. A (Notícias.) erra: limita a notícias. B (Livros.) erra: limita a livros. C (Vídeos.) erra: limita a vídeos. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · filtros e ferramentas",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Restringir os resultados da pesquisa com filtros",
+    "url": "https://support.google.com/websearch/answer/142143?hl=pt-BR",
+    "regra": "Os tipos de resultado ficam junto à caixa de pesquisa; para fazer compras, seleciona-se Shopping."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-17",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Além das aspas, a Pesquisa Google oferece, entre as Ferramentas dos resultados da Web, um recurso para pesquisar palavras ou frases exatas. Esse recurso é",
+  "options": [
+   "Data de publicação.",
+   "Ao pé da letra.",
+   "Direitos de uso.",
+   "Duração."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Segundo a ajuda do Google, Ao pé da letra é a ferramenta que pesquisa palavras ou frases exatas. A (Data de publicação.) erra: filtra páginas pela data de publicação. C (Direitos de uso.) erra: é filtro de Imagens sobre licença. D (Duração.) erra: é filtro de Vídeos sobre o tamanho. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · filtros e ferramentas",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Restringir os resultados da pesquisa com filtros",
+    "url": "https://support.google.com/websearch/answer/142143?hl=pt-BR",
+    "regra": "A ferramenta Ao pé da letra permite pesquisar palavras ou frases exatas."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-18",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "No buscador Bing, um servidor quer receber apenas páginas em inglês sobre gestão de pessoas. Segundo a ajuda oficial da Microsoft, ele deve acrescentar à pesquisa a palavra-chave",
+  "options": [
+   "language:en",
+   "loc:en",
+   "ext:en",
+   "url:en"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Na ajuda do Bing, language: seguido do código do idioma retorna páginas naquele idioma. B (loc:en) erra: loc: filtra por país ou região, não por idioma. C (ext:en) erra: ext: filtra pela extensão do nome do arquivo. D (url:en) erra: url: verifica se um endereço está no índice do Bing. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · palavras-chave do Bing",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Bing: palavras-chave de pesquisa avançadas",
+    "url": "https://support.microsoft.com/pt-br/bing/advanced-search-keywords",
+    "regra": "language: retorna páginas em um idioma específico, com o código do idioma logo depois; loc: retorna páginas de um país ou região."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-19",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "No Bing, para obter páginas de um país específico, como o Brasil, a palavra-chave descrita na ajuda oficial da Microsoft é",
+  "options": [
+   "loc:BR",
+   "language:BR",
+   "contains:BR",
+   "ext:BR"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Na ajuda do Bing, loc: (localização) filtra páginas de um país ou região. B (language:BR) erra: language: filtra idioma, não país. C (contains:BR) erra: contains: mantém sites com links para um tipo de arquivo. D (ext:BR) erra: ext: filtra a extensão do arquivo. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · palavras-chave do Bing",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Bing: palavras-chave de pesquisa avançadas",
+    "url": "https://support.microsoft.com/pt-br/bing/advanced-search-keywords",
+    "regra": "loc: retorna páginas de um país ou região específico, com o código logo após a palavra-chave."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-20",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Uma servidora quer, no Bing, resultados em que a palavra regimento apareça no TÍTULO da página. A palavra-chave adequada é",
+  "options": [
+   "intitle:regimento",
+   "inbody:regimento",
+   "contains:regimento",
+   "url:regimento"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Na ajuda do Bing, intitle: retorna páginas que têm o termo no título. B (inbody:regimento) erra: inbody: busca o termo no corpo da página, não no título. C (contains:regimento) erra: contains: mantém sites com links para tipos de arquivo. D (url:regimento) erra: url: verifica se um domínio ou endereço está no índice do Bing. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · palavras-chave do Bing",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Bing: palavras-chave de pesquisa avançadas",
+    "url": "https://support.microsoft.com/pt-br/bing/advanced-search-keywords",
+    "regra": "intitle: retorna páginas com o termo no título; inbody:, com o termo no corpo do texto."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-21",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Sobre as palavras-chave de pesquisa avançada descritas na ajuda oficial do Bing, assinale a afirmativa INCORRETA.",
+  "options": [
+   "ext: retorna páginas com a extensão de nome de arquivo indicada.",
+   "contains: retorna somente páginas que tenham o termo no título.",
+   "filetype: retorna páginas criadas no tipo de arquivo indicado.",
+   "url: verifica se o domínio ou endereço indicado está no índice do Bing."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Na ajuda do Bing, contains: mantém resultados em sites com links para os tipos de arquivo indicados; quem busca o termo no título é intitle:. A (ext: retorna páginas com a extensão de nome de arquivo indicada.) erra: está correta, conforme a ajuda do Bing. C (filetype: retorna páginas criadas no tipo de arquivo indicado.) erra: está correta, conforme a ajuda do Bing. D (url: verifica se o domínio ou endereço indicado está no índice do Bing.) erra: está correta, conforme a ajuda do Bing. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · palavras-chave do Bing",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Bing: palavras-chave de pesquisa avançadas",
+    "url": "https://support.microsoft.com/pt-br/bing/advanced-search-keywords",
+    "regra": "contains: mantém os resultados em sites que têm links para os tipos de arquivo especificados; termo no título é intitle:."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-22",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "No Bing, um servidor quer pesquisar sobre turismo rural restringindo os resultados a páginas do Brasil OU de Portugal. Conforme os exemplos da ajuda oficial da Microsoft, a forma adequada é",
+  "options": [
+   "turismo rural (loc: BR OR loc: PT)",
+   "turismo rural (loc:BR OR loc:PT)",
+   "turismo rural (language:BR OR language:PT)",
+   "turismo rural (ext:BR OR ext:PT)"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A ajuda do Bing mostra o agrupamento de loc: com OR, entre parênteses, e orienta a não incluir espaço depois dos dois-pontos. A (turismo rural (loc: BR OR loc: PT)) erra: tem espaço depois dos dois-pontos, o que a ajuda do Bing manda evitar. C (turismo rural (language:BR OR language:PT)) erra: language: filtra idioma, não país. D (turismo rural (ext:BR OR ext:PT)) erra: ext: filtra a extensão do arquivo. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · palavras-chave do Bing",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Bing: palavras-chave de pesquisa avançadas",
+    "url": "https://support.microsoft.com/pt-br/bing/advanced-search-keywords",
+    "regra": "Para dois ou mais países/regiões com loc:, agrupam-se as palavras-chave com OR; não se põe espaço depois dos dois-pontos."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-23",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Sobre a Pesquisa Google, analise as afirmativas. I. Uma frase entre aspas é buscada como correspondência exata. II. O hífen antes de uma palavra a exclui dos resultados. III. Digitar a pesquisa em maiúsculas altera os resultados. IV. filetype: restringe os resultados a um site ou domínio. Está correto o que se afirma em",
+  "options": [
+   "I, II e III, apenas.",
+   "II e IV, apenas.",
+   "III e IV, apenas.",
+   "I e II, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I e II estão corretas (ajuda \"Refinar pesquisas\"). III está errada: maiúsculas não importam (ajuda de dicas). IV está errada: filetype: restringe o tipo de arquivo; site e domínio são com site:. A (I, II e III, apenas.) erra: inclui a III, que está errada. B (II e IV, apenas.) erra: inclui a IV (errada) e deixa de fora a I. C (III e IV, apenas.) erra: reúne justamente as duas erradas. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · operadores do Google",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Refinar pesquisas do Google",
+    "url": "https://support.google.com/websearch/answer/2466433?hl=pt-BR",
+    "regra": "Aspas: correspondência exata; hífen: exclui a palavra; filetype:: tipo de arquivo (o site ou domínio é com site:)."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — dicas para pesquisar no Google",
+    "url": "https://support.google.com/websearch/answer/134479?hl=pt-BR",
+    "regra": "Maiúsculas e minúsculas não alteram a pesquisa."
+   }
+  ]
+ },
+ {
+  "id": "informatica09-24",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Comparando as páginas oficiais de ajuda da Pesquisa Google (\"Refinar pesquisas\") e do Bing (\"palavras-chave de pesquisa avançadas\"), é correto afirmar que",
+  "options": [
+   "site: aparece apenas na ajuda do Bing, que permite espaço depois dos dois-pontos.",
+   "filetype: aparece apenas na ajuda do Google e serve para excluir palavras.",
+   "site: e filetype: aparecem nas duas páginas, e ambas pedem que não haja espaço depois dos dois-pontos.",
+   "language: aparece na ajuda do Google e serve para buscar frases exatas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. As duas páginas descrevem site: (site ou domínio) e filetype: (tipo de arquivo), e ambas orientam a escrever o termo colado ao operador, sem espaço. A (site: aparece apenas na ajuda do Bing, que permite espaço depois dos dois-pontos.) erra: site: está nas duas páginas, e o Bing manda NÃO usar espaço. B (filetype: aparece apenas na ajuda do Google e serve para excluir palavras.) erra: filetype: está nas duas e filtra tipo de arquivo; quem exclui palavra no Google é o hífen. D (language: aparece na ajuda do Google e serve para buscar frases exatas.) erra: language: é palavra-chave descrita na ajuda do Bing, para idioma; frase exata no Google é com aspas. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sítios de busca · Google e Bing",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — Refinar pesquisas do Google",
+    "url": "https://support.google.com/websearch/answer/2466433?hl=pt-BR",
+    "regra": "A ajuda do Google descreve site: e filetype: e manda não colocar espaço entre o operador e o termo."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — Bing: palavras-chave de pesquisa avançadas",
+    "url": "https://support.microsoft.com/pt-br/bing/advanced-search-keywords",
+    "regra": "A ajuda do Bing também descreve site: e filetype: e manda não incluir espaço depois dos dois-pontos."
+   }
+  ]
+ }
+]

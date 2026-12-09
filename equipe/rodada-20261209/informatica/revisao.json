@@ -1,0 +1,34 @@
+{
+ "aprovadas": [
+  "informatica09-01",
+  "informatica09-02",
+  "informatica09-03",
+  "informatica09-04",
+  "informatica09-05",
+  "informatica09-06",
+  "informatica09-07",
+  "informatica09-08",
+  "informatica09-09",
+  "informatica09-10",
+  "informatica09-11",
+  "informatica09-12",
+  "informatica09-13",
+  "informatica09-14",
+  "informatica09-15",
+  "informatica09-16",
+  "informatica09-17",
+  "informatica09-18",
+  "informatica09-19",
+  "informatica09-20",
+  "informatica09-21",
+  "informatica09-22",
+  "informatica09-23",
+  "informatica09-24"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "informatica09-01": "Mesmo operador (filetype:) da questão já existente no app (filetype:pdf edital); difere no tipo (xlsx) e nos distratores — aceitável, sem veto.",
+  "informatica09-02": "Mesmo operador (site:) da questão existente (site:gov.br); o distrator com espaço após os dois-pontos acrescenta conteúdo novo — aceitável.",
+  "informatica09-04": "Mesmo operador (hífen) da questão existente (concurso -federal); o foco no espaço após o hífen diferencia — aceitável."
+ }
+}
