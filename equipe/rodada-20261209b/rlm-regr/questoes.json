@@ -1,0 +1,130 @@
+[
+ {
+  "id": "rlm-regr-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_378",
+  "tipo": "abcd",
+  "text": "Um processo foi protocolado e, 2 h 40 min depois, foi encaminhado à Procuradoria, onde ficou 1 h 15 min. Em seguida, voltou ao Protocolo e, 35 min depois, foi arquivado, às 16h10. O processo foi protocolado às",
+  "options": [
+   "11h40.",
+   "12h15.",
+   "13h30.",
+   "20h40."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Voltando no tempo a partir de 16h10, na ordem inversa: −35 min → 15h35; −1 h 15 min → 14h20; −2 h 40 min → 11h40 (ao todo, 4 h 30 min desfeitas). B (12h15.) erra: esquece de desfazer os 35 min finais. C (13h30.) erra: desfaz só as 2 h 40 min (16h10 − 2h40). D (20h40.) erra: soma as durações em vez de subtraí-las, avançando no tempo. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regressão · horários",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(16*60+10-35-75-160)//60"
+   }
+  ]
+ },
+ {
+  "id": "rlm-regr-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_378",
+  "tipo": "abcd",
+  "text": "O número de acessos mensais ao portal de uma Câmara triplicou a cada mês, durante 4 meses seguidos, chegando a 6.480 acessos no quarto mês após o mês inicial. O número de acessos no mês inicial era",
+  "options": [
+   "2.160",
+   "540",
+   "240",
+   "80"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Desfazendo as 4 triplicações (dividindo por 3 quatro vezes): 6.480 → 2.160 → 720 → 240 → 80. A (2.160) erra: divide por 3 uma vez só. B (540) erra: divide por 12 (3·4), somando as triplicações em vez de compô-las. C (240) erra: divide por 3 só três vezes. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136756/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regressão · operações sucessivas",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136756/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6480/3**4"
+   }
+  ]
+ },
+ {
+  "id": "rlm-regr-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_378",
+  "tipo": "abcd",
+  "text": "Um valor passou, em sequência, pelas operações: subtrair R$ 120,00; multiplicar por 3; dividir por 4; somar R$ 45,00. O resultado final foi R$ 270,00. Analise as afirmativas.\nI. O valor inicial era R$ 420,00.\nII. Após a primeira operação, o valor era R$ 300,00.\nIII. Após a terceira operação, o valor era R$ 250,00.\nIV. Se o resultado final tivesse sido R$ 300,00, o valor inicial teria sido R$ 460,00.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Voltando com as operações inversas, na ordem inversa: 270 − 45 = 225 (valor após a 3ª operação, logo III incorreta); 225·4 = 900; 900 ÷ 3 = 300 (valor após a 1ª operação, II correta); 300 + 120 = 420 (I correta). Para o resultado 300: (300 − 45)·4 ÷ 3 + 120 = 340 + 120 = 460 (IV correta). São 3 corretas. A (1 (uma).) erra: reconhece só uma das três corretas. B (2 (duas).) erra: deixa de reconhecer uma das corretas (I, II ou IV). D (4 (quatro).) erra: aceita a III, mas após a 3ª operação o valor era R$ 225,00. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regressão · operações inversas",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+0+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-regr-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_378",
+  "tipo": "abcd",
+  "text": "Daqui a 5 anos, o dobro da idade de Ana, diminuído de 8, será igual a 50. A idade atual de Ana é",
+  "options": [
+   "21 anos.",
+   "24 anos.",
+   "29 anos.",
+   "34 anos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Desfazendo na ordem inversa: 50 + 8 = 58; 58 ÷ 2 = 29 (idade daqui a 5 anos); 29 − 5 = 24 anos. A (21 anos.) erra: subtrai 8 em vez de somar ((50 − 8)/2). C (29 anos.) erra: esquece de voltar os 5 anos (é a idade daqui a 5 anos). D (34 anos.) erra: soma os 5 anos em vez de subtrair. Modelo: Câmara de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regressão · idades",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(50+8)/2-5"
+   }
+  ]
+ }
+]

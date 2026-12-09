@@ -1,0 +1,312 @@
+[
+ {
+  "id": "rlm-polin-01",
+  "text": "O valor numérico do polinômio P(x) = 2x³ - x² + 3x - 5 para x = 2 é",
+  "options": [
+   "13",
+   "17",
+   "21",
+   "61"
+  ]
+ },
+ {
+  "id": "rlm-polin-02",
+  "text": "O polinômio P(x) = (m² - 9)x⁴ + (m + 3)x³ + 2x - 1 tem grau 3. O valor de m é",
+  "options": [
+   "-3",
+   "0",
+   "1",
+   "3"
+  ]
+ },
+ {
+  "id": "rlm-polin-03",
+  "text": "Os polinômios A(x) = (a + 1)x² + (b - 2)x + c e B(x) = 4x² + 5x - 3 são idênticos. O valor de a + b + c é",
+  "options": [
+   "7",
+   "9",
+   "10",
+   "13"
+  ]
+ },
+ {
+  "id": "rlm-polin-04",
+  "text": "Ao desenvolver P(x) = (2x - 1)⁵, obtém-se um polinômio de grau 5. A soma dos coeficientes desse polinômio é",
+  "options": [
+   "-1",
+   "1",
+   "31",
+   "32"
+  ]
+ },
+ {
+  "id": "rlm-polin-05",
+  "text": "O termo independente do polinômio P(x) = (x + 2)(x - 3)(2x + 1) é",
+  "options": [
+   "-12",
+   "-6",
+   "0",
+   "6"
+  ]
+ },
+ {
+  "id": "rlm-polin-06",
+  "text": "O resto da divisão de P(x) = x⁴ - 3x² + 2x + 5 por (x + 1) é",
+  "options": [
+   "1",
+   "5",
+   "7",
+   "11"
+  ]
+ },
+ {
+  "id": "rlm-polin-07",
+  "text": "O polinômio P(x) = x³ + kx² - 4x + 12 é divisível por (x - 2). O valor de k é",
+  "options": [
+   "-12",
+   "-5",
+   "-3",
+   "3"
+  ]
+ },
+ {
+  "id": "rlm-polin-08",
+  "text": "Na divisão de P(x) = 2x³ - 3x² + x - 4 por (x - 2), pelo dispositivo de Briot-Ruffini, a soma dos coeficientes do quociente é",
+  "options": [
+   "-4",
+   "1",
+   "2",
+   "6"
+  ]
+ },
+ {
+  "id": "rlm-polin-09",
+  "text": "A soma das raízes da equação 2x³ - 10x² + 4x + 6 = 0 é",
+  "options": [
+   "-5",
+   "-3",
+   "2",
+   "5"
+  ]
+ },
+ {
+  "id": "rlm-polin-10",
+  "text": "O produto das raízes da equação 3x³ - 4x² + 5x - 12 = 0 é",
+  "options": [
+   "-4",
+   "4/3",
+   "4",
+   "12"
+  ]
+ },
+ {
+  "id": "rlm-polin-11",
+  "text": "Considere P(x) = x³ - x² - 4x + 4. Analise as afirmativas.\nI. O número 1 é raiz de P(x).\nII. A soma das raízes de P(x) é -1.\nIII. P(0) = 4.\nIV. P(x) é divisível por (x + 2).\nO número de afirmativas verdadeiras é",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "id": "rlm-polin-12",
+  "text": "Sabe-se que 1 é raiz de x³ - 2x² - 5x + 6 = 0. A soma dos quadrados das três raízes dessa equação é",
+  "options": [
+   "-6",
+   "2",
+   "9",
+   "14"
+  ]
+ },
+ {
+  "id": "rlm-polin-13",
+  "text": "O grau do polinômio P(x) = (x² + 1)³·(x - 4)² é",
+  "options": [
+   "5",
+   "6",
+   "8",
+   "12"
+  ]
+ },
+ {
+  "id": "rlm-polin-14",
+  "text": "P(x) é um polinômio de grau 4 e Q(x) é um polinômio de grau 3. O grau do polinômio P(x)²·Q(x) é",
+  "options": [
+   "7",
+   "11",
+   "12",
+   "24"
+  ]
+ },
+ {
+  "id": "rlm-polin-15",
+  "text": "No desenvolvimento de (x + 2)(x² - 3x + 5), o coeficiente de x é",
+  "options": [
+   "-6",
+   "-1",
+   "5",
+   "11"
+  ]
+ },
+ {
+  "id": "rlm-polin-16",
+  "text": "O polinômio P(x) = (a - 3)x² + (b + a)x + (c - 2b) é identicamente nulo. O valor de a + b + c é",
+  "options": [
+   "-6",
+   "0",
+   "6",
+   "12"
+  ]
+ },
+ {
+  "id": "rlm-polin-17",
+  "text": "Uma cooperativa modela, em milhares de reais, a receita R(x) = 3x² + 20x e o custo C(x) = x² + 8x + 30, em que x é o número de lotes vendidos. O lucro é L(x) = R(x) - C(x). Com 5 lotes vendidos, o lucro é de",
+  "options": [
+   "80 mil reais.",
+   "95 mil reais.",
+   "140 mil reais.",
+   "175 mil reais."
+  ]
+ },
+ {
+  "id": "rlm-polin-18",
+  "text": "Um galpão retangular terá lados (x + 3) m e (x - 1) m, com x > 1. Para que a área do piso seja de 12 m², o valor de x deve ser",
+  "options": [
+   "-5",
+   "3",
+   "5",
+   "15"
+  ]
+ },
+ {
+  "id": "rlm-polin-19",
+  "text": "O resto da divisão de P(x) = x³ + x² - 3x + 1 por (2x - 4) é",
+  "options": [
+   "0",
+   "3",
+   "7",
+   "69"
+  ]
+ },
+ {
+  "id": "rlm-polin-20",
+  "text": "O resto da divisão de P(x) = x³ + ax - 2 por (x - 3) é 31. O valor de a é",
+  "options": [
+   "-2",
+   "4/3",
+   "2",
+   "6"
+  ]
+ },
+ {
+  "id": "rlm-polin-21",
+  "text": "Na divisão de P(x) = x⁴ - 5x² + 4 por (x - 1), o termo independente do quociente é",
+  "options": [
+   "-5",
+   "-4",
+   "0",
+   "4"
+  ]
+ },
+ {
+  "id": "rlm-polin-22",
+  "text": "O polinômio P(x) = x³ - 3x + 2 pode ser escrito como (x - 1)²(x + 2). A raiz simples de P(x) é",
+  "options": [
+   "-2",
+   "-1",
+   "1",
+   "2"
+  ]
+ },
+ {
+  "id": "rlm-polin-23",
+  "text": "O polinômio de grau 2, com coeficiente líder 1, cujas raízes são 3 e -5 é escrito como x² + bx + c. O valor de b é",
+  "options": [
+   "2",
+   "3",
+   "8",
+   "15"
+  ]
+ },
+ {
+  "id": "rlm-polin-24",
+  "text": "O polinômio P(x) = x² - 6x + k tem duas raízes reais e distintas para todos os valores de k a seguir, EXCETO:",
+  "options": [
+   "0",
+   "5",
+   "8",
+   "9"
+  ]
+ },
+ {
+  "id": "rlm-polin-25",
+  "text": "O polinômio P(x) = (m - 2)x³ + 4x² - x + 1 tem grau 3 para todos os valores de m a seguir, EXCETO:",
+  "options": [
+   "-2",
+   "0",
+   "1",
+   "2"
+  ]
+ },
+ {
+  "id": "rlm-polin-26",
+  "text": "Considere P(x) = x³ - 8. Analise as afirmativas.\nI. O número 2 é raiz de P(x).\nII. O resto da divisão de P(x) por (x + 2) é zero.\nIII. P(0) = -8.\nIV. A soma dos coeficientes de P(x) é -8.\nO número de afirmativas verdadeiras é",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ]
+ },
+ {
+  "id": "rlm-polin-27",
+  "text": "De uma chapa retangular de 10 cm por 8 cm, recortam-se quadrados de lado x nos quatro cantos e dobram-se as abas, formando uma caixa sem tampa de volume V(x) = x(10 - 2x)(8 - 2x). Para x = 1 cm, o volume da caixa é de",
+  "options": [
+   "14 cm³.",
+   "48 cm³.",
+   "63 cm³.",
+   "80 cm³."
+  ]
+ },
+ {
+  "id": "rlm-polin-28",
+  "text": "Na divisão de P(x) = x³ + 2x² - x + 3 por D(x) = x² + 1, obtêm-se o quociente Q(x) e o resto R(x). O valor de Q(1) + R(1) é",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ]
+ },
+ {
+  "id": "rlm-polin-29",
+  "text": "O polinômio P(x) = ax² + bx + 3 satisfaz P(1) = 8 e P(-1) = 2. O valor do produto a·b é",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "6"
+  ]
+ },
+ {
+  "id": "rlm-polin-30",
+  "text": "O saldo de estoque de um almoxarifado, t meses após uma reforma, é modelado por S(t) = t³ - 4t² - 4t + 16, que se fatora como (t - 4)(t - 2)(t + 2). O último instante em que esse saldo se anula é",
+  "options": [
+   "-2 meses.",
+   "2 meses.",
+   "4 meses.",
+   "16 meses."
+  ]
+ },
+ {
+  "id": "rlm-polin-31",
+  "text": "O termo independente do polinômio P(x) = (x - 2)⁴·(x + 1)³ é",
+  "options": [
+   "-16",
+   "8",
+   "16",
+   "17"
+  ]
+ }
+]

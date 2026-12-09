@@ -1,0 +1,52 @@
+[
+ {
+  "id": "rlm-razoes-01",
+  "text": "Na planta de um prédio, desenhada na escala 1:500, uma sala retangular aparece com 3 cm por 4 cm. A área real dessa sala é de",
+  "options": [
+   "0,6 m².",
+   "6 m².",
+   "60 m².",
+   "300 m²."
+  ]
+ },
+ {
+  "id": "rlm-razoes-02",
+  "text": "Um município tinha 45.000 habitantes e 900 km² de área. Com a emancipação de um distrito, perdeu 300 km² de área e 9.000 habitantes. A densidade demográfica do município, após a emancipação, passou a ser de",
+  "options": [
+   "75 hab/km².",
+   "60 hab/km².",
+   "50 hab/km².",
+   "40 hab/km²."
+  ]
+ },
+ {
+  "id": "rlm-razoes-03",
+  "text": "Um ônibus percorreu 150 km em 2 horas, fez uma parada de 30 minutos e, em seguida, percorreu mais 90 km em 1 hora e 30 minutos. Considerando o tempo total da viagem, incluída a parada, a velocidade média foi de",
+  "options": [
+   "60 km/h.",
+   "67,5 km/h.",
+   "68,57 km/h.",
+   "75 km/h."
+  ]
+ },
+ {
+  "id": "rlm-razoes-04",
+  "text": "Um concurso teve 1.200 inscritos para 20 vagas. No dia da prova, 5% dos inscritos faltaram. Considerando apenas os candidatos presentes, a relação candidato/vaga foi de",
+  "options": [
+   "3",
+   "57",
+   "60",
+   "63"
+  ]
+ },
+ {
+  "id": "rlm-razoes-05",
+  "text": "A maquete de um prédio foi construída na escala 1:50. Analise as afirmativas.\nI. Cada 1 cm da maquete corresponde a 50 cm do prédio real.\nII. Uma altura real de 15 m aparece na maquete com 30 cm.\nIII. A área real de uma parede é 2.500 vezes a área correspondente na maquete.\nIV. O volume real de um cômodo é 2.500 vezes o volume correspondente na maquete.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ]
+ }
+]

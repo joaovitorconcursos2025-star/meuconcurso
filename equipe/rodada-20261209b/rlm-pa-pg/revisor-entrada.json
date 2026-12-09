@@ -1,0 +1,302 @@
+[
+ {
+  "id": "rlm-pa-pg-01",
+  "text": "Um setor da Câmara Municipal digitalizou 15 processos na primeira semana de um mutirão e, a partir da segunda semana, passou a digitalizar sempre 4 processos a mais do que na semana anterior. Ao final das 10 primeiras semanas, o total de processos digitalizados foi de",
+  "options": [
+   "51 processos.",
+   "279 processos.",
+   "330 processos.",
+   "350 processos."
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-02",
+  "text": "Em uma progressão aritmética, o 5º termo é 23 e o 12º termo é 58. O 25º termo dessa progressão é",
+  "options": [
+   "118",
+   "123",
+   "125",
+   "128"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-03",
+  "text": "O estoque de processos pendentes em um setor de protocolo vem caindo de forma que, a cada mês, ele é sempre a mesma fração do estoque do mês anterior. No 3º mês havia 1.600 processos pendentes e, no 6º mês, 200. Quantos processos pendentes havia no 1º mês?",
+  "options": [
+   "3.200 processos.",
+   "6.400 processos.",
+   "12.800 processos.",
+   "25.600 processos."
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-04",
+  "text": "Em um laboratório da rede municipal, uma solução foi distribuída em 5 frascos, de modo que cada frasco, a partir do segundo, recebeu exatamente a metade do volume do frasco anterior. Se o 5º frasco recebeu 25 mL, o volume total distribuído nos 5 frascos foi de",
+  "options": [
+   "375 mL.",
+   "400 mL.",
+   "750 mL.",
+   "775 mL."
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-05",
+  "text": "Quantos termos tem a progressão aritmética (12, 19, 26, ..., 222)?",
+  "options": [
+   "28",
+   "29",
+   "30",
+   "31"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-06",
+  "text": "A soma de todos os múltiplos de 6 compreendidos entre 100 e 200 é igual a",
+  "options": [
+   "2.400",
+   "2.550",
+   "2.700",
+   "2.850"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-07",
+  "text": "Um comunicado da Câmara foi enviado a 5 pessoas no primeiro dia. Em cada dia seguinte, o número de pessoas que receberam o comunicado pela primeira vez foi o triplo do número do dia anterior. Ao final do 5º dia, o total de pessoas que receberam o comunicado foi de",
+  "options": [
+   "125 pessoas.",
+   "200 pessoas.",
+   "405 pessoas.",
+   "605 pessoas."
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-08",
+  "text": "Em uma progressão aritmética, a soma do 3º com o 7º termo é 54, e o 2º termo é 9. O 10º termo dessa progressão é",
+  "options": [
+   "57",
+   "63",
+   "69",
+   "75"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-09",
+  "text": "Na progressão geométrica (2, 6, 18, ...), o número 4.374 ocupa a posição de",
+  "options": [
+   "5º termo.",
+   "6º termo.",
+   "7º termo.",
+   "8º termo."
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-10",
+  "text": "Uma cultura de bactérias usada em um teste de laboratório dobra de tamanho a cada 3 horas. Se a contagem inicial era de 500 bactérias, após quantas horas a cultura atingirá 16.000 bactérias?",
+  "options": [
+   "15 horas.",
+   "16 horas.",
+   "18 horas.",
+   "96 horas."
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-11",
+  "text": "Inserindo-se 6 meios aritméticos entre os números 3 e 45, forma-se uma progressão aritmética crescente. O quarto meio aritmético inserido é",
+  "options": [
+   "21",
+   "27",
+   "31",
+   "33"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-12",
+  "text": "Um servidor decidiu guardar dinheiro: R$ 15,00 no 1º mês e, a cada mês seguinte, o dobro do valor guardado no mês anterior. Ao final do 8º mês, o total guardado será de",
+  "options": [
+   "R$ 1.905,00.",
+   "R$ 1.920,00.",
+   "R$ 3.825,00.",
+   "R$ 3.840,00."
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-13",
+  "text": "Um reservatório municipal com 12.000 litros de água perde 350 litros ao final de cada dia, sem reposição. O volume de água no reservatório ao final do 15º dia será de",
+  "options": [
+   "6.750 litros.",
+   "7.100 litros.",
+   "7.450 litros.",
+   "7.800 litros."
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-14",
+  "text": "Quantos números naturais múltiplos de 7 existem entre 50 e 500?",
+  "options": [
+   "64",
+   "65",
+   "71",
+   "72"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-15",
+  "text": "O 6º termo da progressão geométrica (-2, 6, -18, ...) é",
+  "options": [
+   "-1.458",
+   "-486",
+   "486",
+   "1.458"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-16",
+  "text": "Considere a progressão aritmética (-7, -3, 1, 5, ...) e as afirmativas a seguir.\nI. A razão da progressão é 4.\nII. O 10º termo é 29.\nIII. A soma dos 10 primeiros termos é 110.\nIV. O número 102 é um termo dessa progressão.\nQuantas dessas afirmativas são verdadeiras?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-17",
+  "text": "Três números estão em progressão aritmética. A soma deles é 21 e o produto é 231. O produto do menor pelo maior desses números é",
+  "options": [
+   "33",
+   "49",
+   "77",
+   "231"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-18",
+  "text": "Três números positivos estão em progressão geométrica crescente. O produto deles é 216 e a soma é 19. O maior desses números é",
+  "options": [
+   "4",
+   "6",
+   "9",
+   "12"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-19",
+  "text": "O auditório da Câmara tem 15 filas de cadeiras. A primeira fila tem 20 cadeiras e cada fila seguinte tem 2 cadeiras a mais que a anterior. O número total de cadeiras do auditório é",
+  "options": [
+   "300",
+   "462",
+   "495",
+   "510"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-20",
+  "text": "Em uma progressão aritmética, a soma dos n primeiros termos é dada por Sn = n² + 2n, para todo n natural positivo. O 10º termo dessa progressão é",
+  "options": [
+   "19",
+   "21",
+   "99",
+   "120"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-21",
+  "text": "Os números x, x + 3 e x + 9, nessa ordem, formam uma progressão geométrica. A razão dessa progressão é",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "6"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-22",
+  "text": "Os números x + 1, 3x − 2 e 2x + 4, nessa ordem, formam uma progressão aritmética. A soma desses três números é",
+  "options": [
+   "3",
+   "7",
+   "10",
+   "21"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-23",
+  "text": "Um paciente recebeu uma dose de 800 mg de um medicamento. A cada hora, o organismo elimina 25% da quantidade do medicamento presente no início daquela hora. Após 3 horas da aplicação, a quantidade do medicamento no organismo será de",
+  "options": [
+   "200 mg.",
+   "337,5 mg.",
+   "450 mg.",
+   "600 mg."
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-24",
+  "text": "O valor da soma infinita 18 + 6 + 2 + 2/3 + ... é",
+  "options": [
+   "24",
+   "26",
+   "27",
+   "54"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-25",
+  "text": "A sequência (2, x, 18) é uma progressão geométrica crescente e a sequência (x, y, 30) é uma progressão aritmética. O valor de y é",
+  "options": [
+   "6",
+   "10",
+   "18",
+   "20"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-26",
+  "text": "Uma comissão recebeu ofícios durante 9 dias seguidos, e as quantidades diárias formaram uma progressão aritmética. No total, foram recebidos 117 ofícios. A soma das quantidades recebidas no 2º e no 8º dia é",
+  "options": [
+   "13",
+   "26",
+   "39",
+   "52"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-27",
+  "text": "Um servidor precisa ler um relatório de 330 páginas. No 1º dia leu 10 páginas e, a cada dia seguinte, leu 4 páginas a mais do que no dia anterior. Ele terminará a leitura exatamente ao final do",
+  "options": [
+   "8º dia.",
+   "9º dia.",
+   "10º dia.",
+   "11º dia."
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-28",
+  "text": "O preço de um equipamento em promoção começou em R$ 980,00 no 1º mês e caiu R$ 35,00 a cada mês seguinte. Em que mês o preço chegou a R$ 525,00?",
+  "options": [
+   "11º mês.",
+   "12º mês.",
+   "13º mês.",
+   "14º mês."
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-29",
+  "text": "A soma dos 15 primeiros termos da progressão aritmética de primeiro termo −20 e razão 3 é igual a",
+  "options": [
+   "15",
+   "22",
+   "30",
+   "165"
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-30",
+  "text": "Considere a progressão geométrica (1, 3, 9, 27, ...) e as afirmativas a seguir.\nI. O 6º termo é 243.\nII. A soma dos 5 primeiros termos é 243.\nIII. A razão é 1/3.\nIV. O número 729 é o 8º termo.\nQuantas dessas afirmativas são verdadeiras?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ]
+ }
+]

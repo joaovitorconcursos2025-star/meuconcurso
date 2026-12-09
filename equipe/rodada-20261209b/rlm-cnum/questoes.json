@@ -1,0 +1,258 @@
+[
+ {
+  "id": "rlm-cnum-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Numa eleição interna, 3/5 dos servidores de um órgão votaram e, dos que votaram, 5/6 escolheram a chapa A, que recebeu 150 votos. O total de servidores do órgão é",
+  "options": [
+   "180",
+   "250",
+   "300",
+   "360"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A chapa A teve 5/6 de 3/5 = 15/30 = 1/2 do total de servidores. Se 1/2 do total vale 150, o total é 300 (votaram 3/5 de 300 = 180). A (180) erra: é o número de servidores que votaram, e não o total. B (250) erra: desfaz só a fração 3/5 (150 ÷ 3/5). D (360) erra: dobra o número de votantes (180·2), confundindo as frações. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Números racionais · frações (caso prático)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "150/(5/6)/(3/5)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-cnum-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "O valor da soma 0,1666... + 0,333..., em que as reticências indicam que o último algarismo se repete indefinidamente, é",
+  "options": [
+   "1/2",
+   "49/99",
+   "0,49",
+   "4/9"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. 0,1666... é dízima periódica composta: geratriz (16 − 1)/90 = 15/90 = 1/6. 0,333... = 3/9 = 1/3. Soma: 1/6 + 2/6 = 3/6 = 1/2. B (49/99) erra: trata os números como dízimas de período 16 e 33 (16/99 + 33/99). C (0,49) erra: trunca as dízimas (0,16 + 0,33), desprezando as casas que se repetem. D (4/9) erra: trata 0,1666... como a dízima simples 1/9 (e soma 3/9). Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Números racionais · dízimas periódicas",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(16-1)/90+3/9"
+   }
+  ]
+ },
+ {
+  "id": "rlm-cnum-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre conjuntos numéricos.\nI. √0,25 é um número racional.\nII. O número 0,101001000100001..., em que a quantidade de zeros entre dois algarismos 1 aumenta sempre de um, é racional.\nIII. A soma de dois números irracionais é sempre um número irracional.\nIV. O produto de um número racional não nulo por um número irracional é irracional.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I correta: √0,25 = 0,5 = 1/2. II incorreta: a representação decimal é infinita e não periódica, logo o número é irracional. III incorreta: √2 + (−√2) = 0, que é racional. IV correta: se r·i fosse racional, i = (r·i)/r também seria. São 2 corretas. A (1 (uma).) erra: deixa de reconhecer uma das corretas (I ou IV). C (3 (três).) erra: aceita a III, mas há contraexemplo (√2 + (−√2) = 0). D (4 (quatro).) erra: aceita também a II, cujo decimal é infinito e não periódico (irracional). Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Conjuntos numéricos · racionais e irracionais",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+0+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-cnum-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Considere √3 ≈ 1,732. Entre os números a seguir, o maior é",
+  "options": [
+   "√3",
+   "1,7333...",
+   "1,74",
+   "7/4"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Comparando em decimais: 7/4 = 1,75; 1,74; 1,7333... ≈ 1,733; √3 ≈ 1,732. O maior é 7/4 = 1,75. A (√3) erra: √3 ≈ 1,732 é o menor dos quatro. B (1,7333...) erra: a dízima fica abaixo de 1,734, menor que 1,75. C (1,74) erra: 1,74 é menor que 1,75. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Números reais · comparação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "7/4"
+   }
+  ]
+ },
+ {
+  "id": "rlm-cnum-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "O menor número de crachás que, organizados em grupos de 6, de 8 ou de 9, deixa sempre 2 crachás de sobra é",
+  "options": [
+   "146",
+   "74",
+   "72",
+   "70"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Se sobram 2 em todas as divisões, N − 2 é múltiplo comum de 6, 8 e 9. MMC(6, 8, 9) = 2³·3² = 72, e o menor N é 72 + 2 = 74. A (146) erra: usa o segundo múltiplo comum (144 + 2), que não é o menor. C (72) erra: é o MMC, que deixaria sobra zero. D (70) erra: subtrai a sobra (72 − 2) em vez de somar. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Números naturais · MMC com resto",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2**3*3**2+2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-cnum-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "O menor número natural n, maior que 1, pelo qual se deve multiplicar 180 para obter um quadrado perfeito é",
+  "options": [
+   "5",
+   "10",
+   "20",
+   "45"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. 180 = 2²·3²·5. Num quadrado perfeito, todos os expoentes da fatoração são pares; falta um fator 5: 180·5 = 900 = 30². B (10) erra: 180·10 = 1.800 não é quadrado perfeito (2³·3²·5²). C (20) erra: 180·20 = 3.600 = 60² é quadrado, mas 20 não é o menor. D (45) erra: 180·45 = 8.100 = 90² é quadrado, mas 45 não é o menor. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Números naturais · fatoração",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "180/(2**2*3**2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-cnum-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Seja x = 1,2333..., em que o algarismo 3 se repete indefinidamente. O valor de 30·x é",
+  "options": [
+   "37/30",
+   "36",
+   "36,9",
+   "37"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. 1,2333... é dízima periódica composta: geratriz (123 − 12)/90 = 111/90 = 37/30. Logo, 30x = 37. A (37/30) erra: é o próprio x, sem multiplicar por 30. B (36) erra: usa só 1,2 e despreza a dízima (30·1,2). C (36,9) erra: trunca x em 1,23 (30·1,23). Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Números racionais · fração geratriz",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "30*(123-12)/90"
+   }
+  ]
+ },
+ {
+  "id": "rlm-cnum-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_389",
+  "tipo": "abcd",
+  "text": "Considere os conjuntos A = {x ∈ Z | −4 ≤ x < 3} e B = {x ∈ N | x ≤ 5}, sendo N = {0, 1, 2, 3, ...}. O número de elementos de A ∪ B é",
+  "options": [
+   "3",
+   "9",
+   "10",
+   "13"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A = {−4, −3, −2, −1, 0, 1, 2} (7 elementos) e B = {0, 1, 2, 3, 4, 5} (6 elementos). A ∩ B = {0, 1, 2} (3 elementos). n(A ∪ B) = 7 + 6 − 3 = 10. A (3) erra: é o número de elementos da interseção. B (9) erra: exclui o −4, mas a condição −4 ≤ x inclui o −4. D (13) erra: soma 7 + 6 sem descontar os 3 elementos comuns. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Conjuntos numéricos · naturais e inteiros",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "7+6-3"
+   }
+  ]
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "id": "rlm-trig-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "De um ponto do solo plano, a 20 m da base de uma torre vertical, avista-se o topo da torre sob um ângulo de elevação de 60°. Desprezando a altura do observador e considerando √3 ≈ 1,73, a altura da torre é de",
+  "options": [
+   "11,56 m.",
+   "17,3 m.",
+   "20 m.",
+   "34,6 m."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. No triângulo retângulo, tg 60° = altura/distância → h = 20·tg 60° = 20·√3 ≈ 20·1,73 = 34,6 m. A (11,56 m.) erra: divide 20 por √3, como se usasse tg 30°. B (17,3 m.) erra: usa o seno de 60° (20·0,865), como se 20 m fosse a hipotenusa. C (20 m.) erra: iguala a altura à distância, o que só valeria para 45°. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · tangente (caso prático)",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "20*1.73"
+   }
+  ]
+ },
+ {
+  "id": "rlm-trig-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Dois lados de um terreno triangular medem 6 m e 10 m e formam entre si um ângulo de 120°. Sabendo que cos 120° = −0,5, o terceiro lado do terreno mede",
+  "options": [
+   "8,7 m.",
+   "14 m.",
+   "16 m.",
+   "196 m."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Lei dos cossenos: a² = 6² + 10² − 2·6·10·cos 120° = 36 + 100 + 60 = 196 → a = 14 m. A (8,7 m.) erra: usa cos 120° = +0,5 (a² = 76, a ≈ 8,7). C (16 m.) erra: soma os dois lados; num triângulo, cada lado é menor que a soma dos outros dois. D (196 m.) erra: esquece de extrair a raiz quadrada. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · lei dos cossenos",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(6**2+10**2-2*6*10*(-0.5))**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-trig-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Um canteiro triangular tem dois lados de 8 m e 12 m, que formam entre si um ângulo de 30°. A área desse canteiro é de",
+  "options": [
+   "24 m².",
+   "41,52 m².",
+   "48 m².",
+   "96 m²."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Área do triângulo por dois lados e o ângulo entre eles: (1/2)·a·b·sen θ = (1/2)·8·12·sen 30° = (1/2)·96·0,5 = 24 m². B (41,52 m².) erra: usa sen 60° ≈ 0,865 no lugar de sen 30°. C (48 m².) erra: esquece o fator 1/2 (96·0,5). D (96 m².) erra: multiplica os lados sem o seno e sem o 1/2. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · área com seno",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "8*12*0.5/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-trig-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "Considere a função f(x) = 2 + 3·cos x, com x real, em radianos. Analise as afirmativas.\nI. O valor máximo de f é 5.\nII. O valor mínimo de f é −1.\nIII. f(0) = 5.\nIV. f(π) = 1.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Como −1 ≤ cos x ≤ 1, f varia de 2 − 3 = −1 a 2 + 3 = 5 (I e II corretas). cos 0 = 1, logo f(0) = 5 (III correta). cos π = −1, logo f(π) = 2 − 3 = −1, e não 1 (IV incorreta). São 3 corretas. A (1 (uma).) erra: reconhece só uma das três corretas. B (2 (duas).) erra: deixa de reconhecer uma das corretas (I, II ou III). D (4 (quatro).) erra: aceita a IV, mas cos π = −1 e f(π) = −1. Modelo: SEED-PR · Professor – Matemática (Edital 138/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · função cosseno",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (Edital 138/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+1+0"
+   }
+  ]
+ },
+ {
+  "id": "rlm-trig-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_388",
+  "tipo": "abcd",
+  "text": "A soma, em graus, de todas as soluções da equação 2·sen x − 1 = 0, com 0° ≤ x < 360°, é",
+  "options": [
+   "30°.",
+   "180°.",
+   "210°.",
+   "360°."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. sen x = 1/2 → x = 30° (1º quadrante) ou x = 180° − 30° = 150° (2º quadrante, onde o seno também é positivo). Soma: 30° + 150° = 180°. A (30°.) erra: encontra só a solução do 1º quadrante. C (210°.) erra: usa 180° + 30° como segunda solução, mas no 3º quadrante o seno é negativo. D (360°.) erra: soma 30° com 330°, mas no 4º quadrante o seno também é negativo. Modelo: SEED-PR · Professor – Matemática (PSS, Edital 73/2024) · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Trigonometria · equação trigonométrica",
+  "modelo": {
+   "orgao": "SEED-PR",
+   "cargo": "Professor – Matemática (PSS, Edital 73/2024)",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/119559/instituto-consulplan-2024-seed-pr-professor-matematica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "30+(180-30)"
+   }
+  ]
+ }
+]

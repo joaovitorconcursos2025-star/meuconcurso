@@ -1,0 +1,162 @@
+[
+ {
+  "id": "rlm-func-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Um reservatório tem 2.400 litros de água e passa a perder 150 litros por hora, de modo constante, de forma que o volume é uma função afim do tempo. O reservatório ficará com 900 litros após",
+  "options": [
+   "6 horas.",
+   "10 horas.",
+   "16 horas.",
+   "22 horas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. V(t) = 2.400 − 150t. Fazendo V(t) = 900: 150t = 1.500 → t = 10 horas. A (6 horas.) erra: divide 900 por 150, usando o volume final em vez da quantidade perdida. C (16 horas.) erra: é o tempo para esvaziar o reservatório (2.400 ÷ 150). D (22 horas.) erra: soma 2.400 e 900 antes de dividir, como se o volume aumentasse. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função afim · caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(2400-900)/150"
+   }
+  ]
+ },
+ {
+  "id": "rlm-func-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "O gráfico de uma função do 2º grau f corta o eixo x nos pontos de abscissas 2 e 6 e corta o eixo y no ponto (0, 12). Analise as afirmativas.\nI. f(x) = x² − 8x + 12.\nII. O vértice da parábola tem abscissa 4.\nIII. O valor mínimo de f é −4.\nIV. f(1) = 4.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. f(x) = a(x − 2)(x − 6) e f(0) = 12a = 12, logo a = 1 e f(x) = x² − 8x + 12 (I correta). xv = (2 + 6)/2 = 4 (II correta). f(4) = 2·(−2) = −4, que é o mínimo, pois a > 0 (III correta). f(1) = (−1)·(−5) = 5, e não 4 (IV incorreta). São 3 corretas. A (1 (uma).) erra: reconhece só uma das três corretas. B (2 (duas).) erra: deixa de reconhecer uma das corretas (I, II ou III). D (4 (quatro).) erra: aceita a IV, mas f(1) = 5. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função quadrática · raízes e vértice",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+1+0"
+   }
+  ]
+ },
+ {
+  "id": "rlm-func-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Os gráficos das funções f(x) = x² − 2x e g(x) = x + 4, com x real, se cortam em dois pontos. A soma das ordenadas desses dois pontos é",
+  "options": [
+   "-4",
+   "3",
+   "8",
+   "11"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Nos pontos comuns, f(x) = g(x): x² − 2x = x + 4 → x² − 3x − 4 = 0 → x = 4 ou x = −1. As ordenadas são g(4) = 8 e g(−1) = 3 (iguais a f(4) e f(−1)). Soma: 8 + 3 = 11. A (-4) erra: é o produto das abscissas dos pontos (c/a), e não a soma das ordenadas. B (3) erra: é a soma das abscissas (−b/a). C (8) erra: considera só o ponto de abscissa 4. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Funções de 1º e 2º grau · interseção de gráficos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(4+4)+(-1+4)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-func-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "O gráfico de uma função afim f passa pelo ponto (0, 8) e corta o eixo x no ponto de abscissa 4. O valor de f(10) é",
+  "options": [
+   "28",
+   "12",
+   "-2",
+   "-12"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. f(x) = ax + b, com b = 8 (corte no eixo y). f(4) = 0 → 4a + 8 = 0 → a = −2. Logo f(10) = −2·10 + 8 = −12. A (28) erra: usa a = +2 (8 + 20), mas a reta desce de (0, 8) até (4, 0). B (12) erra: acerta o módulo, mas troca o sinal do resultado. C (-2) erra: é o coeficiente angular, e não f(10). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função afim · lei a partir do gráfico",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "8+(-8/4)*10"
+   }
+  ]
+ },
+ {
+  "id": "rlm-func-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_391",
+  "tipo": "abcd",
+  "text": "Um terreno retangular tem perímetro de 34 m e área de 60 m². Suas dimensões são as raízes da equação x² − Sx + P = 0, em que S é a soma e P é o produto das dimensões. A medida do maior lado do terreno é",
+  "options": [
+   "12 m.",
+   "17 m.",
+   "34 m.",
+   "60 m."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Semiperímetro: x + y = 17; área: x·y = 60. A equação é x² − 17x + 60 = 0, com Δ = 289 − 240 = 49 e raízes (17 ± 7)/2 = 12 e 5. O maior lado mede 12 m. B (17 m.) erra: é a soma dos lados (S), e não um lado. C (34 m.) erra: usa o perímetro inteiro como soma das raízes. D (60 m.) erra: confunde a medida do lado com a área (o produto P). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Função quadrática · soma e produto das raízes",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(17+(17**2-4*60)**0.5)/2"
+   }
+  ]
+ }
+]

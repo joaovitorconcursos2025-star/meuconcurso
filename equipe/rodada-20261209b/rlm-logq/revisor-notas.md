@@ -1,0 +1,41 @@
+# Revisor · rlm-logq · notas
+## Fase 1 (às cegas)
+- 01: D (F→V = V). Única.
+- 02: C (2^5 = 32). Única.
+- 03: A (I V, II F por ser disjunção exclusiva, III V). Dúvida: enunciado diz "viajou" e as proposições dizem "viaja" (troca de tempo verbal; ambiguidade leve).
+- 04: B. Única tautologia.
+- 05: D. Única contradição (A, B, C são contingências).
+- 06: C (4 linhas com p F + 1 linha com p,q,r V = 5).
+- 07: A (De Morgan).
+- 08: D (De Morgan).
+- 09: A (p→q ≡ ~p ∨ q).
+- 10: A.
+- 11: D (V→F). A, B, C verdadeiras.
+- 12: D (Caio técnico V, Lia analista F).
+- 13: A (IV falsa).
+- 14: A (dupla negação).
+- 15: D (negação do "ou...ou" é o bicondicional).
+- 16: B (p→q e p∧q; (p→q)∨p é tautologia).
+- 17: C (Ana 102, Bia 101, Cris 103 → 205). Solução única.
+- 18: C (Elton 30 analista, Carla 35 técnico, Diego 40 assessor → 75). Solução única.
+- 19: D (recíproca).
+- 20: C (p∨q, q→r, ~q∧r).
+- 21: A (V, F, V).
+- 22: B (IV falsa: T ∧ C ≡ C).
+- 23: C (128).
+- 24: C.
+- 25: A (contrapositiva).
+- 26: D (F→F = V).
+- 27: B (3).
+- 28: C (15).
+- 29: B (azul 20, verde 30, branca 10 → 40). Solução única.
+- 30: B (p∨q ≡ ~p→q).
+
+## Fase 2 (conferência)
+- Gabarito às cegas 30/30 igual ao de questoes.json; sem correções.
+- Conferidor: "30 questões · reprovadas 0 · gabarito A-D [8, 6, 8, 8]".
+- Base (guia PROFMAT/UFCA, eduCAPES, aberto via WebFetch; curl bloqueado pelo proxy): confirmadas Def. 2–6 (conectivos), Def. 8–10 (tautologia/contradição/contingência), Teorema 1 (2^n linhas), De Morgan, dupla negação, p→q ⇔ ~p∨q, contrapositiva, ~(p⊻q) ⇔ p↔q. URL oficial (eduCAPES), não de cursinho.
+- Modelos (Itumbiara 144657, João Ramalho 137280, Vermelho Novo 136760) constam dos cadernos equipe/banca/rlm-*.md.
+- Item do edital: "Lógica matemática qualitativa" — todas cabem (17, 18, 29 são associação lógica, aceitável).
+- Nenhuma questão com duas corretas ou nenhuma correta.
+- VETO 03: troca de tempo verbal (viajou × viaja) — ambiguidade de linguagem natural; corrigir uniformizando o tempo.

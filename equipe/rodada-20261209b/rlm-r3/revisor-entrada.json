@@ -1,0 +1,52 @@
+[
+ {
+  "id": "rlm-r3-01",
+  "text": "O estoque de café de uma Câmara é suficiente para 12 servidores durante 30 dias. Após 10 dias de consumo normal, chegaram mais 4 servidores, que passaram a consumir no mesmo ritmo dos demais. O café restante durará mais",
+  "options": [
+   "15 dias.",
+   "20 dias.",
+   "22,5 dias.",
+   "25 dias."
+  ]
+ },
+ {
+  "id": "rlm-r3-02",
+  "text": "Seis servidores, trabalhando 8 horas por dia, fizeram 480 cadastros em 10 dias. Uma nova equipe de 4 servidores, cada um 50% mais produtivo que cada servidor da primeira equipe, trabalhará 8 horas por dia. O número de dias de que essa nova equipe precisará para fazer 720 cadastros é",
+  "options": [
+   "10",
+   "15",
+   "22,5",
+   "33,75"
+  ]
+ },
+ {
+  "id": "rlm-r3-03",
+  "text": "Uma torneira com defeito desperdiça 45 mL de água a cada 10 minutos. Mantido esse ritmo, o desperdício em 30 dias será de",
+  "options": [
+   "19,44 litros.",
+   "32,4 litros.",
+   "97,2 litros.",
+   "194,4 litros."
+  ]
+ },
+ {
+  "id": "rlm-r3-04",
+  "text": "Duas engrenagens estão acopladas: a maior tem 40 dentes e dá 150 voltas por minuto. A menor, com 25 dentes, dará, por minuto,",
+  "options": [
+   "93,75 voltas.",
+   "150 voltas.",
+   "240 voltas.",
+   "6.000 voltas."
+  ]
+ },
+ {
+  "id": "rlm-r3-05",
+  "text": "Cinco máquinas iguais produzem 600 peças em 4 horas. Mantido o ritmo de cada máquina, analise as afirmativas.\nI. Uma máquina produz 30 peças por hora.\nII. Oito máquinas produzem 1.200 peças em 5 horas.\nIII. Para produzir 900 peças em 3 horas, são necessárias 10 máquinas.\nIV. Três máquinas levam 6 horas para produzir 600 peças.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ]
+ }
+]

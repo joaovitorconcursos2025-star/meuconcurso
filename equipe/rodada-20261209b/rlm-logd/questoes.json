@@ -1,0 +1,1070 @@
+[
+ {
+  "id": "rlm-logd-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Considere verdadeiras as premissas: “Se o edital é publicado, então as inscrições abrem”; “Se as inscrições abrem, então a comissão se reúne”; “O edital foi publicado”. Uma conclusão válida é:",
+  "options": [
+   "A comissão não se reúne.",
+   "As inscrições não abrem.",
+   "A comissão se reúne.",
+   "Nada se pode concluir sobre a comissão."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Pelo silogismo hipotético, das duas condicionais vem “Se o edital é publicado, então a comissão se reúne”; como o edital foi publicado, por modus ponens a comissão se reúne. A e B contrariam essas deduções (as inscrições abrem, por modus ponens na primeira premissa). D erra: a cadeia de condicionais com o antecedente verdadeiro permite concluir. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Silogismo hipotético e modus ponens",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Silogismo hipotético (SH): de p → q e q → r conclui-se p → r."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Modus ponens: p → q, p ⊢ q."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Considere verdadeiras as premissas: “Rafael está de férias ou está de licença” e “Rafael não está de licença”. Conclui-se corretamente que",
+  "options": [
+   "Rafael está de férias.",
+   "Rafael não está de férias.",
+   "Rafael está de férias e de licença.",
+   "nada se pode concluir sobre as férias de Rafael."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pelo silogismo disjuntivo (p ∨ q, ~q ⊢ p), se uma das partes da disjunção verdadeira é falsa, a outra é verdadeira. B tornaria a disjunção falsa (as duas partes falsas). C contraria a segunda premissa. D erra: a regra permite a conclusão. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Silogismo disjuntivo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Silogismo disjuntivo: p ∨ q, ~p ⊢ q."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Considere o argumento: “Se o servidor é estável, então foi aprovado em concurso. Paulo foi aprovado em concurso. Logo, Paulo é estável.” Esse argumento é",
+  "options": [
+   "válido, por modus ponens.",
+   "válido, por modus tollens.",
+   "inválido, pois as premissas são contraditórias.",
+   "inválido, pois é possível ter premissas verdadeiras e conclusão falsa."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Com “Paulo é estável” falsa e “Paulo foi aprovado” verdadeira, a condicional F → V é verdadeira e a segunda premissa também, mas a conclusão é falsa; logo o argumento é inválido (afirma o consequente). A erra: o modus ponens parte do antecedente, não do consequente. B erra: o modus tollens parte da negação do consequente. C erra: as premissas podem ser verdadeiras ao mesmo tempo. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Validade de argumento (afirmação do consequente)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Argumento válido: P1, ..., Pn ⊢ Q é válido quando a conclusão Q é verdadeira sempre que as premissas são verdadeiras; se houver caso com premissas verdadeiras e conclusão falsa, o argumento é inválido."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Modus ponens: p → q, p ⊢ q."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Modus tollens: p → q, ~q ⊢ ~p."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Analise os argumentos a seguir, em que p e q são proposições simples.\nI. p → q; ~p. Logo, ~q.\nII. p → q; ~q. Logo, ~p.\nIII. p ∨ q; p. Logo, ~q.\nIV. Ou p, ou q (disjunção exclusiva); p. Logo, ~q.\nSão válidos apenas os argumentos",
+  "options": [
+   "I e II.",
+   "II e IV.",
+   "II, III e IV.",
+   "I, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. II é modus tollens (válido). IV é válido: a disjunção exclusiva só é verdadeira com valores distintos, então p verdadeira exige q falsa. I é inválido: com p falsa e q verdadeira, as premissas são verdadeiras e a conclusão ~q é falsa. III é inválido: a disjunção inclusiva admite p e q verdadeiras, caso em que ~q é falsa. A inclui I; C inclui III; D inclui I e III. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Validade de argumentos",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Argumento válido: P1, ..., Pn ⊢ Q é válido quando a conclusão Q é verdadeira sempre que as premissas são verdadeiras; se houver caso com premissas verdadeiras e conclusão falsa, o argumento é inválido."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Modus tollens: p → q, ~q ⊢ ~p."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "A negação da proposição “Todo servidor da secretaria é concursado” é:",
+  "options": [
+   "Nenhum servidor da secretaria é concursado.",
+   "Todo servidor da secretaria não é concursado.",
+   "Algum servidor da secretaria é concursado.",
+   "Algum servidor da secretaria não é concursado."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A negação de “Todo p é q” é “Algum p não é q”: basta um servidor não concursado para tornar falsa a afirmação original. A e B são afirmações mais fortes que a negação (exigem que nenhum seja concursado). C é compatível com a frase original e não a nega. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Negação de “todo”",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Negação de quantificadores (Tabela 2.29): a negação de “Todo p é q” é “Algum p não é q”; a de “Algum p é q” é “Nenhum p é q”; a de “Nenhum p é q” é “Algum p é q”."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "A negação da proposição “Algum vereador votou contra o projeto” é:",
+  "options": [
+   "Algum vereador não votou contra o projeto.",
+   "Todos os vereadores votaram contra o projeto.",
+   "Nenhum vereador votou a favor do projeto.",
+   "Nenhum vereador votou contra o projeto."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A negação de “Algum p é q” é “Nenhum p é q”. A pode ser verdadeira junto com a original (uns votaram contra, outros não). B não nega, reforça a original. C troca o predicado (“a favor”) e não é a negação. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Negação de “algum”",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Negação de quantificadores (Tabela 2.29): a negação de “Todo p é q” é “Algum p não é q”; a de “Algum p é q” é “Nenhum p é q”; a de “Nenhum p é q” é “Algum p é q”."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Um setor tem 20 servidores. Sabe-se que é falsa a afirmação “Todo servidor do setor fala inglês”. O número mínimo de servidores do setor que não falam inglês é",
+  "options": [
+   "0",
+   "1",
+   "10",
+   "20"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Se “Todo servidor do setor fala inglês” é falsa, vale a negação “Algum servidor do setor não fala inglês”, que exige pelo menos 1 servidor. A tornaria a afirmação original verdadeira. C e D são possíveis, mas não são o mínimo garantido. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Quantificadores com contagem",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Negação de quantificadores (Tabela 2.29): a negação de “Todo p é q” é “Algum p não é q”; a de “Algum p é q” é “Nenhum p é q”; a de “Nenhum p é q” é “Algum p é q”."
+   },
+   {
+    "tipo": "conta",
+    "expr": "1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Considere verdadeiras as premissas “Todo auditor é contador” e “Todo contador é graduado”. Conclui-se corretamente que",
+  "options": [
+   "todo auditor é graduado.",
+   "todo graduado é auditor.",
+   "todo contador é auditor.",
+   "algum graduado não é contador."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. As premissas equivalem a “se x é auditor, então x é contador” e “se x é contador, então x é graduado”; pelo silogismo hipotético, se x é auditor, então x é graduado. B e C invertem as condicionais (recíprocas), que não decorrem das premissas. D não decorre: pode ser que todo graduado seja contador. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Silogismo categórico",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Silogismo hipotético (SH): de p → q e q → r conclui-se p → r."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Considere verdadeiras as premissas “Todo fiscal é servidor” e “Algum fiscal é engenheiro”. Conclui-se necessariamente que",
+  "options": [
+   "todo engenheiro é fiscal.",
+   "todo servidor é fiscal.",
+   "algum servidor é engenheiro.",
+   "algum engenheiro não é servidor."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Há ao menos um fiscal que é engenheiro; como todo fiscal é servidor, por modus ponens essa pessoa é servidor, e assim algum servidor é engenheiro. A e B invertem a relação e não decorrem das premissas. D não é garantida: pode ser que todos os engenheiros sejam servidores. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Quantificadores em argumentos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Modus ponens: p → q, p ⊢ q."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Um processo foi retirado do arquivo por exatamente um dos servidores de matrícula 101, 102 e 103. Questionados, disseram: o servidor 101: “Foi o 102”; o servidor 102: “Foi o 103”; o servidor 103: “Não fui eu”. Sabendo que exatamente um deles mentiu, a matrícula de quem retirou o processo é",
+  "options": [
+   "101",
+   "102",
+   "103",
+   "impossível de determinar com esses dados"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Testando cada hipótese: se foi o 101, mentem 101 e 102 (dois mentirosos); se foi o 103, mentem 101 e 103 (dois); se foi o 102, só o 102 mente (o 101 e o 103 dizem a verdade). Só a hipótese do 102 deixa exatamente um mentiroso. A e C geram dois mentirosos; D erra, pois há uma única hipótese compatível. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Verdades e mentiras",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "102"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Considere verdadeiras as premissas: “Se Lia for promovida, então mudará de setor”; “Se Lia mudar de setor, então trabalhará à tarde”; “Lia não trabalha à tarde”. Conclui-se que",
+  "options": [
+   "Lia foi promovida e não mudou de setor.",
+   "Lia mudou de setor, mas não foi promovida.",
+   "Lia não mudou de setor, mas foi promovida.",
+   "Lia não mudou de setor e não foi promovida."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Por modus tollens na segunda premissa, como Lia não trabalha à tarde, ela não mudou de setor; aplicando modus tollens de novo na primeira, ela não foi promovida. A e C afirmam a promoção, que levaria à mudança de setor (modus ponens). B afirma a mudança de setor, que levaria ao trabalho à tarde. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Modus tollens em cadeia",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Modus tollens: p → q, ~q ⊢ ~p."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Considere verdadeiras as premissas: “Davi trabalha no protocolo ou no arquivo”; “Se Davi trabalha no arquivo, então usa crachá azul”; “Davi não usa crachá azul”. Conclui-se que",
+  "options": [
+   "Davi trabalha no protocolo.",
+   "Davi trabalha no arquivo.",
+   "Davi trabalha no protocolo e no arquivo.",
+   "Davi não trabalha no protocolo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Por modus tollens, como Davi não usa crachá azul, não trabalha no arquivo; pelo silogismo disjuntivo, então trabalha no protocolo. B e C afirmam que ele trabalha no arquivo, o que levaria ao crachá azul. D tornaria a primeira premissa falsa (as duas partes falsas). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Modus tollens e silogismo disjuntivo",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Modus tollens: p → q, ~q ⊢ ~p."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Silogismo disjuntivo: p ∨ q, ~p ⊢ q."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "A negação da proposição “Todos os vereadores estavam presentes e a sessão foi aberta” é:",
+  "options": [
+   "Algum vereador não estava presente ou a sessão não foi aberta.",
+   "Nenhum vereador estava presente ou a sessão não foi aberta.",
+   "Algum vereador não estava presente e a sessão não foi aberta.",
+   "Todos os vereadores estavam ausentes e a sessão não foi aberta."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Por De Morgan, ~(p ∧ q) ⇔ ~p ∨ ~q; e a negação de “Todos ... estavam presentes” é “Algum ... não estava presente”. B nega o “todos” de forma errada (com “nenhum”). C mantém o “e” em vez de trocá-lo por “ou”. D erra as duas coisas. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Negação de conjunção com quantificador",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Leis de De Morgan: ~(p ∧ q) ⇔ ~p ∨ ~q e ~(p ∨ q) ⇔ ~p ∧ ~q."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Negação de quantificadores (Tabela 2.29): a negação de “Todo p é q” é “Algum p não é q”; a de “Algum p é q” é “Nenhum p é q”; a de “Nenhum p é q” é “Algum p é q”."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "A negação da proposição “Se todos os documentos foram entregues, então o pedido foi deferido” é:",
+  "options": [
+   "Algum documento não foi entregue e o pedido não foi deferido.",
+   "Se nem todos os documentos foram entregues, então o pedido não foi deferido.",
+   "Todos os documentos foram entregues e o pedido não foi deferido.",
+   "Nenhum documento foi entregue ou o pedido foi deferido."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A negação da condicional é ~(p → q) ⇔ p ∧ ~q: mantém-se o antecedente (“todos os documentos foram entregues”), nega-se o consequente e usa-se “e”. A nega também o antecedente. B troca os sinais e mantém a forma condicional. D não é negação: é compatível com a condicional original. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Negação da condicional com quantificador",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Negação da condicional: ~(p → q) ⇔ p ∧ ~q (mantém-se o primeiro termo, nega-se o segundo e troca-se → por ∧)."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Em uma sala com 30 servidores, sabe-se que a afirmação “Algum servidor da sala é canhoto” é verdadeira e que a afirmação “Todo servidor da sala é canhoto” é falsa. Nessas condições, o número de servidores canhotos NÃO pode ser",
+  "options": [
+   "1",
+   "15",
+   "29",
+   "30"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. “Algum ... é canhoto” verdadeira exige pelo menos 1 canhoto; “Todo ... é canhoto” falsa equivale a “Algum servidor da sala não é canhoto”, que exige pelo menos 1 não canhoto. Logo o número de canhotos vai de 1 a 29, e 30 é impossível. A, B e C estão nesse intervalo. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Quantificadores com contagem",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Negação de quantificadores (Tabela 2.29): a negação de “Todo p é q” é “Algum p não é q”; a de “Algum p é q” é “Nenhum p é q”; a de “Nenhum p é q” é “Algum p é q”."
+   },
+   {
+    "tipo": "conta",
+    "expr": "30"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Em uma gaveta há 5 canetas azuis e 7 canetas pretas, todas iguais ao tato. Retirando canetas no escuro, sem reposição, o menor número de canetas que é preciso retirar para garantir que haja 2 da mesma cor é",
+  "options": [
+   "2",
+   "3",
+   "6",
+   "8"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. No pior caso, as 2 primeiras são de cores diferentes (uma de cada cor); a próxima repete obrigatoriamente uma das cores: 2 + 1 = 3. A não garante (pode sair uma de cada cor). C e D são suficientes, mas não são o menor número que garante. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lógica quantitativa (pior caso)",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Uma caixa contém 6 pastas de cada uma de 4 cores diferentes. Retirando pastas ao acaso, o menor número de pastas que garante 3 pastas da mesma cor é",
+  "options": [
+   "5",
+   "8",
+   "9",
+   "13"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. No pior caso, retiram-se 2 pastas de cada cor (4 × 2 = 8) sem completar 3 de nenhuma; a próxima pasta completa 3 de alguma cor: 4 × 2 + 1 = 9. A garante só 2 da mesma cor (4 + 1). B ainda permite 2 de cada cor. D (4 × 3 + 1) é mais do que o necessário. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Lógica quantitativa (pior caso)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4*2+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Em um quadro estão escritas cinco afirmações, numeradas de 1 a 5. A afirmação de número k diz: “Exatamente k das afirmações deste quadro são falsas”. Sabendo que exatamente uma das cinco afirmações é verdadeira, o número dessa afirmação é",
+  "options": [
+   "1",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Se exatamente uma é verdadeira, exatamente 5 − 1 = 4 são falsas; logo a afirmação verdadeira é a que diz “exatamente 4 são falsas”, a de número 4, e as demais (que falam em 1, 2, 3 ou 5 falsas) são de fato falsas. A confunde o número de verdadeiras com o de falsas; B e D não correspondem a 4 falsas. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Verdades e mentiras com contagem",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "5-1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Considere verdadeiras as premissas “Nenhum estagiário assina ofícios” e “Todo chefe assina ofícios”. Conclui-se corretamente que",
+  "options": [
+   "nenhum chefe é estagiário.",
+   "algum estagiário é chefe.",
+   "todo estagiário é chefe.",
+   "algum chefe é estagiário."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. As premissas equivalem a “se x é chefe, então x assina ofícios” e “se x assina ofícios, então x não é estagiário” (contrapositiva da primeira premissa); pelo silogismo hipotético, se x é chefe, então x não é estagiário. B e D contrariam essa conclusão (um chefe estagiário teria de assinar e não assinar ofícios). C não decorre: qualquer estagiário que exista não assina ofícios e, por isso, não pode ser chefe. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Silogismo com “nenhum”",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Silogismo hipotético (SH): de p → q e q → r conclui-se p → r."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Analise os argumentos.\nI. Se a sala está fechada, a chave está na portaria. A sala está fechada. Logo, a chave está na portaria.\nII. Se Ivo é diretor, Ivo assina o ponto. Ivo assina o ponto. Logo, Ivo é diretor.\nIII. Se chove, o voo atrasa. Se o voo atrasa, a reunião é remarcada. Logo, se chove, a reunião é remarcada.\nIV. O relatório está na mesa ou no armário. Não está na mesa. Logo, está no armário.\nV. Se Gil é juiz, Gil é bacharel. Gil não é juiz. Logo, Gil não é bacharel.\nO número de argumentos válidos é",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. São válidos I (modus ponens), III (silogismo hipotético) e IV (silogismo disjuntivo): 1 + 1 + 1 = 3. II é inválido (afirma o consequente: Ivo pode assinar o ponto sem ser diretor). V é inválido (nega o antecedente: Gil pode ser bacharel sem ser juiz). D conta II ou V como válido; A e B deixam de contar algum dos válidos. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Validade de argumentos",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Modus ponens: p → q, p ⊢ q."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Silogismo hipotético (SH): de p → q e q → r conclui-se p → r."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Silogismo disjuntivo: p ∨ q, ~p ⊢ q."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Argumento válido: P1, ..., Pn ⊢ Q é válido quando a conclusão Q é verdadeira sempre que as premissas são verdadeiras; se houver caso com premissas verdadeiras e conclusão falsa, o argumento é inválido."
+   },
+   {
+    "tipo": "conta",
+    "expr": "1+1+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Considere verdadeiras as premissas “O alvará é emitido se, e somente se, a taxa é paga” e “A taxa não foi paga”. Conclui-se que",
+  "options": [
+   "o alvará é emitido.",
+   "a taxa será paga após a emissão do alvará.",
+   "nada se pode concluir sobre o alvará.",
+   "o alvará não é emitido."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A bicondicional verdadeira exige que as duas partes tenham o mesmo valor; como “a taxa é paga” é falsa, “o alvará é emitido” também é falsa. A tornaria a bicondicional falsa (V ↔ F). B não decorre das premissas. C erra: diferentemente da condicional, a bicondicional permite concluir a partir da negação de qualquer das partes. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Argumento com bicondicional",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Considere verdadeiras as premissas: “Se a obra é aprovada, então a verba é liberada”; “A verba não é liberada ou o prazo é prorrogado”; “O prazo não é prorrogado”. É INCORRETO concluir que",
+  "options": [
+   "o prazo não é prorrogado.",
+   "a obra é aprovada ou o prazo é prorrogado.",
+   "a verba não é liberada.",
+   "a obra não é aprovada."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pela terceira premissa, o prazo não é prorrogado (A é correta). Pelo silogismo disjuntivo na segunda, a verba não é liberada (C é correta). Por modus tollens na primeira, a obra não é aprovada (D é correta). Assim, em B as duas partes são falsas e a disjunção é falsa: conclusão incorreta. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Dedução com várias premissas",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Silogismo disjuntivo: p ∨ q, ~p ⊢ q."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Modus tollens: p → q, ~q ⊢ ~p."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Considere verdadeira a proposição “Nenhum servidor do arquivo é fumante”. Então, é necessariamente FALSA a proposição:",
+  "options": [
+   "Algum servidor do arquivo é fumante.",
+   "Nenhum fumante é servidor do arquivo.",
+   "Algum fumante não é servidor do arquivo.",
+   "Algum servidor do arquivo não é fumante."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. “Algum servidor do arquivo é fumante” é a negação de “Nenhum servidor do arquivo é fumante”; se esta é verdadeira, aquela é falsa. B diz o mesmo que a premissa com outra ordem, logo é verdadeira. C e D não são determinadas: dependem de haver fumantes ou servidores no arquivo, o que a premissa não informa. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Quantificadores: valor lógico",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Negação de quantificadores (Tabela 2.29): a negação de “Todo p é q” é “Algum p não é q”; a de “Algum p é q” é “Nenhum p é q”; a de “Nenhum p é q” é “Algum p é q”."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Dois servidores, X e Y, são tais que cada um deles ou sempre diz a verdade ou sempre mente. X afirma: “Pelo menos um de nós dois mente”. O número de mentirosos entre X e Y é",
+  "options": [
+   "0 servidores.",
+   "1 servidor.",
+   "2 servidores.",
+   "impossível de determinar sem mais dados."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Se X mentisse, sua frase seria falsa, e então nenhum dos dois mentiria, o que contradiz X ser mentiroso. Logo X diz a verdade, e de fato pelo menos um mente: só pode ser Y. Há 1 mentiroso. A contradiz a frase verdadeira de X. C exige X mentiroso, o que é impossível. D erra, pois só uma situação é consistente. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Verdades e mentiras",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-25",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Ana, Bia, Caio e Dani estão em uma fila única. Sabe-se que Ana está à frente de Bia, que Caio está imediatamente atrás de Bia e que Dani está entre Ana e Bia. Contando a partir da frente da fila, Bia ocupa a",
+  "options": [
+   "1ª posição.",
+   "2ª posição.",
+   "3ª posição.",
+   "4ª posição."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Dani está entre Ana e Bia, com Ana à frente: Ana, Dani, Bia. Caio vem logo atrás de Bia. A única ordem possível para os quatro é Ana (1ª), Dani (2ª), Bia (3ª) e Caio (4ª). A e B ignoram que Ana e Dani estão à frente de Bia; D ignora que Caio está atrás dela. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Ordenação lógica",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-26",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Considere verdadeiras as premissas: “Se Marcos é aprovado, então Nina é contratada ou Otávio é contratado” e “Nina não é contratada e Otávio não é contratado”. Conclui-se que",
+  "options": [
+   "Marcos não é aprovado.",
+   "Marcos é aprovado.",
+   "Nina é contratada ou Marcos é aprovado.",
+   "nada se pode concluir sobre Marcos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Por De Morgan, a segunda premissa é a negação de “Nina é contratada ou Otávio é contratado”, isto é, nega o consequente da primeira; por modus tollens, Marcos não é aprovado. B levaria, por modus ponens, à contratação de um dos dois. C tem as duas partes falsas. D erra, pois o modus tollens permite concluir. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Modus tollens com De Morgan",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Leis de De Morgan: ~(p ∧ q) ⇔ ~p ∨ ~q e ~(p ∨ q) ⇔ ~p ∧ ~q."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Modus tollens: p → q, ~q ⊢ ~p."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-27",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Considere verdadeiras as premissas “Todo servidor do RH usa crachá verde” e “Teo não usa crachá verde”. Conclui-se corretamente que",
+  "options": [
+   "Teo é do RH.",
+   "todo servidor que usa crachá verde é do RH.",
+   "nada se pode concluir sobre Teo.",
+   "Teo não é do RH."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A primeira premissa equivale a “se x é do RH, então x usa crachá verde”; como Teo não usa crachá verde, por modus tollens Teo não é do RH. A contraria essa conclusão. B é a recíproca da premissa, que não decorre dela. C erra, pois o modus tollens permite concluir. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Modus tollens com quantificador",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Modus tollens: p → q, ~q ⊢ ~p."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-28",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "A negação da proposição “Algum processo não foi arquivado” é:",
+  "options": [
+   "Nenhum processo foi arquivado.",
+   "Algum processo foi arquivado.",
+   "Todo processo foi arquivado.",
+   "Todo processo não foi arquivado."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Como a negação de “Todo p é q” é “Algum p não é q”, as duas são negações uma da outra; logo a negação de “Algum processo não foi arquivado” é “Todo processo foi arquivado”. A e D afirmam o contrário do que deveria (nenhum arquivado). B pode ser verdadeira junto com a original. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Negação de “algum ... não”",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Negação de quantificadores (Tabela 2.29): a negação de “Todo p é q” é “Algum p não é q”; a de “Algum p é q” é “Nenhum p é q”; a de “Nenhum p é q” é “Algum p é q”."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logd-29",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Três caixas, numeradas 1, 2 e 3, têm inscrições na tampa. Caixa 1: “O prêmio está nesta caixa”. Caixa 2: “O prêmio não está nesta caixa”. Caixa 3: “O prêmio não está na caixa 1”. O prêmio está em uma única caixa e exatamente uma das inscrições é verdadeira. O número da caixa que contém o prêmio é",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "impossível de determinar com esses dados"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Prêmio na caixa 1: inscrições 1 e 2 verdadeiras (duas). Prêmio na caixa 3: inscrições 2 e 3 verdadeiras (duas). Prêmio na caixa 2: só a inscrição 3 é verdadeira (a 1 e a 2 são falsas), como exige o enunciado. A e C geram duas verdadeiras; D erra, pois há uma única hipótese compatível. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Verdades e mentiras",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2"
+   }
+  ]
+ }
+]

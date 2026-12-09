@@ -1,0 +1,40 @@
+{
+ "aprovadas": [
+  "rlm-logq-01",
+  "rlm-logq-02",
+  "rlm-logq-04",
+  "rlm-logq-05",
+  "rlm-logq-06",
+  "rlm-logq-07",
+  "rlm-logq-08",
+  "rlm-logq-09",
+  "rlm-logq-10",
+  "rlm-logq-11",
+  "rlm-logq-12",
+  "rlm-logq-13",
+  "rlm-logq-14",
+  "rlm-logq-15",
+  "rlm-logq-16",
+  "rlm-logq-17",
+  "rlm-logq-18",
+  "rlm-logq-19",
+  "rlm-logq-20",
+  "rlm-logq-21",
+  "rlm-logq-22",
+  "rlm-logq-23",
+  "rlm-logq-24",
+  "rlm-logq-25",
+  "rlm-logq-26",
+  "rlm-logq-27",
+  "rlm-logq-28",
+  "rlm-logq-29",
+  "rlm-logq-30"
+ ],
+ "vetadas": {
+  "rlm-logq-03": "Ambiguidade de linguagem natural: o enunciado fixa fatos no passado ('Ana viajou', 'Bruno também viajou') e avalia proposições no presente ('Ana viaja', 'Bruno viaja'); a rigor o valor de 'Ana viaja' não é dado. Uniformizar o tempo verbal (ex.: 'Ana viajou ou Bruno viajou', 'Ou Ana viajou, ou Bruno viajou', 'Ana viajou se, e somente se, Bruno viajou'); o gabarito A se mantém."
+ },
+ "ajustes_sugeridos": {
+  "rlm-logq-17": "Base só 'conta'; poderia citar a regra de associação (eliminação) — opcional.",
+  "rlm-logq-29": "Explanation: 'A é só a verde' (30) ok; opcional explicitar que 50 = branca + verde trocadas."
+ }
+}

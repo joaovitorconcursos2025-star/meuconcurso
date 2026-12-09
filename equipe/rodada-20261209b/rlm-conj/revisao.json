@@ -1,0 +1,41 @@
+{
+ "aprovadas": [
+  "rlm-conj-01",
+  "rlm-conj-02",
+  "rlm-conj-03",
+  "rlm-conj-04",
+  "rlm-conj-05",
+  "rlm-conj-06",
+  "rlm-conj-07",
+  "rlm-conj-08",
+  "rlm-conj-09",
+  "rlm-conj-10",
+  "rlm-conj-11",
+  "rlm-conj-12",
+  "rlm-conj-13",
+  "rlm-conj-14",
+  "rlm-conj-15",
+  "rlm-conj-16",
+  "rlm-conj-17",
+  "rlm-conj-18",
+  "rlm-conj-19",
+  "rlm-conj-20",
+  "rlm-conj-21",
+  "rlm-conj-22",
+  "rlm-conj-23",
+  "rlm-conj-24",
+  "rlm-conj-25",
+  "rlm-conj-26",
+  "rlm-conj-27",
+  "rlm-conj-28",
+  "rlm-conj-29",
+  "rlm-conj-30"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rlm-conj-07": "base '7' é só o resultado; usar 'log2(128)' ou '2**7' (=128).",
+  "rlm-conj-16": "base '20' é só o resultado; usar 'max(12,20)' ou '12+20-12' (A ⊂ B).",
+  "rlm-conj-13": "explicação de D (14) está confusa ('também inclui o 15'): 14 seria n(A) tomando 2 ≤ x ≤ 15; reescrever assim.",
+  "rlm-conj-03": "base '1+1+1+1+1' e as de afirmativas (05, 17, 27, 30) são só contagens; aceitável para tipo conceitual, mas a explanation é que sustenta o gabarito."
+ }
+}

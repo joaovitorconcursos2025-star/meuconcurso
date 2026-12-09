@@ -1,0 +1,962 @@
+[
+ {
+  "id": "rlm-matr-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Considere a matriz quadrada A = (aᵢⱼ) de ordem 3, definida por aᵢⱼ = 2i − j. A soma dos elementos da diagonal principal de A é",
+  "options": [
+   "3",
+   "6",
+   "12",
+   "18"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Na diagonal principal i = j, então aᵢᵢ = 2i − i = i: a₁₁ = 1, a₂₂ = 2 e a₃₃ = 3. Soma: 1 + 2 + 3 = 6. A (3) erra: considera só o último elemento da diagonal (a₃₃ = 3). C (12) erra: aplica a lei como i + j (2 + 4 + 6 = 12). D (18) erra: soma os nove elementos da matriz, e não só os da diagonal. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Matrizes · lei de formação",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(2*1-1)+(2*2-2)+(2*3-3)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Uma matriz B = (bᵢⱼ), do tipo 2 × 3, é definida por bᵢⱼ = i² + 3j. O elemento b₂₃ vale",
+  "options": [
+   "7",
+   "10",
+   "13",
+   "15"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Em b₂₃, i = 2 (linha) e j = 3 (coluna): b₂₃ = 2² + 3·3 = 4 + 9 = 13. A (7) erra: é b₂₁ (4 + 3), troca a coluna. B (10) erra: é b₁₃ (1 + 9), troca a linha. D (15) erra: inverte os papéis de i e j (3² + 3·2); além disso, b₃₂ nem existe, pois B tem só 2 linhas. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Matrizes · lei de formação",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2**2+3*3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Considere a matriz A = [[1, 4, −2], [3, 0, 5]] (matriz escrita por linhas: cada par de colchetes internos é uma linha). Na transposta Aᵗ, o elemento que está na 3ª linha e na 2ª coluna é",
+  "options": [
+   "-2",
+   "0",
+   "3",
+   "5"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Na transposta, as linhas de A viram colunas: Aᵗ = [[1, 3], [4, 0], [−2, 5]]. O elemento (3, 2) de Aᵗ é o elemento (2, 3) de A, que vale 5. A (-2) erra: é o elemento (3, 1) de Aᵗ, ou seja, a₁₃ de A. B (0) erra: é a₂₂, que fica na posição (2, 2) também na transposta. C (3) erra: é o elemento (1, 2) de Aᵗ, ou seja, a₂₁ de A. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Matrizes · transposta",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Na Câmara, a matriz A = [[12, 8], [15, 10]] registra os atendimentos de janeiro (linhas: protocolo e ouvidoria; colunas: manhã e tarde), e a matriz B = [[9, 11], [14, 6]] registra os de fevereiro, na mesma disposição. Considere a matriz C = 2A − B. A soma de todos os elementos de C é",
+  "options": [
+   "5",
+   "50",
+   "90",
+   "130"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. C = 2A − B = [[24 − 9, 16 − 11], [30 − 14, 20 − 6]] = [[15, 5], [16, 14]], cuja soma é 50 (ou: 2·45 − 40 = 50). A (5) erra: calcula A − B (45 − 40), esquecendo de multiplicar A por 2. C (90) erra: calcula só 2A, sem subtrair B. D (130) erra: soma B em vez de subtrair (90 + 40). Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Matrizes · operações (caso prático)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*(12+8+15+10)-(9+11+14+6)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Dadas as matrizes A = [[2, 1], [0, 3]] e B = [[1, 4], [2, 5]], escritas por linhas, a soma de todos os elementos do produto A·B é",
+  "options": [
+   "21",
+   "36",
+   "38",
+   "72"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Cada elemento de A·B é linha de A vezes coluna de B: A·B = [[2·1 + 1·2, 2·4 + 1·5], [0·1 + 3·2, 0·4 + 3·5]] = [[4, 13], [6, 15]]. Soma: 4 + 13 + 6 + 15 = 38. A (21) erra: multiplica elemento a elemento (2·1 + 1·4 + 0·2 + 3·5), o que não é o produto de matrizes. B (36) erra: calcula B·A = [[2, 13], [4, 17]]; o produto de matrizes, em geral, não é comutativo. D (72) erra: multiplica a soma dos elementos de A (6) pela soma dos de B (12). Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Matrizes · produto",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(2*1+1*2)+(2*4+1*5)+(0*1+3*2)+(0*4+3*5)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "A matriz A tem 4 linhas e m colunas, e a matriz B tem 3 linhas e n colunas. Sabe-se que o produto A·B existe e que a matriz A·B tem 20 elementos. O valor de m + n é",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "12"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A·B só existe se o número de colunas de A for igual ao de linhas de B: m = 3. A·B é do tipo 4 × n e tem 4n = 20 elementos, logo n = 5 e m + n = 8. A (7) erra: toma n = 4 (o número de linhas de A) e m = 3. C (9) erra: toma m = 4, confundindo colunas com linhas de A. D (12) erra: soma 4 + 3 + 5, incluindo o número de linhas de A. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Matrizes · condição do produto",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3+20/4"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "O determinante da matriz M = [[5, −3], [2, 4]], escrita por linhas, é",
+  "options": [
+   "-26",
+   "9",
+   "14",
+   "26"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. det M = a₁₁·a₂₂ − a₁₂·a₂₁ = 5·4 − (−3)·2 = 20 + 6 = 26. A (-26) erra: faz a ordem inversa (diagonal secundária menos principal). B (9) erra: soma os elementos da diagonal principal (5 + 4), que é o traço, e não o determinante. C (14) erra: ignora o sinal de −3 e faz 20 − 6. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Determinantes · ordem 2",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "5*4-(-3)*2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Pela regra de Sarrus, o determinante da matriz N = [[1, 2, 0], [3, 1, 2], [0, 1, 4]], escrita por linhas, é",
+  "options": [
+   "-22",
+   "4",
+   "22",
+   "30"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Produtos da diagonal principal e paralelas: 1·1·4 + 2·2·0 + 0·3·1 = 4. Produtos da diagonal secundária e paralelas: 0·1·0 + 1·2·1 + 2·3·4 = 26. det N = 4 − 26 = −22. B (4) erra: fica só com os produtos da diagonal principal e de suas paralelas, sem subtrair os da secundária. C (22) erra: inverte a subtração (26 − 4). D (30) erra: soma os dois grupos de produtos (4 + 26) em vez de subtrair. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Determinantes · regra de Sarrus",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(1*1*4+2*2*0+0*3*1)-(0*1*0+1*2*1+2*3*4)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Considere a matriz P = [[x, 2], [3, x + 1]], escrita por linhas, em que x é um número real. Se det P = 14, o valor positivo de x é",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "20"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. det P = x(x + 1) − 2·3 = x² + x − 6. Igualando a 14: x² + x − 20 = 0, cujas raízes são 4 e −5. O valor positivo é 4. A (2) erra: iguala o determinante a zero (x² + x − 6 = 0) em vez de 14. C (5) erra: toma o módulo da raiz negativa (−5). D (20) erra: para no termo independente da equação x² + x − 20 = 0. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Determinantes · equação com determinante",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(-1+(1+80)**0.5)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "A é uma matriz quadrada de ordem 3 com det A = 5. O determinante da matriz 2A é",
+  "options": [
+   "10",
+   "20",
+   "40",
+   "80"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Multiplicar a matriz por k multiplica cada uma das n linhas por k; logo det(kA) = kⁿ·det A = 2³·5 = 40. A (10) erra: multiplica o determinante só por 2, como se apenas uma linha fosse multiplicada. B (20) erra: usa 2², que valeria para matriz de ordem 2. D (80) erra: usa 2⁴, expoente maior que a ordem da matriz. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Determinantes · propriedades",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2**3*5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "A e B são matrizes quadradas de ordem 2, com det A = 3 e det B = −4. O determinante da matriz A·Bᵗ (produto de A pela transposta de B) é",
+  "options": [
+   "-12",
+   "-1",
+   "7",
+   "12"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. det(A·Bᵗ) = det A · det Bᵗ, e a transposta tem o mesmo determinante da matriz original (det Bᵗ = −4). Logo, 3·(−4) = −12. B (-1) erra: soma os determinantes; o determinante do produto é o produto dos determinantes. C (7) erra: subtrai os determinantes (3 − (−4)). D (12) erra: troca o sinal, como se transpor B mudasse o sinal do determinante. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Determinantes · propriedades",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3*(-4)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "A matriz A = [[3, 5], [1, 2]], escrita por linhas, é invertível. Na inversa A⁻¹, o elemento da 1ª linha e 2ª coluna é",
+  "options": [
+   "5",
+   "2",
+   "-1",
+   "-5"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. det A = 3·2 − 5·1 = 1. Para matriz 2 × 2, A⁻¹ = (1/det A)·[[d, −b], [−c, a]] = [[2, −5], [−1, 3]]. O elemento (1, 2) é −5. A (5) erra: mantém o sinal de a₁₂; na inversa 2 × 2, os elementos da diagonal secundária trocam de sinal. B (2) erra: é o elemento (1, 1) da inversa. C (-1) erra: é o elemento (2, 1) da inversa. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Matrizes · inversa",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-5/(3*2-5*1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "A matriz Q = [[k, 6], [2, 3]], escrita por linhas, NÃO admite inversa. O valor de k é",
+  "options": [
+   "-4",
+   "3",
+   "4",
+   "9"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Uma matriz quadrada só é invertível se o determinante for diferente de zero. det Q = 3k − 6·2 = 3k − 12 = 0 → k = 4. A (-4) erra: troca o sinal ao isolar k (3k = −12). B (3) erra: divide a₁₂ por a₂₁ (6 ÷ 2), comparando posições erradas. D (9) erra: multiplica pares de elementos que não formam as diagonais (2k = 6·3). Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Matrizes · inversa e determinante",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6*2/3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "As matrizes [[2a, b + 1], [a − b, 5]] e [[8, 6], [c, 5]], escritas por linhas, são iguais. O valor de c é",
+  "options": [
+   "-2",
+   "-1",
+   "1",
+   "3"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Matrizes iguais têm elementos correspondentes iguais: 2a = 8 → a = 4; b + 1 = 6 → b = 5; c = a − b = 4 − 5 = −1. A (-2) erra: toma b = 6, esquecendo o +1. C (1) erra: calcula b − a em vez de a − b. D (3) erra: toma a = 8, sem dividir por 2. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Matrizes · igualdade",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "8/2-(6-1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "A matriz S = [[1, x, 5], [4, 2, y + 1], [z, 7, 3]], escrita por linhas, é simétrica, isto é, S = Sᵗ. O valor de x + y + z é",
+  "options": [
+   "10",
+   "15",
+   "16",
+   "17"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Simétrica: aᵢⱼ = aⱼᵢ. x = a₁₂ = a₂₁ = 4; y + 1 = a₂₃ = a₃₂ = 7, logo y = 6; z = a₃₁ = a₁₃ = 5. Soma: 4 + 6 + 5 = 15. A (10) erra: esquece z (4 + 6). C (16) erra: toma y = 7, esquecendo de subtrair 1. D (17) erra: toma z = 7 (o elemento a₃₂), em vez de a₁₃ = 5. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Matrizes · matriz simétrica",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4+(7-1)+5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Dois setores de uma Câmara pediram material: o Protocolo, 10 resmas e 20 caixas de canetas; a Ouvidoria, 5 resmas e 30 caixas. Os pedidos formam a matriz Q = [[10, 20], [5, 30]] (linhas: setores; colunas: itens), e os preços formam a matriz coluna P = [[25], [12]] (R$ 25,00 a resma e R$ 12,00 a caixa). No produto Q·P, o elemento da 2ª linha, que corresponde ao gasto da Ouvidoria, vale",
+  "options": [
+   "R$ 485,00",
+   "R$ 490,00",
+   "R$ 810,00",
+   "R$ 975,00"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O elemento da 2ª linha de Q·P é a 2ª linha de Q vezes a coluna P: 5·25 + 30·12 = 125 + 360 = R$ 485,00. B (R$ 490,00) erra: é o elemento da 1ª linha (Protocolo: 10·25 + 20·12). C (R$ 810,00) erra: troca os preços (5·12 + 30·25). D (R$ 975,00) erra: soma os dois setores (485 + 490). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Matrizes · produto (caso prático)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "5*25+30*12"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Um setor comprou 30 itens, entre pastas, a R$ 4,00 cada, e grampeadores, a R$ 15,00 cada, gastando R$ 252,00. O número de grampeadores comprados foi",
+  "options": [
+   "12",
+   "15",
+   "18",
+   "21"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Sistema: p + g = 30 e 4p + 15g = 252. Substituindo p = 30 − g: 120 − 4g + 15g = 252 → 11g = 132 → g = 12 (e p = 18). B (15) erra: divide os 30 itens ao meio; com 15 de cada, o gasto seria 60 + 225 = R$ 285,00. C (18) erra: é o número de pastas. D (21) erra: com 21 grampeadores e 9 pastas, o gasto seria 315 + 36 = R$ 351,00. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sistemas lineares · caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(252-4*30)/(15-4)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Três servidores, A, B e C, analisaram processos em um mutirão. A e B, juntos, analisaram 50 processos; B e C, juntos, 70; A e C, juntos, 60. O número de processos analisados por C foi",
+  "options": [
+   "20",
+   "30",
+   "35",
+   "40"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Somando as três equações: 2(A + B + C) = 180 → A + B + C = 90. Então C = 90 − (A + B) = 90 − 50 = 40 (com A = 20 e B = 30). A (20) erra: é o valor de A. B (30) erra: é o valor de B. C (35) erra: divide B + C = 70 ao meio, como se B e C tivessem analisado o mesmo número. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sistemas lineares · três incógnitas (caso prático)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(50+70+60)/2-50"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Considere o sistema linear formado pelas equações x + 2y = 5 e 2x + 4y = k, nas incógnitas x e y. O sistema é possível e indeterminado (tem infinitas soluções) quando k vale",
+  "options": [
+   "2,5",
+   "5",
+   "10",
+   "20"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O 1º membro da 2ª equação é o dobro do 1º membro da 1ª. Para haver infinitas soluções, as equações têm de ser equivalentes: k = 2·5 = 10. Para qualquer k ≠ 10, o sistema é impossível. A (2,5) erra: divide 5 por 2, invertendo a proporção entre as equações. B (5) erra: repete o 2º membro da 1ª equação; com k = 5, o sistema é impossível. D (20) erra: multiplica por 4 (o coeficiente de y), e não pelo fator 2 entre as equações. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sistemas lineares · classificação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "5*2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "O sistema linear formado pelas equações 3x − y = 2 e 6x + ay = 7, nas incógnitas x e y, é impossível (não tem solução) quando a vale",
+  "options": [
+   "3,5",
+   "2",
+   "-1/2",
+   "-2"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O sistema é impossível quando os coeficientes das incógnitas são proporcionais e os termos independentes não: 6/3 = a/(−1) = 2 → a = −2. Com a = −2, as equações ficam 6x − 2y = 4 (a 1ª multiplicada por 2) e 6x − 2y = 7, que se contradizem. A (3,5) erra: divide 7 por 2, usando os termos independentes. B (2) erra: esquece o sinal negativo do coeficiente de y. C (-1/2) erra: inverte a razão entre os coeficientes. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sistemas lineares · classificação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-1*6/3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Na resolução do sistema 2x + 3y = 12 e x − y = 1 pela regra de Cramer, o determinante Dx, obtido trocando-se a coluna dos coeficientes de x pela coluna dos termos independentes, vale",
+  "options": [
+   "-15",
+   "-5",
+   "3",
+   "15"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Dx = det [[12, 3], [1, −1]] = 12·(−1) − 3·1 = −15. Como D = det [[2, 3], [1, −1]] = −2 − 3 = −5, tem-se x = Dx/D = 3 (e y = 2). B (-5) erra: é o determinante principal D. C (3) erra: é o valor de x (Dx/D), e não Dx. D (15) erra: erra o sinal de −1 na diagonal principal. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sistemas lineares · regra de Cramer",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12*(-1)-3*1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Considere o sistema homogêneo formado pelas equações mx + 2y = 0 e 3x + 6y = 0, nas incógnitas x e y, com m real. Analise as afirmativas.\nI. O par (0, 0) é solução do sistema para qualquer valor de m.\nII. Para m = 1, o sistema tem infinitas soluções.\nIII. Para m = 2, o sistema é impossível.\nIV. Para m = 3, a única solução é (0, 0).\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Sistema homogêneo sempre admite a solução trivial (0, 0), logo nunca é impossível: I correta e III incorreta. O determinante dos coeficientes é 6m − 6. Para m = 1, ele é zero e há infinitas soluções (II correta); para m = 3, vale 12 ≠ 0 e só existe a solução trivial (IV correta). São 3 corretas. A (1 (uma).) erra: reconhece só uma das três corretas (I, II e IV). B (2 (duas).) erra: deixa de reconhecer uma das três corretas (I, II e IV). D (4 (quatro).) erra: aceita a III, mas sistema homogêneo nunca é impossível. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sistemas lineares · sistema homogêneo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+0+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre matrizes.\nI. Toda matriz identidade é quadrada.\nII. A soma de uma matriz 2 × 3 com uma matriz 3 × 2 é uma matriz 2 × 2.\nIII. Existem matrizes A e B para as quais A·B ≠ B·A.\nIV. Multiplicando-se todos os elementos de uma matriz 2 × 2 por um número k, seu determinante fica multiplicado por k.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I correta: a identidade é quadrada por definição. II incorreta: só se somam matrizes de mesma ordem. III correta: o produto de matrizes, em geral, não é comutativo. IV incorreta: em ordem 2, det(kA) = k²·det A. São 2 corretas. A (1 (uma).) erra: deixa de reconhecer uma das corretas (I ou III). C (3 (três).) erra: aceita a II ou a IV, que são incorretas. D (4 (quatro).) erra: aceita II e IV, que são incorretas. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Matrizes · conceitos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+1+0"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Seja A uma matriz quadrada de ordem 2 com det A = 6. Assinale a afirmativa INCORRETA.",
+  "options": [
+   "6 é o determinante da transposta de A.",
+   "-6 é o determinante da matriz obtida trocando-se de posição as duas linhas de A.",
+   "18 é o determinante da matriz obtida multiplicando-se por três apenas a primeira linha de A.",
+   "12 é o determinante da matriz obtida multiplicando-se por dois todos os elementos de A."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Multiplicar TODOS os elementos de uma matriz de ordem 2 por 2 multiplica as duas linhas por 2, e o determinante fica multiplicado por 2² = 4: det(2A) = 4·6 = 24, e não 2·6 = 12. Por isso D é a incorreta. A (6 é o determinante da transposta de A.) está correta: det Aᵗ = det A. B (-6 é o determinante da matriz obtida trocando-se de posição as duas linhas de A.) está correta: trocar duas linhas troca o sinal do determinante. C (18 é o determinante da matriz obtida multiplicando-se por três apenas a primeira linha de A.) está correta: multiplicar uma linha por 3 multiplica o determinante por 3 (3·6 = 18). Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Determinantes · propriedades",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*6"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-25",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Dada a matriz A = [[2, −1], [0, 3]], escrita por linhas, o elemento da 1ª linha e 2ª coluna de A² = A·A é",
+  "options": [
+   "-5",
+   "-2",
+   "1",
+   "5"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O elemento (1, 2) de A·A é a 1ª linha de A vezes a 2ª coluna de A: 2·(−1) + (−1)·3 = −2 − 3 = −5. A² = [[4, −5], [0, 9]]. B (-2) erra: usa só a parcela 2·(−1), esquecendo (−1)·3. C (1) erra: eleva o elemento ao quadrado ((−1)² = 1), o que não é potência de matriz. D (5) erra: erra o sinal da soma. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Matrizes · potência",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*(-1)+(-1)*3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-26",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Numa copiadora, 2 cópias coloridas e 3 em preto e branco custam R$ 9,00; 1 cópia colorida e 5 em preto e branco custam R$ 8,00. Mantidos esses preços, 4 cópias coloridas e 10 em preto e branco custam",
+  "options": [
+   "R$ 17,00",
+   "R$ 22,00",
+   "R$ 26,00",
+   "R$ 34,00"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Sistema: 2c + 3p = 9 e c + 5p = 8. Da 2ª, c = 8 − 5p; substituindo: 16 − 10p + 3p = 9 → p = 1 e c = 3. Logo, 4·3 + 10·1 = R$ 22,00. A (R$ 17,00) erra: soma os dois valores dados (9 + 8). C (R$ 26,00) erra: combina as equações de forma errada: 2 × (1ª) + (2ª) dá 5c + 11p = 26, que não é 4c + 10p. D (R$ 34,00) erra: troca os preços (4·1 + 10·3). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sistemas lineares · caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4*(8-5*((2*8-9)/(2*5-3)))+10*((2*8-9)/(2*5-3))"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-27",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "Em uma votação no plenário de uma Câmara com 21 vereadores presentes, cada vereador votou \"sim\", votou \"não\" ou se absteve. Houve 2 abstenções, e o número de votos \"sim\" superou o de votos \"não\" em 5. O número de votos \"sim\" foi",
+  "options": [
+   "7",
+   "8",
+   "12",
+   "13"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Sistema: s + n = 21 − 2 = 19 e s − n = 5. Somando as equações: 2s = 24 → s = 12 (e n = 7). A (7) erra: é o número de votos \"não\". B (8) erra: faz (21 − 5)/2, esquecendo as abstenções e subtraindo a diferença. D (13) erra: faz (21 + 5)/2, esquecendo as 2 abstenções. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sistemas lineares · caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(21-2+5)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-28",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "A matriz A = (aᵢⱼ), quadrada de ordem 4, é definida por aᵢⱼ = 1, se i ≤ j, e aᵢⱼ = 0, se i > j. A soma de todos os elementos de A é",
+  "options": [
+   "4",
+   "6",
+   "10",
+   "16"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Os elementos iguais a 1 estão na diagonal principal e acima dela (matriz triangular superior): 4 + 3 + 2 + 1 = 10 posições com i ≤ j. A (4) erra: conta só a diagonal principal (i = j). B (6) erra: conta só os elementos acima da diagonal (i < j). D (16) erra: considera todos os 16 elementos iguais a 1. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Matrizes · lei de formação",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4+3+2+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-29",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "O determinante da matriz T = [[2, 7, −1], [0, 3, 5], [0, 0, 4]], escrita por linhas, é",
+  "options": [
+   "-24",
+   "0",
+   "9",
+   "24"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. T é triangular (só zeros abaixo da diagonal principal); seu determinante é o produto dos elementos da diagonal principal: 2·3·4 = 24. Pela regra de Sarrus, todos os demais produtos têm um fator zero. A (-24) erra: troca o sinal, como se o produto da diagonal principal fosse subtraído. B (0) erra: os zeros anulam só os produtos fora da diagonal principal, não o determinante. C (9) erra: soma os elementos da diagonal (2 + 3 + 4). Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Determinantes · matriz triangular",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*3*4"
+   }
+  ]
+ },
+ {
+  "id": "rlm-matr-30",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_393",
+  "tipo": "abcd",
+  "text": "O determinante da matriz R = [[1, 2, 3], [2, 4, 6], [5, −1, 7]], escrita por linhas, é",
+  "options": [
+   "0",
+   "28",
+   "82",
+   "164"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A 2ª linha é o dobro da 1ª (linhas proporcionais), e todo determinante com duas linhas proporcionais é nulo. Por Sarrus: (28 + 60 − 6) − (60 − 6 + 28) = 82 − 82 = 0. B (28) erra: multiplica só a diagonal principal (1·4·7). C (82) erra: fica só com a primeira parcela de Sarrus, sem subtrair a segunda. D (164) erra: soma as duas parcelas (82 + 82). Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Determinantes · propriedades",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(1*4*7+2*6*5+3*2*(-1))-(3*4*5+1*6*(-1)+2*2*7)"
+   }
+  ]
+ }
+]

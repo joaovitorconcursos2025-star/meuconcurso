@@ -1,0 +1,13 @@
+{
+ "aprovadas": [
+  "rlm-regr-01",
+  "rlm-regr-02",
+  "rlm-regr-03",
+  "rlm-regr-04"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rlm-regr-01": "A base usa divisão inteira (//60) e devolve só 11, sem os 40 min; trocar por '16*60+10-35-75-160' (=700 min = 11h40) para a conta provar o horário completo.",
+  "rlm-regr-04": "Explicação do distrator A: (50−8)/2 = 21 já é tratado como a resposta, mas o erro também omite a volta dos 5 anos; reescrever como 'subtrai 8 em vez de somar e toma o resultado (21) como idade atual'."
+ }
+}

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "rlm-trig-01",
+  "text": "De um ponto do solo plano, a 20 m da base de uma torre vertical, avista-se o topo da torre sob um ângulo de elevação de 60°. Desprezando a altura do observador e considerando √3 ≈ 1,73, a altura da torre é de",
+  "options": [
+   "11,56 m.",
+   "17,3 m.",
+   "20 m.",
+   "34,6 m."
+  ]
+ },
+ {
+  "id": "rlm-trig-02",
+  "text": "Dois lados de um terreno triangular medem 6 m e 10 m e formam entre si um ângulo de 120°. Sabendo que cos 120° = −0,5, o terceiro lado do terreno mede",
+  "options": [
+   "8,7 m.",
+   "14 m.",
+   "16 m.",
+   "196 m."
+  ]
+ },
+ {
+  "id": "rlm-trig-03",
+  "text": "Um canteiro triangular tem dois lados de 8 m e 12 m, que formam entre si um ângulo de 30°. A área desse canteiro é de",
+  "options": [
+   "24 m².",
+   "41,52 m².",
+   "48 m².",
+   "96 m²."
+  ]
+ },
+ {
+  "id": "rlm-trig-04",
+  "text": "Considere a função f(x) = 2 + 3·cos x, com x real, em radianos. Analise as afirmativas.\nI. O valor máximo de f é 5.\nII. O valor mínimo de f é −1.\nIII. f(0) = 5.\nIV. f(π) = 1.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ]
+ },
+ {
+  "id": "rlm-trig-05",
+  "text": "A soma, em graus, de todas as soluções da equação 2·sen x − 1 = 0, com 0° ≤ x < 360°, é",
+  "options": [
+   "30°.",
+   "180°.",
+   "210°.",
+   "360°."
+  ]
+ }
+]

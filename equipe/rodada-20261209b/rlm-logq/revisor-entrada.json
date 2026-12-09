@@ -1,0 +1,302 @@
+[
+ {
+  "id": "rlm-logq-01",
+  "text": "Considere as proposições p: “O protocolo abriu às 8 horas”, verdadeira, e q: “A sessão foi cancelada”, falsa. Assinale a proposição composta verdadeira.",
+  "options": [
+   "O protocolo abriu às 8 horas e a sessão foi cancelada.",
+   "O protocolo não abriu às 8 horas ou a sessão foi cancelada.",
+   "Se o protocolo abriu às 8 horas, então a sessão foi cancelada.",
+   "Se a sessão foi cancelada, então o protocolo abriu às 8 horas."
+  ]
+ },
+ {
+  "id": "rlm-logq-02",
+  "text": "Ao montar a tabela-verdade completa da proposição [(A ∨ B) → (C ∧ ~D)] ↔ E, em que A, B, C, D e E são proposições simples distintas, o número de linhas obtido é",
+  "options": [
+   "10 linhas.",
+   "25 linhas.",
+   "32 linhas.",
+   "64 linhas."
+  ]
+ },
+ {
+  "id": "rlm-logq-03",
+  "text": "Sabe-se que Ana viajou e que Bruno também viajou. Avalie as proposições a seguir.\nI. “Ana viaja ou Bruno viaja” é verdadeira.\nII. “Ou Ana viaja, ou Bruno viaja” é verdadeira.\nIII. “Ana viaja se, e somente se, Bruno viaja” é verdadeira.\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "I, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ },
+ {
+  "id": "rlm-logq-04",
+  "text": "Entre as proposições compostas a seguir, em que p e q são proposições simples, assinale a única que é uma tautologia.",
+  "options": [
+   "p → (p ∧ q)",
+   "(p ∧ q) → p",
+   "(p ∨ q) → p",
+   "p ∧ ~p"
+  ]
+ },
+ {
+  "id": "rlm-logq-05",
+  "text": "Assinale a alternativa que apresenta uma contradição, isto é, uma proposição falsa para quaisquer valores lógicos de p e q.",
+  "options": [
+   "p → ~p",
+   "p ∨ (q ∧ ~q)",
+   "~p ∨ ~q",
+   "(p ∧ q) ∧ ~p"
+  ]
+ },
+ {
+  "id": "rlm-logq-06",
+  "text": "Na tabela-verdade da proposição p → (q ∧ r), em que p, q e r são proposições simples, o número de linhas em que ela assume valor lógico verdadeiro é",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ]
+ },
+ {
+  "id": "rlm-logq-07",
+  "text": "A negação da proposição “O servidor é pontual e organizado” é:",
+  "options": [
+   "O servidor não é pontual ou não é organizado.",
+   "O servidor não é pontual e não é organizado.",
+   "O servidor não é pontual e é organizado.",
+   "O servidor é pontual ou é organizado."
+  ]
+ },
+ {
+  "id": "rlm-logq-08",
+  "text": "Considere a proposição “A obra atrasou ou o orçamento estourou”. Sua negação é:",
+  "options": [
+   "A obra não atrasou ou o orçamento não estourou.",
+   "A obra atrasou e o orçamento não estourou.",
+   "Se a obra não atrasou, então o orçamento estourou.",
+   "A obra não atrasou e o orçamento não estourou."
+  ]
+ },
+ {
+  "id": "rlm-logq-09",
+  "text": "Uma proposição logicamente equivalente a “Se o relatório está pronto, então a reunião acontece” é:",
+  "options": [
+   "O relatório não está pronto ou a reunião acontece.",
+   "O relatório está pronto ou a reunião não acontece.",
+   "O relatório não está pronto e a reunião acontece.",
+   "Se a reunião acontece, então o relatório está pronto."
+  ]
+ },
+ {
+  "id": "rlm-logq-10",
+  "text": "Para que a proposição “Se Joana é aprovada, então Joana toma posse” seja falsa, é necessário que",
+  "options": [
+   "Joana seja aprovada e não tome posse.",
+   "Joana não seja aprovada e tome posse.",
+   "Joana não seja aprovada e não tome posse.",
+   "Joana seja aprovada e tome posse."
+  ]
+ },
+ {
+  "id": "rlm-logq-11",
+  "text": "Considere as proposições p (verdadeira), q (falsa) e r (falsa). Assinale a proposição composta FALSA.",
+  "options": [
+   "p ∨ q",
+   "q → r",
+   "(p ∧ q) ↔ r",
+   "p → (q ∨ r)"
+  ]
+ },
+ {
+  "id": "rlm-logq-12",
+  "text": "Sabe-se que é falsa a proposição “Se Caio é técnico, então Lia é analista”. Com base nisso, é verdadeira a proposição:",
+  "options": [
+   "Lia é analista.",
+   "Caio não é técnico.",
+   "Caio é técnico e Lia é analista.",
+   "Caio é técnico ou Lia é analista."
+  ]
+ },
+ {
+  "id": "rlm-logq-13",
+  "text": "Sobre os conectivos lógicos, analise as afirmativas.\nI. A conjunção p ∧ q é verdadeira somente quando p e q são verdadeiras.\nII. A disjunção p ∨ q é falsa somente quando p e q são falsas.\nIII. A condicional p → q é falsa somente quando p é verdadeira e q é falsa.\nIV. A bicondicional p ↔ q é verdadeira quando p e q têm valores lógicos distintos.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e III, apenas.",
+   "I e II, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ]
+ },
+ {
+  "id": "rlm-logq-14",
+  "text": "A proposição “Não é verdade que o servidor não compareceu à sessão” é equivalente a:",
+  "options": [
+   "O servidor compareceu à sessão.",
+   "O servidor não compareceu à sessão.",
+   "Não é verdade que o servidor compareceu à sessão.",
+   "O servidor compareceu e não compareceu à sessão."
+  ]
+ },
+ {
+  "id": "rlm-logq-15",
+  "text": "A negação da proposição “Ou Pedro assina o ofício, ou Rita assina o ofício” é:",
+  "options": [
+   "Pedro não assina o ofício e Rita não assina o ofício.",
+   "Pedro assina o ofício e Rita assina o ofício.",
+   "Ou Pedro não assina o ofício, ou Rita não assina o ofício.",
+   "Pedro assina o ofício se, e somente se, Rita assina o ofício."
+  ]
+ },
+ {
+  "id": "rlm-logq-16",
+  "text": "Considere as proposições: p ∨ ~p; p ∧ ~p; p → q; p ↔ ~p; (p → q) ∨ p; p ∧ q. Quantas delas são contingências?",
+  "options": [
+   "1 proposição",
+   "2 proposições",
+   "3 proposições",
+   "4 proposições"
+  ]
+ },
+ {
+  "id": "rlm-logq-17",
+  "text": "Três servidoras, Ana, Bia e Cris, ocupam as salas 101, 102 e 103, uma em cada sala. Sabe-se que Ana não ocupa a sala 101 nem a 103 e que o número da sala de Bia é menor que o da sala de Cris. A soma dos números das salas de Ana e de Cris é",
+  "options": [
+   "203",
+   "204",
+   "205",
+   "206"
+  ]
+ },
+ {
+  "id": "rlm-logq-18",
+  "text": "Carla, Diego e Elton têm 30, 35 e 40 anos, não necessariamente nessa ordem, e ocupam os cargos de analista, técnico e assessor, um cargo para cada. Sabe-se que: o analista é o mais novo dos três; Diego é mais velho que o técnico; Carla tem 35 anos; Elton não é o assessor. A soma das idades do assessor e do técnico é",
+  "options": [
+   "65",
+   "70",
+   "75",
+   "80"
+  ]
+ },
+ {
+  "id": "rlm-logq-19",
+  "text": "Todas as proposições a seguir são logicamente equivalentes a “Se chove, então a rua fica molhada”, EXCETO:",
+  "options": [
+   "Se a rua não fica molhada, então não chove.",
+   "Não chove ou a rua fica molhada.",
+   "Não é verdade que chove e a rua não fica molhada.",
+   "Se a rua fica molhada, então chove."
+  ]
+ },
+ {
+  "id": "rlm-logq-20",
+  "text": "Considere p: “2 + 3 = 5” (verdadeira), q: “4 é um número ímpar” (falsa) e r: “10 é divisível por 5” (verdadeira). Entre as proposições p ∧ q, p ∨ q, q → r, p ↔ q e ~q ∧ r, quantas são verdadeiras?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ]
+ },
+ {
+  "id": "rlm-logq-21",
+  "text": "Considere as proposições:\nI. “Se 7 é par, então 9 é par.”\nII. “Se 7 é ímpar, então 9 é par.”\nIII. “7 é par se, e somente se, 9 é par.”\nOs valores lógicos de I, II e III são, respectivamente,",
+  "options": [
+   "V, F e V.",
+   "F, F e V.",
+   "V, V e F.",
+   "F, V e F."
+  ]
+ },
+ {
+  "id": "rlm-logq-22",
+  "text": "Analise as afirmativas sobre tautologias, contradições e contingências.\nI. A negação de uma tautologia é uma contradição.\nII. A disjunção de uma proposição com a sua negação é uma tautologia.\nIII. Uma contingência tem ao menos uma linha verdadeira e ao menos uma linha falsa na tabela-verdade.\nIV. A conjunção de uma tautologia com uma contingência é sempre uma tautologia.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, III e IV, apenas."
+  ]
+ },
+ {
+  "id": "rlm-logq-23",
+  "text": "A tabela-verdade de uma proposição composta tem 64 linhas. Se for acrescentada à proposição mais uma proposição simples, distinta das anteriores, a nova tabela-verdade terá",
+  "options": [
+   "65 linhas.",
+   "96 linhas.",
+   "128 linhas.",
+   "4.096 linhas."
+  ]
+ },
+ {
+  "id": "rlm-logq-24",
+  "text": "Considere a proposição “O contrato é renovado se, e somente se, o servidor é aprovado”. Uma situação em que essa proposição é FALSA é:",
+  "options": [
+   "o contrato é renovado e o servidor é aprovado.",
+   "o contrato não é renovado e o servidor não é aprovado.",
+   "o contrato é renovado e o servidor não é aprovado.",
+   "o contrato é renovado ou o servidor é aprovado."
+  ]
+ },
+ {
+  "id": "rlm-logq-25",
+  "text": "Uma proposição logicamente equivalente a “Se Rui não treina, então Rui não compete” é:",
+  "options": [
+   "Se Rui compete, então Rui treina.",
+   "Se Rui treina, então Rui compete.",
+   "Rui não treina e Rui não compete.",
+   "Rui não treina ou Rui compete."
+  ]
+ },
+ {
+  "id": "rlm-logq-26",
+  "text": "Sabe-se que é falsa a proposição “Marta é auditora ou Nei é contador”. Então, é verdadeira a proposição:",
+  "options": [
+   "Marta é auditora se, e somente se, Nei não é contador.",
+   "Marta é auditora e Nei não é contador.",
+   "Marta não é auditora e Nei é contador.",
+   "Se Marta é auditora, então Nei é contador."
+  ]
+ },
+ {
+  "id": "rlm-logq-27",
+  "text": "Na tabela-verdade da proposição (p ∨ q) ∧ ~r, em que p, q e r são proposições simples, o número de linhas com valor lógico verdadeiro é",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ]
+ },
+ {
+  "id": "rlm-logq-28",
+  "text": "Na tabela-verdade da proposição p ∨ q ∨ r ∨ s, em que p, q, r e s são proposições simples distintas, o número de linhas em que a proposição é verdadeira é",
+  "options": [
+   "1",
+   "8",
+   "15",
+   "16"
+  ]
+ },
+ {
+  "id": "rlm-logq-29",
+  "text": "Três pastas, azul, verde e branca, contêm 10, 20 e 30 documentos, não necessariamente nessa ordem. Sabe-se que a pasta verde tem mais documentos que a azul, que a branca não tem 30 documentos e que a azul não tem 10 documentos. A soma dos documentos das pastas branca e verde é",
+  "options": [
+   "30",
+   "40",
+   "50",
+   "60"
+  ]
+ },
+ {
+  "id": "rlm-logq-30",
+  "text": "A proposição “Lia é estagiária ou Lia é efetiva” é logicamente equivalente a:",
+  "options": [
+   "Se Lia é estagiária, então Lia é efetiva.",
+   "Se Lia não é estagiária, então Lia é efetiva.",
+   "Lia não é estagiária e Lia é efetiva.",
+   "Se Lia é efetiva, então Lia não é estagiária."
+  ]
+ }
+]

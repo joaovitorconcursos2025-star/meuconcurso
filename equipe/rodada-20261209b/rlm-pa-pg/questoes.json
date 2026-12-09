@@ -1,0 +1,962 @@
+[
+ {
+  "id": "rlm-pa-pg-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Um setor da Câmara Municipal digitalizou 15 processos na primeira semana de um mutirão e, a partir da segunda semana, passou a digitalizar sempre 4 processos a mais do que na semana anterior. Ao final das 10 primeiras semanas, o total de processos digitalizados foi de",
+  "options": [
+   "51 processos.",
+   "279 processos.",
+   "330 processos.",
+   "350 processos."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. As quantidades semanais formam uma PA com a1 = 15 e r = 4. O 10º termo é a10 = 15 + 9·4 = 51, e a soma é S10 = 10·(15 + 51)/2 = 330. A erra porque 51 é só o que foi digitalizado na 10ª semana, não o total. B (279) é a soma de apenas 9 semanas: 9·(15 + 47)/2. D (350) usa a10 = 15 + 10·4 = 55 (n·r em vez de (n − 1)·r): 10·(15 + 55)/2. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: soma dos termos em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "10*(15+(15+9*4))/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Em uma progressão aritmética, o 5º termo é 23 e o 12º termo é 58. O 25º termo dessa progressão é",
+  "options": [
+   "118",
+   "123",
+   "125",
+   "128"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Entre o 5º e o 12º termo há 7 razões: 7r = 58 − 23 = 35, logo r = 5 (e a1 = 23 − 4·5 = 3). Do 12º ao 25º termo há 13 razões: a25 = 58 + 13·5 = 123. A (118) é o 24º termo (só 12 razões somadas). C (125) é 25·5, esquecendo o primeiro termo. D (128) é a1 + 25r = 3 + 125, usando n em vez de n − 1. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: termo geral a partir de dois termos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "58+(25-12)*((58-23)/(12-5))"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "O estoque de processos pendentes em um setor de protocolo vem caindo de forma que, a cada mês, ele é sempre a mesma fração do estoque do mês anterior. No 3º mês havia 1.600 processos pendentes e, no 6º mês, 200. Quantos processos pendentes havia no 1º mês?",
+  "options": [
+   "3.200 processos.",
+   "6.400 processos.",
+   "12.800 processos.",
+   "25.600 processos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Os estoques formam uma PG. Do 3º ao 6º mês há 3 multiplicações pela razão: q³ = 200/1.600 = 1/8, logo q = 1/2. Voltando do 3º ao 1º mês há 2 divisões por q: a1 = 1.600 ÷ (1/2)² = 1.600·4 = 6.400. A (3.200) é o estoque do 2º mês (voltou só uma vez). C (12.800) e D (25.600) voltam 3 e 4 meses, contando saltos a mais. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136756/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG: termo a partir de dois termos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136756/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1600/(1/2)**2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Em um laboratório da rede municipal, uma solução foi distribuída em 5 frascos, de modo que cada frasco, a partir do segundo, recebeu exatamente a metade do volume do frasco anterior. Se o 5º frasco recebeu 25 mL, o volume total distribuído nos 5 frascos foi de",
+  "options": [
+   "375 mL.",
+   "400 mL.",
+   "750 mL.",
+   "775 mL."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Lidos do último para o primeiro, os volumes são 25, 50, 100, 200 e 400 mL (PG de razão 2). A soma é 25·(2⁵ − 1)/(2 − 1) = 25·31 = 775 mL. A (375) soma só 4 frascos a partir do 5º (25 + 50 + 100 + 200), deixando de fora o 1º. B (400) é só o volume do 1º frasco. C (750) soma apenas os 4 primeiros frascos (400 + 200 + 100 + 50), esquecendo o 5º. Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG: soma finita em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "25*(2**5-1)/(2-1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Quantos termos tem a progressão aritmética (12, 19, 26, ..., 222)?",
+  "options": [
+   "28",
+   "29",
+   "30",
+   "31"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A razão é 7. Pelo termo geral, 222 = 12 + (n − 1)·7, então n − 1 = 210/7 = 30 e n = 31. C (30) esquece de somar 1 (conta as razões, não os termos). B (29) parte do 2º termo: (222 − 19)/7, e também esquece o +1. A (28) parte do 3º termo: (222 − 26)/7. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: número de termos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(222-12)/7+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "A soma de todos os múltiplos de 6 compreendidos entre 100 e 200 é igual a",
+  "options": [
+   "2.400",
+   "2.550",
+   "2.700",
+   "2.850"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O primeiro múltiplo de 6 depois de 100 é 102 e o último antes de 200 é 198. Eles formam uma PA de razão 6 com n = (198 − 102)/6 + 1 = 17 termos. A soma é 17·(102 + 198)/2 = 17·150 = 2.550. A (2.400) usa 16 termos (esqueceu o +1). C (2.700) e D (2.850) usam 18 e 19 termos, incluindo múltiplos fora do intervalo. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: soma de múltiplos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "((198-102)/6+1)*(102+198)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Um comunicado da Câmara foi enviado a 5 pessoas no primeiro dia. Em cada dia seguinte, o número de pessoas que receberam o comunicado pela primeira vez foi o triplo do número do dia anterior. Ao final do 5º dia, o total de pessoas que receberam o comunicado foi de",
+  "options": [
+   "125 pessoas.",
+   "200 pessoas.",
+   "405 pessoas.",
+   "605 pessoas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Os novos destinatários por dia formam uma PG: 5, 15, 45, 135, 405 (q = 3). O total é 5·(3⁵ − 1)/(3 − 1) = 5·242/2 = 605. A (125) trata a sequência como PA de razão 10 (5, 15, 25, 35, 45). B (200) soma só 4 dias. C (405) é apenas o número de novos destinatários no 5º dia. Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG: soma finita em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "5*(3**5-1)/(3-1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Em uma progressão aritmética, a soma do 3º com o 7º termo é 54, e o 2º termo é 9. O 10º termo dessa progressão é",
+  "options": [
+   "57",
+   "63",
+   "69",
+   "75"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. a3 + a7 = (a1 + 2r) + (a1 + 6r) = 2a1 + 8r = 54, logo a1 + 4r = 27. Como a2 = a1 + r = 9, subtraindo: 3r = 18, r = 6 e a1 = 3. Então a10 = 3 + 9·6 = 57. B (63) é a1 + 10r, que é o 11º termo. C (69) parte do 2º termo e soma 10 razões (9 + 60). D (75) é o 13º termo (3 + 12·6). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: sistema com termos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3+9*6"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Na progressão geométrica (2, 6, 18, ...), o número 4.374 ocupa a posição de",
+  "options": [
+   "5º termo.",
+   "6º termo.",
+   "7º termo.",
+   "8º termo."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A razão é 3 e an = 2·3^(n − 1). Como 4.374 ÷ 2 = 2.187 = 3⁷, temos n − 1 = 7, ou seja, n = 8 (8º termo). C (7º) toma o expoente 7 como posição, esquecendo que o 1º termo tem expoente 0. B (6º) divide 4.374 pelo 2º termo (4.374 ÷ 6 = 729 = 3⁶) e lê o expoente como posição. A (5º) divide pelo 3º termo (4.374 ÷ 18 = 243 = 3⁵) e faz a mesma leitura. Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG: posição de um termo",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "7+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Uma cultura de bactérias usada em um teste de laboratório dobra de tamanho a cada 3 horas. Se a contagem inicial era de 500 bactérias, após quantas horas a cultura atingirá 16.000 bactérias?",
+  "options": [
+   "15 horas.",
+   "16 horas.",
+   "18 horas.",
+   "96 horas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. As contagens a cada 3 horas formam uma PG de razão 2: 500·2^k = 16.000, logo 2^k = 32 = 2⁵ e k = 5 duplicações. O tempo é 5·3 = 15 horas. B (16) confunde o fator 32 com seu valor dividido por 2. C (18) conta 6 duplicações, tratando o valor inicial como se já fosse uma delas. D (96) multiplica o fator 32 por 3 horas. Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG: crescimento exponencial",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "5*3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Inserindo-se 6 meios aritméticos entre os números 3 e 45, forma-se uma progressão aritmética crescente. O quarto meio aritmético inserido é",
+  "options": [
+   "21",
+   "27",
+   "31",
+   "33"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Com 6 meios a PA tem 8 termos: 45 = 3 + 7r, logo r = 6. Os meios são a2 a a7; o 4º meio é a5 = 3 + 4·6 = 27. A (21) é a4, que é o 3º meio (tomou o 4º termo da PA pelo 4º meio). C (31) usa r = 42/6 = 7, dividindo pelo número de meios em vez do de intervalos: 3 + 4·7. D (33) é a6, o 5º meio. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: interpolação aritmética",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3+4*((45-3)/(6+1))"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Um servidor decidiu guardar dinheiro: R$ 15,00 no 1º mês e, a cada mês seguinte, o dobro do valor guardado no mês anterior. Ao final do 8º mês, o total guardado será de",
+  "options": [
+   "R$ 1.905,00.",
+   "R$ 1.920,00.",
+   "R$ 3.825,00.",
+   "R$ 3.840,00."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Os depósitos formam uma PG com a1 = 15 e q = 2. S8 = 15·(2⁸ − 1)/(2 − 1) = 15·255 = 3.825. A (1.905) soma só 7 meses (15·127). B (1.920) é só o depósito do 8º mês (15·2⁷). D (3.840) usa 15·2⁸, esquecendo o −1 da fórmula. Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG: soma finita em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "15*(2**8-1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Um reservatório municipal com 12.000 litros de água perde 350 litros ao final de cada dia, sem reposição. O volume de água no reservatório ao final do 15º dia será de",
+  "options": [
+   "6.750 litros.",
+   "7.100 litros.",
+   "7.450 litros.",
+   "7.800 litros."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Os volumes ao final de cada dia formam uma PA de razão −350 a partir de 12.000: após 15 dias, 12.000 − 15·350 = 12.000 − 5.250 = 6.750 litros. B (7.100) desconta só 14 dias (usa n − 1, como se o 1º dia não tivesse perda). C (7.450) e D (7.800) são os volumes ao final dos dias 13 e 12. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA decrescente em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12000-15*350"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Quantos números naturais múltiplos de 7 existem entre 50 e 500?",
+  "options": [
+   "64",
+   "65",
+   "71",
+   "72"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O menor múltiplo de 7 maior que 50 é 56, e o maior menor que 500 é 497. Na PA de razão 7: n = (497 − 56)/7 + 1 = 63 + 1 = 64. B (65) começa em 49, que é menor que 50: (497 − 49)/7 + 1. C (71) conta todos os múltiplos de 7 de 1 a 500, sem descontar os 7 que são menores que 50 (71 − 7 = 64). D (72) arredonda 500/7 ≈ 71,4 para cima. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: contagem de múltiplos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(497-56)/7+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "O 6º termo da progressão geométrica (-2, 6, -18, ...) é",
+  "options": [
+   "-1.458",
+   "-486",
+   "486",
+   "1.458"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A razão é 6/(−2) = −3. a6 = a1·q⁵ = (−2)·(−3)⁵ = (−2)·(−243) = 486. B (−486) erra o sinal: (−3)⁵ é negativo e, multiplicado por −2, dá positivo. A (−1.458) é o 7º termo, (−2)·(−3)⁶. D (1.458) usa o expoente 6 e ainda erra o sinal. Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG: termo geral com razão negativa",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-2*(-3)**5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Considere a progressão aritmética (-7, -3, 1, 5, ...) e as afirmativas a seguir.\nI. A razão da progressão é 4.\nII. O 10º termo é 29.\nIII. A soma dos 10 primeiros termos é 110.\nIV. O número 102 é um termo dessa progressão.\nQuantas dessas afirmativas são verdadeiras?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I é verdadeira: −3 − (−7) = 4. II é verdadeira: a10 = −7 + 9·4 = 29. III é verdadeira: S10 = 10·(−7 + 29)/2 = 110. IV é falsa: 102 = −7 + (n − 1)·4 exigiria n − 1 = 109/4, que não é inteiro (os termos são −7 mais múltiplos de 4: …, 97, 101, 105, …). São 3 verdadeiras. A e B deixam de reconhecer verdadeiras; D aceita a IV. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: termo geral e soma (afirmativas)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+1+0"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Três números estão em progressão aritmética. A soma deles é 21 e o produto é 231. O produto do menor pelo maior desses números é",
+  "options": [
+   "33",
+   "49",
+   "77",
+   "231"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Escrevendo os números como x − r, x, x + r: a soma 3x = 21 dá x = 7. O produto 7·(49 − r²) = 231 dá 49 − r² = 33, r = 4 (números 3, 7 e 11). O produto do menor pelo maior é 3·11 = 33 (= 231 ÷ 7). B (49) supõe r = 0 (7·7). C (77) é termo do meio × maior (7·11). D (231) é o produto dos três números, não só do menor pelo maior. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: três termos em PA",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "231/7"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Três números positivos estão em progressão geométrica crescente. O produto deles é 216 e a soma é 19. O maior desses números é",
+  "options": [
+   "4",
+   "6",
+   "9",
+   "12"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Escrevendo os números como x/q, x, xq: o produto é x³ = 216, logo x = 6. A soma 6/q + 6 + 6q = 19 leva a 6q² − 13q + 6 = 0, com q = 3/2 (crescente). Os números são 4, 6 e 9; o maior é 6·3/2 = 9. A (4) é o menor. B (6) é o termo do meio. D (12) supõe q = 2 sem verificar a soma (3 + 6 + 12 = 21 ≠ 19). Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG: três termos em PG",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6*(3/2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "O auditório da Câmara tem 15 filas de cadeiras. A primeira fila tem 20 cadeiras e cada fila seguinte tem 2 cadeiras a mais que a anterior. O número total de cadeiras do auditório é",
+  "options": [
+   "300",
+   "462",
+   "495",
+   "510"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. As filas formam uma PA com a1 = 20 e r = 2: a15 = 20 + 14·2 = 48. S15 = 15·(20 + 48)/2 = 15·34 = 510. A (300) ignora o aumento de cadeiras (15·20). B (462) soma só 14 filas: 14·(20 + 46)/2. C (495) usa 15 filas, mas toma como última a fila de 46 cadeiras (a14): 15·(20 + 46)/2. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: soma dos termos em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "15*(20+(20+14*2))/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Em uma progressão aritmética, a soma dos n primeiros termos é dada por Sn = n² + 2n, para todo n natural positivo. O 10º termo dessa progressão é",
+  "options": [
+   "19",
+   "21",
+   "99",
+   "120"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O 10º termo é a diferença entre a soma dos 10 primeiros e a dos 9 primeiros: a10 = S10 − S9 = 120 − 99 = 21. D (120) é S10 e C (99) é S9, somas e não termos. A (19) é o 9º termo (a9 = S9 − S8 = 99 − 80). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: termo a partir da soma",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(10**2+2*10)-(9**2+2*9)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Os números x, x + 3 e x + 9, nessa ordem, formam uma progressão geométrica. A razão dessa progressão é",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "6"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Na PG, o quadrado do termo do meio é o produto dos extremos: (x + 3)² = x·(x + 9). Daí x² + 6x + 9 = x² + 9x, 3x = 9 e x = 3. A PG é (3, 6, 12), com razão 6/3 = 2. B (3) é o valor de x, não a razão. C (4) é 12/3, a divisão entre os extremos (que vale q², não q). D (6) é o segundo termo. Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG: propriedade do termo médio",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(3+3)/3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Os números x + 1, 3x − 2 e 2x + 4, nessa ordem, formam uma progressão aritmética. A soma desses três números é",
+  "options": [
+   "3",
+   "7",
+   "10",
+   "21"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Na PA, o termo do meio é a média dos extremos: 2·(3x − 2) = (x + 1) + (2x + 4), logo 6x − 4 = 3x + 5 e x = 3. Os números são 4, 7 e 10, cuja soma é 21 (3 vezes o termo do meio). A (3) é o valor de x. B (7) é só o termo do meio. C (10) é o maior termo. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: propriedade do termo médio",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3*(3*3-2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Um paciente recebeu uma dose de 800 mg de um medicamento. A cada hora, o organismo elimina 25% da quantidade do medicamento presente no início daquela hora. Após 3 horas da aplicação, a quantidade do medicamento no organismo será de",
+  "options": [
+   "200 mg.",
+   "337,5 mg.",
+   "450 mg.",
+   "600 mg."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A cada hora restam 75% do que havia: as quantidades formam uma PG de razão 0,75. Após 3 horas: 800·0,75³ = 800·0,421875 = 337,5 mg. A (200) desconta 25% de 800 (200 mg) por hora, de forma linear: 800 − 3·200. C (450) é a quantidade após 2 horas. D (600) é a quantidade após 1 hora. Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG decrescente em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "800*0.75**3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "O valor da soma infinita 18 + 6 + 2 + 2/3 + ... é",
+  "options": [
+   "24",
+   "26",
+   "27",
+   "54"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. As parcelas formam uma PG de razão 1/3 (|q| < 1), cuja soma infinita é a1/(1 − q) = 18/(2/3) = 27. A (24) soma só os 2 primeiros termos e B (26) só os 3 primeiros: são somas parciais, menores que o limite. D (54) usa 1 − q = 1/3, como se a razão fosse 2/3. Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG: soma infinita",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "18/(1-1/3)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-25",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "A sequência (2, x, 18) é uma progressão geométrica crescente e a sequência (x, y, 30) é uma progressão aritmética. O valor de y é",
+  "options": [
+   "6",
+   "10",
+   "18",
+   "20"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Na PG crescente, x² = 2·18 = 36, logo x = 6. Na PA, y é a média dos extremos: y = (6 + 30)/2 = 18. A (6) é o valor de x. B (10) seria x se (2, x, 18) fosse PA. D (20) usa esse x = 10 errado na PA: (10 + 30)/2. Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA e PG: termo médio",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "((2*18)**0.5+30)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-26",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Uma comissão recebeu ofícios durante 9 dias seguidos, e as quantidades diárias formaram uma progressão aritmética. No total, foram recebidos 117 ofícios. A soma das quantidades recebidas no 2º e no 8º dia é",
+  "options": [
+   "13",
+   "26",
+   "39",
+   "52"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Na PA de 9 termos, a soma é 9·(a1 + a9)/2 = 117, logo a1 + a9 = 26. Termos equidistantes dos extremos têm a mesma soma: a2 + a8 = a1 + a9 = 26 (o termo central é a5 = 13). A (13) é só o termo central, não a soma de dois termos. C (39) e D (52) são 3 e 4 vezes o termo central. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: termos equidistantes",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*117/9"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-27",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Um servidor precisa ler um relatório de 330 páginas. No 1º dia leu 10 páginas e, a cada dia seguinte, leu 4 páginas a mais do que no dia anterior. Ele terminará a leitura exatamente ao final do",
+  "options": [
+   "8º dia.",
+   "9º dia.",
+   "10º dia.",
+   "11º dia."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. As páginas por dia formam uma PA com a1 = 10 e r = 4. Sn = n·(2·10 + (n − 1)·4)/2 = n·(8 + 2n) = 330, ou seja, n² + 4n − 165 = 0, cuja raiz positiva é n = 11. Conferindo: a11 = 50 e S11 = 11·(10 + 50)/2 = 330. A (8º): S8 = 192. B (9º): S9 = 234. C (10º): S10 = 280; nesses dias ainda faltariam páginas. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: número de termos pela soma",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(-4+(4**2+4*165)**0.5)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-28",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "O preço de um equipamento em promoção começou em R$ 980,00 no 1º mês e caiu R$ 35,00 a cada mês seguinte. Em que mês o preço chegou a R$ 525,00?",
+  "options": [
+   "11º mês.",
+   "12º mês.",
+   "13º mês.",
+   "14º mês."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Os preços formam uma PA com a1 = 980 e r = −35: 525 = 980 + (n − 1)·(−35), logo n − 1 = 455/35 = 13 e n = 14. C (13º) esquece de somar 1 (conta as quedas, não os meses). A (11º) corresponde a R$ 630,00 e B (12º) a R$ 595,00. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA decrescente: posição do termo",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(980-525)/35+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-29",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "A soma dos 15 primeiros termos da progressão aritmética de primeiro termo −20 e razão 3 é igual a",
+  "options": [
+   "15",
+   "22",
+   "30",
+   "165"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. a15 = −20 + 14·3 = 22. S15 = 15·(−20 + 22)/2 = 15·2/2 = 15. B (22) é o 15º termo, não a soma. C (30) esquece de dividir por 2: 15·(−20 + 22). D (165) esquece o primeiro termo na fórmula: 15·22/2. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PA: soma com termos negativos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "15*(-20+(-20+14*3))/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-pa-pg-30",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_385",
+  "tipo": "abcd",
+  "text": "Considere a progressão geométrica (1, 3, 9, 27, ...) e as afirmativas a seguir.\nI. O 6º termo é 243.\nII. A soma dos 5 primeiros termos é 243.\nIII. A razão é 1/3.\nIV. O número 729 é o 8º termo.\nQuantas dessas afirmativas são verdadeiras?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I é verdadeira: a razão é 3/1 = 3 e a6 = 3⁵ = 243. II é falsa: S5 = (3⁵ − 1)/(3 − 1) = 242/2 = 121 (243 é o 6º termo, não a soma). III é falsa: a razão é 3 (cada termo é o triplo do anterior); 1/3 é a razão invertida. IV é falsa: 729 = 3⁶ é o 7º termo (o 8º é 3⁷ = 2.187). Só 1 afirmativa é verdadeira. B, C e D aceitam como verdadeira pelo menos uma das falsas (II, III ou IV). Modelo: Prefeitura de Vermelho Novo/MG · Contador · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PG: termo geral e soma (afirmativas)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Contador",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136724/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-contador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+0+0"
+   }
+  ]
+ }
+]

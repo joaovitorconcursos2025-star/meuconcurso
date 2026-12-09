@@ -1,0 +1,292 @@
+[
+ {
+  "id": "rlm-logd-01",
+  "text": "Considere verdadeiras as premissas: “Se o edital é publicado, então as inscrições abrem”; “Se as inscrições abrem, então a comissão se reúne”; “O edital foi publicado”. Uma conclusão válida é:",
+  "options": [
+   "A comissão não se reúne.",
+   "As inscrições não abrem.",
+   "A comissão se reúne.",
+   "Nada se pode concluir sobre a comissão."
+  ]
+ },
+ {
+  "id": "rlm-logd-02",
+  "text": "Considere verdadeiras as premissas: “Rafael está de férias ou está de licença” e “Rafael não está de licença”. Conclui-se corretamente que",
+  "options": [
+   "Rafael está de férias.",
+   "Rafael não está de férias.",
+   "Rafael está de férias e de licença.",
+   "nada se pode concluir sobre as férias de Rafael."
+  ]
+ },
+ {
+  "id": "rlm-logd-03",
+  "text": "Considere o argumento: “Se o servidor é estável, então foi aprovado em concurso. Paulo foi aprovado em concurso. Logo, Paulo é estável.” Esse argumento é",
+  "options": [
+   "válido, por modus ponens.",
+   "válido, por modus tollens.",
+   "inválido, pois as premissas são contraditórias.",
+   "inválido, pois é possível ter premissas verdadeiras e conclusão falsa."
+  ]
+ },
+ {
+  "id": "rlm-logd-04",
+  "text": "Analise os argumentos a seguir, em que p e q são proposições simples.\nI. p → q; ~p. Logo, ~q.\nII. p → q; ~q. Logo, ~p.\nIII. p ∨ q; p. Logo, ~q.\nIV. Ou p, ou q (disjunção exclusiva); p. Logo, ~q.\nSão válidos apenas os argumentos",
+  "options": [
+   "I e II.",
+   "II e IV.",
+   "II, III e IV.",
+   "I, III e IV."
+  ]
+ },
+ {
+  "id": "rlm-logd-05",
+  "text": "A negação da proposição “Todo servidor da secretaria é concursado” é:",
+  "options": [
+   "Nenhum servidor da secretaria é concursado.",
+   "Todo servidor da secretaria não é concursado.",
+   "Algum servidor da secretaria é concursado.",
+   "Algum servidor da secretaria não é concursado."
+  ]
+ },
+ {
+  "id": "rlm-logd-06",
+  "text": "A negação da proposição “Algum vereador votou contra o projeto” é:",
+  "options": [
+   "Algum vereador não votou contra o projeto.",
+   "Todos os vereadores votaram contra o projeto.",
+   "Nenhum vereador votou a favor do projeto.",
+   "Nenhum vereador votou contra o projeto."
+  ]
+ },
+ {
+  "id": "rlm-logd-07",
+  "text": "Um setor tem 20 servidores. Sabe-se que é falsa a afirmação “Todo servidor do setor fala inglês”. O número mínimo de servidores do setor que não falam inglês é",
+  "options": [
+   "0",
+   "1",
+   "10",
+   "20"
+  ]
+ },
+ {
+  "id": "rlm-logd-08",
+  "text": "Considere verdadeiras as premissas “Todo auditor é contador” e “Todo contador é graduado”. Conclui-se corretamente que",
+  "options": [
+   "todo auditor é graduado.",
+   "todo graduado é auditor.",
+   "todo contador é auditor.",
+   "algum graduado não é contador."
+  ]
+ },
+ {
+  "id": "rlm-logd-09",
+  "text": "Considere verdadeiras as premissas “Todo fiscal é servidor” e “Algum fiscal é engenheiro”. Conclui-se necessariamente que",
+  "options": [
+   "todo engenheiro é fiscal.",
+   "todo servidor é fiscal.",
+   "algum servidor é engenheiro.",
+   "algum engenheiro não é servidor."
+  ]
+ },
+ {
+  "id": "rlm-logd-10",
+  "text": "Um processo foi retirado do arquivo por exatamente um dos servidores de matrícula 101, 102 e 103. Questionados, disseram: o servidor 101: “Foi o 102”; o servidor 102: “Foi o 103”; o servidor 103: “Não fui eu”. Sabendo que exatamente um deles mentiu, a matrícula de quem retirou o processo é",
+  "options": [
+   "101",
+   "102",
+   "103",
+   "impossível de determinar com esses dados"
+  ]
+ },
+ {
+  "id": "rlm-logd-11",
+  "text": "Considere verdadeiras as premissas: “Se Lia for promovida, então mudará de setor”; “Se Lia mudar de setor, então trabalhará à tarde”; “Lia não trabalha à tarde”. Conclui-se que",
+  "options": [
+   "Lia foi promovida e não mudou de setor.",
+   "Lia mudou de setor, mas não foi promovida.",
+   "Lia não mudou de setor, mas foi promovida.",
+   "Lia não mudou de setor e não foi promovida."
+  ]
+ },
+ {
+  "id": "rlm-logd-12",
+  "text": "Considere verdadeiras as premissas: “Davi trabalha no protocolo ou no arquivo”; “Se Davi trabalha no arquivo, então usa crachá azul”; “Davi não usa crachá azul”. Conclui-se que",
+  "options": [
+   "Davi trabalha no protocolo.",
+   "Davi trabalha no arquivo.",
+   "Davi trabalha no protocolo e no arquivo.",
+   "Davi não trabalha no protocolo."
+  ]
+ },
+ {
+  "id": "rlm-logd-13",
+  "text": "A negação da proposição “Todos os vereadores estavam presentes e a sessão foi aberta” é:",
+  "options": [
+   "Algum vereador não estava presente ou a sessão não foi aberta.",
+   "Nenhum vereador estava presente ou a sessão não foi aberta.",
+   "Algum vereador não estava presente e a sessão não foi aberta.",
+   "Todos os vereadores estavam ausentes e a sessão não foi aberta."
+  ]
+ },
+ {
+  "id": "rlm-logd-14",
+  "text": "A negação da proposição “Se todos os documentos foram entregues, então o pedido foi deferido” é:",
+  "options": [
+   "Algum documento não foi entregue e o pedido não foi deferido.",
+   "Se nem todos os documentos foram entregues, então o pedido não foi deferido.",
+   "Todos os documentos foram entregues e o pedido não foi deferido.",
+   "Nenhum documento foi entregue ou o pedido foi deferido."
+  ]
+ },
+ {
+  "id": "rlm-logd-15",
+  "text": "Em uma sala com 30 servidores, sabe-se que a afirmação “Algum servidor da sala é canhoto” é verdadeira e que a afirmação “Todo servidor da sala é canhoto” é falsa. Nessas condições, o número de servidores canhotos NÃO pode ser",
+  "options": [
+   "1",
+   "15",
+   "29",
+   "30"
+  ]
+ },
+ {
+  "id": "rlm-logd-16",
+  "text": "Em uma gaveta há 5 canetas azuis e 7 canetas pretas, todas iguais ao tato. Retirando canetas no escuro, sem reposição, o menor número de canetas que é preciso retirar para garantir que haja 2 da mesma cor é",
+  "options": [
+   "2",
+   "3",
+   "6",
+   "8"
+  ]
+ },
+ {
+  "id": "rlm-logd-17",
+  "text": "Uma caixa contém 6 pastas de cada uma de 4 cores diferentes. Retirando pastas ao acaso, o menor número de pastas que garante 3 pastas da mesma cor é",
+  "options": [
+   "5",
+   "8",
+   "9",
+   "13"
+  ]
+ },
+ {
+  "id": "rlm-logd-18",
+  "text": "Em um quadro estão escritas cinco afirmações, numeradas de 1 a 5. A afirmação de número k diz: “Exatamente k das afirmações deste quadro são falsas”. Sabendo que exatamente uma das cinco afirmações é verdadeira, o número dessa afirmação é",
+  "options": [
+   "1",
+   "3",
+   "4",
+   "5"
+  ]
+ },
+ {
+  "id": "rlm-logd-19",
+  "text": "Considere verdadeiras as premissas “Nenhum estagiário assina ofícios” e “Todo chefe assina ofícios”. Conclui-se corretamente que",
+  "options": [
+   "nenhum chefe é estagiário.",
+   "algum estagiário é chefe.",
+   "todo estagiário é chefe.",
+   "algum chefe é estagiário."
+  ]
+ },
+ {
+  "id": "rlm-logd-20",
+  "text": "Analise os argumentos.\nI. Se a sala está fechada, a chave está na portaria. A sala está fechada. Logo, a chave está na portaria.\nII. Se Ivo é diretor, Ivo assina o ponto. Ivo assina o ponto. Logo, Ivo é diretor.\nIII. Se chove, o voo atrasa. Se o voo atrasa, a reunião é remarcada. Logo, se chove, a reunião é remarcada.\nIV. O relatório está na mesa ou no armário. Não está na mesa. Logo, está no armário.\nV. Se Gil é juiz, Gil é bacharel. Gil não é juiz. Logo, Gil não é bacharel.\nO número de argumentos válidos é",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ]
+ },
+ {
+  "id": "rlm-logd-21",
+  "text": "Considere verdadeiras as premissas “O alvará é emitido se, e somente se, a taxa é paga” e “A taxa não foi paga”. Conclui-se que",
+  "options": [
+   "o alvará é emitido.",
+   "a taxa será paga após a emissão do alvará.",
+   "nada se pode concluir sobre o alvará.",
+   "o alvará não é emitido."
+  ]
+ },
+ {
+  "id": "rlm-logd-22",
+  "text": "Considere verdadeiras as premissas: “Se a obra é aprovada, então a verba é liberada”; “A verba não é liberada ou o prazo é prorrogado”; “O prazo não é prorrogado”. É INCORRETO concluir que",
+  "options": [
+   "o prazo não é prorrogado.",
+   "a obra é aprovada ou o prazo é prorrogado.",
+   "a verba não é liberada.",
+   "a obra não é aprovada."
+  ]
+ },
+ {
+  "id": "rlm-logd-23",
+  "text": "Considere verdadeira a proposição “Nenhum servidor do arquivo é fumante”. Então, é necessariamente FALSA a proposição:",
+  "options": [
+   "Algum servidor do arquivo é fumante.",
+   "Nenhum fumante é servidor do arquivo.",
+   "Algum fumante não é servidor do arquivo.",
+   "Algum servidor do arquivo não é fumante."
+  ]
+ },
+ {
+  "id": "rlm-logd-24",
+  "text": "Dois servidores, X e Y, são tais que cada um deles ou sempre diz a verdade ou sempre mente. X afirma: “Pelo menos um de nós dois mente”. O número de mentirosos entre X e Y é",
+  "options": [
+   "0 servidores.",
+   "1 servidor.",
+   "2 servidores.",
+   "impossível de determinar sem mais dados."
+  ]
+ },
+ {
+  "id": "rlm-logd-25",
+  "text": "Ana, Bia, Caio e Dani estão em uma fila única. Sabe-se que Ana está à frente de Bia, que Caio está imediatamente atrás de Bia e que Dani está entre Ana e Bia. Contando a partir da frente da fila, Bia ocupa a",
+  "options": [
+   "1ª posição.",
+   "2ª posição.",
+   "3ª posição.",
+   "4ª posição."
+  ]
+ },
+ {
+  "id": "rlm-logd-26",
+  "text": "Considere verdadeiras as premissas: “Se Marcos é aprovado, então Nina é contratada ou Otávio é contratado” e “Nina não é contratada e Otávio não é contratado”. Conclui-se que",
+  "options": [
+   "Marcos não é aprovado.",
+   "Marcos é aprovado.",
+   "Nina é contratada ou Marcos é aprovado.",
+   "nada se pode concluir sobre Marcos."
+  ]
+ },
+ {
+  "id": "rlm-logd-27",
+  "text": "Considere verdadeiras as premissas “Todo servidor do RH usa crachá verde” e “Teo não usa crachá verde”. Conclui-se corretamente que",
+  "options": [
+   "Teo é do RH.",
+   "todo servidor que usa crachá verde é do RH.",
+   "nada se pode concluir sobre Teo.",
+   "Teo não é do RH."
+  ]
+ },
+ {
+  "id": "rlm-logd-28",
+  "text": "A negação da proposição “Algum processo não foi arquivado” é:",
+  "options": [
+   "Nenhum processo foi arquivado.",
+   "Algum processo foi arquivado.",
+   "Todo processo foi arquivado.",
+   "Todo processo não foi arquivado."
+  ]
+ },
+ {
+  "id": "rlm-logd-29",
+  "text": "Três caixas, numeradas 1, 2 e 3, têm inscrições na tampa. Caixa 1: “O prêmio está nesta caixa”. Caixa 2: “O prêmio não está nesta caixa”. Caixa 3: “O prêmio não está na caixa 1”. O prêmio está em uma única caixa e exatamente uma das inscrições é verdadeira. O número da caixa que contém o prêmio é",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "impossível de determinar com esses dados"
+  ]
+ }
+]

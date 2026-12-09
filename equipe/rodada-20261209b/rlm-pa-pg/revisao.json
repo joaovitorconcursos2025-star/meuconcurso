@@ -1,0 +1,41 @@
+{
+ "aprovadas": [
+  "rlm-pa-pg-01",
+  "rlm-pa-pg-02",
+  "rlm-pa-pg-03",
+  "rlm-pa-pg-04",
+  "rlm-pa-pg-05",
+  "rlm-pa-pg-06",
+  "rlm-pa-pg-07",
+  "rlm-pa-pg-08",
+  "rlm-pa-pg-09",
+  "rlm-pa-pg-10",
+  "rlm-pa-pg-11",
+  "rlm-pa-pg-12",
+  "rlm-pa-pg-13",
+  "rlm-pa-pg-14",
+  "rlm-pa-pg-15",
+  "rlm-pa-pg-16",
+  "rlm-pa-pg-17",
+  "rlm-pa-pg-18",
+  "rlm-pa-pg-19",
+  "rlm-pa-pg-20",
+  "rlm-pa-pg-21",
+  "rlm-pa-pg-22",
+  "rlm-pa-pg-23",
+  "rlm-pa-pg-24",
+  "rlm-pa-pg-25",
+  "rlm-pa-pg-26",
+  "rlm-pa-pg-27",
+  "rlm-pa-pg-28",
+  "rlm-pa-pg-29",
+  "rlm-pa-pg-30"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rlm-pa-pg-09": "base '7+1' só reproduz o resultado; preferir conta que prove: 'log(4374/2,3)+1' ou '2*3**7' (=4374).",
+  "rlm-pa-pg-10": "base '5*3' não prova as 5 duplicações; preferir '3*log2(16000/500)' ou '500*2**5' (=16000). Justificativa de B (16) é artificial; pode reescrever (ex.: 'soma 1 h por engano').",
+  "rlm-pa-pg-16": "base '1+1+1+0' é só contagem; acrescentar contas: '-7+9*4' (=29), '10*(-7+29)/2' (=110), '(102+7)/4' (não inteiro).",
+  "rlm-pa-pg-30": "base '1+0+0+0' é só contagem; acrescentar '3**5' (=243), '(3**5-1)/2' (=121), '3**6' (=729, 7º termo)."
+ }
+}

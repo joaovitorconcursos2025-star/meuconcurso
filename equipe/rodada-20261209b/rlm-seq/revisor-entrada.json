@@ -1,0 +1,52 @@
+[
+ {
+  "id": "rlm-seq-01",
+  "text": "Observe a sequência numérica: 3, 7, 15, 31, … Mantida a lei de formação, o próximo termo é",
+  "options": [
+   "64",
+   "63",
+   "62",
+   "47"
+  ]
+ },
+ {
+  "id": "rlm-seq-02",
+  "text": "Num auditório, mesas quadradas são postas lado a lado, em uma única fileira, com cadeiras em volta: 1 mesa acomoda 4 cadeiras; 2 mesas juntas, 6 cadeiras; 3 mesas juntas, 8 cadeiras; e assim por diante. Para acomodar exatamente 50 cadeiras, o número de mesas necessárias é",
+  "options": [
+   "24",
+   "25",
+   "26",
+   "48"
+  ]
+ },
+ {
+  "id": "rlm-seq-03",
+  "text": "Observe a sequência: A1, C4, E9, G16, … Considere o alfabeto de 26 letras, incluindo K, W e Y. Mantido o padrão das letras e dos números, o próximo termo é",
+  "options": [
+   "H24",
+   "I23",
+   "I24",
+   "I25"
+  ]
+ },
+ {
+  "id": "rlm-seq-04",
+  "text": "Um aviso foi repassado assim: na rodada 1, uma servidora o enviou a 3 colegas; em cada rodada seguinte, cada pessoa que recebeu o aviso na rodada anterior o enviou a 3 colegas que ainda não o tinham recebido. Analise as afirmativas.\nI. Na rodada 2, 9 pessoas receberam o aviso.\nII. Na rodada 4, 81 pessoas receberam o aviso.\nIII. Ao final da rodada 3, 40 pessoas conheciam o aviso, contando a servidora que o iniciou.\nIV. Ao final da rodada 4, 120 pessoas conheciam o aviso, contando a servidora que o iniciou.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ]
+ },
+ {
+  "id": "rlm-seq-05",
+  "text": "Observe a sequência: 2, 5, 10, 13, 26, 29, … Mantida a lei de formação, o próximo termo é",
+  "options": [
+   "32",
+   "52",
+   "58",
+   "61"
+  ]
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "aprovadas": [
+  "rlm-geom-01",
+  "rlm-geom-02",
+  "rlm-geom-03",
+  "rlm-geom-04",
+  "rlm-geom-05",
+  "rlm-geom-06",
+  "rlm-geom-07",
+  "rlm-geom-08",
+  "rlm-geom-09",
+  "rlm-geom-10",
+  "rlm-geom-11",
+  "rlm-geom-12",
+  "rlm-geom-13",
+  "rlm-geom-14",
+  "rlm-geom-15",
+  "rlm-geom-16",
+  "rlm-geom-17",
+  "rlm-geom-18",
+  "rlm-geom-19",
+  "rlm-geom-20",
+  "rlm-geom-21",
+  "rlm-geom-22",
+  "rlm-geom-23",
+  "rlm-geom-24",
+  "rlm-geom-25",
+  "rlm-geom-26",
+  "rlm-geom-27",
+  "rlm-geom-28",
+  "rlm-geom-29",
+  "rlm-geom-30"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rlm-geom-16": "Explicação do distrator C (144) é forçada ('fórmula da esfera em relação ao cilindro'); melhor: 'usa 2/3 do cilindro em vez de 1/3'.",
+  "rlm-geom-21": "base '1+1+0+1' só soma; poderia trazer as contas 5**2, 2*3*5, 3*5, 5**3.",
+  "rlm-geom-22": "base '9-5' prova só o limite inferior; acrescentar '9+5'."
+ }
+}

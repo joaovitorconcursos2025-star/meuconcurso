@@ -1,0 +1,11 @@
+{
+ "aprovadas": [
+  "rlm-r3-01",
+  "rlm-r3-02",
+  "rlm-r3-03",
+  "rlm-r3-04",
+  "rlm-r3-05"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {}
+}

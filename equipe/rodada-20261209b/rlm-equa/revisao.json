@@ -1,0 +1,42 @@
+{
+ "aprovadas": [
+  "rlm-equa-02",
+  "rlm-equa-03",
+  "rlm-equa-04",
+  "rlm-equa-05",
+  "rlm-equa-06",
+  "rlm-equa-07",
+  "rlm-equa-08",
+  "rlm-equa-09",
+  "rlm-equa-10",
+  "rlm-equa-11",
+  "rlm-equa-12",
+  "rlm-equa-13",
+  "rlm-equa-14",
+  "rlm-equa-15",
+  "rlm-equa-16",
+  "rlm-equa-17",
+  "rlm-equa-18",
+  "rlm-equa-19",
+  "rlm-equa-20",
+  "rlm-equa-21",
+  "rlm-equa-22",
+  "rlm-equa-23",
+  "rlm-equa-24",
+  "rlm-equa-25",
+  "rlm-equa-26",
+  "rlm-equa-27",
+  "rlm-equa-28",
+  "rlm-equa-29",
+  "rlm-equa-30"
+ ],
+ "vetadas": {
+  "rlm-equa-01": "Explanation afirma algo falso: D (12 km) 'subtrai a bandeirada duas vezes', mas (42,5 − 10)/2,5 = 13 km, não 12. Trocar a justificativa de D (ou o valor do distrator para 13 km com essa justificativa)."
+ },
+ "ajustes_sugeridos": {
+  "rlm-equa-04": "Justificativa de C (12) é artificial ('7x/12=14 como x/12=1'); reescrever, p.ex. 'soma 3+4 e ignora...' ou trocar o distrator.",
+  "rlm-equa-22": "base '6+1' não prova nada; usar '7**2-8*7+12' (=5>0).",
+  "rlm-equa-20": "base '1+1+0+1' só soma; trazer '6**2-4*5'.",
+  "modelo Cotia 123195": "Caderno Consulplan real (citado em rlm-razoes-especiais.md e rlm-regra-de-tres.md), mas com 5 alternativas (A–E); serve como modelo de enunciado, não de formato."
+ }
+}

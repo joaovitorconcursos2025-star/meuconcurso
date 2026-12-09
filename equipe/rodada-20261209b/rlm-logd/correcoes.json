@@ -1,0 +1,34 @@
+[
+ {
+  "id": "rlm-logd-25",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_379",
+  "tipo": "abcd",
+  "text": "Ana, Bia, Caio e Dani estão em uma fila única. Sabe-se que Ana está à frente de Bia, que Caio está imediatamente atrás de Bia e que Dani está entre Ana e Bia. Contando a partir da frente da fila, Bia ocupa a",
+  "options": [
+   "1ª posição.",
+   "2ª posição.",
+   "3ª posição.",
+   "4ª posição."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Dani está entre Ana e Bia, com Ana à frente: Ana, Dani, Bia. Caio vem logo atrás de Bia. A única ordem possível para os quatro é Ana (1ª), Dani (2ª), Bia (3ª) e Caio (4ª). A e B ignoram que Ana e Dani estão à frente de Bia; D ignora que Caio está atrás dela. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Ordenação lógica",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2+1"
+   }
+  ]
+ }
+]

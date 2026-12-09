@@ -1,0 +1,302 @@
+[
+ {
+  "id": "rlm-matr-01",
+  "text": "Considere a matriz quadrada A = (aᵢⱼ) de ordem 3, definida por aᵢⱼ = 2i − j. A soma dos elementos da diagonal principal de A é",
+  "options": [
+   "3",
+   "6",
+   "12",
+   "18"
+  ]
+ },
+ {
+  "id": "rlm-matr-02",
+  "text": "Uma matriz B = (bᵢⱼ), do tipo 2 × 3, é definida por bᵢⱼ = i² + 3j. O elemento b₂₃ vale",
+  "options": [
+   "7",
+   "10",
+   "13",
+   "15"
+  ]
+ },
+ {
+  "id": "rlm-matr-03",
+  "text": "Considere a matriz A = [[1, 4, −2], [3, 0, 5]] (matriz escrita por linhas: cada par de colchetes internos é uma linha). Na transposta Aᵗ, o elemento que está na 3ª linha e na 2ª coluna é",
+  "options": [
+   "-2",
+   "0",
+   "3",
+   "5"
+  ]
+ },
+ {
+  "id": "rlm-matr-04",
+  "text": "Na Câmara, a matriz A = [[12, 8], [15, 10]] registra os atendimentos de janeiro (linhas: protocolo e ouvidoria; colunas: manhã e tarde), e a matriz B = [[9, 11], [14, 6]] registra os de fevereiro, na mesma disposição. Considere a matriz C = 2A − B. A soma de todos os elementos de C é",
+  "options": [
+   "5",
+   "50",
+   "90",
+   "130"
+  ]
+ },
+ {
+  "id": "rlm-matr-05",
+  "text": "Dadas as matrizes A = [[2, 1], [0, 3]] e B = [[1, 4], [2, 5]], escritas por linhas, a soma de todos os elementos do produto A·B é",
+  "options": [
+   "21",
+   "36",
+   "38",
+   "72"
+  ]
+ },
+ {
+  "id": "rlm-matr-06",
+  "text": "A matriz A tem 4 linhas e m colunas, e a matriz B tem 3 linhas e n colunas. Sabe-se que o produto A·B existe e que a matriz A·B tem 20 elementos. O valor de m + n é",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "12"
+  ]
+ },
+ {
+  "id": "rlm-matr-07",
+  "text": "O determinante da matriz M = [[5, −3], [2, 4]], escrita por linhas, é",
+  "options": [
+   "-26",
+   "9",
+   "14",
+   "26"
+  ]
+ },
+ {
+  "id": "rlm-matr-08",
+  "text": "Pela regra de Sarrus, o determinante da matriz N = [[1, 2, 0], [3, 1, 2], [0, 1, 4]], escrita por linhas, é",
+  "options": [
+   "-22",
+   "4",
+   "22",
+   "30"
+  ]
+ },
+ {
+  "id": "rlm-matr-09",
+  "text": "Considere a matriz P = [[x, 2], [3, x + 1]], escrita por linhas, em que x é um número real. Se det P = 14, o valor positivo de x é",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "20"
+  ]
+ },
+ {
+  "id": "rlm-matr-10",
+  "text": "A é uma matriz quadrada de ordem 3 com det A = 5. O determinante da matriz 2A é",
+  "options": [
+   "10",
+   "20",
+   "40",
+   "80"
+  ]
+ },
+ {
+  "id": "rlm-matr-11",
+  "text": "A e B são matrizes quadradas de ordem 2, com det A = 3 e det B = −4. O determinante da matriz A·Bᵗ (produto de A pela transposta de B) é",
+  "options": [
+   "-12",
+   "-1",
+   "7",
+   "12"
+  ]
+ },
+ {
+  "id": "rlm-matr-12",
+  "text": "A matriz A = [[3, 5], [1, 2]], escrita por linhas, é invertível. Na inversa A⁻¹, o elemento da 1ª linha e 2ª coluna é",
+  "options": [
+   "5",
+   "2",
+   "-1",
+   "-5"
+  ]
+ },
+ {
+  "id": "rlm-matr-13",
+  "text": "A matriz Q = [[k, 6], [2, 3]], escrita por linhas, NÃO admite inversa. O valor de k é",
+  "options": [
+   "-4",
+   "3",
+   "4",
+   "9"
+  ]
+ },
+ {
+  "id": "rlm-matr-14",
+  "text": "As matrizes [[2a, b + 1], [a − b, 5]] e [[8, 6], [c, 5]], escritas por linhas, são iguais. O valor de c é",
+  "options": [
+   "-2",
+   "-1",
+   "1",
+   "3"
+  ]
+ },
+ {
+  "id": "rlm-matr-15",
+  "text": "A matriz S = [[1, x, 5], [4, 2, y + 1], [z, 7, 3]], escrita por linhas, é simétrica, isto é, S = Sᵗ. O valor de x + y + z é",
+  "options": [
+   "10",
+   "15",
+   "16",
+   "17"
+  ]
+ },
+ {
+  "id": "rlm-matr-16",
+  "text": "Dois setores de uma Câmara pediram material: o Protocolo, 10 resmas e 20 caixas de canetas; a Ouvidoria, 5 resmas e 30 caixas. Os pedidos formam a matriz Q = [[10, 20], [5, 30]] (linhas: setores; colunas: itens), e os preços formam a matriz coluna P = [[25], [12]] (R$ 25,00 a resma e R$ 12,00 a caixa). No produto Q·P, o elemento da 2ª linha, que corresponde ao gasto da Ouvidoria, vale",
+  "options": [
+   "R$ 485,00",
+   "R$ 490,00",
+   "R$ 810,00",
+   "R$ 975,00"
+  ]
+ },
+ {
+  "id": "rlm-matr-17",
+  "text": "Um setor comprou 30 itens, entre pastas, a R$ 4,00 cada, e grampeadores, a R$ 15,00 cada, gastando R$ 252,00. O número de grampeadores comprados foi",
+  "options": [
+   "12",
+   "15",
+   "18",
+   "21"
+  ]
+ },
+ {
+  "id": "rlm-matr-18",
+  "text": "Três servidores, A, B e C, analisaram processos em um mutirão. A e B, juntos, analisaram 50 processos; B e C, juntos, 70; A e C, juntos, 60. O número de processos analisados por C foi",
+  "options": [
+   "20",
+   "30",
+   "35",
+   "40"
+  ]
+ },
+ {
+  "id": "rlm-matr-19",
+  "text": "Considere o sistema linear formado pelas equações x + 2y = 5 e 2x + 4y = k, nas incógnitas x e y. O sistema é possível e indeterminado (tem infinitas soluções) quando k vale",
+  "options": [
+   "2,5",
+   "5",
+   "10",
+   "20"
+  ]
+ },
+ {
+  "id": "rlm-matr-20",
+  "text": "O sistema linear formado pelas equações 3x − y = 2 e 6x + ay = 7, nas incógnitas x e y, é impossível (não tem solução) quando a vale",
+  "options": [
+   "3,5",
+   "2",
+   "-1/2",
+   "-2"
+  ]
+ },
+ {
+  "id": "rlm-matr-21",
+  "text": "Na resolução do sistema 2x + 3y = 12 e x − y = 1 pela regra de Cramer, o determinante Dx, obtido trocando-se a coluna dos coeficientes de x pela coluna dos termos independentes, vale",
+  "options": [
+   "-15",
+   "-5",
+   "3",
+   "15"
+  ]
+ },
+ {
+  "id": "rlm-matr-22",
+  "text": "Considere o sistema homogêneo formado pelas equações mx + 2y = 0 e 3x + 6y = 0, nas incógnitas x e y, com m real. Analise as afirmativas.\nI. O par (0, 0) é solução do sistema para qualquer valor de m.\nII. Para m = 1, o sistema tem infinitas soluções.\nIII. Para m = 2, o sistema é impossível.\nIV. Para m = 3, a única solução é (0, 0).\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ]
+ },
+ {
+  "id": "rlm-matr-23",
+  "text": "Analise as afirmativas sobre matrizes.\nI. Toda matriz identidade é quadrada.\nII. A soma de uma matriz 2 × 3 com uma matriz 3 × 2 é uma matriz 2 × 2.\nIII. Existem matrizes A e B para as quais A·B ≠ B·A.\nIV. Multiplicando-se todos os elementos de uma matriz 2 × 2 por um número k, seu determinante fica multiplicado por k.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ]
+ },
+ {
+  "id": "rlm-matr-24",
+  "text": "Seja A uma matriz quadrada de ordem 2 com det A = 6. Assinale a afirmativa INCORRETA.",
+  "options": [
+   "6 é o determinante da transposta de A.",
+   "-6 é o determinante da matriz obtida trocando-se de posição as duas linhas de A.",
+   "18 é o determinante da matriz obtida multiplicando-se por três apenas a primeira linha de A.",
+   "12 é o determinante da matriz obtida multiplicando-se por dois todos os elementos de A."
+  ]
+ },
+ {
+  "id": "rlm-matr-25",
+  "text": "Dada a matriz A = [[2, −1], [0, 3]], escrita por linhas, o elemento da 1ª linha e 2ª coluna de A² = A·A é",
+  "options": [
+   "-5",
+   "-2",
+   "1",
+   "5"
+  ]
+ },
+ {
+  "id": "rlm-matr-26",
+  "text": "Numa copiadora, 2 cópias coloridas e 3 em preto e branco custam R$ 9,00; 1 cópia colorida e 5 em preto e branco custam R$ 8,00. Mantidos esses preços, 4 cópias coloridas e 10 em preto e branco custam",
+  "options": [
+   "R$ 17,00",
+   "R$ 22,00",
+   "R$ 26,00",
+   "R$ 34,00"
+  ]
+ },
+ {
+  "id": "rlm-matr-27",
+  "text": "Em uma votação no plenário de uma Câmara com 21 vereadores presentes, cada vereador votou \"sim\", votou \"não\" ou se absteve. Houve 2 abstenções, e o número de votos \"sim\" superou o de votos \"não\" em 5. O número de votos \"sim\" foi",
+  "options": [
+   "7",
+   "8",
+   "12",
+   "13"
+  ]
+ },
+ {
+  "id": "rlm-matr-28",
+  "text": "A matriz A = (aᵢⱼ), quadrada de ordem 4, é definida por aᵢⱼ = 1, se i ≤ j, e aᵢⱼ = 0, se i > j. A soma de todos os elementos de A é",
+  "options": [
+   "4",
+   "6",
+   "10",
+   "16"
+  ]
+ },
+ {
+  "id": "rlm-matr-29",
+  "text": "O determinante da matriz T = [[2, 7, −1], [0, 3, 5], [0, 0, 4]], escrita por linhas, é",
+  "options": [
+   "-24",
+   "0",
+   "9",
+   "24"
+  ]
+ },
+ {
+  "id": "rlm-matr-30",
+  "text": "O determinante da matriz R = [[1, 2, 3], [2, 4, 6], [5, −1, 7]], escrita por linhas, é",
+  "options": [
+   "0",
+   "28",
+   "82",
+   "164"
+  ]
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "aprovadas": [
+  "rlm-razoes-01",
+  "rlm-razoes-02",
+  "rlm-razoes-03",
+  "rlm-razoes-04",
+  "rlm-razoes-05"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {}
+}

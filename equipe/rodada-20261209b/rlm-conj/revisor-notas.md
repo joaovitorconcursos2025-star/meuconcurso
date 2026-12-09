@@ -1,0 +1,40 @@
+# Revisor · rlm-conj · Fase 1 (às cegas)
+- 01: B (15). 68 = 45+38−x. Única.
+- 02: B (22). União = 52+48+40−20−16−14+8 = 98. Única.
+- 03: D (5). 0, {0}, ∅, {∅}, {0,∅} são todos distintos. Única; notação clara.
+- 04: D (18). 25−7. Única.
+- 05: B (2). I V, II F, III V, IV F (2∉A). Única; ⊂ próprio ou não, IV é falsa.
+- 06: B (16). 2^4. Única.
+- 07: B (7). 2^7=128. Única.
+- 08: A (2). A={2,3}; m+1=3. Única.
+- 09: D (8). 10 múltiplos de 3 − 2 de 15. Única.
+- 10: D (33). 25+16−8. Única.
+- 11: A (40). 120−(60+40−20). Única.
+- 12: C (12). 8 primos até 20. Única.
+- 13: A (7). Pares 2..14; incluir 0 em ℕ não muda (0<2). Única.
+- 14: C (5). Ambas = 4; só Finanças = 9−4. Única.
+- 15: A (15). 30+25−40. Única.
+- 16: D (20). B ⊇ A no caso mínimo. Única.
+- 17: C (3). ∅∈A V; ∅⊂A V; {1}∈A F; {{∅}}⊂A V. Com ⊂ próprio ou amplo, mesmo resultado. Única.
+- 18: A (10). C(5,2). Única.
+- 19: D (23). 15+8. Única.
+- 20: C (50). 30+20. Única.
+- 21: C (30%). 90=70+50−x. Única.
+- 22: B (80). 75%=95%−x → 20% de 400. Única.
+- 23: A (19). 8+6+5. Única.
+- 24: B (4). {1,5,7,11}. Única.
+- 25: C (23). {1,2,9,11}. Única.
+- 26: A (13). 8+5, disjuntos. Única.
+- 27: C (3). I, II, IV V; III F. Única.
+- 28: D (120). 90+30 (total 200 é dado sobrando, sem conflito). Única.
+- 29: A (8). A−B={1,3,5}. Única.
+- 30: D (4). Todas V. Única.
+
+# Fase 2 (conferência)
+- Gabarito às cegas = gabarito da questão em 30/30. Nenhuma com duas corretas ou nenhuma; notação (∈, ⊂, ∅, {∅}) sem dupla leitura: 05 e 17 dão o mesmo resultado com ⊂ próprio ou amplo; 13 não depende de 0 ∈ ℕ.
+- Distratores conferidos um a um (contas das explanations batem: 02 → 30/38/14; 12 → 11/13; 24 → 2/6/8; 25 → 13/15/38; 29 → 128 = 2^7 de A ∪ B).
+- Conferidor: "30 questões · reprovadas 0 · gabarito A-D [8, 7, 7, 8]".
+- Item do edital (pertinência, inclusão, igualdade, união, interseção, diferença): todas cabem (06, 07, 18, 29 via inclusão/subconjuntos).
+- modelo.url: Câmara de Itumbiara/GO 2025 (144657) e Vermelho Novo/MG 2025 TDEEs (136781, Q11–15 com conjuntos), ambos listados em equipe/banca/rlm-*.md. Nenhum "gabarito oficial".
+- Bases: 07 e 16 só repetem o resultado; 03/05/17/27/30 são contagens. Ajuste sugerido, sem veto. 13: texto do distrator D confuso (nit).
+- Resultado: 30 aprovadas, 0 vetadas.

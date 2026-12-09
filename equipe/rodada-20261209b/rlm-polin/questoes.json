@@ -1,0 +1,994 @@
+[
+ {
+  "id": "rlm-polin-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O valor numérico do polinômio P(x) = 2x³ - x² + 3x - 5 para x = 2 é",
+  "options": [
+   "13",
+   "17",
+   "21",
+   "61"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. P(2) = 2·8 - 4 + 6 - 5 = 16 - 4 + 6 - 5 = 13. B (17) erra: esqueceu o termo -x²: 16 + 6 - 5. C (21) erra: trocou o sinal de -x², somando 4 em vez de subtrair. D (61) erra: calculou 2x³ como (2x)³ = 64. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Valor numérico",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*2**3-2**2+3*2-5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O polinômio P(x) = (m² - 9)x⁴ + (m + 3)x³ + 2x - 1 tem grau 3. O valor de m é",
+  "options": [
+   "-3",
+   "0",
+   "1",
+   "3"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Grau 3 exige m² - 9 = 0 (m = 3 ou m = -3) e m + 3 ≠ 0 (m ≠ -3). Logo m = 3. A (-3) erra: zera o x⁴, mas também zera o x³, e o grau cairia para 1. B (0) erra: deixa m² - 9 = -9 ≠ 0, e o grau seria 4. C (1) erra: deixa m² - 9 = -8 ≠ 0, e o grau seria 4. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Grau do polinômio",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "9**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "Os polinômios A(x) = (a + 1)x² + (b - 2)x + c e B(x) = 4x² + 5x - 3 são idênticos. O valor de a + b + c é",
+  "options": [
+   "7",
+   "9",
+   "10",
+   "13"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Coeficientes iguais: a + 1 = 4 → a = 3; b - 2 = 5 → b = 7; c = -3. Soma: 3 + 7 - 3 = 7. B (9) erra: fez a = 4 + 1 = 5, somando em vez de subtrair. C (10) erra: somou só a + b e esqueceu c. D (13) erra: tomou c = 3, com o sinal trocado. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Identidade de polinômios",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(4-1)+(5+2)+(-3)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "Ao desenvolver P(x) = (2x - 1)⁵, obtém-se um polinômio de grau 5. A soma dos coeficientes desse polinômio é",
+  "options": [
+   "-1",
+   "1",
+   "31",
+   "32"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A soma dos coeficientes é P(1) = (2·1 - 1)⁵ = 1⁵ = 1. A (-1) erra: é o termo independente, P(0) = (-1)⁵. C (31) erra: fez 2⁵ - 1. D (32) erra: elevou só o 2 à quinta. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Soma dos coeficientes",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(2*1-1)**5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O termo independente do polinômio P(x) = (x + 2)(x - 3)(2x + 1) é",
+  "options": [
+   "-12",
+   "-6",
+   "0",
+   "6"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O termo independente é P(0) = 2·(-3)·1 = -6. A (-12) erra: multiplicou também o coeficiente 2 de 2x. C (0) erra: somou os termos constantes 2 - 3 + 1. D (6) erra: ignorou o sinal de -3. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Termo independente",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(0+2)*(0-3)*(2*0+1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O resto da divisão de P(x) = x⁴ - 3x² + 2x + 5 por (x + 1) é",
+  "options": [
+   "1",
+   "5",
+   "7",
+   "11"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pelo teorema do resto, o resto da divisão por (x + 1) é P(-1) = 1 - 3 - 2 + 5 = 1. B (5) erra: calculou P(1), que seria o resto da divisão por (x - 1). C (7) erra: trocou o sinal de -3x². D (11) erra: trocou os sinais de -3x² e de 2x. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Teorema do resto",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(-1)**4-3*(-1)**2+2*(-1)+5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O polinômio P(x) = x³ + kx² - 4x + 12 é divisível por (x - 2). O valor de k é",
+  "options": [
+   "-12",
+   "-5",
+   "-3",
+   "3"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Divisível por (x - 2) ⇔ P(2) = 0: 8 + 4k - 8 + 12 = 0 → 4k = -12 → k = -3. A (-12) erra: parou em 4k = -12, sem dividir por 4. B (-5) erra: esqueceu o termo -4x. D (3) erra: errou o sinal no fim. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Divisibilidade",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-(8-8+12)/4"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "Na divisão de P(x) = 2x³ - 3x² + x - 4 por (x - 2), pelo dispositivo de Briot-Ruffini, a soma dos coeficientes do quociente é",
+  "options": [
+   "-4",
+   "1",
+   "2",
+   "6"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Coeficientes 2, -3, 1, -4 e raiz 2: 2; 2·2 - 3 = 1; 1·2 + 1 = 3; 3·2 - 4 = 2 (resto). Quociente 2x² + x + 3, soma 2 + 1 + 3 = 6. A (-4) erra: somou os coeficientes do dividendo P(x). B (1) erra: é só o coeficiente de x no quociente 2x² + x + 3. C (2) erra: é o resto da divisão. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Briot-Ruffini (quociente)",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2+(2*2-3)+((2*2-3)*2+1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "A soma das raízes da equação 2x³ - 10x² + 4x + 6 = 0 é",
+  "options": [
+   "-5",
+   "-3",
+   "2",
+   "5"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Por Girard, x1 + x2 + x3 = -b/a = -(-10)/2 = 5. A (-5) erra: usou b/a em vez de -b/a. B (-3) erra: é o produto das raízes (-d/a), não a soma. C (2) erra: é a soma dos produtos das raízes duas a duas (c/a). Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Relações de Girard (soma)",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-(-10)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O produto das raízes da equação 3x³ - 4x² + 5x - 12 = 0 é",
+  "options": [
+   "-4",
+   "4/3",
+   "4",
+   "12"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Para grau 3, x1·x2·x3 = -d/a = -(-12)/3 = 4. A (-4) erra: usou d/a, sem o sinal de menos da fórmula de grau 3. B (4/3) erra: é a soma das raízes (-b/a). D (12) erra: não dividiu pelo coeficiente líder 3. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Relações de Girard (produto)",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-(-12)/3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "Considere P(x) = x³ - x² - 4x + 4. Analise as afirmativas.\nI. O número 1 é raiz de P(x).\nII. A soma das raízes de P(x) é -1.\nIII. P(0) = 4.\nIV. P(x) é divisível por (x + 2).\nO número de afirmativas verdadeiras é",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. P(x) = x²(x - 1) - 4(x - 1) = (x - 1)(x - 2)(x + 2). I: verdadeira. II: falsa, a soma é 1 + 2 - 2 = 1. III: verdadeira. IV: verdadeira, P(-2) = 0. São 3 verdadeiras. A (0) erra: julga todas falsas; I se confere direto: 1 - 1 - 4 + 4 = 0. B (1) erra: reconhece só a I. C (2) erra: deixa de ver III ou IV (P(-2) = -8 - 4 + 8 + 4 = 0). Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Raízes e fatoração (assertivas)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+1+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "Sabe-se que 1 é raiz de x³ - 2x² - 5x + 6 = 0. A soma dos quadrados das três raízes dessa equação é",
+  "options": [
+   "-6",
+   "2",
+   "9",
+   "14"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Dividindo por (x - 1): x² - x - 6 = 0, raízes 3 e -2. Soma dos quadrados: 1 + 9 + 4 = 14 (ou S² - 2·S2 = 4 - 2·(-5) = 14). A (-6) erra: errou o sinal: fez S² + 2·(-5). B (2) erra: é a soma das raízes, não dos quadrados. C (9) erra: esqueceu o fator 2: fez S² - (-5). Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Raízes (soma dos quadrados)",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1**2+3**2+(-2)**2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O grau do polinômio P(x) = (x² + 1)³·(x - 4)² é",
+  "options": [
+   "5",
+   "6",
+   "8",
+   "12"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. (x² + 1)³ tem grau 2·3 = 6 e (x - 4)² tem grau 2. No produto, os graus se somam: 6 + 2 = 8. A (5) erra: somou só os expoentes externos 3 + 2. B (6) erra: considerou só o fator (x² + 1)³. D (12) erra: multiplicou 2·3·2. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Grau do produto",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*3+1*2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "P(x) é um polinômio de grau 4 e Q(x) é um polinômio de grau 3. O grau do polinômio P(x)²·Q(x) é",
+  "options": [
+   "7",
+   "11",
+   "12",
+   "24"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Grau de P² = 2·4 = 8; no produto por Q, somam-se os graus: 8 + 3 = 11. A (7) erra: esqueceu o quadrado de P: 4 + 3. C (12) erra: multiplicou os graus 4·3. D (24) erra: multiplicou 4·2·3. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Grau de operações",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*4+3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "No desenvolvimento de (x + 2)(x² - 3x + 5), o coeficiente de x é",
+  "options": [
+   "-6",
+   "-1",
+   "5",
+   "11"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Os termos em x vêm de x·5 = 5x e 2·(-3x) = -6x: 5x - 6x = -x, coeficiente -1. (Produto: x³ - x² - x + 10.) A (-6) erra: considerou só o produto 2·(-3x). C (5) erra: considerou só o produto x·5. D (11) erra: somou 5 + 6, ignorando o sinal de -6x. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Coeficiente no produto",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "5+2*(-3)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O polinômio P(x) = (a - 3)x² + (b + a)x + (c - 2b) é identicamente nulo. O valor de a + b + c é",
+  "options": [
+   "-6",
+   "0",
+   "6",
+   "12"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Todos os coeficientes são zero: a = 3; b + a = 0 → b = -3; c - 2b = 0 → c = -6. Soma: 3 - 3 - 6 = -6. B (0) erra: somou só a + b. C (6) erra: tomou c = 6, com o sinal trocado. D (12) erra: tomou b = 3, e então c = 6. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Polinômio identicamente nulo",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3+(-3)+2*(-3)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "Uma cooperativa modela, em milhares de reais, a receita R(x) = 3x² + 20x e o custo C(x) = x² + 8x + 30, em que x é o número de lotes vendidos. O lucro é L(x) = R(x) - C(x). Com 5 lotes vendidos, o lucro é de",
+  "options": [
+   "80 mil reais.",
+   "95 mil reais.",
+   "140 mil reais.",
+   "175 mil reais."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. L(x) = 2x² + 12x - 30. L(5) = 50 + 60 - 30 = 80 (ou R(5) - C(5) = 175 - 95). B (95 mil reais) erra: é o custo C(5). C (140 mil reais) erra: somou o termo 30 em vez de subtrair. D (175 mil reais) erra: é só a receita R(5). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Valor numérico (caso prático)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(3*5**2+20*5)-(5**2+8*5+30)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "Um galpão retangular terá lados (x + 3) m e (x - 1) m, com x > 1. Para que a área do piso seja de 12 m², o valor de x deve ser",
+  "options": [
+   "-5",
+   "3",
+   "5",
+   "15"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. (x + 3)(x - 1) = 12 → x² + 2x - 15 = 0 → x = 3 ou x = -5. Como x > 1, x = 3 (lados 6 m e 2 m). A (-5) erra: é a outra raiz de x² + 2x - 15 = 0, que deixaria lados negativos. C (5) erra: trocou o sinal da raiz negativa. D (15) erra: tomou o termo independente da equação. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Raiz em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(-2+(2**2+4*15)**0.5)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O resto da divisão de P(x) = x³ + x² - 3x + 1 por (2x - 4) é",
+  "options": [
+   "0",
+   "3",
+   "7",
+   "69"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A raiz do divisor 2x - 4 é x = 2. Resto = P(2) = 8 + 4 - 6 + 1 = 7. A (0) erra: calculou P(1). B (3) erra: calculou P(-2), com o sinal da raiz trocado. D (69) erra: calculou P(4), tomando o termo -4 como raiz. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Resto por binômio 2x - 4",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2**3+2**2-3*2+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O resto da divisão de P(x) = x³ + ax - 2 por (x - 3) é 31. O valor de a é",
+  "options": [
+   "-2",
+   "4/3",
+   "2",
+   "6"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. P(3) = 31: 27 + 3a - 2 = 31 → 3a = 6 → a = 2. A (-2) erra: errou o sinal ao isolar a. B (4/3) erra: esqueceu o termo -2: 27 + 3a = 31. D (6) erra: parou em 3a = 6. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Teorema do resto (parâmetro)",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(31-27+2)/3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "Na divisão de P(x) = x⁴ - 5x² + 4 por (x - 1), o termo independente do quociente é",
+  "options": [
+   "-5",
+   "-4",
+   "0",
+   "4"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Coeficientes 1, 0, -5, 0, 4 e raiz 1: 1; 1; -4; -4; resto 0. Quociente x³ + x² - 4x - 4, termo independente -4. A (-5) erra: copiou o coeficiente -5 do dividendo. C (0) erra: é o resto da divisão. D (4) erra: copiou o termo independente do dividendo. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Briot-Ruffini (termo do quociente)",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "((0+1)*1-5)*1+0"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O polinômio P(x) = x³ - 3x + 2 pode ser escrito como (x - 1)²(x + 2). A raiz simples de P(x) é",
+  "options": [
+   "-2",
+   "-1",
+   "1",
+   "2"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. (x - 1)² dá a raiz 1 com multiplicidade 2; (x + 2) dá a raiz simples x = -2. B (-1) erra: trocou o sinal da raiz dupla. C (1) erra: é a raiz dupla (multiplicidade 2). D (2) erra: tomou o sinal do fator (x + 2) como o da raiz. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Multiplicidade de raízes",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "0-2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O polinômio de grau 2, com coeficiente líder 1, cujas raízes são 3 e -5 é escrito como x² + bx + c. O valor de b é",
+  "options": [
+   "2",
+   "3",
+   "8",
+   "15"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. (x - 3)(x + 5) = x² + 2x - 15. b = -(soma das raízes) = -(3 - 5) = 2. B (3) erra: tomou uma das raízes como coeficiente. C (8) erra: somou os módulos 3 + 5. D (15) erra: é o produto das raízes com o sinal trocado (c = -15). Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Polinômio a partir das raízes",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-(3+(-5))"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O polinômio P(x) = x² - 6x + k tem duas raízes reais e distintas para todos os valores de k a seguir, EXCETO:",
+  "options": [
+   "0",
+   "5",
+   "8",
+   "9"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Duas raízes reais distintas exigem Δ = 36 - 4k > 0, isto é, k < 9. Com k = 6²/4 = 9, Δ = 0 e a raiz 3 é dupla. A (0) erra: com k = 0, Δ = 36 > 0: raízes 0 e 6. B (5) erra: com k = 5, Δ = 16 > 0: raízes 1 e 5. C (8) erra: com k = 8, Δ = 4 > 0: raízes 2 e 4. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Discriminante (EXCETO)",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6**2/4"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-25",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O polinômio P(x) = (m - 2)x³ + 4x² - x + 1 tem grau 3 para todos os valores de m a seguir, EXCETO:",
+  "options": [
+   "-2",
+   "0",
+   "1",
+   "2"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O grau é 3 enquanto m - 2 ≠ 0. Para m = 2 o termo x³ some e P passa a ter grau 2. A (-2) erra: com m = -2, o coeficiente de x³ é -4 ≠ 0. B (0) erra: com m = 0, o coeficiente de x³ é -2 ≠ 0. C (1) erra: com m = 1, o coeficiente de x³ é -1 ≠ 0. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Grau com parâmetro (EXCETO)",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "0+2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-26",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "Considere P(x) = x³ - 8. Analise as afirmativas.\nI. O número 2 é raiz de P(x).\nII. O resto da divisão de P(x) por (x + 2) é zero.\nIII. P(0) = -8.\nIV. A soma dos coeficientes de P(x) é -8.\nO número de afirmativas verdadeiras é",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I: verdadeira, 2³ - 8 = 0. II: falsa, P(-2) = -8 - 8 = -16. III: verdadeira. IV: falsa, P(1) = 1 - 8 = -7. São 2 verdadeiras. A (1) erra: reconhece só a I. C (3) erra: aceita II ou IV; o resto é P(-2) = -16 e a soma é P(1) = -7. D (4) erra: aceita II e IV. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Divisão e raízes (assertivas)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+1+0"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-27",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "De uma chapa retangular de 10 cm por 8 cm, recortam-se quadrados de lado x nos quatro cantos e dobram-se as abas, formando uma caixa sem tampa de volume V(x) = x(10 - 2x)(8 - 2x). Para x = 1 cm, o volume da caixa é de",
+  "options": [
+   "14 cm³.",
+   "48 cm³.",
+   "63 cm³.",
+   "80 cm³."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. V(1) = 1·(10 - 2)(8 - 2) = 1·8·6 = 48 cm³. A (14 cm³) erra: somou as dimensões da base 8 + 6 em vez de multiplicar. C (63 cm³) erra: descontou x só uma vez de cada lado: 9·7. D (80 cm³) erra: não descontou os recortes: 10·8·1. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Volume (caso prático)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1*(10-2*1)*(8-2*1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-28",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "Na divisão de P(x) = x³ + 2x² - x + 3 por D(x) = x² + 1, obtêm-se o quociente Q(x) e o resto R(x). O valor de Q(1) + R(1) é",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. x³ + 2x² - x + 3 = (x + 2)(x² + 1) + (-2x + 1). Q(1) = 3 e R(1) = -1: soma 2. B (3) erra: é só Q(1). C (4) erra: tomou R(1) como +1, com o sinal trocado. D (5) erra: é P(1), o valor do dividendo. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Divisão de polinômios",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(1+2)+(-2*1+1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-29",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O polinômio P(x) = ax² + bx + 3 satisfaz P(1) = 8 e P(-1) = 2. O valor do produto a·b é",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "6"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. P(1) = a + b + 3 = 8 → a + b = 5; P(-1) = a - b + 3 = 2 → a - b = -1. Somando: 2a = 4, a = 2 e b = 3. a·b = 6. A (2) erra: é só o valor de a. B (3) erra: é só o valor de b. C (5) erra: é a soma a + b. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Determinar coeficientes",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "((5-1)/2)*((5+1)/2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-30",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O saldo de estoque de um almoxarifado, t meses após uma reforma, é modelado por S(t) = t³ - 4t² - 4t + 16, que se fatora como (t - 4)(t - 2)(t + 2). O último instante em que esse saldo se anula é",
+  "options": [
+   "-2 meses.",
+   "2 meses.",
+   "4 meses.",
+   "16 meses."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. As raízes são 4, 2 e -2 (por Girard, a soma é 4, e 4 - 2 - (-2) = 4). O valor negativo é descartado (tempo); entre 2 e 4, o último é t = 4. A (-2 meses) erra: é raiz de S, mas tempo negativo não serve. B (2 meses) erra: é o primeiro instante positivo em que S se anula, não o último. D (16 meses) erra: tomou o termo independente como raiz. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Raízes em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4-2-(-2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-polin-31",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_394",
+  "tipo": "abcd",
+  "text": "O termo independente do polinômio P(x) = (x - 2)⁴·(x + 1)³ é",
+  "options": [
+   "-16",
+   "8",
+   "16",
+   "17"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. P(0) = (-2)⁴·1³ = 16·1 = 16. A (-16) erra: tratou (-2)⁴ como negativo. B (8) erra: multiplicou a base pelo expoente: 2·4. D (17) erra: somou 16 + 1 em vez de multiplicar. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Termo independente (potências)",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(-2)**4*1**3"
+   }
+  ]
+ }
+]

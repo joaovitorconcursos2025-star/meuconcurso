@@ -1,0 +1,43 @@
+# Revisor rlm-polin — notas
+## Fase 1 (às cegas)
+- 01: A (16 − 4 + 6 − 5 = 13). Única.
+- 02: D (m² − 9 = 0 e m + 3 ≠ 0 → 3; m = −3 zera também x³). Única.
+- 03: A (a 3, b 7, c −3 → 7). Única.
+- 04: B (P(1) = 1). Única.
+- 05: B (2·(−3)·1 = −6). Única.
+- 06: A (P(−1) = 1). Única.
+- 07: C (P(2) = 4k + 12 = 0 → −3). Única.
+- 08: D (quociente 2x² + x + 3, resto 2 → 6). Única.
+- 09: D (10/2 = 5). Única.
+- 10: C (12/3 = 4). Única.
+- 11: D (raízes 1, 2, −2: I V, II F soma 1, III V, IV V → 3). Única.
+- 12: D (raízes 1, 3, −2 → 14). Única.
+- 13: C (6 + 2 = 8). Única.
+- 14: B (2·4 + 3 = 11). Única.
+- 15: B (5x − 6x → −1). Única.
+- 16: A (a 3, b −3, c −6 → −6). Única.
+- 17: A (L(5) = 50 + 60 − 30 = 80). Única.
+- 18: B (x² + 2x − 15 = 0, x > 1 → 3). Única.
+- 19: C (resto = P(2) = 7). Única.
+- 20: C (25 + 3a = 31 → 2). Única.
+- 21: B (Ruffini 1 | 1 0 −5 0 4 → 1 1 −4 −4 | 0). Única.
+- 22: A (−2). Única.
+- 23: A ((x − 3)(x + 5) → b = 2). Única.
+- 24: D (Δ = 36 − 4k > 0 ⇔ k < 9). Única.
+- 25: D (m = 2). Única.
+- 26: B (I V, II F P(−2) = −16, III V, IV F soma −7 → 2). Única.
+- 27: B (1·8·6 = 48). Única.
+- 28: A (Q = x + 2, R = −2x + 1 → 3 − 1 = 2). Única.
+- 29: D (a 2, b 3 → 6). Única.
+- 30: C (raízes −2, 2, 4; último = 4). Única.
+- 31: C ((−2)⁴·1³ = 16). Única.
+
+## Fase 2 (conferência)
+- Gabarito às cegas x questoes.json: 31/31 iguais. Nenhuma correção no revisor.json.
+- (a) Nenhuma questão com duas corretas ou nenhuma. 02 (m = −3 zera x³, grau 1), 18 (x > 1 elimina −5), 19 (resto por 2x − 4 = P(2)), 30 ("último instante" = 4) sem leitura dupla.
+- (b) Todas as bases (tipo conta) dão o gabarito; distratores da explanation conferidos um a um. Bases fracas (só reproduzem o número) em 02, 22, 25, 30: ajuste sugerido, não veto (sem leitura dupla).
+- (c) Todas em "Polinômios" (ttop_394), item do edital da ordem.
+- (d) Modelos: SEED-PR 2024 Ed. 138 (24 questões), Vermelho Novo 2025 Ag. Adm. (3), Câmara de Cotia 2024 (2), João Ramalho 2025 Fiscal (2). Todos cadernos Consulplan listados em equipe/banca/rlm-*.md.
+- (e) Nenhuma explanation cita "gabarito oficial"; nada falso encontrado.
+- Conferidor: "31 questões · reprovadas 0 · gabarito A-D [8, 8, 7, 8]".
+- Resultado: 31 aprovadas, 0 vetadas.

@@ -1,0 +1,302 @@
+[
+ {
+  "id": "rlm-conj-01",
+  "text": "Em um setor com 80 servidores, 45 concluíram o curso de redação oficial, 38 concluíram o curso de atendimento ao público e 12 não concluíram nenhum desses dois cursos. Quantos servidores concluíram os dois cursos?",
+  "options": [
+   "3",
+   "15",
+   "30",
+   "68"
+  ]
+ },
+ {
+  "id": "rlm-conj-02",
+  "text": "Em uma pesquisa com 120 moradores sobre os canais em que acompanham as notícias da Câmara, 52 citaram o site, 48 o rádio e 40 as redes sociais; 20 citaram site e rádio, 16 site e redes sociais, 14 rádio e redes sociais, e 8 citaram os três canais. Quantos moradores não citaram nenhum desses três canais?",
+  "options": [
+   "14",
+   "22",
+   "30",
+   "38"
+  ]
+ },
+ {
+  "id": "rlm-conj-03",
+  "text": "Considere o conjunto A = {0, {0}, ∅, {∅}, {0, ∅}}. O número de elementos de A é",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ]
+ },
+ {
+  "id": "rlm-conj-04",
+  "text": "Sejam A e B conjuntos finitos tais que n(A) = 25, n(B) = 20 e n(A ∩ B) = 7. O número de elementos do conjunto A − B é",
+  "options": [
+   "7",
+   "11",
+   "13",
+   "18"
+  ]
+ },
+ {
+  "id": "rlm-conj-05",
+  "text": "Considere o conjunto A = {1, {2}, 3, {1, 3}} e as afirmativas a seguir.\nI. 1 ∈ A\nII. 2 ∈ A\nIII. {2} ∈ A\nIV. {2} ⊂ A\nQuantas dessas afirmativas são verdadeiras?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ]
+ },
+ {
+  "id": "rlm-conj-06",
+  "text": "Quantos subconjuntos do conjunto {1, 2, 3, 4, 5, 6} contêm o elemento 1 e não contêm o elemento 2?",
+  "options": [
+   "8",
+   "16",
+   "32",
+   "64"
+  ]
+ },
+ {
+  "id": "rlm-conj-07",
+  "text": "O conjunto das partes de um conjunto A, isto é, o conjunto formado por todos os subconjuntos de A, possui 128 elementos. O número de elementos de A é",
+  "options": [
+   "6",
+   "7",
+   "8",
+   "64"
+  ]
+ },
+ {
+  "id": "rlm-conj-08",
+  "text": "Sejam A = {x ∈ ℝ | x² − 5x + 6 = 0} e B = {2, m + 1}, em que m é um número real. Para que os conjuntos A e B sejam iguais, o valor de m deve ser",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "6"
+  ]
+ },
+ {
+  "id": "rlm-conj-09",
+  "text": "Sejam A o conjunto dos múltiplos de 3 e B o conjunto dos múltiplos de 5, ambos considerados entre os números naturais de 1 a 30. O número de elementos de A − B é",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ]
+ },
+ {
+  "id": "rlm-conj-10",
+  "text": "Quantos números naturais de 1 a 100 são divisíveis por 4 ou por 6?",
+  "options": [
+   "8",
+   "16",
+   "25",
+   "33"
+  ]
+ },
+ {
+  "id": "rlm-conj-11",
+  "text": "Quantos números naturais de 1 a 120 não são divisíveis por 2 nem por 3?",
+  "options": [
+   "40",
+   "60",
+   "80",
+   "100"
+  ]
+ },
+ {
+  "id": "rlm-conj-12",
+  "text": "Seja U = {1, 2, 3, ..., 20} e seja A o conjunto dos números primos que pertencem a U. O número de elementos do conjunto U − A é",
+  "options": [
+   "8",
+   "11",
+   "12",
+   "13"
+  ]
+ },
+ {
+  "id": "rlm-conj-13",
+  "text": "Sejam A = {x ∈ ℕ | 2 ≤ x < 15} e B = {x ∈ ℕ | x é par}. O número de elementos de A ∩ B é",
+  "options": [
+   "7",
+   "8",
+   "13",
+   "14"
+  ]
+ },
+ {
+  "id": "rlm-conj-14",
+  "text": "A Câmara de um município tem 15 vereadores. Nove deles integram a Comissão de Finanças, sete integram a Comissão de Justiça e três não integram nenhuma dessas duas comissões. Quantos vereadores integram apenas a Comissão de Finanças?",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "9"
+  ]
+ },
+ {
+  "id": "rlm-conj-15",
+  "text": "Em um grupo de 40 servidores, 30 usam o sistema de protocolo e 25 usam o sistema de compras. O menor número possível de servidores que usam os dois sistemas é",
+  "options": [
+   "15",
+   "25",
+   "40",
+   "55"
+  ]
+ },
+ {
+  "id": "rlm-conj-16",
+  "text": "Sejam A e B conjuntos finitos com n(A) = 12 e n(B) = 20. O menor valor possível para n(A ∪ B) é",
+  "options": [
+   "0",
+   "8",
+   "12",
+   "20"
+  ]
+ },
+ {
+  "id": "rlm-conj-17",
+  "text": "Dado o conjunto A = {∅, {∅}, 1}, um estudante escreveu quatro relações de pertinência e inclusão:\n∅ ∈ A;   ∅ ⊂ A;   {1} ∈ A;   {{∅}} ⊂ A.\nO número de relações corretas entre as que ele escreveu é",
+  "options": [
+   "1 relação.",
+   "2 relações.",
+   "3 relações.",
+   "4 relações."
+  ]
+ },
+ {
+  "id": "rlm-conj-18",
+  "text": "Quantos subconjuntos com exatamente 2 elementos possui o conjunto {1, 2, 3, 4, 5}?",
+  "options": [
+   "10",
+   "20",
+   "25",
+   "32"
+  ]
+ },
+ {
+  "id": "rlm-conj-19",
+  "text": "Sejam A e B conjuntos tais que A ⊂ B, n(A) = 8 e n(B) = 15. O valor de n(A ∪ B) + n(A ∩ B) é",
+  "options": [
+   "7",
+   "8",
+   "15",
+   "23"
+  ]
+ },
+ {
+  "id": "rlm-conj-20",
+  "text": "Sejam A e B conjuntos finitos com n(A) = 40, n(B) = 30 e n(A ∩ B) = 10. O número de elementos que pertencem a exatamente um desses dois conjuntos é",
+  "options": [
+   "10",
+   "30",
+   "50",
+   "60"
+  ]
+ },
+ {
+  "id": "rlm-conj-21",
+  "text": "Em uma pesquisa interna, 70% dos servidores disseram usar o aplicativo de ponto eletrônico, 50% disseram usar o portal de contracheques e 10% disseram não usar nenhum dos dois. O percentual de servidores que usam os dois é de",
+  "options": [
+   "10%",
+   "20%",
+   "30%",
+   "40%"
+  ]
+ },
+ {
+  "id": "rlm-conj-22",
+  "text": "Dos 400 servidores de uma prefeitura, 55% tomaram a vacina contra a gripe, 40% tomaram a vacina contra a covid-19 e 25% não tomaram nenhuma das duas. Quantos servidores tomaram as duas vacinas?",
+  "options": [
+   "20",
+   "80",
+   "100",
+   "140"
+  ]
+ },
+ {
+  "id": "rlm-conj-23",
+  "text": "Em um levantamento sobre três programas de capacitação (A, B e C), 12 servidores participaram de A e B, 10 participaram de A e C, 9 participaram de B e C, e 4 participaram dos três programas. Quantos servidores participaram de exatamente dois desses programas?",
+  "options": [
+   "19",
+   "23",
+   "27",
+   "31"
+  ]
+ },
+ {
+  "id": "rlm-conj-24",
+  "text": "Sejam A = {1, 2, 3, ..., 12}, B o conjunto dos números pares de A e C o conjunto dos múltiplos de 3 de A. O número de elementos de A − (B ∪ C) é",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ]
+ },
+ {
+  "id": "rlm-conj-25",
+  "text": "Sejam A = {2, 3, 5, 7, 11} e B = {1, 3, 5, 7, 9}. A soma dos elementos do conjunto (A ∪ B) − (A ∩ B) é",
+  "options": [
+   "13",
+   "15",
+   "23",
+   "38"
+  ]
+ },
+ {
+  "id": "rlm-conj-26",
+  "text": "Sejam A, B e C conjuntos tais que A ⊂ B ⊂ C, com n(A) = 5, n(B) = 12 e n(C) = 20. O número de elementos do conjunto (C − B) ∪ A é",
+  "options": [
+   "13",
+   "15",
+   "20",
+   "25"
+  ]
+ },
+ {
+  "id": "rlm-conj-27",
+  "text": "Analise as igualdades entre conjuntos a seguir.\nI. {1, 2, 2, 3} = {3, 2, 1}\nII. {a, b} = {b, a}\nIII. {∅} = ∅\nIV. O conjunto das letras da palavra ARARA é igual a {A, R}.\nQuantas dessas igualdades são verdadeiras?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ]
+ },
+ {
+  "id": "rlm-conj-28",
+  "text": "Em uma pesquisa com 200 servidores sobre a leitura de dois informativos, 90 leem apenas o informativo A, 50 leem apenas o informativo B e 30 leem os dois. Quantos servidores leem o informativo A?",
+  "options": [
+   "50",
+   "80",
+   "90",
+   "120"
+  ]
+ },
+ {
+  "id": "rlm-conj-29",
+  "text": "Sejam A = {1, 2, 3, 4, 5} e B = {2, 4, 6, 8}. O número de subconjuntos do conjunto A − B é",
+  "options": [
+   "8",
+   "16",
+   "32",
+   "128"
+  ]
+ },
+ {
+  "id": "rlm-conj-30",
+  "text": "Sejam A = {1, 2, 3, 4}, B = {3, 4, 5} e C = {4, 5, 6}. Analise as afirmativas.\nI. A ∩ B ∩ C = {4}\nII. A − B = {1, 2}\nIII. (A ∪ B) − C = {1, 2, 3}\nIV. B − A = {5}\nQuantas dessas afirmativas são verdadeiras?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ]
+ }
+]

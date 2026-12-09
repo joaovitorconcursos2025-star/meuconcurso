@@ -1,0 +1,38 @@
+{
+ "aprovadas": [
+  "rlm-matr-01",
+  "rlm-matr-02",
+  "rlm-matr-03",
+  "rlm-matr-04",
+  "rlm-matr-05",
+  "rlm-matr-06",
+  "rlm-matr-07",
+  "rlm-matr-08",
+  "rlm-matr-09",
+  "rlm-matr-10",
+  "rlm-matr-11",
+  "rlm-matr-12",
+  "rlm-matr-13",
+  "rlm-matr-14",
+  "rlm-matr-15",
+  "rlm-matr-16",
+  "rlm-matr-17",
+  "rlm-matr-18",
+  "rlm-matr-19",
+  "rlm-matr-20",
+  "rlm-matr-21",
+  "rlm-matr-22",
+  "rlm-matr-23",
+  "rlm-matr-24",
+  "rlm-matr-25",
+  "rlm-matr-26",
+  "rlm-matr-27",
+  "rlm-matr-28",
+  "rlm-matr-29",
+  "rlm-matr-30"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rlm-matr-23": "IV: poderia dizer 'para qualquer k' ou 'sempre' para afastar o caso trivial k=0/k=1 (a afirmativa já é falsa como regra geral)."
+ }
+}

@@ -1,0 +1,302 @@
+[
+ {
+  "id": "rlm-geom-01",
+  "text": "Um canteiro tem a forma de um retângulo de 6 m por 4 m, com um semicírculo acoplado ao lado de 4 m, de modo que esse lado é o diâmetro do semicírculo. Considerando π = 3,14, a área total do canteiro é de",
+  "options": [
+   "36,56 m²",
+   "30,28 m²",
+   "49,12 m²",
+   "27,14 m²"
+  ]
+ },
+ {
+  "id": "rlm-geom-02",
+  "text": "Uma pista de caminhada é formada por dois trechos retos paralelos de 100 m cada, ligados nas extremidades por duas semicircunferências de 60 m de diâmetro. Considerando π = 3, o comprimento de uma volta completa na pista é de",
+  "options": [
+   "320 m",
+   "560 m",
+   "280 m",
+   "380 m"
+  ]
+ },
+ {
+  "id": "rlm-geom-03",
+  "text": "Uma praça circular tem 10 m de raio. No centro dela há um chafariz circular de 6 m de raio, e a parte restante será revestida com piso. Considerando π = 3,14, a área a ser revestida é de",
+  "options": [
+   "200,96 m²",
+   "50,24 m²",
+   "314,00 m²",
+   "113,04 m²"
+  ]
+ },
+ {
+  "id": "rlm-geom-04",
+  "text": "Uma escada de 6,5 m de comprimento está apoiada em um muro vertical, com o pé no chão plano a 2,5 m da base do muro. A altura, no muro, em que o topo da escada se apoia é de",
+  "options": [
+   "4 m",
+   "9 m",
+   "6 m",
+   "7 m"
+  ]
+ },
+ {
+  "id": "rlm-geom-05",
+  "text": "Um terreno tem a forma de um triângulo com base de 18 m e altura relativa a essa base de 12 m. Se o metro quadrado na região custa R$ 150,00, o valor do terreno é de",
+  "options": [
+   "R$ 16.200,00",
+   "R$ 32.400,00",
+   "R$ 4.500,00",
+   "R$ 8.100,00"
+  ]
+ },
+ {
+  "id": "rlm-geom-06",
+  "text": "O desenho técnico de uma rampa lateral mostra um trapézio retângulo com bases de 12 m e 8 m e altura de 5 m. A área dessa face é de",
+  "options": [
+   "100 m²",
+   "50 m²",
+   "60 m²",
+   "40 m²"
+  ]
+ },
+ {
+  "id": "rlm-geom-07",
+  "text": "Uma caixa de papelão tem a forma de um paralelepípedo retângulo com arestas de 3 dm, 4 dm e 12 dm. A medida da diagonal dessa caixa (segmento que liga dois vértices opostos, passando pelo interior) é de",
+  "options": [
+   "19 dm",
+   "5 dm",
+   "17 dm",
+   "13 dm"
+  ]
+ },
+ {
+  "id": "rlm-geom-08",
+  "text": "Um losango tem diagonais de 12 cm e 16 cm. O perímetro desse losango é de",
+  "options": [
+   "56 cm",
+   "28 cm",
+   "40 cm",
+   "96 cm"
+  ]
+ },
+ {
+  "id": "rlm-geom-09",
+  "text": "Em um polígono convexo de 10 lados (decágono), o número de diagonais é",
+  "options": [
+   "35",
+   "70",
+   "45",
+   "20"
+  ]
+ },
+ {
+  "id": "rlm-geom-10",
+  "text": "Cada ângulo interno de um polígono regular mede 150°. O número de lados desse polígono é",
+  "options": [
+   "10",
+   "15",
+   "8",
+   "12"
+  ]
+ },
+ {
+  "id": "rlm-geom-11",
+  "text": "Em um mesmo instante, um poste projeta no chão plano uma sombra de 6 m, enquanto uma pessoa de 1,80 m de altura, em pé ao lado, projeta uma sombra de 1,20 m. A altura do poste é de",
+  "options": [
+   "4 m",
+   "9 m",
+   "7,2 m",
+   "10,8 m"
+  ]
+ },
+ {
+  "id": "rlm-geom-12",
+  "text": "Dois terrenos triangulares são semelhantes, e cada lado do maior mede o triplo do lado correspondente do menor. Se a área do terreno menor é de 20 m², a área do terreno maior é de",
+  "options": [
+   "180 m²",
+   "60 m²",
+   "120 m²",
+   "540 m²"
+  ]
+ },
+ {
+  "id": "rlm-geom-13",
+  "text": "Uma caixa sem tampa tem a forma de um cubo com aresta de 40 cm. A quantidade de material, em cm², necessária para fabricá-la (desprezando sobras e dobras) é de",
+  "options": [
+   "9.600 cm²",
+   "6.400 cm²",
+   "8.000 cm²",
+   "64.000 cm²"
+  ]
+ },
+ {
+  "id": "rlm-geom-14",
+  "text": "Uma caixa-d'água tem a forma de um paralelepípedo retângulo de 2 m de comprimento, 1,5 m de largura e 1,2 m de altura. Sabendo que 1 m³ corresponde a 1.000 litros, a capacidade da caixa é de",
+  "options": [
+   "360 litros",
+   "36.000 litros",
+   "3.600 litros",
+   "4.700 litros"
+  ]
+ },
+ {
+  "id": "rlm-geom-15",
+  "text": "Uma lata cilíndrica tem raio da base de 5 cm e altura de 12 cm. Considerando π = 3,14, a área do rótulo que cobre toda a superfície lateral da lata, sem sobreposição, é de",
+  "options": [
+   "942,0 cm²",
+   "376,8 cm²",
+   "188,4 cm²",
+   "533,8 cm²"
+  ]
+ },
+ {
+  "id": "rlm-geom-16",
+  "text": "Um copo descartável tem a forma de um cone circular reto com raio da base de 3 cm e altura de 8 cm. Considerando π = 3, o volume desse copo é de",
+  "options": [
+   "216 cm³",
+   "24 cm³",
+   "144 cm³",
+   "72 cm³"
+  ]
+ },
+ {
+  "id": "rlm-geom-17",
+  "text": "Uma bola maciça tem a forma de uma esfera de 3 cm de raio. Considerando π = 3,14, o volume dessa bola é de",
+  "options": [
+   "113,04 cm³",
+   "339,12 cm³",
+   "84,78 cm³",
+   "37,68 cm³"
+  ]
+ },
+ {
+  "id": "rlm-geom-18",
+  "text": "Um globo decorativo esférico tem 5 cm de raio e será totalmente coberto por papel laminado. Considerando π = 3, a área a ser coberta é de",
+  "options": [
+   "500 cm²",
+   "300 cm²",
+   "75 cm²",
+   "150 cm²"
+  ]
+ },
+ {
+  "id": "rlm-geom-19",
+  "text": "Uma peça decorativa tem a forma de uma pirâmide de base quadrada, com aresta da base de 6 cm e altura de 10 cm. O volume dessa peça é de",
+  "options": [
+   "360 cm³",
+   "60 cm³",
+   "120 cm³",
+   "240 cm³"
+  ]
+ },
+ {
+  "id": "rlm-geom-20",
+  "text": "Uma caixa em forma de paralelepípedo tem capacidade de 15 litros. Uma nova caixa será fabricada com o comprimento, a largura e a altura iguais ao dobro das medidas da primeira. A capacidade da nova caixa será de",
+  "options": [
+   "30 litros",
+   "60 litros",
+   "240 litros",
+   "120 litros"
+  ]
+ },
+ {
+  "id": "rlm-geom-21",
+  "text": "Considere as afirmativas a seguir, com π = 3.\nI. Um quadrado de lado 5 cm tem área de 25 cm².\nII. Uma circunferência de raio 5 cm tem comprimento de 30 cm.\nIII. Um triângulo equilátero de lado 5 cm tem perímetro de 20 cm.\nIV. Um cubo de aresta 5 cm tem volume de 125 cm³.\nO número de afirmativas verdadeiras é",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "1"
+  ]
+ },
+ {
+  "id": "rlm-geom-22",
+  "text": "Um triângulo tem dois lados medindo 5 cm e 9 cm. Todos os valores abaixo podem ser a medida do terceiro lado, EXCETO",
+  "options": [
+   "6 cm",
+   "10 cm",
+   "4 cm",
+   "13 cm"
+  ]
+ },
+ {
+  "id": "rlm-geom-23",
+  "text": "Todos os valores abaixo podem ser a medida do ângulo interno de um polígono regular, EXCETO",
+  "options": [
+   "108°",
+   "120°",
+   "135°",
+   "130°"
+  ]
+ },
+ {
+  "id": "rlm-geom-24",
+  "text": "Uma parede de 10 m de comprimento por 3 m de altura tem uma porta de 2 m² e uma janela de 3 m². Ela receberá duas demãos de tinta, e cada litro rende 12,5 m² por demão. A quantidade de tinta necessária é de",
+  "options": [
+   "4,8 litros",
+   "4 litros",
+   "2 litros",
+   "5 litros"
+  ]
+ },
+ {
+  "id": "rlm-geom-25",
+  "text": "O piso de uma sala retangular de 6 m por 4 m será revestido com placas quadradas de cerâmica de 40 cm de lado, sem perdas. O número de placas necessárias é",
+  "options": [
+   "150",
+   "60",
+   "240",
+   "15"
+  ]
+ },
+ {
+  "id": "rlm-geom-26",
+  "text": "Um terreno retangular de 25 m por 40 m será cercado com 3 voltas completas de arame. A quantidade mínima de arame necessária é de",
+  "options": [
+   "130 m",
+   "3.000 m",
+   "390 m",
+   "260 m"
+  ]
+ },
+ {
+  "id": "rlm-geom-27",
+  "text": "A roda de uma bicicleta tem 30 cm de raio. Considerando π = 3,14, se a roda dá 500 voltas completas sem deslizar, a bicicleta percorre",
+  "options": [
+   "471 m",
+   "942 m",
+   "1.884 m",
+   "94,2 m"
+  ]
+ },
+ {
+  "id": "rlm-geom-28",
+  "text": "Um hexágono regular tem lado de 4 cm. Considerando √3 = 1,7, a área desse hexágono é de",
+  "options": [
+   "40,8 cm²",
+   "27,2 cm²",
+   "81,6 cm²",
+   "6,8 cm²"
+  ]
+ },
+ {
+  "id": "rlm-geom-29",
+  "text": "Um quadrado está inscrito em uma circunferência de 5 cm de raio, isto é, seus quatro vértices estão sobre a circunferência. A área desse quadrado é de",
+  "options": [
+   "100 cm²",
+   "25 cm²",
+   "20 cm²",
+   "50 cm²"
+  ]
+ },
+ {
+  "id": "rlm-geom-30",
+  "text": "Um terreno quadrado teve cada lado aumentado em 20%, mantendo a forma quadrada. A área do terreno aumentou em",
+  "options": [
+   "20%",
+   "40%",
+   "44%",
+   "4%"
+  ]
+ }
+]

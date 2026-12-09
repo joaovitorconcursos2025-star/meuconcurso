@@ -1,0 +1,962 @@
+[
+ {
+  "id": "rlm-geom-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Um canteiro tem a forma de um retângulo de 6 m por 4 m, com um semicírculo acoplado ao lado de 4 m, de modo que esse lado é o diâmetro do semicírculo. Considerando π = 3,14, a área total do canteiro é de",
+  "options": [
+   "36,56 m²",
+   "30,28 m²",
+   "49,12 m²",
+   "27,14 m²"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Retângulo: 6 × 4 = 24 m². Semicírculo de diâmetro 4 m (raio 2 m): 3,14 × 2² ÷ 2 = 6,28 m². Total: 24 + 6,28 = 30,28 m². A (36,56 m²) soma o círculo inteiro (12,56 m²), e não a metade. C (49,12 m²) usa 4 m como raio (3,14 × 16 ÷ 2 = 25,12 m²). D (27,14 m²) toma o raio 2 m sem elevar ao quadrado (3,14 × 2 ÷ 2 = 3,14 m²). Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Área de figura composta",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6*4+3.14*2**2/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Uma pista de caminhada é formada por dois trechos retos paralelos de 100 m cada, ligados nas extremidades por duas semicircunferências de 60 m de diâmetro. Considerando π = 3, o comprimento de uma volta completa na pista é de",
+  "options": [
+   "320 m",
+   "560 m",
+   "280 m",
+   "380 m"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. As duas semicircunferências formam uma circunferência completa de diâmetro 60 m: comprimento π·d = 3 × 60 = 180 m. Somando os dois retos: 200 + 180 = 380 m. A (320 m) trata a pista como retângulo 100 × 60 (2 × 100 + 2 × 60). B (560 m) conta uma circunferência inteira para cada extremidade (200 + 2 × 180). C (280 m) considera só um trecho reto (100 + 180). Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Comprimento da circunferência",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*100+3*60"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Uma praça circular tem 10 m de raio. No centro dela há um chafariz circular de 6 m de raio, e a parte restante será revestida com piso. Considerando π = 3,14, a área a ser revestida é de",
+  "options": [
+   "200,96 m²",
+   "50,24 m²",
+   "314,00 m²",
+   "113,04 m²"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Área da coroa circular: π(R² − r²) = 3,14 × (100 − 36) = 3,14 × 64 = 200,96 m². B (50,24 m²) eleva ao quadrado a diferença dos raios: 3,14 × (10 − 6)² = 50,24 m². C (314,00 m²) é a área da praça inteira, sem descontar o chafariz. D (113,04 m²) é a área do chafariz (3,14 × 36), justamente a parte que não recebe piso. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Coroa circular",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3.14*(10**2-6**2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Uma escada de 6,5 m de comprimento está apoiada em um muro vertical, com o pé no chão plano a 2,5 m da base do muro. A altura, no muro, em que o topo da escada se apoia é de",
+  "options": [
+   "4 m",
+   "9 m",
+   "6 m",
+   "7 m"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Escada, muro e chão formam um triângulo retângulo em que a escada é a hipotenusa: h² = 6,5² − 2,5² = 42,25 − 6,25 = 36, logo h = 6 m. A (4 m) apenas subtrai as medidas (6,5 − 2,5), sem usar o teorema de Pitágoras. B (9 m) soma as medidas (6,5 + 2,5), sem usar o teorema de Pitágoras. D (7 m) soma os quadrados (6,5² + 2,5² = 48,5, raiz ≈ 6,96) como se a escada fosse cateto. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Teorema de Pitágoras",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(6.5**2-2.5**2)**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Um terreno tem a forma de um triângulo com base de 18 m e altura relativa a essa base de 12 m. Se o metro quadrado na região custa R$ 150,00, o valor do terreno é de",
+  "options": [
+   "R$ 16.200,00",
+   "R$ 32.400,00",
+   "R$ 4.500,00",
+   "R$ 8.100,00"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Área do triângulo: (18 × 12) ÷ 2 = 108 m². Valor: 108 × 150 = R$ 16.200,00. B (R$ 32.400,00) esquece de dividir base × altura por 2 (216 × 150). C (R$ 4.500,00) usa a soma 18 + 12 = 30 como se fosse área (30 × 150). D (R$ 8.100,00) divide base × altura por 4 (54 × 150). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Área do triângulo",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "18*12/2*150"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "O desenho técnico de uma rampa lateral mostra um trapézio retângulo com bases de 12 m e 8 m e altura de 5 m. A área dessa face é de",
+  "options": [
+   "100 m²",
+   "50 m²",
+   "60 m²",
+   "40 m²"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Área do trapézio: (B + b) × h ÷ 2 = (12 + 8) × 5 ÷ 2 = 50 m². A (100 m²) esquece a divisão por 2. C (60 m²) usa só a base maior (12 × 5). D (40 m²) usa só a base menor (8 × 5). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Área do trapézio",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(12+8)*5/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Uma caixa de papelão tem a forma de um paralelepípedo retângulo com arestas de 3 dm, 4 dm e 12 dm. A medida da diagonal dessa caixa (segmento que liga dois vértices opostos, passando pelo interior) é de",
+  "options": [
+   "19 dm",
+   "5 dm",
+   "17 dm",
+   "13 dm"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Diagonal do paralelepípedo: √(a² + b² + c²) = √(9 + 16 + 144) = √169 = 13 dm. A (19 dm) soma as arestas (3 + 4 + 12). B (5 dm) é só a diagonal da face 3 × 4 (√25). C (17 dm) soma a diagonal da face (5) com a aresta de 12 dm, sem novo Pitágoras. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Diagonal do paralelepípedo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(3**2+4**2+12**2)**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Um losango tem diagonais de 12 cm e 16 cm. O perímetro desse losango é de",
+  "options": [
+   "56 cm",
+   "28 cm",
+   "40 cm",
+   "96 cm"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. As diagonais se cortam ao meio e são perpendiculares: cada lado é hipotenusa de catetos 6 e 8, logo lado = 10 cm. Perímetro: 4 × 10 = 40 cm. A (56 cm) soma o dobro das diagonais, 2 × (12 + 16), como se fossem lados. B (28 cm) soma as diagonais (12 + 16), como se fossem o perímetro. D (96 cm) é o produto das diagonais (12 × 16 = 192) dividido por 2, isto é, a área (em cm², não perímetro). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Losango",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4*((12/2)**2+(16/2)**2)**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Em um polígono convexo de 10 lados (decágono), o número de diagonais é",
+  "options": [
+   "35",
+   "70",
+   "45",
+   "20"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. d = n(n − 3)/2 = 10 × 7 ÷ 2 = 35. B (70) esquece de dividir por 2 e conta cada diagonal duas vezes. C (45) conta todos os pares de vértices, 10 × 9 ÷ 2, incluindo os 10 lados. D (20) multiplica o número de lados por 2, sem fórmula. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Diagonais de polígono",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "10*(10-3)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Cada ângulo interno de um polígono regular mede 150°. O número de lados desse polígono é",
+  "options": [
+   "10",
+   "15",
+   "8",
+   "12"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O ângulo externo é 180° − 150° = 30°. Como os externos somam 360°, n = 360 ÷ 30 = 12. A (10) é o polígono de ângulo interno 144° (decágono). B (15) divide 150 por 10, sem passar pelo ângulo externo. C (8) é o octógono, de ângulo interno 135°. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Polígonos regulares",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "360/(180-150)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Em um mesmo instante, um poste projeta no chão plano uma sombra de 6 m, enquanto uma pessoa de 1,80 m de altura, em pé ao lado, projeta uma sombra de 1,20 m. A altura do poste é de",
+  "options": [
+   "4 m",
+   "9 m",
+   "7,2 m",
+   "10,8 m"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Os triângulos (objeto, sombra, raio de sol) são semelhantes: h/6 = 1,80/1,20, logo h = 6 × 1,5 = 9 m. A (4 m) inverte a razão: 6 × 1,20 ÷ 1,80. C (7,2 m) multiplica a sombra do poste pela sombra da pessoa (6 × 1,20). D (10,8 m) multiplica a sombra do poste pela altura da pessoa (6 × 1,80), sem dividir. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Semelhança de triângulos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6*1.8/1.2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Dois terrenos triangulares são semelhantes, e cada lado do maior mede o triplo do lado correspondente do menor. Se a área do terreno menor é de 20 m², a área do terreno maior é de",
+  "options": [
+   "180 m²",
+   "60 m²",
+   "120 m²",
+   "540 m²"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Em figuras semelhantes, a razão entre as áreas é o quadrado da razão de semelhança: 3² = 9. Área maior: 20 × 9 = 180 m². B (60 m²) multiplica a área pela razão linear (3), e não pelo seu quadrado. C (120 m²) calcula 3² como 3 × 2 = 6 e multiplica 20 por 6. D (540 m²) usa o cubo da razão (27), que vale para volumes. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Semelhança e áreas",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "20*3**2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Uma caixa sem tampa tem a forma de um cubo com aresta de 40 cm. A quantidade de material, em cm², necessária para fabricá-la (desprezando sobras e dobras) é de",
+  "options": [
+   "9.600 cm²",
+   "6.400 cm²",
+   "8.000 cm²",
+   "64.000 cm²"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Sem tampa, a caixa tem 5 faces quadradas de 40 × 40 = 1.600 cm²: 5 × 1.600 = 8.000 cm². A (9.600 cm²) soma as 6 faces, incluindo a tampa inexistente. B (6.400 cm²) conta só 4 faces (as laterais), esquecendo o fundo. D (64.000 cm²) é o volume do cubo (40³), em cm³, não área. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Área do cubo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "5*40**2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Uma caixa-d'água tem a forma de um paralelepípedo retângulo de 2 m de comprimento, 1,5 m de largura e 1,2 m de altura. Sabendo que 1 m³ corresponde a 1.000 litros, a capacidade da caixa é de",
+  "options": [
+   "360 litros",
+   "36.000 litros",
+   "3.600 litros",
+   "4.700 litros"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Volume: 2 × 1,5 × 1,2 = 3,6 m³; em litros, 3,6 × 1.000 = 3.600 L. A (360 litros) converte com fator 100 em vez de 1.000. B (36.000 litros) converte com fator 10.000 em vez de 1.000. D (4.700 litros) soma as medidas (4,7) em vez de multiplicá-las. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Volume do paralelepípedo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*1.5*1.2*1000"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Uma lata cilíndrica tem raio da base de 5 cm e altura de 12 cm. Considerando π = 3,14, a área do rótulo que cobre toda a superfície lateral da lata, sem sobreposição, é de",
+  "options": [
+   "942,0 cm²",
+   "376,8 cm²",
+   "188,4 cm²",
+   "533,8 cm²"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Área lateral do cilindro: 2πrh = 2 × 3,14 × 5 × 12 = 376,8 cm². A (942,0 cm²) é o volume da lata (3,14 × 25 × 12), em cm³. C (188,4 cm²) usa πrh, esquecendo o fator 2 do comprimento da circunferência. D (533,8 cm²) é a área total, que soma as duas bases (2 × 78,5) ao rótulo. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Cilindro",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*3.14*5*12"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Um copo descartável tem a forma de um cone circular reto com raio da base de 3 cm e altura de 8 cm. Considerando π = 3, o volume desse copo é de",
+  "options": [
+   "216 cm³",
+   "24 cm³",
+   "144 cm³",
+   "72 cm³"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Volume do cone: πr²h/3 = 3 × 9 × 8 ÷ 3 = 72 cm³. A (216 cm³) é o volume do cilindro de mesma base e altura (sem dividir por 3). B (24 cm³) divide por 3 duas vezes (72 ÷ 3). C (144 cm³) multiplica por 2/3, confundindo com a fórmula da esfera em relação ao cilindro. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Cone",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3*3**2*8/3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Uma bola maciça tem a forma de uma esfera de 3 cm de raio. Considerando π = 3,14, o volume dessa bola é de",
+  "options": [
+   "113,04 cm³",
+   "339,12 cm³",
+   "84,78 cm³",
+   "37,68 cm³"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Volume da esfera: (4/3)πr³ = (4/3) × 3,14 × 27 = 4 × 3,14 × 9 = 113,04 cm³. B (339,12 cm³) esquece a divisão por 3 (4 × 3,14 × 27). C (84,78 cm³) usa πr³, sem o fator 4/3. D (37,68 cm³) usa 4πr, sem elevar o raio ao cubo. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Esfera",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4/3*3.14*3**3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Um globo decorativo esférico tem 5 cm de raio e será totalmente coberto por papel laminado. Considerando π = 3, a área a ser coberta é de",
+  "options": [
+   "500 cm²",
+   "300 cm²",
+   "75 cm²",
+   "150 cm²"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Área da superfície esférica: 4πr² = 4 × 3 × 25 = 300 cm². A (500 cm²) é o volume da esfera, (4/3) × 3 × 125, em cm³. C (75 cm²) é a área de um círculo máximo (πr²). D (150 cm²) é a metade da superfície (2πr²), só um hemisfério. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Esfera",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4*3*5**2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Uma peça decorativa tem a forma de uma pirâmide de base quadrada, com aresta da base de 6 cm e altura de 10 cm. O volume dessa peça é de",
+  "options": [
+   "360 cm³",
+   "60 cm³",
+   "120 cm³",
+   "240 cm³"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Volume da pirâmide: (área da base × altura) ÷ 3 = 36 × 10 ÷ 3 = 120 cm³. A (360 cm³) é o volume do prisma de mesma base e altura (sem dividir por 3). B (60 cm³) divide por 6 em vez de 3. D (240 cm³) multiplica por 2/3 em vez de 1/3. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Pirâmide",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6**2*10/3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Uma caixa em forma de paralelepípedo tem capacidade de 15 litros. Uma nova caixa será fabricada com o comprimento, a largura e a altura iguais ao dobro das medidas da primeira. A capacidade da nova caixa será de",
+  "options": [
+   "30 litros",
+   "60 litros",
+   "240 litros",
+   "120 litros"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Dobrar as três dimensões multiplica o volume por 2 × 2 × 2 = 8: 15 × 8 = 120 L. A (30 litros) dobra o volume, como se só uma dimensão mudasse. B (60 litros) multiplica por 4 (quadrado da razão), que vale para áreas. C (240 litros) multiplica por 16, sem relação com a razão 2. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Semelhança e volumes",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "15*2**3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Considere as afirmativas a seguir, com π = 3.\nI. Um quadrado de lado 5 cm tem área de 25 cm².\nII. Uma circunferência de raio 5 cm tem comprimento de 30 cm.\nIII. Um triângulo equilátero de lado 5 cm tem perímetro de 20 cm.\nIV. Um cubo de aresta 5 cm tem volume de 125 cm³.\nO número de afirmativas verdadeiras é",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "1"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I: 5² = 25 (V). II: 2πr = 2 × 3 × 5 = 30 (V). III: 3 × 5 = 15, não 20 (F). IV: 5³ = 125 (V). São 3 verdadeiras. B (2) deixa de contar uma verdadeira (em geral a II, por usar πr). C (4) aceita a III, que soma 4 lados em vez de 3. D (1) conta só uma afirmativa verdadeira. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Medidas de figuras",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+0+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Um triângulo tem dois lados medindo 5 cm e 9 cm. Todos os valores abaixo podem ser a medida do terceiro lado, EXCETO",
+  "options": [
+   "6 cm",
+   "10 cm",
+   "4 cm",
+   "13 cm"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Pela desigualdade triangular, o terceiro lado x satisfaz 9 − 5 < x < 9 + 5, isto é, 4 < x < 14. Com x = 4, os lados 4 + 5 = 9 formam um segmento, não um triângulo. A (6 cm) é possível, pois 4 < 6 < 14. B (10 cm) é possível, pois 4 < 10 < 14. D (13 cm) é possível, pois 13 < 14. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Condição de existência do triângulo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "9-5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Todos os valores abaixo podem ser a medida do ângulo interno de um polígono regular, EXCETO",
+  "options": [
+   "108°",
+   "120°",
+   "135°",
+   "130°"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. No polígono regular, o ângulo externo é 360°/n. Para 130°, o externo seria 50° e n = 360 ÷ 50 = 7,2, que não é inteiro: 180 − 360/7,2 = 130. A (108°) é o pentágono regular (externo 72°, n = 5). B (120°) é o hexágono regular (externo 60°, n = 6). C (135°) é o octógono regular (externo 45°, n = 8). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Polígonos regulares",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "180-360/7.2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Uma parede de 10 m de comprimento por 3 m de altura tem uma porta de 2 m² e uma janela de 3 m². Ela receberá duas demãos de tinta, e cada litro rende 12,5 m² por demão. A quantidade de tinta necessária é de",
+  "options": [
+   "4,8 litros",
+   "4 litros",
+   "2 litros",
+   "5 litros"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Área a pintar: 30 − 2 − 3 = 25 m². Duas demãos: 50 m². Tinta: 50 ÷ 12,5 = 4 L. A (4,8 litros) não desconta porta e janela (60 ÷ 12,5). C (2 litros) esquece a segunda demão (25 ÷ 12,5). D (5 litros) não desconta porta e janela (4,8 L) e ainda arredonda para cima. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Área aplicada",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(10*3-2-3)*2/12.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-25",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "O piso de uma sala retangular de 6 m por 4 m será revestido com placas quadradas de cerâmica de 40 cm de lado, sem perdas. O número de placas necessárias é",
+  "options": [
+   "150",
+   "60",
+   "240",
+   "15"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Área da sala: 24 m². Área de uma placa: 0,4 × 0,4 = 0,16 m². Número de placas: 24 ÷ 0,16 = 150. B (60) divide a área pelo lado da placa (24 ÷ 0,4), não pela área. C (240) divide 24 por 0,1, errando a conversão de cm² para m². D (15) divide 6 por 0,4 e para aí (só uma fileira). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Área aplicada",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(6*4)/(0.4*0.4)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-26",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Um terreno retangular de 25 m por 40 m será cercado com 3 voltas completas de arame. A quantidade mínima de arame necessária é de",
+  "options": [
+   "130 m",
+   "3.000 m",
+   "390 m",
+   "260 m"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Perímetro: 2 × (25 + 40) = 130 m. Três voltas: 3 × 130 = 390 m. A (130 m) é uma volta só. B (3.000 m) multiplica a área (1.000 m²) por 3, confundindo área com perímetro. D (260 m) dá duas voltas em vez de três. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Perímetro",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*(25+40)*3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-27",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "A roda de uma bicicleta tem 30 cm de raio. Considerando π = 3,14, se a roda dá 500 voltas completas sem deslizar, a bicicleta percorre",
+  "options": [
+   "471 m",
+   "942 m",
+   "1.884 m",
+   "94,2 m"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Cada volta percorre 2πr = 2 × 3,14 × 0,30 = 1,884 m. Em 500 voltas: 942 m. A (471 m) usa πr, esquecendo o fator 2. C (1.884 m) usa 2πd, dobrando a distância. D (94,2 m) erra a conversão de centímetros para metros por um fator 10. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Comprimento da circunferência",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*3.14*0.3*500"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-28",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Um hexágono regular tem lado de 4 cm. Considerando √3 = 1,7, a área desse hexágono é de",
+  "options": [
+   "40,8 cm²",
+   "27,2 cm²",
+   "81,6 cm²",
+   "6,8 cm²"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O hexágono regular é formado por 6 triângulos equiláteros de lado 4: cada um tem área l²√3/4 = 16 × 1,7 ÷ 4 = 6,8 cm². Total: 6 × 6,8 = 40,8 cm². B (27,2 cm²) usa l²√3 sem dividir por 4 (16 × 1,7). C (81,6 cm²) dobra a área correta, usando l²√3/2 para cada triângulo. D (6,8 cm²) é a área de um único triângulo, sem multiplicar por 6. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Hexágono regular",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6*4**2*1.7/4"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-29",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Um quadrado está inscrito em uma circunferência de 5 cm de raio, isto é, seus quatro vértices estão sobre a circunferência. A área desse quadrado é de",
+  "options": [
+   "100 cm²",
+   "25 cm²",
+   "20 cm²",
+   "50 cm²"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A diagonal do quadrado inscrito é o diâmetro, 10 cm. A área do quadrado pela diagonal é d²/2 = 100 ÷ 2 = 50 cm². A (100 cm²) eleva a diagonal ao quadrado como se fosse o lado. B (25 cm²) toma o raio como lado do quadrado. C (20 cm²) calcula o perímetro (4 × 5) de um quadrado de lado igual ao raio, e não uma área. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Figuras inscritas",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(2*5)**2/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-geom-30",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_387",
+  "tipo": "abcd",
+  "text": "Um terreno quadrado teve cada lado aumentado em 20%, mantendo a forma quadrada. A área do terreno aumentou em",
+  "options": [
+   "20%",
+   "40%",
+   "44%",
+   "4%"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A nova área é (1,2 L)² = 1,44 L², ou seja, aumento de 44%. A (20%) supõe que a área cresce na mesma taxa do lado. B (40%) soma 20% + 20% sem o termo 0,2 × 0,2. D (4%) considera só o termo 0,2 × 0,2. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Variação de área",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(1.2**2-1)*100"
+   }
+  ]
+ }
+]

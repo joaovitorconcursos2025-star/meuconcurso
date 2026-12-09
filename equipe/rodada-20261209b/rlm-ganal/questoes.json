@@ -1,0 +1,994 @@
+[
+ {
+  "id": "rlm-ganal-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "No mapa digital de um município, montado em um plano cartesiano com unidades em quilômetros, a Câmara Municipal fica no ponto C(2, 1) e a praça central, no ponto P(8, 9). A distância em linha reta entre a Câmara e a praça é de",
+  "options": [
+   "6 km.",
+   "8 km.",
+   "10 km.",
+   "14 km."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. d = raiz de [(8 - 2)² + (9 - 1)²] = raiz de (36 + 64) = raiz de 100 = 10 km. A (6 km) erra: é só a diferença das abscissas (8 - 2). B (8 km) erra: é só a diferença das ordenadas (9 - 1). D (14 km) erra: soma os deslocamentos 6 + 8, que é o caminho em \"L\", não a linha reta. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Distância entre dois pontos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "((8-2)**2+(9-1)**2)**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "Duas paradas de ônibus estão nos pontos A(-4, 6) e B(10, -2) de um plano cartesiano. A prefeitura vai instalar uma nova parada exatamente no ponto médio do segmento AB. A abscissa dessa nova parada é",
+  "options": [
+   "-7",
+   "1",
+   "2",
+   "3"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. x_M = (x_A + x_B)/2 = (-4 + 10)/2 = 6/2 = 3. A (-7) erra: fez (x_A - x_B)/2 = (-4 - 10)/2, que é metade do deslocamento com sinal, não a média. B (1) erra: misturou a abscissa de A com a ordenada de A: (-4 + 6)/2. C (2) erra: é a ordenada do ponto médio, (6 + (-2))/2. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Ponto médio",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(-4+10)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "O coeficiente angular da reta que passa pelos pontos A(1, 3) e B(5, 11) é",
+  "options": [
+   "-2",
+   "1/2",
+   "2",
+   "4"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. m = Δy/Δx = (11 - 3)/(5 - 1) = 8/4 = 2. A (-2) erra: troca o sinal; y cresce quando x cresce, logo m > 0. B (1/2) erra: inverte a razão: fez Δx/Δy = 4/8. D (4) erra: tomou só Δx = 5 - 1. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Coeficiente angular",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(11-3)/(5-1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "Uma reta tem coeficiente angular 3 e passa pelo ponto (2, 7). Escrita na forma y = mx + n, o valor do coeficiente linear n é",
+  "options": [
+   "1",
+   "3",
+   "7",
+   "13"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. 7 = 3·2 + n, logo n = 7 - 6 = 1. A reta é y = 3x + 1. B (3) erra: confunde coeficiente linear com o angular. C (7) erra: tomou a ordenada do ponto dado como coeficiente linear. D (13) erra: somou 7 + 3·2 em vez de subtrair. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação reduzida da reta",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "7-3*2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "A reta de equação 2x - y + 4 = 0 corta o eixo das abscissas no ponto de abscissa",
+  "options": [
+   "-4",
+   "-2",
+   "2",
+   "4"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. No eixo x, y = 0: 2x + 4 = 0, logo x = -4/2 = -2. A (-4) erra: resolveu como se fosse x + 4 = 0, esquecendo o coeficiente 2. C (2) erra: erra o sinal: 2x = -4 dá x = -2. D (4) erra: é a ordenada do ponto em que a reta corta o eixo y (x = 0). Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Interseção da reta com os eixos",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-4/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "A reta s é paralela à reta r: y = 3x - 5 e passa pelo ponto (2, 4). O coeficiente linear de s é",
+  "options": [
+   "-5",
+   "-2",
+   "14/3",
+   "10"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Paralela tem o mesmo coeficiente angular: m = 3. Então 4 = 3·2 + n, n = 4 - 6 = -2; s: y = 3x - 2. A (-5) erra: copiou o coeficiente linear de r; retas paralelas distintas têm o mesmo m, não o mesmo n. C (14/3) erra: usou o coeficiente angular -1/3, que é o de uma perpendicular. D (10) erra: somou 4 + 3·2 em vez de subtrair. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Retas paralelas",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4-3*2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "Uma reta r passa pela origem e pelo ponto (4, 2). O coeficiente angular de uma reta perpendicular a r é",
+  "options": [
+   "-2",
+   "-1/2",
+   "1/2",
+   "2"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. m_r = 2/4 = 1/2. Perpendicular: m_s = -1/m_r = -2 (produto dos coeficientes = -1). B (-1/2) erra: só trocou o sinal; falta inverter. C (1/2) erra: é o próprio coeficiente angular de r. D (2) erra: só inverteu; falta trocar o sinal. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Retas perpendiculares",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-1/(2/4)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "Um terreno triangular tem vértices nos pontos A(1, 1), B(7, 1) e C(4, 9), com coordenadas em metros. A área desse terreno, em m², é",
+  "options": [
+   "14",
+   "24",
+   "27",
+   "48"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A base AB está na reta y = 1 e mede 7 - 1 = 6; a altura é a distância de C até essa reta: 9 - 1 = 8. Área = 6·8/2 = 24 m². A (14) erra: somou base e altura (6 + 8). C (27) erra: usou a ordenada 9 como altura, sem descontar a ordenada 1 da base. D (48) erra: esqueceu de dividir base × altura por 2. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Área de triângulo",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(7-1)*(9-1)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "A área do triângulo de vértices O(0, 0), P(6, 2) e Q(2, 5) é",
+  "options": [
+   "13",
+   "17",
+   "26",
+   "30"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Com um vértice na origem, área = |x_P·y_Q - x_Q·y_P|/2 = |6·5 - 2·2|/2 = 26/2 = 13. B (17) erra: somou os produtos 6·5 e 2·2 em vez de subtrair. C (26) erra: é o módulo do determinante, sem dividir por 2. D (30) erra: usou só o produto 6·5. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Área pelo determinante",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(6*5-2*2)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "A circunferência de equação x² + y² - 6x + 4y - 12 = 0 tem raio igual a",
+  "options": [
+   "1",
+   "5",
+   "12",
+   "25"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Completando quadrados: (x - 3)² + (y + 2)² = 12 + 9 + 4 = 25, logo centro (3, -2) e r = raiz de 25 = 5. A (1) erra: errou o sinal do termo -12: fez 9 + 4 - 12. C (12) erra: tomou o termo independente como raio. D (25) erra: é r², faltou extrair a raiz. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação geral da circunferência",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(12+9+4)**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "Considere a circunferência (x - 4)² + (y + 1)² = 9. A soma das coordenadas do seu centro é",
+  "options": [
+   "-5",
+   "-3",
+   "3",
+   "5"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Na forma (x - a)² + (y - b)² = r², o centro é (a, b) = (4, -1). Soma: 4 + (-1) = 3. A (-5) erra: trocou os dois sinais: centro (-4, -1). B (-3) erra: tomou o centro como (-4, 1). D (5) erra: tomou o centro como (4, 1). Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Centro da circunferência",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4+(-1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "Sobre a circunferência λ: (x - 1)² + (y - 2)² = 16, analise as afirmativas.\nI. O centro de λ é o ponto (1, 2).\nII. O raio de λ mede 16.\nIII. O ponto (1, 6) pertence a λ.\nIV. A origem (0, 0) é ponto interior de λ.\nO número de afirmativas verdadeiras é",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I: verdadeira. II: falsa (r² = 16, r = 4). III: verdadeira, (1 - 1)² + (6 - 2)² = 16. IV: verdadeira, (0 - 1)² + (0 - 2)² = 5 < 16. São 3 verdadeiras. A (0) erra: julga todas falsas; I, III e IV se conferem direto na equação. B (1) erra: reconhece só a I. C (2) erra: deixa de ver uma das verdadeiras (em geral a IV, pois 5 < 16). Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Circunferência (assertivas)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+1+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "A distância do ponto P(1, 2) à reta r: 3x + 4y + 9 = 0 é",
+  "options": [
+   "2,2",
+   "4",
+   "5",
+   "20"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. d = |3·1 + 4·2 + 9| / raiz de (3² + 4²) = 20/5 = 4. A (2,2) erra: esqueceu o termo independente: |3 + 8|/5. C (5) erra: tomou o denominador raiz de (3² + 4²) como resposta. D (20) erra: não dividiu por raiz de (3² + 4²) = 5. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Distância de ponto a reta",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(3*1+4*2+9)/(3**2+4**2)**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "Os pontos A(1, 2), B(3, 6) e C(5, k) estão alinhados. O valor de k é",
+  "options": [
+   "10",
+   "11",
+   "12",
+   "15"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A reta AB tem m = (6 - 2)/(3 - 1) = 2. De B a C, x aumenta 2, então y aumenta 2·2 = 4: k = 6 + 4 = 10 (reta y = 2x). B (11) erra: usou a reta y = 2x + 1, que não passa por A. C (12) erra: dobrou a ordenada de B. D (15) erra: multiplicou as abscissas de B e C (3·5), sem usar a inclinação. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Alinhamento de três pontos",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6+2*(5-3)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "As retas r: y = 2x + 1 e s: y = -x + 7 se cortam no ponto P. A soma das coordenadas de P é",
+  "options": [
+   "2",
+   "5",
+   "7",
+   "10"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. 2x + 1 = -x + 7 → 3x = 6 → x = 2; y = 2·2 + 1 = 5. P(2, 5) e 2 + 5 = 7. A (2) erra: é só a abscissa de P. B (5) erra: é só a ordenada de P. D (10) erra: multiplicou as coordenadas em vez de somar. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Interseção de retas",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2+(2*2+1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "Uma ciclovia forma um triângulo com vértices nos pontos A(0, 0), B(6, 0) e C(6, 8), em quilômetros. Quem percorre a volta completa A → B → C → A percorre",
+  "options": [
+   "14 km.",
+   "24 km.",
+   "28 km.",
+   "48 km."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. AB = 6, BC = 8 e CA = raiz de (6² + 8²) = 10. Perímetro = 6 + 8 + 10 = 24 km. A (14 km) erra: somou só AB e BC, esquecendo a volta CA. C (28 km) erra: tomou CA como 6 + 8 = 14, em vez de calcular a distância. D (48 km) erra: multiplicou os catetos 6·8. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Perímetro com distância entre pontos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6+8+(6**2+8**2)**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "As retas r: 2x + ky - 3 = 0 e s: 4x + 6y + 1 = 0 são paralelas. O valor de k é",
+  "options": [
+   "3",
+   "4",
+   "6",
+   "12"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. m_r = -2/k e m_s = -4/6 = -2/3. Paralelas: -2/k = -2/3, logo k = 3 (os coeficientes são proporcionais: 2/4 = k/6). B (4) erra: igualou k ao coeficiente de x da outra reta. C (6) erra: copiou o coeficiente de y da reta s. D (12) erra: multiplicou 2·6 em vez de fazer a proporção. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Condição de paralelismo",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*6/4"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "As retas r: 3x + ay - 1 = 0 e s: 2x - 6y + 5 = 0 são perpendiculares. O valor de a é",
+  "options": [
+   "-9",
+   "-1",
+   "1",
+   "6"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. m_r = -3/a e m_s = 2/6 = 1/3. Perpendiculares: (-3/a)·(1/3) = -1, logo -1/a = -1 e a = 1. A (-9) erra: aplicou a condição de paralelismo (m_r = m_s). B (-1) erra: errou o sinal no produto dos coeficientes. D (6) erra: copiou o coeficiente de y da reta s. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Condição de perpendicularismo",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3*(1/3)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "Os pontos A(2, k) e B(5, 1), com k > 1, estão a 5 unidades de distância um do outro. O valor de k é",
+  "options": [
+   "-3",
+   "4",
+   "5",
+   "6"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. (5 - 2)² + (1 - k)² = 25 → (k - 1)² = 16 → k - 1 = ±4 → k = 5 ou k = -3. Como k > 1, k = 5. A (-3) erra: é a outra solução da equação, descartada pela condição k > 1. B (4) erra: é a diferença k - 1, não o valor de k. D (6) erra: fez k - 1 = 5, usando a distância como variação vertical. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Distância com parâmetro",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+(25-(5-2)**2)**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "O ponto M(3, -1) é o ponto médio do segmento AB, em que A(-1, 4). A abscissa do ponto B é",
+  "options": [
+   "1",
+   "4",
+   "5",
+   "7"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. x_M = (x_A + x_B)/2 → 3 = (-1 + x_B)/2 → x_B = 6 + 1 = 7 (B = (7, -6)). A (1) erra: calculou o ponto médio entre A e M. B (4) erra: tomou a diferença 3 - (-1). C (5) erra: errou o sinal: 2·3 - 1. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Ponto médio (extremidade)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*3-(-1)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "O baricentro do triângulo de vértices (1, 2), (5, 4) e (9, 0) tem abscissa igual a",
+  "options": [
+   "2",
+   "5",
+   "7,5",
+   "15"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. x_G = (1 + 5 + 9)/3 = 15/3 = 5 (G = (5, 2)). A (2) erra: é a ordenada do baricentro. C (7,5) erra: dividiu a soma das abscissas por 2. D (15) erra: somou as abscissas e não dividiu por 3. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Baricentro",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(1+5+9)/3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "O coeficiente angular da reta 4x - 2y + 6 = 0 é",
+  "options": [
+   "-3",
+   "-2",
+   "1/2",
+   "2"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Isolando y: 2y = 4x + 6 → y = 2x + 3. Coeficiente angular m = 2 (ou m = -a/b = -4/(-2) = 2). A (-3) erra: é o coeficiente linear com o sinal trocado. B (-2) erra: errou o sinal ao isolar y. C (1/2) erra: inverteu a razão: fez -b/a = 2/4. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Coeficiente angular (equação geral)",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-4/(-2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "A circunferência de centro (2, 3) que passa pelo ponto (5, 7) tem equação geral x² + y² + Dx + Ey + F = 0. O valor de F é",
+  "options": [
+   "-12",
+   "8",
+   "13",
+   "38"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. r² = (5 - 2)² + (7 - 3)² = 25. (x - 2)² + (y - 3)² = 25 → x² + y² - 4x - 6y + 4 + 9 - 25 = 0. F = 13 - 25 = -12. B (8) erra: usou r = 5 em vez de r² = 25: 13 - 5. C (13) erra: esqueceu de subtrair r². D (38) erra: somou r² em vez de subtrair. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação geral da circunferência",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2**2+3**2-((5-2)**2+(7-3)**2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "Considere a circunferência x² + y² = 25. O ponto P(k, 3) é interior a essa circunferência para todos os valores de k a seguir, EXCETO:",
+  "options": [
+   "-3",
+   "1",
+   "3",
+   "4"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. P é interior quando k² + 3² < 25, isto é, k² < 16. Para k = 4, 16 + 9 = 25: P está SOBRE a circunferência, não no interior (k = raiz de (25 - 9) = 4). A (-3) erra: com k = -3: 9 + 9 = 18 < 25, o ponto é interior. B (1) erra: com k = 1: 1 + 9 = 10 < 25, o ponto é interior. C (3) erra: com k = 3: 9 + 9 = 18 < 25, o ponto é interior. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Posição de ponto e circunferência (EXCETO)",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(25-3**2)**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-25",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "A reta horizontal y = k corta a circunferência x² + y² = 16 em dois pontos distintos para todos os valores de k a seguir, EXCETO:",
+  "options": [
+   "-3",
+   "0",
+   "2",
+   "4"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A circunferência tem centro na origem e raio raiz de 16 = 4. A reta y = k é secante quando |k| < 4; com k = 4 ela é tangente (um só ponto, (0, 4)). A (-3) erra: com k = -3, |k| < 4: a reta é secante. B (0) erra: com k = 0 a reta passa pelo centro: é secante. C (2) erra: com k = 2, |k| < 4: a reta é secante. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Reta e circunferência (EXCETO)",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "16**0.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-26",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "Sobre a reta r: y = -2x + 6, analise as afirmativas.\nI. O coeficiente angular de r é -2.\nII. A reta r corta o eixo x no ponto (3, 0).\nIII. A reta r corta o eixo y no ponto (0, -6).\nIV. A reta r é paralela à reta y = 2x + 1.\nO número de afirmativas verdadeiras é",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I: verdadeira. II: verdadeira, 0 = -2x + 6 → x = 3. III: falsa, x = 0 dá y = 6. IV: falsa, -2 ≠ 2. São 2 verdadeiras. A (1) erra: deixa de ver que II também é verdadeira. C (3) erra: aceita III, mas o corte no eixo y é (0, 6). D (4) erra: aceita III e IV; IV erra porque os coeficientes angulares (-2 e 2) são diferentes. Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Reta (assertivas)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+0+0"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-27",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "Considere o triângulo de vértices A(0, 0), B(4, 0) e C(0, 3). Analise as afirmativas.\nI. O triângulo é retângulo em A.\nII. O perímetro do triângulo é 12.\nIII. A área do triângulo é 12.\nIV. O ponto médio de BC é (2; 1,5).\nO número de afirmativas verdadeiras é",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I: verdadeira (AB sobre o eixo x e AC sobre o eixo y). II: verdadeira, 4 + 3 + raiz de (16 + 9) = 4 + 3 + 5 = 12. III: falsa, área = 6. IV: verdadeira, ((4 + 0)/2; (0 + 3)/2) = (2; 1,5). São 3 verdadeiras. A (0) erra: julga todas falsas; I é visível pelos eixos. B (1) erra: reconhece só a I. C (2) erra: deixa de ver II ou IV (BC = 5, e o perímetro é 12). Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Triângulo no plano (assertivas)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+0+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-28",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "Considere os pontos A(1, 1) e B(5, 4). Analise as afirmativas.\nI. A distância entre A e B é 5.\nII. O ponto médio de AB é (3, 2).\nIII. O coeficiente angular da reta AB é 4/3.\nIV. A reta AB passa pela origem.\nO número de afirmativas verdadeiras é",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I: verdadeira, raiz de (4² + 3²) = 5. II: falsa, M = (3; 2,5). III: falsa, m = 3/4. IV: falsa, a reta é y = (3/4)x + 1/4, que corta o eixo y em 1/4. Só 1 verdadeira. B (2) erra: aceita II, mas a ordenada do ponto médio é (1 + 4)/2 = 2,5. C (3) erra: aceita II e III; em III a razão está invertida (o certo é 3/4). D (4) erra: aceita todas; IV erra porque y = 3x/4 + 1/4 não passa por (0, 0). Modelo: Câmara de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segmento (assertivas)",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+0+0"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-29",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "Uma caixa-d'água será instalada sobre o eixo x, em um ponto P equidistante das casas A(1, 3) e B(5, 1). A abscissa de P é",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "6"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. P(x, 0): (x - 1)² + 9 = (x - 5)² + 1 → x² - 2x + 10 = x² - 10x + 26 → 8x = 16 → x = 2. B (3) erra: tomou a média das abscissas, que só funciona se as ordenadas fossem iguais. C (4) erra: dividiu 16 por 4 em vez de 8. D (6) erra: somou as abscissas 1 + 5. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Ponto equidistante",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(26-10)/(10-2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-30",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "As retas y = 2x e y = -x + 6 e o eixo das abscissas delimitam um triângulo. A área desse triângulo é",
+  "options": [
+   "6",
+   "10",
+   "12",
+   "24"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. As retas se cortam em 2x = -x + 6 → x = 2, y = 4. No eixo x: y = 2x corta em 0 e y = -x + 6 corta em 6. Base 6, altura 4: área = 6·4/2 = 12. A (6) erra: tomou só a base (de x = 0 a x = 6). B (10) erra: somou base e altura. D (24) erra: não dividiu base × altura por 2. Modelo: SEED-PR (Edital 138/2024) · Professor – Matemática · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Área entre retas e eixo",
+  "modelo": {
+   "orgao": "SEED-PR (Edital 138/2024)",
+   "cargo": "Professor – Matemática",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/125175/instituto-consulplan-2024-seed-pr-professor-matematica-edital-n-138-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6*(2*2)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-ganal-31",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_392",
+  "tipo": "abcd",
+  "text": "ABCD é um paralelogramo com A(1, 2), B(5, 3) e C(7, 7), nessa ordem. A soma das coordenadas do vértice D é",
+  "options": [
+   "-3",
+   "3",
+   "9",
+   "19"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. No paralelogramo ABCD as diagonais AC e BD têm o mesmo ponto médio: D = A + C - B = (1 + 7 - 5, 2 + 7 - 3) = (3, 6). Soma: 3 + 6 = 9. A (-3) erra: fez A + B - C, vértice de outro paralelogramo. B (3) erra: é só a abscissa de D. D (19) erra: fez B + C - A, vértice de outro paralelogramo. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vértice de paralelogramo",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(1+7-5)+(2+7-3)"
+   }
+  ]
+ }
+]

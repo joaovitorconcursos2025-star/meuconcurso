@@ -1,0 +1,42 @@
+[
+ {
+  "id": "rlm-regr-01",
+  "text": "Um processo foi protocolado e, 2 h 40 min depois, foi encaminhado à Procuradoria, onde ficou 1 h 15 min. Em seguida, voltou ao Protocolo e, 35 min depois, foi arquivado, às 16h10. O processo foi protocolado às",
+  "options": [
+   "11h40.",
+   "12h15.",
+   "13h30.",
+   "20h40."
+  ]
+ },
+ {
+  "id": "rlm-regr-02",
+  "text": "O número de acessos mensais ao portal de uma Câmara triplicou a cada mês, durante 4 meses seguidos, chegando a 6.480 acessos no quarto mês após o mês inicial. O número de acessos no mês inicial era",
+  "options": [
+   "2.160",
+   "540",
+   "240",
+   "80"
+  ]
+ },
+ {
+  "id": "rlm-regr-03",
+  "text": "Um valor passou, em sequência, pelas operações: subtrair R$ 120,00; multiplicar por 3; dividir por 4; somar R$ 45,00. O resultado final foi R$ 270,00. Analise as afirmativas.\nI. O valor inicial era R$ 420,00.\nII. Após a primeira operação, o valor era R$ 300,00.\nIII. Após a terceira operação, o valor era R$ 250,00.\nIV. Se o resultado final tivesse sido R$ 300,00, o valor inicial teria sido R$ 460,00.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ]
+ },
+ {
+  "id": "rlm-regr-04",
+  "text": "Daqui a 5 anos, o dobro da idade de Ana, diminuído de 8, será igual a 50. A idade atual de Ana é",
+  "options": [
+   "21 anos.",
+   "24 anos.",
+   "29 anos.",
+   "34 anos."
+  ]
+ }
+]

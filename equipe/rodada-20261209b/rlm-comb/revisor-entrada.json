@@ -1,0 +1,42 @@
+[
+ {
+  "id": "rlm-comb-01",
+  "text": "Considere os anagramas da palavra PLENARIO (8 letras distintas) que começam pela letra P e terminam pela letra O. A quantidade desses anagramas é",
+  "options": [
+   "720",
+   "1.440",
+   "5.040",
+   "40.320"
+  ]
+ },
+ {
+  "id": "rlm-comb-02",
+  "text": "Numa urna há 20 fichas numeradas de 1 a 20. Sorteando-se uma ficha ao acaso, a probabilidade de que o número sorteado seja múltiplo de 3 ou múltiplo de 5 é de",
+  "options": [
+   "20%",
+   "30%",
+   "40%",
+   "45%"
+  ]
+ },
+ {
+  "id": "rlm-comb-03",
+  "text": "Um torneio interno de xadrez terá 10 servidores, e cada um enfrentará cada um dos outros duas vezes (turno e returno). O número total de partidas será",
+  "options": [
+   "45",
+   "90",
+   "100",
+   "180"
+  ]
+ },
+ {
+  "id": "rlm-comb-04",
+  "text": "Analise as afirmativas.\nI. O número de comissões de 3 pessoas escolhidas entre 8 é igual ao número de grupos de 5 pessoas escolhidas entre as mesmas 8.\nII. 0! = 1.\nIII. O número de maneiras de escolher presidente e vice-presidente entre 5 pessoas é 10.\nIV. Quatro pessoas podem se sentar em fila de 24 maneiras diferentes.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ]
+ }
+]

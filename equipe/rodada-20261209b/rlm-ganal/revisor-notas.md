@@ -1,0 +1,43 @@
+# Revisor rlm-ganal — notas
+## Fase 1 (às cegas)
+- 01: C (dx 6, dy 8 → 10). Única.
+- 02: D (xm = 3). Única.
+- 03: C (8/4 = 2). Única.
+- 04: A (7 = 6 + n → 1). Única.
+- 05: B (y=0 → x = -2). Única.
+- 06: B (4 = 6 + n → -2). Única.
+- 07: A (m_r = 1/2 → perp -2). Única.
+- 08: B (base 6, altura 8 → 24). Única.
+- 09: A (|6·5 − 2·2|/2 = 13). Única.
+- 10: B ((x−3)²+(y+2)² = 25 → r 5). Única.
+- 11: C (centro (4,−1) → 3). Única.
+- 12: D (I V, II F r=4, III V, IV V → 3). Única.
+- 13: B (|3+8+9|/5 = 4). Única.
+- 14: A (m = 2 → k = 10). Única.
+- 15: C (P(2,5) → 7). Única.
+- 16: B (6+8+10 = 24). Única.
+- 17: A (2/4 = k/6 → 3; não coincidentes). Única.
+- 18: C (6 − 6a = 0 → 1). Única.
+- 19: C (9 + (k−1)² = 25, k>1 → 5). Única.
+- 20: D (xB = 6 + 1 = 7). Única.
+- 21: B ((1+5+9)/3 = 5). Única.
+- 22: D (y = 2x + 3). Única.
+- 23: A (r² = 25; F = 4 + 9 − 25 = −12). Única.
+- 24: D (k² < 16; k = 4 fica sobre a circunferência). Única.
+- 25: D (|k| < 4; k = 4 tangente). Única.
+- 26: B (I V, II V, III F, IV F → 2). Única.
+- 27: D (I V, II V, III F área 6, IV V → 3). Única.
+- 28: A (só I V; médio (3; 2,5), m 3/4, não passa pela origem). Única.
+- 29: A ((x−1)²+9 = (x−5)²+1 → x = 2). Única.
+- 30: C (vértices (0,0),(6,0),(2,4) → 12). Única.
+- 31: C (D = A + C − B = (3,6) → 9). Única.
+
+## Fase 2 (conferência)
+- Gabarito às cegas x questoes.json: 31/31 iguais. Nenhuma correção no revisor.json.
+- (a) Nenhuma questão com duas corretas ou nenhuma; assertivas (12, 26, 27, 28) sem leitura dupla; EXCETO (24, 25) com só um valor fora da condição estrita.
+- (b) Todas as bases (tipo conta) dão o gabarito; distratores da explanation conferidos um a um (contas batem). Bases das assertivas e da 18 só reproduzem o número: ajuste sugerido, não veto (não há leitura ambígua).
+- (c) Todas em "Geometria analítica" (ttop_392), item do edital da ordem.
+- (d) Modelos: Vermelho Novo 2025 TDEEs (banca/rlm-funcoes.md, Q14 distância entre pontos), SEED-PR 2024 Ed. 138 (banca/rlm-trigonometria.md), Câmara de Cotia 2024 Assist. Serv. Pessoal (banca/rlm-regra-de-tres.md e outros). Todos cadernos Consulplan listados.
+- (e) Nenhuma explanation cita "gabarito oficial"; nada falso encontrado.
+- Conferidor: "31 questões · reprovadas 0 · gabarito A-D [8, 8, 8, 7]".
+- Resultado: 31 aprovadas, 0 vetadas.

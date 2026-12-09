@@ -1,0 +1,52 @@
+[
+ {
+  "id": "rlm-func-01",
+  "text": "Um reservatório tem 2.400 litros de água e passa a perder 150 litros por hora, de modo constante, de forma que o volume é uma função afim do tempo. O reservatório ficará com 900 litros após",
+  "options": [
+   "6 horas.",
+   "10 horas.",
+   "16 horas.",
+   "22 horas."
+  ]
+ },
+ {
+  "id": "rlm-func-02",
+  "text": "O gráfico de uma função do 2º grau f corta o eixo x nos pontos de abscissas 2 e 6 e corta o eixo y no ponto (0, 12). Analise as afirmativas.\nI. f(x) = x² − 8x + 12.\nII. O vértice da parábola tem abscissa 4.\nIII. O valor mínimo de f é −4.\nIV. f(1) = 4.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ]
+ },
+ {
+  "id": "rlm-func-03",
+  "text": "Os gráficos das funções f(x) = x² − 2x e g(x) = x + 4, com x real, se cortam em dois pontos. A soma das ordenadas desses dois pontos é",
+  "options": [
+   "-4",
+   "3",
+   "8",
+   "11"
+  ]
+ },
+ {
+  "id": "rlm-func-04",
+  "text": "O gráfico de uma função afim f passa pelo ponto (0, 8) e corta o eixo x no ponto de abscissa 4. O valor de f(10) é",
+  "options": [
+   "28",
+   "12",
+   "-2",
+   "-12"
+  ]
+ },
+ {
+  "id": "rlm-func-05",
+  "text": "Um terreno retangular tem perímetro de 34 m e área de 60 m². Suas dimensões são as raízes da equação x² − Sx + P = 0, em que S é a soma e P é o produto das dimensões. A medida do maior lado do terreno é",
+  "options": [
+   "12 m.",
+   "17 m.",
+   "34 m.",
+   "60 m."
+  ]
+ }
+]

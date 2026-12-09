@@ -1,0 +1,41 @@
+{
+ "aprovadas": [
+  "rlm-ganal-01",
+  "rlm-ganal-02",
+  "rlm-ganal-03",
+  "rlm-ganal-04",
+  "rlm-ganal-05",
+  "rlm-ganal-06",
+  "rlm-ganal-07",
+  "rlm-ganal-08",
+  "rlm-ganal-09",
+  "rlm-ganal-10",
+  "rlm-ganal-11",
+  "rlm-ganal-12",
+  "rlm-ganal-13",
+  "rlm-ganal-14",
+  "rlm-ganal-15",
+  "rlm-ganal-16",
+  "rlm-ganal-17",
+  "rlm-ganal-18",
+  "rlm-ganal-19",
+  "rlm-ganal-20",
+  "rlm-ganal-21",
+  "rlm-ganal-22",
+  "rlm-ganal-23",
+  "rlm-ganal-24",
+  "rlm-ganal-25",
+  "rlm-ganal-26",
+  "rlm-ganal-27",
+  "rlm-ganal-28",
+  "rlm-ganal-29",
+  "rlm-ganal-30",
+  "rlm-ganal-31"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rlm-ganal-18": "base '3*(1/3)' só reproduz o número 1; trocar por conta que isola a: '(3*2)/6' (3·2 + a·(−6) = 0).",
+  "rlm-ganal-12": "base só soma 1+0+1+1; opcional acrescentar as contas de III e IV (ex.: '(1-1)**2+(6-2)**2' = 16 e '(0-1)**2+(0-2)**2' = 5).",
+  "rlm-ganal-28": "base só soma 1+0+0+0; opcional acrescentar '(4**2+3**2)**0.5' (I) e '(1+4)/2' (II)."
+ }
+}

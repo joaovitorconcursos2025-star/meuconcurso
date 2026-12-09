@@ -1,0 +1,10 @@
+{
+ "aprovadas": [
+  "rlm-comb-01",
+  "rlm-comb-02",
+  "rlm-comb-03",
+  "rlm-comb-04"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {}
+}

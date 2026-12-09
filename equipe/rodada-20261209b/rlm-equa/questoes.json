@@ -1,0 +1,962 @@
+[
+ {
+  "id": "rlm-equa-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Em uma cidade, a corrida de táxi custa R$ 5,00 de bandeirada mais R$ 2,50 por quilômetro rodado. Um passageiro pagou R$ 42,50 por uma corrida. A distância percorrida foi de",
+  "options": [
+   "17 km",
+   "19 km",
+   "15 km",
+   "12 km"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. 5 + 2,5x = 42,5 ⇒ 2,5x = 37,5 ⇒ x = 15 km. A (17 km) divide o total por 2,50, esquecendo a bandeirada. B (19 km) soma a bandeirada em vez de subtraí-la: (42,5 + 5) ÷ 2,5. D (12 km) subtrai a bandeirada duas vezes. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação do 1º grau",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(42.5-5)/2.5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Hoje, a idade de Paulo é o triplo da idade de seu filho. Daqui a 12 anos, a idade de Paulo será o dobro da idade do filho. A idade atual do filho é",
+  "options": [
+   "12 anos",
+   "36 anos",
+   "24 anos",
+   "6 anos"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Filho: x; Paulo: 3x. Em 12 anos: 3x + 12 = 2(x + 12) ⇒ 3x + 12 = 2x + 24 ⇒ x = 24 − 12 = 12 anos. B (36 anos) é a idade atual de Paulo, não a do filho. C (24 anos) é a idade que o filho terá daqui a 12 anos. D (6 anos) não confere: com 6 anos, Paulo teria 18; daqui a 12 anos seriam 30 e 18, e 30 não é o dobro de 18. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Problema de idades",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12*2-12"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Uma verba de R$ 1.800,00 foi dividida entre três setores. O setor B recebeu R$ 200,00 a mais que o setor A, e o setor C recebeu o dobro do que recebeu o setor A. O setor C recebeu",
+  "options": [
+   "R$ 400,00",
+   "R$ 600,00",
+   "R$ 900,00",
+   "R$ 800,00"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A = x; B = x + 200; C = 2x. Então 4x + 200 = 1.800 ⇒ x = 400, e C = 2 × 400 = R$ 800,00. A (R$ 400,00) é a parte do setor A. B (R$ 600,00) é a parte do setor B. C (R$ 900,00) é metade da verba, sem montar a equação. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação do 1º grau",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2*(1800-200)/4"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "A terça parte de um número somada à sua quarta parte resulta em 14. Esse número é",
+  "options": [
+   "98",
+   "24",
+   "12",
+   "28"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. x/3 + x/4 = 14 ⇒ 7x/12 = 14 ⇒ x = 14 × 12 ÷ 7 = 24. A (98) multiplica 14 por 7 em vez de dividir. C (12) toma 7x/12 = 14 como se fosse x/12 = 1. D (28) toma a soma das partes como metade do número (14 × 2). Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação com frações",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "14*12/7"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "O produto das raízes da equação 3x² − 48 = 0 é",
+  "options": [
+   "16",
+   "-16",
+   "4",
+   "-4"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. 3x² = 48 ⇒ x² = 16 ⇒ x = 4 ou x = −4. Produto: 4 × (−4) = −16 (também c/a = −48/3). A (16) esquece o sinal negativo do termo independente. C (4) é só a raiz positiva. D (-4) é só a raiz negativa. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação do 2º grau incompleta",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-48/3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Em um evento, o número de pessoas na fila de credenciamento, t horas após a abertura, é dado por N = −t² + 6t + 16. Após a abertura, a fila fica vazia (N = 0) depois de",
+  "options": [
+   "2 horas",
+   "3 horas",
+   "8 horas",
+   "16 horas"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. −t² + 6t + 16 = 0 ⇒ t² − 6t − 16 = 0 ⇒ Δ = 36 + 64 = 100 ⇒ t = (6 ± 10)/2 ⇒ t = 8 ou t = −2. Tempo não é negativo: 8 horas. A (2 horas) é o módulo da raiz negativa, que deve ser descartada. B (3 horas) é o instante do vértice (fila máxima), não o da fila vazia. D (16 horas) é o termo independente, número de pessoas na abertura. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação do 2º grau em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(-6-(6**2+4*16)**0.5)/(-2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Um terreno retangular tem área de 112 m², e seu comprimento excede a largura em 6 m. O comprimento desse terreno é de",
+  "options": [
+   "14 m",
+   "8 m",
+   "22 m",
+   "20 m"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. x(x + 6) = 112 ⇒ x² + 6x − 112 = 0 ⇒ Δ = 36 + 448 = 484 ⇒ x = (−6 + 22)/2 = 8 (a raiz −14 é descartada). Comprimento: 8 + 6 = 14 m. B (8 m) é a largura, não o comprimento. C (22 m) é a raiz do discriminante (√484), não uma medida. D (20 m) soma 6 ao comprimento correto, como se 14 fosse a largura. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação do 2º grau em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(-6+(36+4*112)**0.5)/2+6"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Para que a equação x² − 8x + k = 0 tenha duas raízes reais iguais, o valor de k deve ser",
+  "options": [
+   "64",
+   "8",
+   "4",
+   "16"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Raízes iguais exigem Δ = 0: 64 − 4k = 0 ⇒ k = 16. A (64) faz Δ = b² e esquece o 4ac. B (8) iguala k a b em módulo. C (4) é a raiz dupla (x = 4), não o valor de k. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Discriminante",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "8**2/4"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "As raízes da equação 2x² − 10x + 12 = 0 são as medidas, em metros, dos lados de um retângulo. A área desse retângulo é de",
+  "options": [
+   "6 m²",
+   "12 m²",
+   "5 m²",
+   "10 m²"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O produto das raízes é c/a = 12/2 = 6 (as raízes são 2 e 3). Área: 2 × 3 = 6 m². B (12 m²) usa c sem dividir por a. C (5 m²) é a soma das raízes (−b/a), metade do perímetro. D (10 m²) é o perímetro, 2 × (2 + 3). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Relações entre coeficientes e raízes",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Em um sítio há galinhas e coelhos, num total de 30 animais e 86 patas. O número de coelhos é",
+  "options": [
+   "17",
+   "15",
+   "13",
+   "21"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Coelhos: x; galinhas: 30 − x. 4x + 2(30 − x) = 86 ⇒ 2x + 60 = 86 ⇒ x = 13. A (17) é o número de galinhas. B (15) é metade dos animais, sem montar a equação. D (21) divide 86 por 4 (21,5) e arredonda para baixo, ignorando as galinhas. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação do 1º grau",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(86-2*30)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "A quantidade de números inteiros que satisfazem a inequação −3 < 2x + 1 ≤ 9 é",
+  "options": [
+   "7",
+   "5",
+   "8",
+   "6"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Subtraindo 1 e dividindo por 2: −2 < x ≤ 4. Inteiros: −1, 0, 1, 2, 3, 4, ou seja, 6 números. A (7) inclui o −2, que não satisfaz a desigualdade estrita. B (5) exclui o 4, que satisfaz o ≤. C (8) conta os inteiros de −3 a 4, misturando o limite original (−3) com o já resolvido (4). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inequação do 1º grau",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4-(-2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "O maior número inteiro que satisfaz a inequação 5x − 7 < 2x + 11 é",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "18"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. 5x − 2x < 11 + 7 ⇒ 3x < 18 ⇒ x < 6. Como a desigualdade é estrita, o maior inteiro é 5. A (6) é o extremo, que não satisfaz x < 6. C (4) é o inteiro anterior ao maior. D (18) para em 3x < 18 e toma o 18. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inequação do 1º grau",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "18//3-1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "O menor número inteiro que satisfaz a inequação −3x + 4 < 19 é",
+  "options": [
+   "-4",
+   "-5",
+   "5",
+   "-6"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. −3x < 15. Ao dividir por −3, o sentido se inverte: x > −5. O menor inteiro maior que −5 é −4. B (-5) é o extremo, que não satisfaz x > −5. C (5) ignora o sinal de −3x (3x < 15) e toma o extremo 5. D (-6) vem de não inverter o sentido (x < −5); −6 não satisfaz x > −5. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inequação do 1º grau",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-15//3+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "A quantidade de números inteiros que satisfazem a inequação x² − 5x − 14 < 0 é",
+  "options": [
+   "10",
+   "9",
+   "8",
+   "6"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Raízes de x² − 5x − 14: −2 e 7. Com a > 0, a expressão é negativa entre as raízes: −2 < x < 7. Inteiros: −1 a 6, isto é, 8 números. A (10) inclui as raízes −2 e 7, que zeram a expressão. B (9) inclui só uma das raízes. D (6) conta só os inteiros positivos de 1 a 6. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inequação do 2º grau",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "7-(-2)-1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "A soma de todos os números inteiros que satisfazem a inequação x² − 4x − 12 ≤ 0 é",
+  "options": [
+   "14",
+   "9",
+   "20",
+   "18"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Raízes: −2 e 6. Com a > 0 e sinal ≤, a solução é −2 ≤ x ≤ 6. Inteiros: −2, −1, …, 6 (9 números), cuja soma é (−2 + 6) × 9 ÷ 2 = 18. A (14) exclui as raízes −2 e 6, que também satisfazem o ≤ (−1 + … + 5 = 14). B (9) é a quantidade de inteiros, não a soma. C (20) exclui só a raiz −2 (−1 + 0 + … + 6 = 20). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inequação do 2º grau",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(-2+6)*9/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Uma empresa estima o custo diário de manutenção de n máquinas por C = n² − 6n + 10, em centenas de reais. Se o custo diário não pode passar de R$ 1.700,00, o maior número de máquinas que pode ser mantido é",
+  "options": [
+   "6",
+   "7",
+   "8",
+   "17"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. R$ 1.700,00 = 17 centenas. n² − 6n + 10 ≤ 17 ⇒ n² − 6n − 7 ≤ 0 ⇒ raízes −1 e 7 ⇒ −1 ≤ n ≤ 7. O maior número natural é 7. A (6) exclui o 7, que satisfaz o ≤ (custo exatamente R$ 1.700,00). C (8) ultrapassa a raiz: com 8 máquinas o custo é 26 centenas. D (17) toma as 17 centenas de reais como número de máquinas, sem resolver a inequação. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inequação do 2º grau em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(6+(36+4*7)**0.5)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Entre os números inteiros de −5 a 5, inclusive, a quantidade dos que satisfazem a inequação x² − 9 > 0 é",
+  "options": [
+   "6",
+   "7",
+   "4",
+   "2"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. x² − 9 > 0 ⇒ x < −3 ou x > 3 (fora das raízes). No intervalo: −5, −4, 4 e 5, isto é, 4 números. A (6) inclui −3 e 3, que zeram a expressão. B (7) conta os inteiros entre as raízes (−3 a 3), região em que x² − 9 ≤ 0. D (2) considera só o lado positivo (x > 3). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inequação do 2º grau",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(5-3)*2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "O produto de dois números inteiros positivos e consecutivos é 156. A soma desses números é",
+  "options": [
+   "25",
+   "12",
+   "26",
+   "13"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. x(x + 1) = 156 ⇒ x² + x − 156 = 0 ⇒ Δ = 625 ⇒ x = (−1 + 25)/2 = 12. Números: 12 e 13; soma 25. B (12) é só o menor dos números. C (26) é o dobro do maior. D (13) é só o maior dos números. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação do 2º grau",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12+13"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "O valor de x que satisfaz a equação 3(x − 2) − 2(x + 1) = 4 é",
+  "options": [
+   "8",
+   "12",
+   "-4",
+   "10"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. 3x − 6 − 2x − 2 = 4 ⇒ x − 8 = 4 ⇒ x = 12. A (8) distribui o −2 como −2x + 2 (erro de sinal): x − 4 = 4. C (-4) passa o −8 para o outro lado sem trocar o sinal: x = 4 − 8. D (10) esquece de multiplicar o 1 por −2: 3x − 6 − 2x = 4 ⇒ x = 10. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação do 1º grau",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "4+6+2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Sobre a equação x² − 6x + 5 = 0, considere as afirmativas.\nI. Seu discriminante (Δ) vale 16.\nII. Suas raízes são 1 e 5.\nIII. A soma de suas raízes é −6.\nIV. O produto de suas raízes é 5.\nO número de afirmativas verdadeiras é",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "3"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I: Δ = 36 − 20 = 16 (V). II: (6 ± 4)/2 dá 5 e 1 (V). III: soma = −b/a = 6, não −6 (F). IV: produto = c/a = 5 (V). São 3 verdadeiras. A (2) deixa de reconhecer uma verdadeira. B (4) aceita a III, trocando o sinal de −b/a. C (1) conta só uma afirmativa verdadeira. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação do 2º grau",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+0+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Considere as afirmativas sobre inequações no conjunto dos números reais.\nI. 2x − 8 > 0 equivale a x > 4.\nII. −x ≥ 3 equivale a x ≥ −3.\nIII. x² < 4 equivale a −2 < x < 2.\nIV. x² > 0 para todo número real x.\nO número de afirmativas verdadeiras é",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "1"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I (V). II (F): multiplicando por −1 o sentido se inverte, x ≤ −3. III (V): x² − 4 < 0 entre as raízes −2 e 2. IV (F): para x = 0, x² = 0. São 2 verdadeiras. A (3) aceita a II (sem inverter o sinal) ou a IV (esquecendo o zero). B (4) aceita a II e a IV. D (1) conta só uma verdadeira. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inequações",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+1+0"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Todos os números abaixo satisfazem a inequação x² − 8x + 12 ≤ 0, EXCETO",
+  "options": [
+   "7",
+   "2",
+   "4,5",
+   "6"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Raízes: 2 e 6. Com a > 0 e sinal ≤, a solução é 2 ≤ x ≤ 6. O 7 fica fora: 49 − 56 + 12 = 5 > 0. B (2) satisfaz, pois é raiz (4 − 16 + 12 = 0). C (4,5) satisfaz, pois está entre as raízes. D (6) satisfaz, pois é raiz (36 − 48 + 12 = 0). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inequação do 2º grau",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Uma operadora oferece dois planos: no plano A, paga-se R$ 40,00 fixos mais R$ 0,50 por minuto; no plano B, paga-se apenas R$ 0,90 por minuto. O menor número inteiro de minutos para o qual o plano A fica mais barato que o plano B é",
+  "options": [
+   "100",
+   "101",
+   "44",
+   "80"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. 40 + 0,5t < 0,9t ⇒ 0,4t > 40 ⇒ t > 100. O menor inteiro é 101 (com 100 minutos os planos empatam). A (100) é o ponto de empate, em que A ainda não é mais barato. C (44) é 40 ÷ 0,9 arredondado, ignorando o custo por minuto do plano A. D (80) é 40 ÷ 0,5, ignorando o plano B. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inequação do 1º grau em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "40/(0.9-0.5)+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Um motorista percorre 120 km com velocidade constante. Se a velocidade fosse 20 km/h maior, ele faria o trajeto em 1 hora a menos. A velocidade do motorista é de",
+  "options": [
+   "60 km/h",
+   "30 km/h",
+   "50 km/h",
+   "40 km/h"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. 120/v − 120/(v + 20) = 1 ⇒ 2.400 = v(v + 20) ⇒ v² + 20v − 2.400 = 0 ⇒ Δ = 10.000 ⇒ v = (−20 + 100)/2 = 40 km/h. A (60 km/h) é a velocidade aumentada (40 + 20). B (30 km/h) dá 4 h de viagem; com 50 km/h seriam 2,4 h: diferença ≠ 1 h. C (50 km/h) dá 2,4 h de viagem; com 70 km/h seriam ≈ 1,7 h: diferença ≠ 1 h. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação do 2º grau em caso prático",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(-20+(400+4*2400)**0.5)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-25",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Um servidor gastou 1/3 do salário com aluguel e 1/4 com alimentação, restando R$ 1.500,00. O salário desse servidor é de",
+  "options": [
+   "R$ 3.600,00",
+   "R$ 2.100,00",
+   "R$ 6.000,00",
+   "R$ 4.500,00"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Gastos: 1/3 + 1/4 = 7/12; resta 5/12. 5x/12 = 1.500 ⇒ x = 3.600. B (R$ 2.100,00) soma as frações como (1 + 1)/(3 + 4) = 2/7; resto 5/7 ⇒ 1.500 × 7 ÷ 5. C (R$ 6.000,00) toma o resto como 1/4 do salário. D (R$ 4.500,00) toma o resto como 1/3 do salário. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação com frações",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1500/(1-1/3-1/4)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-26",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "A soma de um número positivo com o seu quadrado é 72. Esse número é",
+  "options": [
+   "9",
+   "6",
+   "12",
+   "8"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. x² + x − 72 = 0 ⇒ Δ = 289 ⇒ x = (−1 ± 17)/2 ⇒ 8 ou −9. O número positivo é 8. A (9) é o módulo da raiz negativa (−9), descartada. B (6) dá 6 + 36 = 42. C (12) dá 12 + 144 = 156. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação do 2º grau",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(-1+(1+4*72)**0.5)/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-27",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Sabe-se que x = 3 é raiz da equação x² + mx + 9 = 0. O valor de m é",
+  "options": [
+   "6",
+   "-3",
+   "-6",
+   "3"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Substituindo: 9 + 3m + 9 = 0 ⇒ 3m = −18 ⇒ m = −6. A (6) erra o sinal ao isolar m. B (-3) divide só um dos 9 por 3: 3m = −9. D (3) divide só um dos 9 por 3 e ainda erra o sinal. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação do 2º grau",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "-(9+9)/3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-28",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Um vendedor recebe R$ 1.200,00 fixos por mês mais R$ 80,00 por venda realizada. Para que sua remuneração mensal seja de pelo menos R$ 3.000,00, o número mínimo de vendas no mês é",
+  "options": [
+   "22",
+   "23",
+   "38",
+   "15"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. 1.200 + 80n ≥ 3.000 ⇒ 80n ≥ 1.800 ⇒ n ≥ 22,5. Como n é inteiro, o mínimo é 23. A (22) arredonda 22,5 para baixo: com 22 vendas recebe R$ 2.960,00. C (38) ignora o fixo: 3.000 ÷ 80 = 37,5. D (15) divide 1.200 por 80, só a parte fixa. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inequação do 1º grau em caso prático",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(3000-1200)//80+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-29",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "A quantidade de números inteiros que satisfazem a inequação x² ≤ 3x é",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "5"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. x² − 3x ≤ 0 ⇒ x(x − 3) ≤ 0 ⇒ 0 ≤ x ≤ 3. Inteiros: 0, 1, 2 e 3. Dividir os dois lados por x seria erro, pois x pode ser zero ou negativo. B (3) esquece o 0, que também satisfaz (0 ≤ 0). C (2) exclui as raízes 0 e 3, que satisfazem o ≤. D (5) inclui um inteiro fora do intervalo. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inequação do 2º grau",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3-0+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-equa-30",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_390",
+  "tipo": "abcd",
+  "text": "Um reservatório está com 2/5 de sua capacidade. Ao receber mais 360 litros, passa a ficar com 7/10 da capacidade. A capacidade total do reservatório é de",
+  "options": [
+   "900 litros",
+   "1.800 litros",
+   "1.200 litros",
+   "600 litros"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. 7C/10 − 2C/5 = 360 ⇒ 3C/10 = 360 ⇒ C = 1.200 L. A (900 litros) usa 2/5 como se fosse a fração adicionada (360 ÷ 0,4). B (1.800 litros) usa 1/5 como fração adicionada (360 ÷ 0,2). D (600 litros) usa 3/5 como fração adicionada (360 ÷ 0,6). Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equação com frações",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "360/(7/10-2/5)"
+   }
+  ]
+ }
+]

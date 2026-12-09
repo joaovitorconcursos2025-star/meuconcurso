@@ -1,0 +1,162 @@
+[
+ {
+  "id": "rlm-r3-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "O estoque de café de uma Câmara é suficiente para 12 servidores durante 30 dias. Após 10 dias de consumo normal, chegaram mais 4 servidores, que passaram a consumir no mesmo ritmo dos demais. O café restante durará mais",
+  "options": [
+   "15 dias.",
+   "20 dias.",
+   "22,5 dias.",
+   "25 dias."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Após 10 dias, sobra café para 12 servidores por 20 dias. Servidores e dias são inversamente proporcionais: 12·20 = 16·d → d = 15 dias. B (20 dias.) erra: ignora a chegada dos 4 servidores. C (22,5 dias.) erra: aplica a proporção aos 30 dias iniciais (30·12/16), esquecendo os 10 dias já consumidos. D (25 dias.) erra: soma os 10 dias já passados aos 15 restantes; a pergunta é quanto o café ainda durará. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples inversa",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "20*12/16"
+   }
+  ]
+ },
+ {
+  "id": "rlm-r3-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Seis servidores, trabalhando 8 horas por dia, fizeram 480 cadastros em 10 dias. Uma nova equipe de 4 servidores, cada um 50% mais produtivo que cada servidor da primeira equipe, trabalhará 8 horas por dia. O número de dias de que essa nova equipe precisará para fazer 720 cadastros é",
+  "options": [
+   "10",
+   "15",
+   "22,5",
+   "33,75"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Cada servidor da 1ª equipe faz 480/(6·8·10) = 1 cadastro por hora; na nova equipe, 1,5 por hora. Por dia, a nova equipe faz 4·1,5·8 = 48 cadastros. Dias: 720 ÷ 48 = 15. A (10) erra: trata servidores como grandeza direta e ignora a produtividade (10·1,5·4/6). C (22,5) erra: ignora o ganho de 50% de produtividade (720 ÷ 32). D (33,75) erra: aplica a produtividade ao contrário, dividindo por 1,5. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três composta · produtividade",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "720/(480/(6*8*10)*1.5*4*8)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-r3-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Uma torneira com defeito desperdiça 45 mL de água a cada 10 minutos. Mantido esse ritmo, o desperdício em 30 dias será de",
+  "options": [
+   "19,44 litros.",
+   "32,4 litros.",
+   "97,2 litros.",
+   "194,4 litros."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Em 1 hora: 6·45 = 270 mL. Em 1 dia: 24·270 = 6.480 mL. Em 30 dias: 194.400 mL = 194,4 L (1 L = 1.000 mL). A (19,44 litros.) erra: divide por 10.000 na conversão de mL para L. B (32,4 litros.) erra: considera 45 mL por hora, esquecendo que há 6 intervalos de 10 minutos em cada hora. C (97,2 litros.) erra: considera só 12 horas por dia. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples · unidades",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "45*6*24*30/1000"
+   }
+  ]
+ },
+ {
+  "id": "rlm-r3-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Duas engrenagens estão acopladas: a maior tem 40 dentes e dá 150 voltas por minuto. A menor, com 25 dentes, dará, por minuto,",
+  "options": [
+   "93,75 voltas.",
+   "150 voltas.",
+   "240 voltas.",
+   "6.000 voltas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Nas engrenagens acopladas passa o mesmo número de dentes por minuto: 40·150 = 6.000. Número de dentes e número de voltas são inversamente proporcionais: 25·v = 6.000 → v = 240 voltas. A (93,75 voltas.) erra: trata como proporção direta (150·25/40). B (150 voltas.) erra: supõe que as duas giram no mesmo ritmo. D (6.000 voltas.) erra: é o número de dentes que passam por minuto, e não o de voltas. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três simples inversa",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "150*40/25"
+   }
+  ]
+ },
+ {
+  "id": "rlm-r3-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_382",
+  "tipo": "abcd",
+  "text": "Cinco máquinas iguais produzem 600 peças em 4 horas. Mantido o ritmo de cada máquina, analise as afirmativas.\nI. Uma máquina produz 30 peças por hora.\nII. Oito máquinas produzem 1.200 peças em 5 horas.\nIII. Para produzir 900 peças em 3 horas, são necessárias 10 máquinas.\nIV. Três máquinas levam 6 horas para produzir 600 peças.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Uma máquina faz 600/(5·4) = 30 peças por hora (I correta). 8·5·30 = 1.200 (II correta). 900/(3·30) = 10 máquinas (III correta). Três máquinas fazem 90 peças por hora; 600 ÷ 90 ≈ 6,67 h, ou 6 h 40 min, e não 6 h (IV incorreta). São 3 corretas. A (1 (uma).) erra: reconhece só uma das três corretas. B (2 (duas).) erra: deixa de reconhecer uma das corretas (I, II ou III). D (4 (quatro).) erra: aceita a IV, mas três máquinas levam 6 h 40 min. Modelo: Prefeitura de Vermelho Novo/MG · Fiscal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136761/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-fiscal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Regra de três composta",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Fiscal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136761/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-fiscal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+1+0"
+   }
+  ]
+ }
+]

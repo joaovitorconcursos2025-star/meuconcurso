@@ -1,0 +1,962 @@
+[
+ {
+  "id": "rlm-conj-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Em um setor com 80 servidores, 45 concluíram o curso de redação oficial, 38 concluíram o curso de atendimento ao público e 12 não concluíram nenhum desses dois cursos. Quantos servidores concluíram os dois cursos?",
+  "options": [
+   "3",
+   "15",
+   "30",
+   "68"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Concluíram pelo menos um curso 80 − 12 = 68 servidores. Pela união, n(R ∪ A) = n(R) + n(A) − n(R ∩ A): 68 = 45 + 38 − x, logo x = 83 − 68 = 15. A (3) faz 45 + 38 − 80, esquecendo os 12 que não fizeram curso algum. C (30) é o número dos que fizeram apenas redação (45 − 15). D (68) é o número dos que fizeram pelo menos um curso. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Diagrama de Venn: interseção de dois conjuntos",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "45+38+12-80"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Em uma pesquisa com 120 moradores sobre os canais em que acompanham as notícias da Câmara, 52 citaram o site, 48 o rádio e 40 as redes sociais; 20 citaram site e rádio, 16 site e redes sociais, 14 rádio e redes sociais, e 8 citaram os três canais. Quantos moradores não citaram nenhum desses três canais?",
+  "options": [
+   "14",
+   "22",
+   "30",
+   "38"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. n(S ∪ R ∪ N) = 52 + 48 + 40 − 20 − 16 − 14 + 8 = 98 moradores citaram pelo menos um canal; nenhum: 120 − 98 = 22. C (30) esquece de somar de volta os 8 da interseção tripla (união 90). D (38) subtrai os 8 em vez de somar (união 82). A (14) soma os 8 duas vezes (união 106). Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Três conjuntos: união e complemento",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "120-(52+48+40-20-16-14+8)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Considere o conjunto A = {0, {0}, ∅, {∅}, {0, ∅}}. O número de elementos de A é",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Os elementos de A são cinco objetos distintos: o número 0; o conjunto {0}; o conjunto vazio ∅; o conjunto {∅}, que tem um elemento e portanto é diferente de ∅; e o conjunto {0, ∅}. Logo n(A) = 5. A (2) reduz tudo a 0 e ∅, confundindo um elemento com o conjunto que o contém. B (3) e C (4) identificam indevidamente pares como 0 e {0} ou ∅ e {∅}, que são diferentes. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Pertinência: elementos que são conjuntos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+1+1+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Sejam A e B conjuntos finitos tais que n(A) = 25, n(B) = 20 e n(A ∩ B) = 7. O número de elementos do conjunto A − B é",
+  "options": [
+   "7",
+   "11",
+   "13",
+   "18"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A − B reúne os elementos de A que não estão em B: n(A − B) = n(A) − n(A ∩ B) = 25 − 7 = 18. A (7) é n(A ∩ B). C (13) é n(B − A) = 20 − 7, a diferença na ordem trocada. B (11) desconta a interseção duas vezes (25 − 14). Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Diferença entre conjuntos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "25-7"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Considere o conjunto A = {1, {2}, 3, {1, 3}} e as afirmativas a seguir.\nI. 1 ∈ A\nII. 2 ∈ A\nIII. {2} ∈ A\nIV. {2} ⊂ A\nQuantas dessas afirmativas são verdadeiras?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I é verdadeira: 1 é elemento de A. II é falsa: 2 não é elemento de A; o elemento é o conjunto {2}. III é verdadeira: {2} aparece como elemento. IV é falsa: para {2} ⊂ A seria preciso que 2 ∈ A, o que não ocorre. São 2 verdadeiras. A deixa de reconhecer uma verdadeira; C e D aceitam a II ou a IV, confundindo pertinência (∈, elemento) com inclusão (⊂, subconjunto). Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Pertinência e inclusão",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+0+1+0"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Quantos subconjuntos do conjunto {1, 2, 3, 4, 5, 6} contêm o elemento 1 e não contêm o elemento 2?",
+  "options": [
+   "8",
+   "16",
+   "32",
+   "64"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Fixados 1 (dentro) e 2 (fora), cada um dos outros 4 elementos (3, 4, 5, 6) pode estar ou não no subconjunto: 2⁴ = 16. C (32) só exige o elemento 1 (2⁵). D (64) é o total de subconjuntos (2⁶). A (8) trata como se restassem só 3 elementos livres (2³). Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inclusão: contagem de subconjuntos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2**4"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "O conjunto das partes de um conjunto A, isto é, o conjunto formado por todos os subconjuntos de A, possui 128 elementos. O número de elementos de A é",
+  "options": [
+   "6",
+   "7",
+   "8",
+   "64"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Um conjunto com n elementos tem 2^n subconjuntos. Como 2⁷ = 128, n(A) = 7. A (6) daria 2⁶ = 64 subconjuntos. C (8) daria 2⁸ = 256. D (64) divide 128 por 2, sem usar a potência. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inclusão: conjunto das partes",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "7"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Sejam A = {x ∈ ℝ | x² − 5x + 6 = 0} e B = {2, m + 1}, em que m é um número real. Para que os conjuntos A e B sejam iguais, o valor de m deve ser",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "6"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. As raízes de x² − 5x + 6 = 0 são 2 e 3, logo A = {2, 3}. A = B exige que B tenha exatamente os elementos 2 e 3; como 2 já está em B, m + 1 = 3 e m = 2. (Se m + 1 = 2, B = {2} ≠ A.) B (3) confunde m com m + 1: 3 é a raiz, não o valor de m. C (5) e D (6) tomam os coeficientes da equação, não suas raízes. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Igualdade de conjuntos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "3-1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Sejam A o conjunto dos múltiplos de 3 e B o conjunto dos múltiplos de 5, ambos considerados entre os números naturais de 1 a 30. O número de elementos de A − B é",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. De 1 a 30 há 10 múltiplos de 3 e 6 múltiplos de 5. São comuns os múltiplos de 15: 15 e 30, logo n(A ∩ B) = 2. Então n(A − B) = 10 − 2 = 8. A (2) é n(A ∩ B). B (4) é n(B − A) = 6 − 2. C (6) é n(B). Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Diferença entre conjuntos",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "30//3-30//15"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Quantos números naturais de 1 a 100 são divisíveis por 4 ou por 6?",
+  "options": [
+   "8",
+   "16",
+   "25",
+   "33"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Sejam A os múltiplos de 4 (25 números) e B os de 6 (16 números). A ∩ B são os múltiplos de 12 (8 números). n(A ∪ B) = 25 + 16 − 8 = 33. A (8) é só a interseção. B (16) conta só os múltiplos de 6. C (25) conta só os múltiplos de 4. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "União de conjuntos: contagem de múltiplos",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "100//4+100//6-100//12"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Quantos números naturais de 1 a 120 não são divisíveis por 2 nem por 3?",
+  "options": [
+   "40",
+   "60",
+   "80",
+   "100"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Divisíveis por 2: 60; por 3: 40; por 2 e por 3 (múltiplos de 6): 20. Divisíveis por 2 ou por 3: 60 + 40 − 20 = 80. Não divisíveis por nenhum dos dois: 120 − 80 = 40. B (60) conta só os ímpares (exclui apenas os pares). C (80) é a união, o contrário do pedido. D (100) exclui só os 20 múltiplos de 6. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Complementar da união",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "120-(120//2+120//3-120//6)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Seja U = {1, 2, 3, ..., 20} e seja A o conjunto dos números primos que pertencem a U. O número de elementos do conjunto U − A é",
+  "options": [
+   "8",
+   "11",
+   "12",
+   "13"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Os primos de 1 a 20 são 2, 3, 5, 7, 11, 13, 17 e 19, logo n(A) = 8 e n(U − A) = 20 − 8 = 12. A (8) é n(A), não a diferença. B (11) considera 1 como primo (o 1 não é primo). D (13) deixa o 2 de fora dos primos (o 2 é primo). Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Diferença entre conjuntos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "20-8"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Sejam A = {x ∈ ℕ | 2 ≤ x < 15} e B = {x ∈ ℕ | x é par}. O número de elementos de A ∩ B é",
+  "options": [
+   "7",
+   "8",
+   "13",
+   "14"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A = {2, 3, ..., 14} e os pares de A são 2, 4, 6, 8, 10, 12 e 14: n(A ∩ B) = 7. B (8) inclui o 0, que é par mas não pertence a A (x ≥ 2). C (13) é n(A). D (14) também inclui o 15 em A, mas o sinal é '<'. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Interseção de conjuntos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(14-2)//2+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "A Câmara de um município tem 15 vereadores. Nove deles integram a Comissão de Finanças, sete integram a Comissão de Justiça e três não integram nenhuma dessas duas comissões. Quantos vereadores integram apenas a Comissão de Finanças?",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "9"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Integram pelo menos uma comissão 15 − 3 = 12 vereadores. As duas: 9 + 7 − 12 = 4. Apenas Finanças: 9 − 4 = 5. B (4) é o número dos que integram as duas. D (9) é o total da Comissão de Finanças, incluindo os que também estão na de Justiça. A (2) é a simples diferença 9 − 7. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Diagrama de Venn: apenas um conjunto",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "9-(9+7+3-15)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Em um grupo de 40 servidores, 30 usam o sistema de protocolo e 25 usam o sistema de compras. O menor número possível de servidores que usam os dois sistemas é",
+  "options": [
+   "15",
+   "25",
+   "40",
+   "55"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. n(P ∩ C) = n(P) + n(C) − n(P ∪ C). A interseção é mínima quando a união é a maior possível, ou seja, 40: 30 + 25 − 40 = 15. B (25) é o maior valor possível da interseção (todos os do sistema de compras também usam o de protocolo). C (40) é o total do grupo. D (55) soma os dois conjuntos, como se ninguém fosse contado duas vezes. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "União e interseção: valor mínimo",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "30+25-40"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Sejam A e B conjuntos finitos com n(A) = 12 e n(B) = 20. O menor valor possível para n(A ∪ B) é",
+  "options": [
+   "0",
+   "8",
+   "12",
+   "20"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A união tem pelo menos tantos elementos quanto o maior dos dois conjuntos; o mínimo ocorre quando A ⊂ B, e então n(A ∪ B) = n(B) = 20. A (0) é impossível, pois B ⊂ A ∪ B. B (8) é a diferença 20 − 12. C (12) é n(A), menor que n(B), o que não pode ocorrer porque B está contido na união. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "União e inclusão: valor mínimo",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "20"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Dado o conjunto A = {∅, {∅}, 1}, um estudante escreveu quatro relações de pertinência e inclusão:\n∅ ∈ A;   ∅ ⊂ A;   {1} ∈ A;   {{∅}} ⊂ A.\nO número de relações corretas entre as que ele escreveu é",
+  "options": [
+   "1 relação.",
+   "2 relações.",
+   "3 relações.",
+   "4 relações."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. ∅ ∈ A está correta: ∅ aparece como elemento de A. ∅ ⊂ A está correta: o vazio é subconjunto de qualquer conjunto. {1} ∈ A está errada: o elemento é 1, não o conjunto {1} (o correto seria {1} ⊂ A). {{∅}} ⊂ A está correta: o único elemento de {{∅}} é {∅}, que pertence a A. São 3 relações corretas. A e B deixam de reconhecer relações corretas (em geral ∅ ⊂ A ou {{∅}} ⊂ A); D aceita {1} ∈ A, confundindo ∈ com ⊂. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Pertinência e inclusão com conjunto vazio",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+0+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Quantos subconjuntos com exatamente 2 elementos possui o conjunto {1, 2, 3, 4, 5}?",
+  "options": [
+   "10",
+   "20",
+   "25",
+   "32"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Um subconjunto não leva em conta a ordem: {1, 2} = {2, 1}. Há 5·4/2 = 10 subconjuntos de 2 elementos. B (20) conta pares ordenados (5·4), contando cada subconjunto duas vezes. C (25) conta pares ordenados com repetição (5·5). D (32) é o total de subconjuntos (2⁵). Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inclusão: subconjuntos de tamanho fixo",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "5*4/2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Sejam A e B conjuntos tais que A ⊂ B, n(A) = 8 e n(B) = 15. O valor de n(A ∪ B) + n(A ∩ B) é",
+  "options": [
+   "7",
+   "8",
+   "15",
+   "23"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Como A ⊂ B, temos A ∪ B = B e A ∩ B = A. Logo n(A ∪ B) + n(A ∩ B) = 15 + 8 = 23. A (7) é n(B − A). B (8) é só n(A ∩ B). C (15) é só n(A ∪ B). Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inclusão: união e interseção",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "15+8"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Sejam A e B conjuntos finitos com n(A) = 40, n(B) = 30 e n(A ∩ B) = 10. O número de elementos que pertencem a exatamente um desses dois conjuntos é",
+  "options": [
+   "10",
+   "30",
+   "50",
+   "60"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Pertencem só a A: 40 − 10 = 30; só a B: 30 − 10 = 20. Exatamente um: 30 + 20 = 50 (é n(A ∪ B) − n(A ∩ B) = 60 − 10). A (10) é a interseção. B (30) é só n(A − B). D (60) é a união, que inclui os 10 que estão nos dois. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "União, interseção e diferença",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(40-10)+(30-10)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Em uma pesquisa interna, 70% dos servidores disseram usar o aplicativo de ponto eletrônico, 50% disseram usar o portal de contracheques e 10% disseram não usar nenhum dos dois. O percentual de servidores que usam os dois é de",
+  "options": [
+   "10%",
+   "20%",
+   "30%",
+   "40%"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Usam pelo menos um: 100% − 10% = 90%. Pela união: 90 = 70 + 50 − x, logo x = 30%. B (20%) faz 70 + 50 − 100, esquecendo os 10% que não usam nenhum. D (40%) é o percentual dos que usam apenas o aplicativo de ponto (70 − 30). A (10%) é o percentual dos que não usam nenhum. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Diagrama de Venn com porcentagens",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "70+50-(100-10)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Dos 400 servidores de uma prefeitura, 55% tomaram a vacina contra a gripe, 40% tomaram a vacina contra a covid-19 e 25% não tomaram nenhuma das duas. Quantos servidores tomaram as duas vacinas?",
+  "options": [
+   "20",
+   "80",
+   "100",
+   "140"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Tomaram pelo menos uma vacina 75% dos servidores. As duas: 55% + 40% − 75% = 20%, e 20% de 400 = 80. A (20) é o percentual, não o número de servidores. C (100) é o número dos que não tomaram nenhuma (25% de 400). D (140) é o número dos que tomaram apenas a vacina contra a gripe (35% de 400). Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Diagrama de Venn com porcentagens",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(0.55+0.40-(1-0.25))*400"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Em um levantamento sobre três programas de capacitação (A, B e C), 12 servidores participaram de A e B, 10 participaram de A e C, 9 participaram de B e C, e 4 participaram dos três programas. Quantos servidores participaram de exatamente dois desses programas?",
+  "options": [
+   "19",
+   "23",
+   "27",
+   "31"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Cada interseção de dois conjuntos contém os 4 que estão nos três. Exatamente A e B: 12 − 4 = 8; exatamente A e C: 10 − 4 = 6; exatamente B e C: 9 − 4 = 5. Total: 8 + 6 + 5 = 19. D (31) soma as três interseções sem descontar ninguém. C (27) desconta os 4 só uma vez (31 − 4). B (23) desconta os 4 apenas duas vezes (31 − 8); é preciso descontar três vezes, uma por interseção. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Três conjuntos: exatamente dois",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(12-4)+(10-4)+(9-4)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Sejam A = {1, 2, 3, ..., 12}, B o conjunto dos números pares de A e C o conjunto dos múltiplos de 3 de A. O número de elementos de A − (B ∪ C) é",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. B = {2, 4, 6, 8, 10, 12} e C = {3, 6, 9, 12}, logo B ∪ C tem 6 + 4 − 2 = 8 elementos e A − (B ∪ C) = {1, 5, 7, 11}, com 4 elementos. A (2) é n(B ∩ C) = n({6, 12}). C (6) é n(A − B), os ímpares, sem retirar os múltiplos de 3. D (8) é n(A − C), sem retirar os pares. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Diferença e união",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "12-(6+4-2)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-25",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Sejam A = {2, 3, 5, 7, 11} e B = {1, 3, 5, 7, 9}. A soma dos elementos do conjunto (A ∪ B) − (A ∩ B) é",
+  "options": [
+   "13",
+   "15",
+   "23",
+   "38"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A ∪ B = {1, 2, 3, 5, 7, 9, 11} e A ∩ B = {3, 5, 7}. Logo (A ∪ B) − (A ∩ B) = {1, 2, 9, 11}, cuja soma é 23. A (13) soma só os elementos de A − B (2 + 11). B (15) soma os elementos da interseção (3 + 5 + 7). D (38) soma todos os elementos da união. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "União, interseção e diferença",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+2+9+11"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-26",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Sejam A, B e C conjuntos tais que A ⊂ B ⊂ C, com n(A) = 5, n(B) = 12 e n(C) = 20. O número de elementos do conjunto (C − B) ∪ A é",
+  "options": [
+   "13",
+   "15",
+   "20",
+   "25"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Como B ⊂ C, n(C − B) = 20 − 12 = 8. Como A ⊂ B, nenhum elemento de A está em C − B, e a união não tem elementos repetidos: 8 + 5 = 13. B (15) é n(C − A). C (20) é n(C). D (25) soma n(C) com n(A), ignorando as inclusões. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inclusão e diferença",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(20-12)+5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-27",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Analise as igualdades entre conjuntos a seguir.\nI. {1, 2, 2, 3} = {3, 2, 1}\nII. {a, b} = {b, a}\nIII. {∅} = ∅\nIV. O conjunto das letras da palavra ARARA é igual a {A, R}.\nQuantas dessas igualdades são verdadeiras?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Dois conjuntos são iguais quando têm os mesmos elementos; repetição e ordem não importam. I é verdadeira (o 2 repetido conta uma vez). II é verdadeira (a ordem não importa). III é falsa: {∅} tem um elemento (o vazio) e ∅ não tem nenhum. IV é verdadeira: as letras de ARARA são A e R. São 3 verdadeiras. A e B rejeitam a I ou a IV por causa da repetição; D aceita a III. Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Igualdade de conjuntos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+0+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-28",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Em uma pesquisa com 200 servidores sobre a leitura de dois informativos, 90 leem apenas o informativo A, 50 leem apenas o informativo B e 30 leem os dois. Quantos servidores leem o informativo A?",
+  "options": [
+   "50",
+   "80",
+   "90",
+   "120"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O conjunto A reúne os que leem apenas A e os que leem os dois: 90 + 30 = 120. C (90) conta só os que leem apenas A. B (80) é o número dos que leem B (50 + 30). A (50) é o número dos que leem apenas B. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Diagrama de Venn: leitura de regiões",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "90+30"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-29",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Sejam A = {1, 2, 3, 4, 5} e B = {2, 4, 6, 8}. O número de subconjuntos do conjunto A − B é",
+  "options": [
+   "8",
+   "16",
+   "32",
+   "128"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A − B = {1, 3, 5}, com 3 elementos, e tem 2³ = 8 subconjuntos (incluindo ∅ e o próprio conjunto). B (16) é o número de subconjuntos de B (2⁴). C (32) é o de A (2⁵). D (128) é o de A ∪ B = {1, 2, 3, 4, 5, 6, 8} (2⁷). Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Diferença e subconjuntos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "2**3"
+   }
+  ]
+ },
+ {
+  "id": "rlm-conj-30",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_386",
+  "tipo": "abcd",
+  "text": "Sejam A = {1, 2, 3, 4}, B = {3, 4, 5} e C = {4, 5, 6}. Analise as afirmativas.\nI. A ∩ B ∩ C = {4}\nII. A − B = {1, 2}\nIII. (A ∪ B) − C = {1, 2, 3}\nIV. B − A = {5}\nQuantas dessas afirmativas são verdadeiras?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I: o único elemento comum aos três é 4, verdadeira. II: os elementos de A fora de B são 1 e 2, verdadeira. III: A ∪ B = {1, 2, 3, 4, 5}; retirando os elementos de C (4, 5, 6) sobra {1, 2, 3}, verdadeira. IV: o único elemento de B fora de A é 5, verdadeira. As 4 são verdadeiras. As outras alternativas rejeitam alguma igualdade correta (por exemplo, quem confunde B − A com A − B rejeita a IV). Modelo: Prefeitura de Vermelho Novo/MG · Técnico em Desenvolvimento Educacional Especializado (TDEEs) · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Operações entre conjuntos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Técnico em Desenvolvimento Educacional Especializado (TDEEs)",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136781/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-tecnico-em-desenvolvimento-educacional-especializado-tdees-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+1+1"
+   }
+  ]
+ }
+]

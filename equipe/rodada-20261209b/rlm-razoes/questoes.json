@@ -1,0 +1,162 @@
+[
+ {
+  "id": "rlm-razoes-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Na planta de um prédio, desenhada na escala 1:500, uma sala retangular aparece com 3 cm por 4 cm. A área real dessa sala é de",
+  "options": [
+   "0,6 m².",
+   "6 m².",
+   "60 m².",
+   "300 m²."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Na escala 1:500, 1 cm do desenho vale 500 cm = 5 m. As medidas reais são 15 m e 20 m, e a área é 15·20 = 300 m² (a área real é 500² vezes a do desenho). A (0,6 m².) erra: aplica a escala uma só vez à área (12 cm²·500 = 6.000 cm² = 0,6 m²). B (6 m².) erra: aplica a escala uma só vez e ainda converte com 1 m² = 1.000 cm². C (60 m².) erra: multiplica a área do desenho (12) por 5, aplicando a escala em metros uma só vez. Observação: a prova-modelo serve só de formato; não há questão deste conteúdo nos cadernos levantados. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais · escala (área)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(3*500/100)*(4*500/100)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-razoes-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Um município tinha 45.000 habitantes e 900 km² de área. Com a emancipação de um distrito, perdeu 300 km² de área e 9.000 habitantes. A densidade demográfica do município, após a emancipação, passou a ser de",
+  "options": [
+   "75 hab/km².",
+   "60 hab/km².",
+   "50 hab/km².",
+   "40 hab/km²."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Densidade demográfica = população/área. Após a emancipação: 36.000 habitantes ÷ 600 km² = 60 hab/km². A (75 hab/km².) erra: desconta a área, mas mantém a população antiga (45.000 ÷ 600). C (50 hab/km².) erra: é a densidade antes da emancipação. D (40 hab/km².) erra: desconta a população, mas mantém a área antiga (36.000 ÷ 900). Observação: a prova-modelo serve só de formato; não há questão deste conteúdo nos cadernos levantados. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais · densidade demográfica",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(45000-9000)/(900-300)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-razoes-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Um ônibus percorreu 150 km em 2 horas, fez uma parada de 30 minutos e, em seguida, percorreu mais 90 km em 1 hora e 30 minutos. Considerando o tempo total da viagem, incluída a parada, a velocidade média foi de",
+  "options": [
+   "60 km/h.",
+   "67,5 km/h.",
+   "68,57 km/h.",
+   "75 km/h."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Velocidade média = distância total/tempo total = (150 + 90) km ÷ (2 + 0,5 + 1,5) h = 240 ÷ 4 = 60 km/h. B (67,5 km/h.) erra: faz a média aritmética das velocidades dos trechos (75 e 60). C (68,57 km/h.) erra: despreza a parada (240 ÷ 3,5). D (75 km/h.) erra: é a velocidade só no primeiro trecho. Modelo: Câmara de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais · velocidade média",
+  "modelo": {
+   "orgao": "Câmara de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(150+90)/(2+0.5+1.5)"
+   }
+  ]
+ },
+ {
+  "id": "rlm-razoes-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "Um concurso teve 1.200 inscritos para 20 vagas. No dia da prova, 5% dos inscritos faltaram. Considerando apenas os candidatos presentes, a relação candidato/vaga foi de",
+  "options": [
+   "3",
+   "57",
+   "60",
+   "63"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Faltaram 5% de 1.200 = 60 candidatos; presentes: 1.140. Relação candidato/vaga: 1.140 ÷ 20 = 57. A (3) erra: calcula os faltosos por vaga (60 ÷ 20). C (60) erra: usa todos os inscritos (1.200 ÷ 20). D (63) erra: aumenta 5% em vez de descontar (60·1,05). Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais · razão e porcentagem",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1200*0.95/20"
+   }
+  ]
+ },
+ {
+  "id": "rlm-razoes-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_383",
+  "tipo": "abcd",
+  "text": "A maquete de um prédio foi construída na escala 1:50. Analise as afirmativas.\nI. Cada 1 cm da maquete corresponde a 50 cm do prédio real.\nII. Uma altura real de 15 m aparece na maquete com 30 cm.\nIII. A área real de uma parede é 2.500 vezes a área correspondente na maquete.\nIV. O volume real de um cômodo é 2.500 vezes o volume correspondente na maquete.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Na escala 1:50, os comprimentos reais são 50 vezes os da maquete (I correta; 1.500 cm ÷ 50 = 30 cm, II correta). As áreas ficam multiplicadas por 50² = 2.500 (III correta) e os volumes por 50³ = 125.000, e não por 2.500 (IV incorreta). São 3 corretas. A (1 (uma).) erra: reconhece só uma das três corretas. B (2 (duas).) erra: deixa de reconhecer uma das corretas (I, II ou III). D (4 (quatro).) erra: aceita a IV, mas o volume fica multiplicado por 50³ = 125.000. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Razões especiais · escala",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+1+0"
+   }
+  ]
+ }
+]

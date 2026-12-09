@@ -1,0 +1,16 @@
+{
+ "aprovadas": [
+  "rlm-cnum-01",
+  "rlm-cnum-02",
+  "rlm-cnum-03",
+  "rlm-cnum-04",
+  "rlm-cnum-05",
+  "rlm-cnum-06",
+  "rlm-cnum-07",
+  "rlm-cnum-08"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rlm-cnum-08": "Fica na fronteira com 'Conjuntos: operações' (rlm-conj); cabe em conjuntos numéricos por exigir leitura de Z e N, mas convém não repetir esse formato aqui."
+ }
+}

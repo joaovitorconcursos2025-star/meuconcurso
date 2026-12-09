@@ -1,0 +1,41 @@
+{
+ "aprovadas": [
+  "rlm-logd-01",
+  "rlm-logd-02",
+  "rlm-logd-03",
+  "rlm-logd-04",
+  "rlm-logd-05",
+  "rlm-logd-06",
+  "rlm-logd-07",
+  "rlm-logd-08",
+  "rlm-logd-09",
+  "rlm-logd-11",
+  "rlm-logd-12",
+  "rlm-logd-13",
+  "rlm-logd-14",
+  "rlm-logd-15",
+  "rlm-logd-16",
+  "rlm-logd-17",
+  "rlm-logd-18",
+  "rlm-logd-19",
+  "rlm-logd-20",
+  "rlm-logd-21",
+  "rlm-logd-22",
+  "rlm-logd-23",
+  "rlm-logd-25",
+  "rlm-logd-26",
+  "rlm-logd-27",
+  "rlm-logd-28"
+ ],
+ "vetadas": {
+  "rlm-logd-10": "Base vazia: único item é conta '102' (a própria resposta), não prova nada. Gabarito e unicidade conferidos (corretos); o defeito é só a base. Trocar por base que prove: conta que codifique a verificação das hipóteses (ex.: nº de verdadeiras/mentirosos por hipótese) e/ou regra do guia (Def. 1: proposição tem um único valor, V ou F, sem terceira opção).",
+  "rlm-logd-24": "Base vazia: único item é conta '1' (a própria resposta), não prova nada. Gabarito e unicidade conferidos (corretos); o defeito é só a base. Trocar por base que prove: conta que codifique a verificação das hipóteses (ex.: nº de verdadeiras/mentirosos por hipótese) e/ou regra do guia (Def. 1: proposição tem um único valor, V ou F, sem terceira opção).",
+  "rlm-logd-29": "Base vazia: único item é conta '2' (a própria resposta), não prova nada. Gabarito e unicidade conferidos (corretos); o defeito é só a base. Trocar por base que prove: conta que codifique a verificação das hipóteses (ex.: nº de verdadeiras/mentirosos por hipótese) e/ou regra do guia (Def. 1: proposição tem um único valor, V ou F, sem terceira opção)."
+ },
+ "ajustes_sugeridos": {
+  "rlm-logd-03": "Uniformizar sujeito: a 1ª premissa fala em 'o servidor' genérico e a 2ª em 'Paulo'; sugerir 'Se Paulo é estável, então Paulo foi aprovado em concurso' (ou 'Todo servidor estável...'). Gabarito não muda.",
+  "rlm-logd-28": "A Tabela 2.29 não traz a linha 'Algum p não é q' → 'Todo p é q'; a explanation deriva por involução da negação (correto). Opcional citar também ~(~p) ⇔ p.",
+  "rlm-logd-07": "Conta '1' é só a resposta; a regra (Tabela 2.29) sustenta. Opcional melhorar a conta.",
+  "rlm-logd-15": "Conta '30' é só a resposta; a regra sustenta. Opcional conta '30-1' para o máximo possível."
+ }
+}

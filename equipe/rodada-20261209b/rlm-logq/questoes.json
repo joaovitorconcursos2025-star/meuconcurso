@@ -1,0 +1,1110 @@
+[
+ {
+  "id": "rlm-logq-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Considere as proposições p: “O protocolo abriu às 8 horas”, verdadeira, e q: “A sessão foi cancelada”, falsa. Assinale a proposição composta verdadeira.",
+  "options": [
+   "O protocolo abriu às 8 horas e a sessão foi cancelada.",
+   "O protocolo não abriu às 8 horas ou a sessão foi cancelada.",
+   "Se o protocolo abriu às 8 horas, então a sessão foi cancelada.",
+   "Se a sessão foi cancelada, então o protocolo abriu às 8 horas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Com p = V e q = F: em D, q → p tem antecedente falso, logo é verdadeira (a condicional só é falsa com V → F). A erra: a conjunção exige as duas verdadeiras (V ∧ F = F). B erra: ~p ∨ q = F ∨ F = F. C erra: p → q = V → F, único caso em que a condicional é falsa. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Valor lógico de proposições compostas",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Ao montar a tabela-verdade completa da proposição [(A ∨ B) → (C ∧ ~D)] ↔ E, em que A, B, C, D e E são proposições simples distintas, o número de linhas obtido é",
+  "options": [
+   "10 linhas.",
+   "25 linhas.",
+   "32 linhas.",
+   "64 linhas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Há 5 proposições simples distintas (a negação ~D não cria proposição nova), e o número de linhas é 2^5 = 32. A erra ao multiplicar 5 por 2; B erra ao calcular 5²; D erra ao contar 6 proposições (2^6 = 64), tratando ~D como se fosse outra proposição. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Número de linhas da tabela-verdade",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Teorema 1: a tabela-verdade de uma proposição composta com n proposições simples componentes contém 2^n linhas."
+   },
+   {
+    "tipo": "conta",
+    "expr": "2**5"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Sabe-se que Ana viajou e que Bruno também viajou. Avalie as proposições a seguir.\nI. “Ana viaja ou Bruno viaja” é verdadeira.\nII. “Ou Ana viaja, ou Bruno viaja” é verdadeira.\nIII. “Ana viaja se, e somente se, Bruno viaja” é verdadeira.\nEstá correto o que se afirma em",
+  "options": [
+   "I e III, apenas.",
+   "I, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Com as duas simples verdadeiras: I é verdadeira (a disjunção inclusiva só é falsa quando ambas são falsas); II é falsa, pois o “ou... ou” (disjunção exclusiva) exige valores distintos; III é verdadeira, pois a bicondicional é V quando os valores são iguais. B omite III; C inclui II, que é falsa; D também inclui II. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Disjunção inclusiva, exclusiva e bicondicional",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Entre as proposições compostas a seguir, em que p e q são proposições simples, assinale a única que é uma tautologia.",
+  "options": [
+   "p → (p ∧ q)",
+   "(p ∧ q) → p",
+   "(p ∨ q) → p",
+   "p ∧ ~p"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Em (p ∧ q) → p, sempre que o antecedente p ∧ q é verdadeiro, p também é; logo nunca ocorre V → F e a coluna final só tem V. A é contingência: com p = V e q = F, fica V → F = F. C é contingência: com p = F e q = V, fica V → F = F. D é contradição: p e ~p nunca são verdadeiras ao mesmo tempo. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Tautologia, contradição e contingência",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Tautologia: coluna final da tabela-verdade só com V; contradição: só com F; contingência: aparecem V e F pelo menos uma vez cada."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definição 5: a condicional p → q é falsa somente quando p é verdadeira e q é falsa; nos demais casos é verdadeira."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-05",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que apresenta uma contradição, isto é, uma proposição falsa para quaisquer valores lógicos de p e q.",
+  "options": [
+   "p → ~p",
+   "p ∨ (q ∧ ~q)",
+   "~p ∨ ~q",
+   "(p ∧ q) ∧ ~p"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. (p ∧ q) ∧ ~p exige p verdadeira (dentro de p ∧ q) e ~p verdadeira ao mesmo tempo, o que é impossível: a coluna final só tem F. A é contingência: com p = F vale F → V = V; com p = V vale V → F = F. B equivale a p (q ∧ ~q é sempre F), logo é contingência. C só é falsa quando p e q são ambas verdadeiras, logo é contingência. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Tautologia, contradição e contingência",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Tautologia: coluna final da tabela-verdade só com V; contradição: só com F; contingência: aparecem V e F pelo menos uma vez cada."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-06",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Na tabela-verdade da proposição p → (q ∧ r), em que p, q e r são proposições simples, o número de linhas em que ela assume valor lógico verdadeiro é",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A tabela tem 2^3 = 8 linhas. Quando p é falsa (4 linhas), a condicional é verdadeira; quando p é verdadeira (4 linhas), ela só é verdadeira se q ∧ r for verdadeira, o que ocorre em 1 linha. Total: 4 + 1 = 5. A e B esquecem parte das linhas com antecedente falso ou a linha com p, q e r verdadeiras; D conta como verdadeira alguma linha V → F. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Tabela-verdade da condicional",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definição 5: a condicional p → q é falsa somente quando p é verdadeira e q é falsa; nos demais casos é verdadeira."
+   },
+   {
+    "tipo": "conta",
+    "expr": "4+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-07",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "A negação da proposição “O servidor é pontual e organizado” é:",
+  "options": [
+   "O servidor não é pontual ou não é organizado.",
+   "O servidor não é pontual e não é organizado.",
+   "O servidor não é pontual e é organizado.",
+   "O servidor é pontual ou é organizado."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pela lei de De Morgan, ~(p ∧ q) ⇔ ~p ∨ ~q: nega-se cada parte e troca-se “e” por “ou”. B nega as partes, mas mantém o “e”, o que é mais forte que a negação. C descreve apenas um dos casos que tornam a conjunção falsa. D não nega nada; é compatível com a frase original. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Negação da conjunção (De Morgan)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Leis de De Morgan: ~(p ∧ q) ⇔ ~p ∨ ~q e ~(p ∨ q) ⇔ ~p ∧ ~q."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-08",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Considere a proposição “A obra atrasou ou o orçamento estourou”. Sua negação é:",
+  "options": [
+   "A obra não atrasou ou o orçamento não estourou.",
+   "A obra atrasou e o orçamento não estourou.",
+   "Se a obra não atrasou, então o orçamento estourou.",
+   "A obra não atrasou e o orçamento não estourou."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Pela lei de De Morgan, ~(p ∨ q) ⇔ ~p ∧ ~q: as duas partes são negadas e o “ou” vira “e”. A nega as partes sem trocar o conectivo. B nega só a segunda parte. C é equivalente à própria proposição original (~p → q ⇔ p ∨ q), e não à sua negação. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Negação da disjunção (De Morgan)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Leis de De Morgan: ~(p ∧ q) ⇔ ~p ∨ ~q e ~(p ∨ q) ⇔ ~p ∧ ~q."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Equivalências da condicional: p → q ⇔ ~p ∨ q e p → q ⇔ ~q → ~p (contrapositiva); a recíproca q → p não é equivalente à original."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-09",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Uma proposição logicamente equivalente a “Se o relatório está pronto, então a reunião acontece” é:",
+  "options": [
+   "O relatório não está pronto ou a reunião acontece.",
+   "O relatório está pronto ou a reunião não acontece.",
+   "O relatório não está pronto e a reunião acontece.",
+   "Se a reunião acontece, então o relatório está pronto."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Vale p → q ⇔ ~p ∨ q: nega-se o antecedente, mantém-se o consequente e usa-se “ou”. B equivale a q → p (a recíproca). C é uma conjunção, falsa em casos em que a condicional é verdadeira (por exemplo, com as duas partes falsas). D é a recíproca, que não é equivalente à condicional original. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equivalência da condicional com a disjunção",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Equivalências da condicional: p → q ⇔ ~p ∨ q e p → q ⇔ ~q → ~p (contrapositiva); a recíproca q → p não é equivalente à original."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-10",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Para que a proposição “Se Joana é aprovada, então Joana toma posse” seja falsa, é necessário que",
+  "options": [
+   "Joana seja aprovada e não tome posse.",
+   "Joana não seja aprovada e tome posse.",
+   "Joana não seja aprovada e não tome posse.",
+   "Joana seja aprovada e tome posse."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso: Joana aprovada (V) e sem posse (F). Em B (F → V), C (F → F) e D (V → V), a condicional é verdadeira. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Valor lógico da condicional",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definição 5: a condicional p → q é falsa somente quando p é verdadeira e q é falsa; nos demais casos é verdadeira."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-11",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Considere as proposições p (verdadeira), q (falsa) e r (falsa). Assinale a proposição composta FALSA.",
+  "options": [
+   "p ∨ q",
+   "q → r",
+   "(p ∧ q) ↔ r",
+   "p → (q ∨ r)"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. q ∨ r = F ∨ F = F, e p → (q ∨ r) fica V → F = F. A: V ∨ F = V. B: F → F = V (antecedente falso). C: p ∧ q = F e r = F; F ↔ F = V, pois a bicondicional é verdadeira com valores iguais. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Valor lógico de proposições compostas",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-12",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Sabe-se que é falsa a proposição “Se Caio é técnico, então Lia é analista”. Com base nisso, é verdadeira a proposição:",
+  "options": [
+   "Lia é analista.",
+   "Caio não é técnico.",
+   "Caio é técnico e Lia é analista.",
+   "Caio é técnico ou Lia é analista."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Se a condicional é falsa, então o antecedente é verdadeiro e o consequente é falso: Caio é técnico (V) e Lia não é analista. A disjunção em D tem uma parte verdadeira, logo é verdadeira. A é falsa (Lia não é analista). B é falsa (Caio é técnico). C é falsa, pois a conjunção tem uma parte falsa. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Valor lógico a partir de condicional falsa",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definição 5: a condicional p → q é falsa somente quando p é verdadeira e q é falsa; nos demais casos é verdadeira."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-13",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Sobre os conectivos lógicos, analise as afirmativas.\nI. A conjunção p ∧ q é verdadeira somente quando p e q são verdadeiras.\nII. A disjunção p ∨ q é falsa somente quando p e q são falsas.\nIII. A condicional p → q é falsa somente quando p é verdadeira e q é falsa.\nIV. A bicondicional p ↔ q é verdadeira quando p e q têm valores lógicos distintos.\nEstá correto o que se afirma em",
+  "options": [
+   "I, II e III, apenas.",
+   "I e II, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I, II e III reproduzem as definições de conjunção, disjunção e condicional. IV está errada: a bicondicional é verdadeira quando os valores são IGUAIS; valores distintos tornam verdadeira a disjunção exclusiva. B omite III, que está correta; C e D incluem IV. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Tabelas-verdade dos conectivos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-14",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "A proposição “Não é verdade que o servidor não compareceu à sessão” é equivalente a:",
+  "options": [
+   "O servidor compareceu à sessão.",
+   "O servidor não compareceu à sessão.",
+   "Não é verdade que o servidor compareceu à sessão.",
+   "O servidor compareceu e não compareceu à sessão."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A frase é ~(~p), com p: “o servidor compareceu à sessão”; pela negação dupla, ~(~p) ⇔ p. B e C equivalem a ~p, valor oposto ao da frase dada. D é uma contradição (p ∧ ~p), sempre falsa. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Negação dupla",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Negação dupla: ~(~p) ⇔ p."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-15",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "A negação da proposição “Ou Pedro assina o ofício, ou Rita assina o ofício” é:",
+  "options": [
+   "Pedro não assina o ofício e Rita não assina o ofício.",
+   "Pedro assina o ofício e Rita assina o ofício.",
+   "Ou Pedro não assina o ofício, ou Rita não assina o ofício.",
+   "Pedro assina o ofício se, e somente se, Rita assina o ofício."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A disjunção exclusiva é verdadeira quando os valores são distintos; a bicondicional é verdadeira quando os valores são iguais. Assim, em cada linha da tabela uma é V e a outra é F, e a bicondicional é a negação da disjunção exclusiva. A e B descrevem só um dos dois casos (ambos não assinam / ambos assinam) em que a original é falsa. C tem os mesmos valores da original (troca os dois valores, que continuam distintos). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Negação da disjunção exclusiva",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-16",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Considere as proposições: p ∨ ~p; p ∧ ~p; p → q; p ↔ ~p; (p → q) ∨ p; p ∧ q. Quantas delas são contingências?",
+  "options": [
+   "1 proposição",
+   "2 proposições",
+   "3 proposições",
+   "4 proposições"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. p ∨ ~p é tautologia; p ∧ ~p e p ↔ ~p são contradições (valores sempre distintos); (p → q) ∨ p é tautologia (se p é F, p → q é V; se p é V, a disjunção é V). Só p → q e p ∧ q têm V e F na coluna final: 1 + 1 = 2. A, C e D erram a classificação de alguma delas (por exemplo, contar p ↔ ~p ou (p → q) ∨ p como contingência). Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Tautologia, contradição e contingência",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Tautologia: coluna final da tabela-verdade só com V; contradição: só com F; contingência: aparecem V e F pelo menos uma vez cada."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   },
+   {
+    "tipo": "conta",
+    "expr": "1+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-17",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Três servidoras, Ana, Bia e Cris, ocupam as salas 101, 102 e 103, uma em cada sala. Sabe-se que Ana não ocupa a sala 101 nem a 103 e que o número da sala de Bia é menor que o da sala de Cris. A soma dos números das salas de Ana e de Cris é",
+  "options": [
+   "203",
+   "204",
+   "205",
+   "206"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Ana não está na 101 nem na 103, logo está na 102. Sobram 101 e 103; como a sala de Bia tem número menor, Bia fica na 101 e Cris na 103. Soma: 102 + 103 = 205. A (101 + 102) e B (101 + 103) trocam as salas; D (103 + 103) repete a mesma sala. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Associação lógica (quem é quem)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "102+103"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-18",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Carla, Diego e Elton têm 30, 35 e 40 anos, não necessariamente nessa ordem, e ocupam os cargos de analista, técnico e assessor, um cargo para cada. Sabe-se que: o analista é o mais novo dos três; Diego é mais velho que o técnico; Carla tem 35 anos; Elton não é o assessor. A soma das idades do assessor e do técnico é",
+  "options": [
+   "65",
+   "70",
+   "75",
+   "80"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Carla tem 35. Diego é mais velho que alguém, então não tem 30; logo Diego tem 40 e Elton 30. O analista é o mais novo: Elton (e ele não é assessor, o que confere). Diego não pode ser o técnico (não é mais velho que si mesmo), então é o assessor, e Carla é a técnica. Soma: 40 + 35 = 75. A soma 30 + 35, B soma 30 + 40 e D soma 40 + 40, todas por associação errada. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Associação lógica (quem é quem)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "40+35"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-19",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Todas as proposições a seguir são logicamente equivalentes a “Se chove, então a rua fica molhada”, EXCETO:",
+  "options": [
+   "Se a rua não fica molhada, então não chove.",
+   "Não chove ou a rua fica molhada.",
+   "Não é verdade que chove e a rua não fica molhada.",
+   "Se a rua fica molhada, então chove."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. D é a recíproca (q → p), que não equivale à condicional original. A é a contrapositiva (~q → ~p), equivalente. B é a forma ~p ∨ q, equivalente. C é ~(p ∧ ~q); por De Morgan e negação dupla, ~(p ∧ ~q) ⇔ ~p ∨ q, também equivalente. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equivalências da condicional",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Equivalências da condicional: p → q ⇔ ~p ∨ q e p → q ⇔ ~q → ~p (contrapositiva); a recíproca q → p não é equivalente à original."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Leis de De Morgan: ~(p ∧ q) ⇔ ~p ∨ ~q e ~(p ∨ q) ⇔ ~p ∧ ~q."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Negação dupla: ~(~p) ⇔ p."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-20",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Considere p: “2 + 3 = 5” (verdadeira), q: “4 é um número ímpar” (falsa) e r: “10 é divisível por 5” (verdadeira). Entre as proposições p ∧ q, p ∨ q, q → r, p ↔ q e ~q ∧ r, quantas são verdadeiras?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. p ∧ q = V ∧ F = F; p ∨ q = V; q → r = F → V = V; p ↔ q = V ↔ F = F; ~q ∧ r = V ∧ V = V. São verdadeiras 1 + 1 + 1 = 3. B esquece que a condicional com antecedente falso é verdadeira; D conta p ↔ q como verdadeira; A só reconhece a disjunção. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Valor lógico de proposições compostas",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   },
+   {
+    "tipo": "conta",
+    "expr": "1+1+1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-21",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Considere as proposições:\nI. “Se 7 é par, então 9 é par.”\nII. “Se 7 é ímpar, então 9 é par.”\nIII. “7 é par se, e somente se, 9 é par.”\nOs valores lógicos de I, II e III são, respectivamente,",
+  "options": [
+   "V, F e V.",
+   "F, F e V.",
+   "V, V e F.",
+   "F, V e F."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. “7 é par” e “9 é par” são falsas; “7 é ímpar” é verdadeira. I: F → F = V (antecedente falso). II: V → F = F. III: F ↔ F = V (valores iguais). B erra I ao achar que duas falsas tornam a condicional falsa; C e D erram II e III. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Valor lógico da condicional e da bicondicional",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-22",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre tautologias, contradições e contingências.\nI. A negação de uma tautologia é uma contradição.\nII. A disjunção de uma proposição com a sua negação é uma tautologia.\nIII. Uma contingência tem ao menos uma linha verdadeira e ao menos uma linha falsa na tabela-verdade.\nIV. A conjunção de uma tautologia com uma contingência é sempre uma tautologia.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I: se a coluna só tem V, a negação só tem F (contradição). II: p ∨ ~p tem sempre uma parte verdadeira. III: é a própria definição de contingência. IV está errada: T ∧ c tem o mesmo valor de c, que é falso em alguma linha; o resultado é contingência. A omite III; C e D incluem IV. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Tautologia, contradição e contingência",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Tautologia: coluna final da tabela-verdade só com V; contradição: só com F; contingência: aparecem V e F pelo menos uma vez cada."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-23",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "A tabela-verdade de uma proposição composta tem 64 linhas. Se for acrescentada à proposição mais uma proposição simples, distinta das anteriores, a nova tabela-verdade terá",
+  "options": [
+   "65 linhas.",
+   "96 linhas.",
+   "128 linhas.",
+   "4.096 linhas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. 64 = 2^6 linhas indica 6 proposições simples; com 7, são 2^7 = 128 linhas, isto é, o número de linhas dobra: 64 × 2 = 128. A soma 1 linha; B soma metade; D eleva 64 ao quadrado. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Número de linhas da tabela-verdade",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Teorema 1: a tabela-verdade de uma proposição composta com n proposições simples componentes contém 2^n linhas."
+   },
+   {
+    "tipo": "conta",
+    "expr": "64*2"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-24",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Considere a proposição “O contrato é renovado se, e somente se, o servidor é aprovado”. Uma situação em que essa proposição é FALSA é:",
+  "options": [
+   "o contrato é renovado e o servidor é aprovado.",
+   "o contrato não é renovado e o servidor não é aprovado.",
+   "o contrato é renovado e o servidor não é aprovado.",
+   "o contrato é renovado ou o servidor é aprovado."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A bicondicional é verdadeira quando as duas partes têm o mesmo valor e falsa quando têm valores distintos; em C, a primeira é V e a segunda é F. A (V, V) e B (F, F) tornam a bicondicional verdadeira. D não fixa os valores: é compatível com o caso em que ambas são verdadeiras, no qual a bicondicional é verdadeira. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Valor lógico da bicondicional",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-25",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Uma proposição logicamente equivalente a “Se Rui não treina, então Rui não compete” é:",
+  "options": [
+   "Se Rui compete, então Rui treina.",
+   "Se Rui treina, então Rui compete.",
+   "Rui não treina e Rui não compete.",
+   "Rui não treina ou Rui compete."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A contrapositiva de ~p → ~q é ~(~q) → ~(~p), isto é, q → p: “Se Rui compete, então Rui treina”. B é a inversa (p → q), não equivalente. C é uma conjunção, falsa quando Rui treina, caso em que a condicional dada é verdadeira. D equivale a p → q, e não a ~p → ~q. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Contrapositiva com negações",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Equivalências da condicional: p → q ⇔ ~p ∨ q e p → q ⇔ ~q → ~p (contrapositiva); a recíproca q → p não é equivalente à original."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Negação dupla: ~(~p) ⇔ p."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-26",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Sabe-se que é falsa a proposição “Marta é auditora ou Nei é contador”. Então, é verdadeira a proposição:",
+  "options": [
+   "Marta é auditora se, e somente se, Nei não é contador.",
+   "Marta é auditora e Nei não é contador.",
+   "Marta não é auditora e Nei é contador.",
+   "Se Marta é auditora, então Nei é contador."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A disjunção só é falsa quando as duas partes são falsas: Marta não é auditora e Nei não é contador. Em D, F → F = V. A: F ↔ V = F. B: F ∧ V = F. C: V ∧ F = F. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Valor lógico a partir de disjunção falsa",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-27",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Na tabela-verdade da proposição (p ∨ q) ∧ ~r, em que p, q e r são proposições simples, o número de linhas com valor lógico verdadeiro é",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A conjunção exige p ∨ q verdadeira e r falsa. p ∨ q é verdadeira em 3 das 4 combinações de p e q, e r é falsa em 1 das 2 possibilidades: 3 × 1 = 3 linhas. A esquece uma combinação; C conta as 4 combinações de p e q; D soma linhas indevidas. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Tabela-verdade da conjunção e disjunção",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   },
+   {
+    "tipo": "conta",
+    "expr": "3*1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-28",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Na tabela-verdade da proposição p ∨ q ∨ r ∨ s, em que p, q, r e s são proposições simples distintas, o número de linhas em que a proposição é verdadeira é",
+  "options": [
+   "1",
+   "8",
+   "15",
+   "16"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A tabela tem 2^4 = 16 linhas, e a disjunção só é falsa quando todas as parcelas são falsas, o que ocorre em 1 linha: 16 − 1 = 15. A é o número de linhas falsas; B é a metade das linhas; D é o total de linhas. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Tabela-verdade da disjunção",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Teorema 1: a tabela-verdade de uma proposição composta com n proposições simples componentes contém 2^n linhas."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Definições 2 a 6: a conjunção é V só quando ambas são V; a disjunção é F só quando ambas são F; a disjunção exclusiva (ou...ou) é V quando os valores são distintos; a condicional é F só quando o antecedente é V e o consequente é F; a bicondicional é V quando os valores são iguais."
+   },
+   {
+    "tipo": "conta",
+    "expr": "2**4-1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-29",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "Três pastas, azul, verde e branca, contêm 10, 20 e 30 documentos, não necessariamente nessa ordem. Sabe-se que a pasta verde tem mais documentos que a azul, que a branca não tem 30 documentos e que a azul não tem 10 documentos. A soma dos documentos das pastas branca e verde é",
+  "options": [
+   "30",
+   "40",
+   "50",
+   "60"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A azul não tem 10, e a verde tem mais que a azul; se a azul tivesse 30, a verde não poderia ter mais. Logo a azul tem 20, a verde 30 e a branca 10 (o que confere com “a branca não tem 30”). Soma: 10 + 30 = 40. A é só a verde; C soma azul e verde; D soma as três. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Associação lógica (quem é quem)",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "10+30"
+   }
+  ]
+ },
+ {
+  "id": "rlm-logq-30",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_380",
+  "tipo": "abcd",
+  "text": "A proposição “Lia é estagiária ou Lia é efetiva” é logicamente equivalente a:",
+  "options": [
+   "Se Lia é estagiária, então Lia é efetiva.",
+   "Se Lia não é estagiária, então Lia é efetiva.",
+   "Lia não é estagiária e Lia é efetiva.",
+   "Se Lia é efetiva, então Lia não é estagiária."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Como p → q ⇔ ~p ∨ q, a condicional ~p → q equivale a ~(~p) ∨ q, ou seja, p ∨ q (negação dupla). A equivale a ~p ∨ q, e não a p ∨ q. C é uma conjunção, falsa no caso em que Lia é estagiária, que torna a disjunção verdadeira. D equivale a ~q ∨ ~p, falsa quando Lia é as duas coisas, caso em que a disjunção é verdadeira. Modelo: Câmara de Itumbiara/GO · Analista de Controle Interno · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Equivalência entre disjunção e condicional",
+  "modelo": {
+   "orgao": "Câmara de Itumbiara/GO",
+   "cargo": "Analista de Controle Interno",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/144657/instituto-consulplan-2025-camara-de-itumbiara-go-analista-de-controle-interno-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Equivalências da condicional: p → q ⇔ ~p ∨ q e p → q ⇔ ~q → ~p (contrapositiva); a recíproca q → p não é equivalente à original."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "ANDRADE, J. T.; CHAVES, F. P. Guia de Raciocínio Lógico com Questões Resolvidas. Produto Educacional, PROFMAT/Universidade Federal do Cariri, 2024 (eduCAPES)",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/918554/3/PRODUTO%20EDUCACIONAL%20GUIA%20DE%20RACIOC%c3%8dNIO%20L%c3%93GICO%20COM%20QUEST%c3%95ES%20RESOLVIDAS.pdf",
+    "regra": "Negação dupla: ~(~p) ⇔ p."
+   }
+  ]
+ }
+]

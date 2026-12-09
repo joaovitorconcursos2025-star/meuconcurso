@@ -1,0 +1,42 @@
+{
+ "aprovadas": [
+  "rlm-polin-01",
+  "rlm-polin-02",
+  "rlm-polin-03",
+  "rlm-polin-04",
+  "rlm-polin-05",
+  "rlm-polin-06",
+  "rlm-polin-07",
+  "rlm-polin-08",
+  "rlm-polin-09",
+  "rlm-polin-10",
+  "rlm-polin-11",
+  "rlm-polin-12",
+  "rlm-polin-13",
+  "rlm-polin-14",
+  "rlm-polin-15",
+  "rlm-polin-16",
+  "rlm-polin-17",
+  "rlm-polin-18",
+  "rlm-polin-19",
+  "rlm-polin-20",
+  "rlm-polin-21",
+  "rlm-polin-22",
+  "rlm-polin-23",
+  "rlm-polin-24",
+  "rlm-polin-25",
+  "rlm-polin-26",
+  "rlm-polin-27",
+  "rlm-polin-28",
+  "rlm-polin-29",
+  "rlm-polin-30",
+  "rlm-polin-31"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "rlm-polin-30": "base '4-2-(-2)' é conta sem sentido que só dá 4; trocar por verificação da raiz, ex.: '4**3-4*4**2-4*4+16' (= 0), e citar a maior raiz.",
+  "rlm-polin-22": "base '0-2' só reproduz o número; trocar por '(-2)**3-3*(-2)+2' (= 0) para provar que −2 é raiz.",
+  "rlm-polin-25": "base '0+2' só reproduz o número; trocar por conta que zere o coeficiente, ex.: '2-2' com nota m − 2 = 0.",
+  "rlm-polin-02": "base '9**0.5' não registra a condição m + 3 ≠ 0; opcional incluir '3+3' (≠ 0)."
+ }
+}

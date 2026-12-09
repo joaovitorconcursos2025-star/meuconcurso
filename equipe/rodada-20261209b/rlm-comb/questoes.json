@@ -1,0 +1,130 @@
+[
+ {
+  "id": "rlm-comb-01",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Considere os anagramas da palavra PLENARIO (8 letras distintas) que começam pela letra P e terminam pela letra O. A quantidade desses anagramas é",
+  "options": [
+   "720",
+   "1.440",
+   "5.040",
+   "40.320"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Fixando P na 1ª posição e O na última, permutam-se as 6 letras do meio: 6! = 720. B (1.440) erra: multiplica por 2, como se P e O pudessem trocar de lugar. C (5.040) erra: fixa só uma das letras (7!). D (40.320) erra: não fixa nenhuma letra (8!). Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória · anagramas com restrição",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6*5*4*3*2*1"
+   }
+  ]
+ },
+ {
+  "id": "rlm-comb-02",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Numa urna há 20 fichas numeradas de 1 a 20. Sorteando-se uma ficha ao acaso, a probabilidade de que o número sorteado seja múltiplo de 3 ou múltiplo de 5 é de",
+  "options": [
+   "20%",
+   "30%",
+   "40%",
+   "45%"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Múltiplos de 3: 3, 6, 9, 12, 15, 18 (6). Múltiplos de 5: 5, 10, 15, 20 (4). O 15 está nos dois grupos: 6 + 4 − 1 = 9 casos favoráveis. P = 9/20 = 45%. A (20%) erra: conta só os múltiplos de 5. B (30%) erra: conta só os múltiplos de 3. C (40%) erra: desconta o 15 duas vezes (8/20). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Probabilidade · união de eventos",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(6+4-1)/20*100"
+   }
+  ]
+ },
+ {
+  "id": "rlm-comb-03",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Um torneio interno de xadrez terá 10 servidores, e cada um enfrentará cada um dos outros duas vezes (turno e returno). O número total de partidas será",
+  "options": [
+   "45",
+   "90",
+   "100",
+   "180"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Em turno e returno, cada par se enfrenta duas vezes, uma em cada ordem: arranjo de 10 tomados 2 a 2 = 10·9 = 90 (ou 2·C(10, 2) = 2·45). A (45) erra: conta só o turno (combinação de 10 tomados 2 a 2). C (100) erra: faz 10·10, incluindo partidas de um servidor contra ele mesmo. D (180) erra: dobra o arranjo, contando o returno duas vezes. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória · arranjo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "10*9"
+   }
+  ]
+ },
+ {
+  "id": "rlm-comb-04",
+  "materiaRef": "mmat_34",
+  "topicoRef": "ttop_384",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas.\nI. O número de comissões de 3 pessoas escolhidas entre 8 é igual ao número de grupos de 5 pessoas escolhidas entre as mesmas 8.\nII. 0! = 1.\nIII. O número de maneiras de escolher presidente e vice-presidente entre 5 pessoas é 10.\nIV. Quatro pessoas podem se sentar em fila de 24 maneiras diferentes.\nA quantidade de afirmativas corretas é",
+  "options": [
+   "1 (uma).",
+   "2 (duas).",
+   "3 (três).",
+   "4 (quatro)."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I correta: C(8, 3) = C(8, 5) = 56 (escolher 3 é deixar 5 de fora). II correta: por definição, 0! = 1. III incorreta: cargos distintos pedem arranjo, A(5, 2) = 5·4 = 20; 10 seria a combinação. IV correta: 4! = 24. São 3 corretas. A (1 (uma).) erra: reconhece só uma das três corretas. B (2 (duas).) erra: deixa de reconhecer uma das corretas (I, II ou IV). D (4 (quatro).) erra: aceita a III, mas presidente e vice são cargos distintos (arranjo = 20). Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Análise combinatória · conceitos",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "1+1+0+1"
+   }
+  ]
+ }
+]

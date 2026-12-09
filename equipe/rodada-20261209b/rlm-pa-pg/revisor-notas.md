@@ -1,0 +1,39 @@
+# Revisor · rlm-pa-pg · Fase 1 (às cegas)
+- 01: C (330). a10=51; S=(15+51)·5. Única.
+- 02: B (123). r=5; a25=23+20·5. Única.
+- 03: B (6.400). q³=1/8, q=1/2; a1=1600·4. Única.
+- 04: D (775). 400+200+100+50+25. Única.
+- 05: D (31). (222−12)/7+1. Única.
+- 06: B (2.550). 102..198, 17 termos, 150·17. Única.
+- 07: D (605). 5+15+45+135+405. Única ("total" = soma; 405 é só o 5º dia).
+- 08: A (57). a1+4r=27, a1+r=9 → r=6, a1=3. Única.
+- 09: D (8º). 3^(n−1)=2187=3^7. Única.
+- 10: A (15 h). 32=2^5 → 5·3h. Única.
+- 11: B (27). r=6; meios 9,15,21,27,33,39. Única.
+- 12: C (R$ 3.825). 15·(2^8−1). Única.
+- 13: A (6.750). 12000−15·350. Única.
+- 14: A (64). 56..497 → 63+1. Única.
+- 15: C (486). −2·(−3)^5. Única.
+- 16: C (3). I,II,III V; IV F (102+7=109 não divisível por 4). Única.
+- 17: A (33). Meio 7; 7·(49−r²)=231 → 49−r²=33. Única.
+- 18: C (9). 4,6,9 (q=3/2). Única.
+- 19: D (510). a15=48; (20+48)·15/2. Única.
+- 20: B (21). S10−S9=120−99. Única.
+- 21: A (2). x=3 → 3,6,12. Única.
+- 22: D (21). x=3 → 4,7,10. Única.
+- 23: B (337,5 mg). 800·0,75³. Única.
+- 24: C (27). 18/(1−1/3). Única.
+- 25: C (18). x=6 (crescente); y=(6+30)/2. Única.
+- 26: B (26). S9=117 → a1+a9=26=a2+a8. Única.
+- 27: D (11º). 2n²+8n=330 → n=11. Única.
+- 28: D (14º). 980−35(n−1)=525 → n=14. Única.
+- 29: A (15). a15=22; (−20+22)·15/2. Única.
+- 30: A (1). Só I V (243); S5=121; q=3; 729 é o 7º. Única.
+
+# Fase 2 (conferência)
+- Gabarito às cegas = gabarito da questão em 30/30. Nenhuma questão com duas corretas ou nenhuma; distratores conferidos um a um (todos de fato errados, contas das explanations batem).
+- Conferidor: "30 questões · reprovadas 0 · gabarito A-D [8, 7, 7, 8]".
+- Item do edital "Progressões aritmética e geométrica": todas cabem.
+- modelo.url: 136760 (Agente Adm), 136756 (Téc. Informática), 136724 (Contador), Vermelho Novo/MG 2025, todos listados nos cadernos equipe/banca/rlm-*.md (rlm-sequencias.md descreve Q13/Q14 do Contador). Nenhuma menção a "gabarito oficial".
+- Bases: todas as contas dão o valor do gabarito; 09, 10, 16 e 30 têm base fraca (só o resultado final ou contagem) → ajuste sugerido, sem veto.
+- Resultado: 30 aprovadas, 0 vetadas.

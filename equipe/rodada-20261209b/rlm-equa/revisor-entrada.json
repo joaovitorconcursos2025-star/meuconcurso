@@ -1,0 +1,302 @@
+[
+ {
+  "id": "rlm-equa-01",
+  "text": "Em uma cidade, a corrida de táxi custa R$ 5,00 de bandeirada mais R$ 2,50 por quilômetro rodado. Um passageiro pagou R$ 42,50 por uma corrida. A distância percorrida foi de",
+  "options": [
+   "17 km",
+   "19 km",
+   "15 km",
+   "12 km"
+  ]
+ },
+ {
+  "id": "rlm-equa-02",
+  "text": "Hoje, a idade de Paulo é o triplo da idade de seu filho. Daqui a 12 anos, a idade de Paulo será o dobro da idade do filho. A idade atual do filho é",
+  "options": [
+   "12 anos",
+   "36 anos",
+   "24 anos",
+   "6 anos"
+  ]
+ },
+ {
+  "id": "rlm-equa-03",
+  "text": "Uma verba de R$ 1.800,00 foi dividida entre três setores. O setor B recebeu R$ 200,00 a mais que o setor A, e o setor C recebeu o dobro do que recebeu o setor A. O setor C recebeu",
+  "options": [
+   "R$ 400,00",
+   "R$ 600,00",
+   "R$ 900,00",
+   "R$ 800,00"
+  ]
+ },
+ {
+  "id": "rlm-equa-04",
+  "text": "A terça parte de um número somada à sua quarta parte resulta em 14. Esse número é",
+  "options": [
+   "98",
+   "24",
+   "12",
+   "28"
+  ]
+ },
+ {
+  "id": "rlm-equa-05",
+  "text": "O produto das raízes da equação 3x² − 48 = 0 é",
+  "options": [
+   "16",
+   "-16",
+   "4",
+   "-4"
+  ]
+ },
+ {
+  "id": "rlm-equa-06",
+  "text": "Em um evento, o número de pessoas na fila de credenciamento, t horas após a abertura, é dado por N = −t² + 6t + 16. Após a abertura, a fila fica vazia (N = 0) depois de",
+  "options": [
+   "2 horas",
+   "3 horas",
+   "8 horas",
+   "16 horas"
+  ]
+ },
+ {
+  "id": "rlm-equa-07",
+  "text": "Um terreno retangular tem área de 112 m², e seu comprimento excede a largura em 6 m. O comprimento desse terreno é de",
+  "options": [
+   "14 m",
+   "8 m",
+   "22 m",
+   "20 m"
+  ]
+ },
+ {
+  "id": "rlm-equa-08",
+  "text": "Para que a equação x² − 8x + k = 0 tenha duas raízes reais iguais, o valor de k deve ser",
+  "options": [
+   "64",
+   "8",
+   "4",
+   "16"
+  ]
+ },
+ {
+  "id": "rlm-equa-09",
+  "text": "As raízes da equação 2x² − 10x + 12 = 0 são as medidas, em metros, dos lados de um retângulo. A área desse retângulo é de",
+  "options": [
+   "6 m²",
+   "12 m²",
+   "5 m²",
+   "10 m²"
+  ]
+ },
+ {
+  "id": "rlm-equa-10",
+  "text": "Em um sítio há galinhas e coelhos, num total de 30 animais e 86 patas. O número de coelhos é",
+  "options": [
+   "17",
+   "15",
+   "13",
+   "21"
+  ]
+ },
+ {
+  "id": "rlm-equa-11",
+  "text": "A quantidade de números inteiros que satisfazem a inequação −3 < 2x + 1 ≤ 9 é",
+  "options": [
+   "7",
+   "5",
+   "8",
+   "6"
+  ]
+ },
+ {
+  "id": "rlm-equa-12",
+  "text": "O maior número inteiro que satisfaz a inequação 5x − 7 < 2x + 11 é",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "18"
+  ]
+ },
+ {
+  "id": "rlm-equa-13",
+  "text": "O menor número inteiro que satisfaz a inequação −3x + 4 < 19 é",
+  "options": [
+   "-4",
+   "-5",
+   "5",
+   "-6"
+  ]
+ },
+ {
+  "id": "rlm-equa-14",
+  "text": "A quantidade de números inteiros que satisfazem a inequação x² − 5x − 14 < 0 é",
+  "options": [
+   "10",
+   "9",
+   "8",
+   "6"
+  ]
+ },
+ {
+  "id": "rlm-equa-15",
+  "text": "A soma de todos os números inteiros que satisfazem a inequação x² − 4x − 12 ≤ 0 é",
+  "options": [
+   "14",
+   "9",
+   "20",
+   "18"
+  ]
+ },
+ {
+  "id": "rlm-equa-16",
+  "text": "Uma empresa estima o custo diário de manutenção de n máquinas por C = n² − 6n + 10, em centenas de reais. Se o custo diário não pode passar de R$ 1.700,00, o maior número de máquinas que pode ser mantido é",
+  "options": [
+   "6",
+   "7",
+   "8",
+   "17"
+  ]
+ },
+ {
+  "id": "rlm-equa-17",
+  "text": "Entre os números inteiros de −5 a 5, inclusive, a quantidade dos que satisfazem a inequação x² − 9 > 0 é",
+  "options": [
+   "6",
+   "7",
+   "4",
+   "2"
+  ]
+ },
+ {
+  "id": "rlm-equa-18",
+  "text": "O produto de dois números inteiros positivos e consecutivos é 156. A soma desses números é",
+  "options": [
+   "25",
+   "12",
+   "26",
+   "13"
+  ]
+ },
+ {
+  "id": "rlm-equa-19",
+  "text": "O valor de x que satisfaz a equação 3(x − 2) − 2(x + 1) = 4 é",
+  "options": [
+   "8",
+   "12",
+   "-4",
+   "10"
+  ]
+ },
+ {
+  "id": "rlm-equa-20",
+  "text": "Sobre a equação x² − 6x + 5 = 0, considere as afirmativas.\nI. Seu discriminante (Δ) vale 16.\nII. Suas raízes são 1 e 5.\nIII. A soma de suas raízes é −6.\nIV. O produto de suas raízes é 5.\nO número de afirmativas verdadeiras é",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "3"
+  ]
+ },
+ {
+  "id": "rlm-equa-21",
+  "text": "Considere as afirmativas sobre inequações no conjunto dos números reais.\nI. 2x − 8 > 0 equivale a x > 4.\nII. −x ≥ 3 equivale a x ≥ −3.\nIII. x² < 4 equivale a −2 < x < 2.\nIV. x² > 0 para todo número real x.\nO número de afirmativas verdadeiras é",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "1"
+  ]
+ },
+ {
+  "id": "rlm-equa-22",
+  "text": "Todos os números abaixo satisfazem a inequação x² − 8x + 12 ≤ 0, EXCETO",
+  "options": [
+   "7",
+   "2",
+   "4,5",
+   "6"
+  ]
+ },
+ {
+  "id": "rlm-equa-23",
+  "text": "Uma operadora oferece dois planos: no plano A, paga-se R$ 40,00 fixos mais R$ 0,50 por minuto; no plano B, paga-se apenas R$ 0,90 por minuto. O menor número inteiro de minutos para o qual o plano A fica mais barato que o plano B é",
+  "options": [
+   "100",
+   "101",
+   "44",
+   "80"
+  ]
+ },
+ {
+  "id": "rlm-equa-24",
+  "text": "Um motorista percorre 120 km com velocidade constante. Se a velocidade fosse 20 km/h maior, ele faria o trajeto em 1 hora a menos. A velocidade do motorista é de",
+  "options": [
+   "60 km/h",
+   "30 km/h",
+   "50 km/h",
+   "40 km/h"
+  ]
+ },
+ {
+  "id": "rlm-equa-25",
+  "text": "Um servidor gastou 1/3 do salário com aluguel e 1/4 com alimentação, restando R$ 1.500,00. O salário desse servidor é de",
+  "options": [
+   "R$ 3.600,00",
+   "R$ 2.100,00",
+   "R$ 6.000,00",
+   "R$ 4.500,00"
+  ]
+ },
+ {
+  "id": "rlm-equa-26",
+  "text": "A soma de um número positivo com o seu quadrado é 72. Esse número é",
+  "options": [
+   "9",
+   "6",
+   "12",
+   "8"
+  ]
+ },
+ {
+  "id": "rlm-equa-27",
+  "text": "Sabe-se que x = 3 é raiz da equação x² + mx + 9 = 0. O valor de m é",
+  "options": [
+   "6",
+   "-3",
+   "-6",
+   "3"
+  ]
+ },
+ {
+  "id": "rlm-equa-28",
+  "text": "Um vendedor recebe R$ 1.200,00 fixos por mês mais R$ 80,00 por venda realizada. Para que sua remuneração mensal seja de pelo menos R$ 3.000,00, o número mínimo de vendas no mês é",
+  "options": [
+   "22",
+   "23",
+   "38",
+   "15"
+  ]
+ },
+ {
+  "id": "rlm-equa-29",
+  "text": "A quantidade de números inteiros que satisfazem a inequação x² ≤ 3x é",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "5"
+  ]
+ },
+ {
+  "id": "rlm-equa-30",
+  "text": "Um reservatório está com 2/5 de sua capacidade. Ao receber mais 360 litros, passa a ficar com 7/10 da capacidade. A capacidade total do reservatório é de",
+  "options": [
+   "900 litros",
+   "1.800 litros",
+   "1.200 litros",
+   "600 litros"
+  ]
+ }
+]
