@@ -1,0 +1,172 @@
+[
+ {
+  "id": "inf-arq-01",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Sobre a correção de aplicativos e programas que não funcionam corretamente no Windows 11, segundo o Suporte Microsoft, analise as afirmativas a seguir. I. Em Configurações > Aplicativos > Aplicativos instalados, nas Opções avançadas do aplicativo, a orientação é usar Reparar e, se a opção não existir ou não resolver, usar Redefinir. II. Nem todos os aplicativos oferecem Opções avançadas. III. A orientação é sempre usar primeiro Redefinir e, só se ele falhar, Reparar. Está correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O Suporte Microsoft orienta, nas Opções avançadas do aplicativo (que nem todos os apps têm), usar Reparar e, se não houver essa opção ou ela não resolver, Redefinir. Assim, I e II estão corretas, e III inverte a ordem indicada. B e D incluem a III; C omite a II. Modelo: CISBAF/RJ · Assistente Administrativo V · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Reparar e Redefinir aplicativos (assertivas)",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Administrativo V",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Reparar aplicativos e programas em Windows\"",
+    "url": "https://support.microsoft.com/pt-br/windows/apps/repair-apps-and-programs-in-windows",
+    "regra": "No Windows 11: Iniciar > Configurações > Aplicativos > Aplicativos instalados; no menu do app, Opções avançadas (nem todos os apps têm); usa-se Reparar e, se não estiver disponível ou não resolver, Redefinir."
+   }
+  ]
+ },
+ {
+  "id": "inf-arq-02",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Um programa de folha de pagamento instalado em um computador da Câmara, com Windows, passou a apresentar erros. Segundo o Suporte Microsoft, para tentar corrigi-lo pelo Painel de Controle, o técnico deve acessar Programas > Programas e Recursos, clicar com o botão direito no programa e selecionar",
+  "options": [
+   "Propriedades e, em seguida, a guia Compactar.",
+   "Renomear e, em seguida, a opção Reinstalar.",
+   "Reparar ou, se essa opção não aparecer, Alterar.",
+   "Fixar no Acesso rápido e depois Atualizar."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O Suporte Microsoft indica, pelo Painel de Controle, Programas > Programas e Recursos, clique com o botão direito no programa e a opção Reparar; se ela não aparecer, Alterar. As demais sequências não existem nesse caminho: Compactar, Renomear/Reinstalar e Fixar no Acesso rápido não são formas de reparar um programa. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Reparar programa pelo Painel de Controle",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Reparar aplicativos e programas em Windows\"",
+    "url": "https://support.microsoft.com/pt-br/windows/apps/repair-apps-and-programs-in-windows",
+    "regra": "Pelo Painel de Controle: Programas > Programas e Recursos, clicar com o botão direito no programa e selecionar Reparar; se essa opção não aparecer, Alterar."
+   }
+  ]
+ },
+ {
+  "id": "inf-arq-03",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "No Explorador de Arquivos do Windows 11 de uma servidora, sumiu o painel lateral em que ficam o Acesso rápido, o OneDrive e as unidades do computador. Segundo o Suporte Microsoft, para voltar a exibi-lo, ela deve selecionar",
+  "options": [
+   "Exibir > Mostrar > Itens ocultos.",
+   "Classificar > Data de modificação.",
+   "Exibir > Mostrar > Caixas de seleção de item.",
+   "Exibir > Mostrar > Painel de navegação."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Segundo o Suporte Microsoft, no menu Exibir > Mostrar do Explorador ficam as opções Painel de navegação, Extensões de nome de arquivo, Caixas de seleção de item e Itens ocultos; o painel lateral é o Painel de navegação. A mostra arquivos e pastas ocultos. B apenas ordena os itens. C exibe caixas de seleção ao lado dos itens. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Explorador: exibir o painel de navegação",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Explorador de Arquivos no Windows\"",
+    "url": "https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows",
+    "regra": "No Explorador de Arquivos, em Exibir > Mostrar ficam as opções Painel de navegação, Itens ocultos, Extensões de nome de arquivo e Caixas de seleção de item."
+   }
+  ]
+ },
+ {
+  "id": "inf-arq-04",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "Uma servidora está na pasta \"Contratos 2026\", no Explorador de Arquivos do Windows 11, e quer ir direto, pelo teclado, para a caixa de pesquisa da janela, a fim de procurar um arquivo pelo nome. Segundo o Suporte Microsoft, o atalho que seleciona a caixa de pesquisa é",
+  "options": [
+   "Ctrl + N.",
+   "Ctrl + F.",
+   "Alt + D.",
+   "Alt + Enter."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Na lista oficial de atalhos do Windows, no Explorador de Arquivos, Ctrl + F seleciona a caixa de pesquisa. A (Ctrl + N) abre uma nova janela. C (Alt + D) seleciona a barra de endereços, onde fica o caminho da pasta. D (Alt + Enter) mostra as propriedades do item selecionado. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Explorador: caixa de pesquisa",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Atalhos de teclado no Windows\"",
+    "url": "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+    "regra": "No Explorador de Arquivos: Ctrl+F seleciona a caixa de pesquisa; Ctrl+N abre uma nova janela; Alt+D seleciona a barra de endereços; Alt+Enter mostra as propriedades do item selecionado."
+   }
+  ]
+ },
+ {
+  "id": "inf-arq-05",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_401",
+  "tipo": "abcd",
+  "text": "No Windows 11 de um servidor, os links de e-mail (mailto) clicados nas páginas abrem em um aplicativo que ele não usa, e ele quer que passem a abrir no Outlook, já instalado. Segundo o Suporte Microsoft, ele deve",
+  "options": [
+   "abrir Configurações > Aplicativos > Aplicativos padrão e definir o aplicativo padrão para esse tipo de link.",
+   "renomear a extensão dos arquivos do Outlook para .mailto no Explorador de Arquivos.",
+   "desinstalar o navegador, pois os links de e-mail sempre abrem no navegador padrão.",
+   "compactar o Outlook em uma pasta .zip e fixá-la no Acesso rápido do Explorador."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O Suporte Microsoft explica que, em Configurações > Aplicativos > Aplicativos padrão, é possível definir o aplicativo padrão por tipo de arquivo ou por tipo de link. B confunde com extensão de nome de arquivo, que não define o programa dos links. C e D propõem medidas que não alteram o aplicativo padrão. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Aplicativo padrão por tipo de link",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Alterar aplicativos padrão no Windows\"",
+    "url": "https://support.microsoft.com/pt-br/windows/apps/change-default-apps-in-windows",
+    "regra": "Em Configurações > Aplicativos > Aplicativos padrão, define-se o aplicativo padrão por tipo de arquivo ou por tipo de link."
+   }
+  ]
+ }
+]

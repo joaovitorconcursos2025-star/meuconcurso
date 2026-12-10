@@ -1,0 +1,62 @@
+[
+ {
+  "id": "inf-m365-01",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), as células E2 a E6 contêm, respectivamente, 80, a palavra isento, 120, 100 e 40. Na célula E8, um servidor digitou a fórmula =MÉDIASE(E2:E6;\">80\"). O valor exibido em E8 será",
+  "options": [
+   "100",
+   "110",
+   "220",
+   "#VALOR!"
+  ]
+ },
+ {
+  "id": "inf-m365-02",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), as células F2 a F7 contêm as notas de um treinamento: 6,5; 7; 8,5; 7; 9,5 e 4. O resultado da fórmula =CONT.SE(F2:F7;\">=7\") é",
+  "options": [
+   "2",
+   "6",
+   "32",
+   "4"
+  ]
+ },
+ {
+  "id": "inf-m365-03",
+  "text": "No Microsoft Word (Microsoft 365, configuração padrão, idioma português-Brasil), uma assessora revisa a minuta de um projeto de resolução e quer deixar, ao lado de um parágrafo, uma observação para o autor, sem alterar o texto da minuta. O atalho de teclado que insere um comentário é",
+  "options": [
+   "Ctrl+Alt+M.",
+   "Ctrl+Shift+E.",
+   "Ctrl+F.",
+   "F7."
+  ]
+ },
+ {
+  "id": "inf-m365-04",
+  "text": "No Microsoft PowerPoint (Microsoft 365, configuração padrão, idioma português-Brasil), durante a criação de uma apresentação, os atalhos de teclado a seguir estão corretamente associados às suas funções, EXCETO:",
+  "options": [
+   "Ctrl+M: adicionar um novo slide.",
+   "Ctrl+Shift+D: fazer uma cópia do slide selecionado.",
+   "Ctrl+D: adicionar um novo slide em branco ao final.",
+   "Ctrl+K: inserir um hiperlink."
+  ]
+ },
+ {
+  "id": "inf-m365-05",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), um servidor posicionou o cursor na célula logo abaixo de uma coluna de valores e quer inserir, com um único atalho, a fórmula de soma desses valores. O atalho adequado é",
+  "options": [
+   "Alt+=",
+   "Ctrl+;",
+   "Ctrl+1",
+   "F4"
+  ]
+ },
+ {
+  "id": "inf-m365-06",
+  "text": "Sobre atalhos de teclado do Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), analise as afirmativas a seguir. I. Ctrl+1 abre a caixa de diálogo Formatar Células. II. Ctrl+Page Down leva à próxima planilha da pasta de trabalho. III. Ctrl+Shift+: (dois-pontos) insere a data atual na célula. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ }
+]

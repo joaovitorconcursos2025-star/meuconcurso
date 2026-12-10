@@ -1,0 +1,42 @@
+[
+ {
+  "id": "dir-lgpd-01",
+  "text": "Sobre os direitos do titular previstos no art. 18 da Lei nº 13.709/2018 (LGPD), assinale a afirmativa INCORRETA.",
+  "options": [
+   "O titular pode obter do controlador a portabilidade dos dados a outro fornecedor, mediante requisição expressa.",
+   "O titular pode obter informação das entidades públicas e privadas com as quais o controlador compartilhou dados.",
+   "O requerimento do titular para exercer esses direitos será atendido sem custos para ele.",
+   "A portabilidade dos dados abrange também os dados que já tenham sido anonimizados pelo controlador."
+  ]
+ },
+ {
+  "id": "dir-lgpd-02",
+  "text": "Uma Câmara Municipal elaborou registros e relatórios que comprovam as medidas adotadas para cumprir a LGPD e demonstram a eficácia dessas medidas. Essa conduta concretiza, de modo mais direto, o princípio da",
+  "options": [
+   "responsabilização e prestação de contas.",
+   "qualidade dos dados.",
+   "livre acesso.",
+   "não discriminação."
+  ]
+ },
+ {
+  "id": "dir-lgpd-03",
+  "text": "Nos termos do art. 46 da LGPD, as medidas de segurança, técnicas e administrativas, aptas a proteger os dados pessoais de acessos não autorizados e de situações acidentais ou ilícitas deverão ser observadas",
+  "options": [
+   "somente após o primeiro incidente de segurança comunicado à autoridade nacional.",
+   "apenas pelo operador, ficando o controlador dispensado de adotá-las.",
+   "desde a fase de concepção do produto ou do serviço até a sua execução.",
+   "exclusivamente quando houver tratamento de dados pessoais de crianças."
+  ]
+ },
+ {
+  "id": "dir-lgpd-04",
+  "text": "Um cidadão pediu a uma empresa a correção de seus dados pessoais, mas a empresa não é agente de tratamento desses dados e não pode adotar a providência de imediato. Segundo a LGPD, a empresa enviará ao titular resposta em que poderá",
+  "options": [
+   "cobrar taxa do titular para localizar o verdadeiro agente de tratamento dos dados.",
+   "comunicar que não é agente de tratamento dos dados e indicar, sempre que possível, o agente.",
+   "arquivar o pedido sem resposta, pois somente a autoridade nacional responde ao titular.",
+   "eliminar de imediato todos os dados do titular de que disponha, sem comunicá-lo."
+  ]
+ }
+]

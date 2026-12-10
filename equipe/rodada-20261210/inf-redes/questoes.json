@@ -1,0 +1,178 @@
+[
+ {
+  "id": "inf-redes-01",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Ao voltar ao portal de uma Câmara, um servidor percebeu que o site \"lembrou\" a cidade que ele havia escolhido na visita anterior. Isso costuma ser feito por meio de cookies. Segundo o glossário da Cartilha de Segurança para Internet, cookie é",
+  "options": [
+   "um protocolo que transfere as páginas Web do servidor para o navegador do usuário.",
+   "o sistema de nomes que traduz o nome do site para o endereço IP do servidor.",
+   "um pequeno arquivo gravado no computador quando o usuário acessa um site e reenviado a esse mesmo site.",
+   "um código malicioso que se propaga sozinho pela rede, enviando cópias de si mesmo."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O glossário da Cartilha define cookie como pequeno arquivo gravado no computador quando o usuário acessa um site e reenviado a esse mesmo site, o que permite, por exemplo, guardar preferências. A descreve o HTTP; B descreve o DNS; D descreve o worm, que é código malicioso, e não arquivo de preferências. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Cookie (glossário da Cartilha)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CERT.br/NIC.br — Cartilha de Segurança para Internet 4.0",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Cookie: pequeno arquivo gravado no computador quando o usuário acessa um site e reenviado a esse mesmo site. HTTP transfere páginas Web; DNS traduz nomes para endereços IP; worm se propaga enviando cópias de si mesmo."
+   }
+  ]
+ },
+ {
+  "id": "inf-redes-02",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Sobre os elementos envolvidos no acesso a uma página Web, assinale a afirmativa correta.",
+  "options": [
+   "No HTTP, o navegador atua como cliente, recebendo as páginas Web transferidas a partir de um servidor.",
+   "O HTTP é um equipamento instalado no gabinete que distribui o sinal de Internet para os computadores.",
+   "O roteador é o protocolo responsável pelo transporte das mensagens de e-mail na Internet.",
+   "O navegador é o sistema de nomes de domínios que traduz nomes de máquinas em endereços IP."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Segundo o glossário da Cartilha, o HTTP é o protocolo usado para transferir páginas Web entre um servidor e um cliente, como o navegador. B trata um protocolo como equipamento: quem distribui a conexão é o roteador. C atribui ao roteador (equipamento) a função do SMTP (protocolo de e-mail). D atribui ao navegador (programa) a função do DNS. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Navegador, protocolo e equipamento",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CERT.br/NIC.br — Cartilha de Segurança para Internet 4.0",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "HTTP: protocolo usado para transferir páginas Web entre um servidor e um cliente (por exemplo, o navegador). SMTP: transporte de e-mail. DNS: tradução de nomes para endereços IP."
+   },
+   {
+    "tipo": "regra",
+    "fonte": "CERT.br/NIC.br — Cartilha, fascículo \"Redes\"",
+    "url": "https://nic.br/media/docs/publicacoes/13/fasciculo-redes.pdf",
+    "regra": "O acesso costuma ser feito por meio de roteadores ou modems de banda larga."
+   }
+  ]
+ },
+ {
+  "id": "inf-redes-03",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Complete a frase com os termos adequados, segundo o glossário da Cartilha de Segurança para Internet. Quando um servidor digita no navegador o nome do portal da Câmara, o ________ faz a tradução desse nome para o ________, que é a sequência de números associada ao computador conectado à Internet que hospeda o portal.",
+  "options": [
+   "HTTPS — URL",
+   "SMTP — endereço IP",
+   "Wi-Fi — domínio",
+   "DNS — endereço IP"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O DNS é o sistema de nomes de domínios, responsável pela tradução de nomes de máquinas e domínios para o endereço IP correspondente; o endereço IP é a sequência de números associada a cada computador conectado à Internet. A erra: HTTPS é o HTTP com mecanismos de segurança, e a URL é a localização do recurso, não um número. B erra no primeiro termo: SMTP transporta e-mail. C erra nos dois: Wi-Fi é nome genérico de redes sem fio. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "DNS e endereço IP (lacunas)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CERT.br/NIC.br — Cartilha de Segurança para Internet 4.0",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "DNS: sistema de nomes de domínios, responsável pela tradução de nomes de máquinas/domínios para o endereço IP correspondente. Endereço IP: sequência de números associada a cada computador conectado à Internet."
+   }
+  ]
+ },
+ {
+  "id": "inf-redes-04",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "A Câmara Municipal fictícia de Serra Azul quer adotar o domínio .leg no endereço do seu portal. Segundo a página oficial do Programa Interlegis, do Senado Federal, é correto afirmar que o domínio .leg",
+  "options": [
+   "é reservado ao Senado Federal e à Câmara dos Deputados, sem uso pelos demais órgãos legislativos.",
+   "identifica os órgãos do Poder Legislativo, e todos esses órgãos no Brasil podem (e devem) utilizá-lo.",
+   "identifica os órgãos do Poder Judiciário, por isso não pode ser usado por uma Câmara Municipal.",
+   "é exclusivo das Assembleias Legislativas estaduais, sendo vedado às Câmaras Municipais."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A página do Interlegis informa que o domínio .leg identifica os órgãos do Poder Legislativo na internet e que todos os órgãos do Poder Legislativo no Brasil podem (e devem) utilizá-lo. A, C e D restringem o uso de forma que a página não prevê; C ainda confunde Legislativo com Judiciário. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Domínio .leg",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Senado Federal/Interlegis — \"Domínio .leg\"",
+    "url": "https://www12.senado.leg.br/interlegis/produtos/dominio-leg",
+    "regra": "O domínio .leg identifica os órgãos do Poder Legislativo na internet; todos os órgãos do Poder Legislativo no Brasil podem (e devem) utilizá-lo."
+   }
+  ]
+ },
+ {
+  "id": "inf-redes-05",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_397",
+  "tipo": "abcd",
+  "text": "Um servidor já tem o aplicativo de sincronização do OneDrive instalado no computador do setor e quer levar para a nuvem algumas planilhas. Segundo o suporte da Microsoft, além de usar a opção Carregar no site do OneDrive, ele também pode",
+  "options": [
+   "arrastar os arquivos para o OneDrive no painel de navegação do Explorador de Arquivos.",
+   "renomear os arquivos com a extensão .one, o que os envia automaticamente para a nuvem.",
+   "compactar os arquivos em .zip, pois o OneDrive só aceita receber pastas compactadas.",
+   "convertê-los em PDF, já que o OneDrive não armazena planilhas do Excel na nuvem."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O suporte da Microsoft explica que, pelo navegador, usa-se Carregar e, com o aplicativo de sincronização instalado, também é possível arrastar os arquivos para o OneDrive no painel de navegação do Explorador de Arquivos. B inventa um efeito para a troca de extensão. C e D inventam restrições: o OneDrive armazena arquivos comuns, inclusive planilhas, sem exigir .zip ou PDF. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "OneDrive: enviar arquivos com o aplicativo de sincronização",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Carregar e salvar arquivos e pastas no OneDrive\"",
+    "url": "https://support.microsoft.com/pt-BR/onedrive/upload-and-save-files-and-folders-to-onedrive",
+    "regra": "Com o aplicativo de sincronização instalado, é possível arrastar os arquivos para o OneDrive no painel de navegação do Explorador de Arquivos; pelo navegador, usa-se Carregar."
+   }
+  ]
+ }
+]

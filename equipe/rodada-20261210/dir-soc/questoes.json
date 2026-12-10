@@ -1,0 +1,87 @@
+[
+ {
+  "id": "dir-soc-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Segundo o art. 7º da Constituição Federal, é direito dos trabalhadores urbanos e rurais a assistência gratuita aos filhos e dependentes, em creches e pré-escolas, desde o nascimento até",
+  "options": [
+   "3 (três) anos de idade.",
+   "5 (cinco) anos de idade.",
+   "6 (seis) anos de idade.",
+   "7 (sete) anos de idade."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 7º, XXV, da Constituição assegura assistência gratuita aos filhos e dependentes desde o nascimento até 5 (cinco) anos de idade em creches e pré-escolas (redação da EC nº 53/2006). As demais idades não constam do inciso. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Assistência em creches e pré-escolas",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "trecho": "XXV - assistência gratuita aos filhos e dependentes desde o nascimento até 5 (cinco) anos de idade em creches e pré-escolas;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "termo": "3 (três) anos"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "termo": "6 (seis) anos"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 7º",
+    "termo": "7 (sete) anos"
+   }
+  ]
+ },
+ {
+  "id": "dir-soc-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_405",
+  "tipo": "abcd",
+  "text": "Uma empresa de Cristalina conta com 350 empregados. Segundo o art. 11 da Constituição Federal, em empresas desse porte",
+  "options": [
+   "é obrigatória a criação de um sindicato próprio dos empregados da empresa, registrado no órgão competente.",
+   "a representação dos empregados depende de previsão em convenção coletiva, sem garantia na Constituição.",
+   "é assegurada a eleição de um representante dos empregadores para negociar diretamente com o sindicato da categoria.",
+   "é assegurada a eleição de um representante dos empregados, com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 11 da Constituição assegura, nas empresas de mais de duzentos empregados, a eleição de um representante destes com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores; 350 empregados superam esse número. A contraria a liberdade sindical do art. 8º e não está no art. 11. B nega a garantia constitucional. C troca o representado: o representante é dos empregados. Modelo: Câmara Municipal de Belo Horizonte/MG · Procurador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Representante dos empregados (art. 11)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Procurador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108310/instituto-consulplan-2024-camara-de-belo-horizonte-mg-procurador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 11",
+    "trecho": "Nas empresas de mais de duzentos empregados, é assegurada a eleição de um representante destes"
+   }
+  ]
+ }
+]

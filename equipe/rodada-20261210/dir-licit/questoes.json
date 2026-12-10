@@ -1,0 +1,181 @@
+[
+ {
+  "id": "dir-licit-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "A Câmara Municipal fictícia de Campo Verde realizou, há quatro meses, licitação para aquisição de mobiliário, mas não surgiram licitantes interessados. A Administração pretende agora contratar diretamente, mantendo todas as condições definidas no edital anterior. Segundo a Lei nº 14.133/2021, essa contratação",
+  "options": [
+   "é inexigível, porque a falta de interessados demonstra, por si só, a inviabilidade de competição.",
+   "é vedada, pois a Administração deve obrigatoriamente repetir a licitação antes de contratar.",
+   "é dispensável, pois a licitação foi realizada há menos de 1 ano e nela não surgiram licitantes interessados.",
+   "só será dispensável se o novo contrato alterar as condições do edital para atrair interessados."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 75, III, \"a\", da Lei nº 14.133/2021 torna dispensável a licitação para contratação que mantenha todas as condições do edital de licitação realizada há menos de 1 ano, quando nela não surgiram licitantes interessados. A erra: não é caso de inexigibilidade (art. 74), mas de dispensa. B nega a hipótese legal. D inverte a exigência: as condições do edital devem ser mantidas. Modelo: Câmara Municipal de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Dispensa: licitação deserta há menos de 1 ano",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "trecho": "III - para contratação que mantenha todas as condições definidas em edital de licitação realizada há menos de 1 (um) ano"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "trecho": "a) não surgiram licitantes interessados ou não foram apresentadas propostas válidas;"
+   }
+  ]
+ },
+ {
+  "id": "dir-licit-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Na aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha, a Lei nº 14.133/2021 prevê a inexigibilidade de licitação, devendo ser observados os requisitos a seguir, EXCETO:",
+  "options": [
+   "realização de pregão eletrônico entre os proprietários de imóveis da região, pelo menor preço.",
+   "avaliação prévia do bem, de seu estado de conservação, dos custos de adaptações e do prazo de amortização.",
+   "certificação da inexistência de imóveis públicos vagos e disponíveis que atendam ao objeto.",
+   "justificativas que demonstrem a singularidade do imóvel e que evidenciem vantagem para a Administração."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 74, V e § 5º, da Lei nº 14.133/2021 exige, na contratação de imóvel por inexigibilidade: avaliação prévia do bem, de seu estado de conservação, dos custos de adaptações e do prazo de amortização dos investimentos (B); certificação da inexistência de imóveis públicos vagos e disponíveis que atendam ao objeto (C); e justificativas da singularidade do imóvel e da vantagem para a Administração (D). Pregão não é requisito: haveria competição, o que contraria a própria inexigibilidade. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inexigibilidade: locação de imóvel (EXCETO)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 74",
+    "trecho": "V - aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha."
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 74",
+    "trecho": "II - certificação da inexistência de imóveis públicos vagos e disponíveis que atendam ao objeto;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 74",
+    "trecho": "III - justificativas que demonstrem a singularidade do imóvel a ser comprado ou locado pela Administração"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 74",
+    "termo": "pregão"
+   }
+  ]
+ },
+ {
+  "id": "dir-licit-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "O Município fictício de Lagoa Serena precisa adquirir peças de reposição de um equipamento, que só podem ser fornecidas por um representante comercial exclusivo. Segundo a Lei nº 14.133/2021, essa contratação",
+  "options": [
+   "é dispensável em razão do valor, sem necessidade de comprovar a exclusividade do representante.",
+   "deve ser precedida de concorrência, pois a exclusividade do fornecedor não afasta o dever de licitar.",
+   "é inexigível, bastando a declaração verbal do servidor que solicitou a compra sobre a exclusividade.",
+   "é inexigível, e a inviabilidade de competição deve ser demonstrada, por exemplo, por atestado de exclusividade."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 74, I, da Lei nº 14.133/2021 declara inexigível a licitação para aquisição de materiais que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos, e o § 1º exige que a Administração demonstre a inviabilidade de competição mediante atestado de exclusividade, contrato de exclusividade, declaração do fabricante ou outro documento idôneo. A confunde com dispensa por valor. B nega a inexigibilidade. C troca a prova documental por declaração verbal do próprio servidor. Modelo: Câmara Municipal de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Inexigibilidade: fornecedor exclusivo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 74",
+    "trecho": "que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 74",
+    "trecho": "a Administração deverá demonstrar a inviabilidade de competição mediante atestado de exclusividade, contrato de exclusividade, declaração do fabricante"
+   }
+  ]
+ },
+ {
+  "id": "dir-licit-04",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_412",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 14.133/2021, os valores-limite de dispensa de licitação em razão do valor (art. 75, I e II), para compras, obras e serviços contratados por consórcio público ou por autarquia ou fundação qualificadas como agências executivas, serão",
+  "options": [
+   "reduzidos pela metade, em razão do maior controle sobre essas entidades.",
+   "duplicados, por expressa previsão da própria lei.",
+   "triplicados, desde que haja autorização do Tribunal de Contas competente.",
+   "os mesmos aplicáveis aos demais órgãos, sem nenhum acréscimo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 75, § 2º, da Lei nº 14.133/2021 determina que os valores dos incisos I e II serão duplicados para compras, obras e serviços contratados por consórcio público ou por autarquia ou fundação qualificadas como agências executivas. A, C e D contrariam esse parágrafo; a lei não fala em redução, em triplicação nem em autorização do Tribunal de Contas. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Dispensa por valor: consórcio público e agência executiva",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "trecho": "serão duplicados para compras, obras e serviços contratados por consórcio público ou por autarquia ou fundação"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "termo": "triplicados"
+   },
+   {
+    "lei": "l14133",
+    "artigo": "Art. 75",
+    "termo": "metade"
+   }
+  ]
+ }
+]

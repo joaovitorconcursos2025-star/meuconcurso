@@ -1,0 +1,9 @@
+{
+ "aprovadas": [
+  "dir-soc-01"
+ ],
+ "vetadas": {
+  "dir-soc-02": "Quase idêntica a questão já existente no app (ttop_405): art. 11 da CF, empresa em Cristalina com 250 empregados, mesma alternativa correta literal. Só muda o número para 350. Repetição vetada pela ordem."
+ },
+ "ajustes_sugeridos": {}
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "dir-lai-01",
+  "text": "Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), as informações que puderem colocar em risco a segurança do Presidente e do Vice-Presidente da República e respectivos cônjuges e filhos(as) serão",
+  "options": [
+   "classificadas como ultrassecretas, com sigilo de 25 anos, contados a partir do término do último mandato exercido.",
+   "classificadas como reservadas e ficarão sob sigilo até o término do mandato em exercício ou do último mandato, em caso de reeleição.",
+   "classificadas como secretas, com sigilo de 15 anos, vedada qualquer extensão em caso de reeleição do titular.",
+   "mantidas em sigilo permanente, pois não se submetem aos graus de classificação previstos na lei."
+  ]
+ },
+ {
+  "id": "dir-lai-02",
+  "text": "Carla pediu à Câmara Municipal acesso ao texto de uma resolução que já está publicada, para consulta de qualquer pessoa, no portal oficial da Casa. Carla dispõe de computador e internet. Segundo a Lei nº 12.527/2011, a Câmara",
+  "options": [
+   "deverá entregar cópia impressa autenticada, pois a lei veda que o órgão apenas indique onde está a informação.",
+   "deverá indeferir o pedido, pois informação já publicada não pode ser objeto de pedido de acesso.",
+   "poderá exigir que Carla declare os motivos do pedido, uma vez que a informação já está disponível ao público.",
+   "poderá informar a Carla, por escrito, o lugar e a forma de consultar a informação, o que a desonera do fornecimento direto."
+  ]
+ },
+ {
+  "id": "dir-lai-03",
+  "text": "Segundo a Lei nº 12.527/2011, a classificação de informação em qualquer grau de sigilo deverá ser formalizada em decisão que conterá, no mínimo, os elementos a seguir, EXCETO:",
+  "options": [
+   "o nome e o CPF dos cidadãos que já pediram acesso àquela informação.",
+   "o assunto sobre o qual versa a informação.",
+   "a indicação do prazo de sigilo ou do evento que defina o seu termo final.",
+   "a identificação da autoridade que a classificou."
+  ]
+ },
+ {
+  "id": "dir-lai-04",
+  "text": "Segundo a Lei nº 12.527/2011, o consentimento expresso da pessoa a que se referem informações pessoais relativas à intimidade, vida privada, honra e imagem NÃO será exigido quando essas informações forem necessárias",
+  "options": [
+   "à produção de reportagem jornalística sobre a vida particular da pessoa.",
+   "ao atendimento de pedido de qualquer cidadão que apresente seus motivos.",
+   "ao cumprimento de ordem judicial ou à defesa de direitos humanos.",
+   "à divulgação em campanha publicitária do órgão que detém os dados."
+  ]
+ }
+]

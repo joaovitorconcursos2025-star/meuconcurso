@@ -1,6 +1,6 @@
 {
  "prova": "2026-12-20",
- "atualizado": "2026-12-09",
+ "atualizado": "2026-12-10",
  "regras": {
   "min_questoes_por_materia_por_noite": 20,
   "materias_objetivas": [
@@ -614,7 +614,9 @@
   },
   "esteira_por_topico_20261207b": {
    "Português (14 tópicos, pacote cristalina-portugues-30-20261207, 286 questões)": "todos os tópicos de Língua Portuguesa com 30 ou mais"
-  }
+  },
+  "topicos_abaixo_de_30": 0,
+  "questoes_conteudo_json": 4407
  },
  "fila": [
   {
@@ -811,7 +813,9 @@
   "cristalina-informatica-20261209",
   "cristalina-direito-20261209",
   "cristalina-rh-20261209",
-  "cristalina-raciocinio-logico-30-20261209"
+  "cristalina-raciocinio-logico-30-20261209",
+  "cristalina-informatica-20261210",
+  "cristalina-direito-20261210"
  ],
  "fontes_federais": {
   "l13709": {
@@ -819,6 +823,28 @@
    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
    "artigos": "1º-7º, 11, 14-18, 23, 41, 46, 48, 52 (faltam 26, 37, 55-J)",
    "nota": "Lei 15.352/2026 mudou o art. 5º, VIII e XIX: ANPD = Agência Nacional de Proteção de Dados"
+  },
+  "l8429": {
+   "arquivo": "equipe/fontes/federal/l8429.txt",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+   "artigos": "texto vigente pós-Lei 14.230/2021, parcial (arts. 1º, 3º, 9º-13, 17-B, 21, 23...)",
+   "nota": "revisor conferiu 11 dispositivos na versão compilada do Planalto"
+  },
+  "dl200": {
+   "arquivo": "equipe/fontes/federal/dl200.txt",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm",
+   "artigos": "4º e 5º"
+  },
+  "l13303": {
+   "arquivo": "equipe/fontes/federal/l13303.txt",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm",
+   "artigos": "1º-5º (parcial)"
+  },
+  "cf": {
+   "arquivo": "equipe/fontes/federal/cf.txt",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+   "artigos": "1º-14 (5º parcial; 15 NÃO gravado), 16, 17 parcial, 18-41, Título IV e VIII (65 artigos, vários parciais)",
+   "nota": "bloco D1 conferido no Senado/TCE-PI e depois 57 trechos no Planalto pelo revisor; LXXVII com hífen em habeas-corpus (só grafia)"
   }
  }
 }

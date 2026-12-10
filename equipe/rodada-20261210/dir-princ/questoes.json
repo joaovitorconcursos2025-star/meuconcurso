@@ -1,0 +1,1406 @@
+[
+ {
+  "id": "dir-princ-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Quanto à classificação que a Constituição Federal dá a valores e metas da República Federativa do Brasil (fundamentos, objetivos fundamentais e princípios das relações internacionais), assinale a afirmativa correta.",
+  "options": [
+   "A cidadania figura entre os fundamentos da República, no art. 1º.",
+   "A dignidade da pessoa humana figura entre os objetivos do art. 3º.",
+   "O pluralismo político figura entre os princípios do art. 4º.",
+   "A independência nacional figura entre os fundamentos do art. 1º."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 1º, II, lista a cidadania entre os fundamentos da República. B erra: a dignidade da pessoa humana é fundamento (art. 1º, III), não objetivo. C erra: o pluralismo político é fundamento (art. 1º, V); não consta do art. 4º. D erra: a independência nacional é princípio das relações internacionais (art. 4º, I). Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: fundamentos × objetivos × princípios internacionais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "trecho": "II - a cidadania;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "termo": "dignidade"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "pluralismo"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "independência nacional"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Considerando os arts. 1º, 3º e 4º da Constituição Federal, assinale a alternativa INCORRETA.",
+  "options": [
+   "A dignidade da pessoa humana é objetivo fundamental previsto no art. 3º.",
+   "Garantir o desenvolvimento nacional é objetivo fundamental da República.",
+   "A soberania é fundamento da República Federativa do Brasil.",
+   "A prevalência dos direitos humanos rege as relações internacionais."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A afirmação incorreta é a da dignidade da pessoa humana: ela é fundamento da República (art. 1º, III), e não objetivo do art. 3º. B erra: está correta: é o art. 3º, II. C erra: está correta: é o art. 1º, I. D erra: está correta: é o art. 4º, II. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: fundamentos × objetivos",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "trecho": "III - a dignidade da pessoa humana;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "termo": "dignidade"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Ao tratar da pobreza e das desigualdades, o art. 3º, III, da Constituição Federal fixa como objetivo fundamental da República:",
+  "options": [
+   "erradicar as desigualdades sociais e regionais e reduzir a pobreza e a marginalização.",
+   "erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais.",
+   "reduzir a pobreza e a marginalização e erradicar as desigualdades sociais e regionais.",
+   "erradicar a pobreza e as desigualdades sociais e reduzir a marginalização regional."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 3º, III, manda erradicar a pobreza e a marginalização e reduzir (não erradicar) as desigualdades sociais e regionais. A erra: inverte os verbos: a CF manda erradicar a pobreza e reduzir as desigualdades. C erra: também inverte os verbos do inciso III. D erra: mistura os termos: marginalização é erradicada, e as desigualdades sociais e regionais são reduzidas. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: objetivos fundamentais (art. 3º, III)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "trecho": "III - erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais;"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-04",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Considere os itens: I. Repúdio ao terrorismo e ao racismo. II. Pluralismo político. III. Concessão de asilo político. Segundo o art. 4º da Constituição Federal, regem a República Federativa do Brasil nas suas relações internacionais apenas os itens",
+  "options": [
+   "I e II.",
+   "II e III.",
+   "I e III.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 4º prevê o repúdio ao terrorismo e ao racismo (VIII) e a concessão de asilo político (X). O pluralismo político é fundamento da República (art. 1º, V). A erra: inclui o pluralismo político, que não está no art. 4º. B erra: inclui o pluralismo político e deixa de fora o repúdio ao terrorismo e ao racismo. D erra: o item II não é princípio das relações internacionais. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: princípios das relações internacionais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "VIII - repúdio ao terrorismo e ao racismo;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "X - concessão de asilo político."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "pluralismo"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-05",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Segundo o parágrafo único do art. 4º da Constituição Federal, a República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos",
+  "options": [
+   "da América Latina, visando à formação de uma comunidade latino-americana de nações.",
+   "da América do Sul, visando à formação de um mercado comum sul-americano.",
+   "de língua portuguesa, visando à formação de uma comunidade lusófona de nações.",
+   "das Américas, visando à formação de uma união continental de Estados soberanos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O parágrafo único do art. 4º fala em integração dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações. B erra: a CF não restringe a integração à América do Sul nem fala em mercado comum. C erra: a CF não menciona países de língua portuguesa nesse dispositivo. D erra: a CF fala em América Latina, não nas Américas como um todo. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: integração latino-americana (art. 4º, parágrafo único)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "integração econômica, política, social e cultural dos povos da América Latina"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "América do Sul"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "mercado comum"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "língua portuguesa"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "Américas"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-06",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "De acordo com o parágrafo único do art. 1º da Constituição Federal, todo o poder emana do povo, que o exerce",
+  "options": [
+   "exclusivamente por meio de representantes eleitos, nos termos desta Constituição.",
+   "por meio de representantes eleitos ou diretamente, nos termos desta Constituição.",
+   "diretamente, cabendo aos representantes eleitos apenas executar as leis aprovadas.",
+   "por meio dos partidos políticos, que detêm o monopólio da representação popular."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O parágrafo único do art. 1º diz que o povo exerce o poder por meio de representantes eleitos ou diretamente, nos termos da Constituição. A erra: a CF admite também o exercício direto do poder. C erra: a CF prevê representantes eleitos ou exercício direto, sem essa divisão. D erra: o parágrafo único não fala em partidos nem em monopólio. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: soberania popular (art. 1º, parágrafo único)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "trecho": "Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "exclusivamente"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "partidos"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "monopólio"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-07",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Conforme o caput do art. 1º da Constituição Federal, a República Federativa do Brasil é formada pela união indissolúvel",
+  "options": [
+   "da União, dos Estados e dos Territórios, constituindo-se em Estado unitário descentralizado.",
+   "dos Estados e do Distrito Federal, constituindo-se em Estado Democrático de Direito.",
+   "dos Estados e Municípios, constituindo-se em Estado Liberal de Direito.",
+   "dos Estados e Municípios e do Distrito Federal, constituindo-se em Estado Democrático de Direito."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O caput do art. 1º fala em união indissolúvel dos Estados e Municípios e do Distrito Federal, e diz que a República se constitui em Estado Democrático de Direito. A erra: Territórios não estão na lista do art. 1º, e o Brasil é uma Federação, não um Estado unitário. B erra: omite os Municípios, que integram a união indissolúvel. C erra: omite o Distrito Federal e troca Estado Democrático por Estado Liberal de Direito. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: forma federativa (art. 1º, caput)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "trecho": "formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "Territórios"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "unitário"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "Liberal"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-08",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Em discurso, um vereador afirmou que o Poder Judiciário está subordinado ao Poder Legislativo, por ser este o Poder que elabora as leis. À luz do art. 2º da Constituição Federal, a afirmação está",
+  "options": [
+   "correta, porque o Legislativo ocupa posição superior entre os Poderes da União.",
+   "correta, porque o Judiciário apenas aplica as leis aprovadas pelo Legislativo.",
+   "incorreta, porque o Executivo é o Poder que coordena e chefia os demais Poderes.",
+   "incorreta, porque os Poderes da União são independentes e harmônicos entre si."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 2º diz que Legislativo, Executivo e Judiciário são Poderes da União independentes e harmônicos entre si; não há hierarquia entre eles. A erra: o art. 2º não cria hierarquia entre os Poderes. B erra: aplicar a lei não torna o Judiciário subordinado; os Poderes são independentes. C erra: acerta o resultado com motivo falso: o Executivo também não chefia os outros Poderes. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: separação dos Poderes (art. 2º)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 2º",
+    "trecho": "São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 2º",
+    "termo": "superior"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 2º",
+    "termo": "coordena"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-09",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Segundo o art. 2º da Constituição Federal, NÃO é Poder da União:",
+  "options": [
+   "o Poder Legislativo.",
+   "o Tribunal de Contas.",
+   "o Poder Executivo.",
+   "o Poder Judiciário."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 2º enumera só três Poderes da União: o Legislativo, o Executivo e o Judiciário. O Tribunal de Contas da União não está nessa lista. A erra: o Legislativo é Poder da União (art. 2º). C erra: o Executivo é Poder da União (art. 2º). D erra: o Judiciário é Poder da União (art. 2º). Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: Poderes da União (art. 2º)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 2º",
+    "trecho": "o Legislativo, o Executivo e o Judiciário"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 2º",
+    "termo": "Tribunal de Contas"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-10",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Sobre os fundamentos da República Federativa do Brasil previstos no art. 1º da Constituição Federal, assinale a alternativa INCORRETA.",
+  "options": [
+   "Os valores sociais do trabalho e da livre iniciativa formam um só inciso do art. 1º.",
+   "A soberania é o primeiro fundamento listado nos incisos do art. 1º.",
+   "A livre concorrência é fundamento expresso da República, ao lado do pluralismo político.",
+   "O pluralismo político é o último fundamento listado nos incisos do art. 1º."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A afirmação incorreta é a da livre concorrência: ela não está no art. 1º, cujo inciso IV fala em valores sociais do trabalho e da livre iniciativa. A erra: está correta: os dois aparecem juntos no inciso IV. B erra: está correta: é o inciso I. D erra: está correta: é o inciso V. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: fundamentos (art. 1º)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "trecho": "IV - os valores sociais do trabalho e da livre iniciativa;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "livre concorrência"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-11",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Em matéria de relações internacionais, o art. 4º da Constituição Federal prevê expressamente, entre os princípios que regem a República Federativa do Brasil, a",
+  "options": [
+   "concessão de asilo político.",
+   "extradição de brasileiros.",
+   "intervenção humanitária.",
+   "reciprocidade comercial."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 4º, X, prevê a concessão de asilo político. B erra: o art. 4º não trata de extradição. C erra: o art. 4º prevê a não-intervenção (inciso IV), não a intervenção. D erra: reciprocidade comercial não está entre os incisos do art. 4º. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: princípios das relações internacionais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "X - concessão de asilo político."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "extradição"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "intervenção humanitária"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "reciprocidade"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-12",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Em um treinamento, um servidor afirmou que \"promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação\" é um dos fundamentos da República. Segundo a Constituição Federal, essa disposição é",
+  "options": [
+   "fundamento da República, previsto no art. 1º.",
+   "princípio das relações internacionais, previsto no art. 4º.",
+   "objetivo fundamental da República, previsto no art. 3º.",
+   "princípio da separação dos Poderes, previsto no art. 2º."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Promover o bem de todos, sem preconceitos, é objetivo fundamental da República (art. 3º, IV), e não fundamento. A erra: o art. 1º não traz essa disposição. B erra: a disposição não está no art. 4º. D erra: o art. 2º trata só dos Poderes da União. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: objetivos fundamentais (art. 3º, IV)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "trecho": "IV - promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "bem de todos"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "bem de todos"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-13",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa INCORRETA quanto ao art. 1º da Constituição Federal.",
+  "options": [
+   "A soberania é fundamento da República Federativa do Brasil.",
+   "A soberania dos Estados-membros é fundamento expresso da República.",
+   "A República constitui-se em Estado Democrático de Direito.",
+   "A cidadania é fundamento da República Federativa do Brasil."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A afirmação incorreta é a da soberania dos Estados-membros: o art. 1º, I, fala em soberania, sem atribuí-la aos Estados, que compõem a união indissolúvel. A erra: está correta: é o art. 1º, I. C erra: está correta: está no caput do art. 1º. D erra: está correta: é o art. 1º, II. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: fundamentos (art. 1º)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "trecho": "I - a soberania;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "Estados-membros"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-14",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Considere: I. Autodeterminação dos povos. II. Não-intervenção. III. Igualdade entre os Estados. IV. Garantir o desenvolvimento nacional. São princípios que regem a República Federativa do Brasil nas relações internacionais, segundo o art. 4º da Constituição Federal, apenas",
+  "options": [
+   "I e II.",
+   "II, III e IV.",
+   "I, III e IV.",
+   "I, II e III."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Autodeterminação dos povos (III), não-intervenção (IV) e igualdade entre os Estados (V) estão no art. 4º. Garantir o desenvolvimento nacional é objetivo fundamental (art. 3º, II). A erra: deixa de fora a igualdade entre os Estados, que está no art. 4º, V. B erra: inclui o item IV, que é objetivo do art. 3º, e exclui a autodeterminação dos povos. C erra: inclui o item IV e exclui a não-intervenção. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: princípios das relações internacionais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "III - autodeterminação dos povos;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "IV - não-intervenção;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "V - igualdade entre os Estados;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "desenvolvimento nacional"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-15",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "A Câmara de um Município aprovou moção propondo que o Município se desligue da Federação para formar um Estado independente. À luz do caput do art. 1º da Constituição Federal, a proposta",
+  "options": [
+   "é compatível com a CF, desde que aprovada em plebiscito pela população do Município.",
+   "é compatível com a CF, se aprovada pela Assembleia Legislativa do respectivo Estado.",
+   "é incompatível com a CF, pois a República é formada pela união indissolúvel de seus entes.",
+   "é incompatível com a CF só para os Municípios, sendo a separação permitida aos Estados."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O caput do art. 1º diz que a República é formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal; não há direito de separação. A erra: a união é indissolúvel; plebiscito local não autoriza a separação. B erra: nenhum órgão pode autorizar a separação de ente da Federação. D erra: a indissolubilidade vale para todos os entes da Federação. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: união indissolúvel (art. 1º, caput)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "trecho": "A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "plebiscito"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "Assembleia"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-16",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Assinale a alternativa que reúne apenas princípios que regem a República Federativa do Brasil nas suas relações internacionais.",
+  "options": [
+   "Defesa da paz; pluralismo político; erradicação da pobreza e da marginalização no território nacional.",
+   "Soberania; cidadania; prevalência dos direitos humanos sobre as normas internas dos demais países.",
+   "Defesa da paz; solução pacífica dos conflitos; cooperação entre os povos para o progresso da humanidade.",
+   "Construção de sociedade livre, justa e solidária; igualdade entre os Estados; não-intervenção."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Defesa da paz (VI), solução pacífica dos conflitos (VII) e cooperação entre os povos para o progresso da humanidade (IX) estão no art. 4º. A erra: pluralismo político é fundamento (art. 1º, V) e erradicar a pobreza é objetivo (art. 3º, III). B erra: soberania e cidadania são fundamentos (art. 1º, I e II). D erra: construir uma sociedade livre, justa e solidária é objetivo (art. 3º, I). Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: princípios das relações internacionais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "VI - defesa da paz;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "VII - solução pacífica dos conflitos;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "IX - cooperação entre os povos para o progresso da humanidade;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "pluralismo"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "cidadania"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-17",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Com base na Constituição Federal, assinale a alternativa INCORRETA.",
+  "options": [
+   "Garantir o desenvolvimento nacional é objetivo previsto no art. 3º.",
+   "A defesa da paz é princípio das relações internacionais do art. 4º.",
+   "O pluralismo político é fundamento previsto no art. 1º da CF.",
+   "Construir uma sociedade livre, justa e solidária é fundamento previsto no art. 1º."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A afirmação incorreta é a primeira: construir uma sociedade livre, justa e solidária é objetivo fundamental (art. 3º, I), e não fundamento do art. 1º. A erra: está correta: é o art. 3º, II. B erra: está correta: é o art. 4º, VI. C erra: está correta: é o art. 1º, V. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: fundamentos × objetivos",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "trecho": "I - construir uma sociedade livre, justa e solidária;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "sociedade livre"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-18",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "A \"igualdade entre os Estados\", no texto da Constituição Federal, aparece como",
+  "options": [
+   "princípio das relações internacionais (art. 4º).",
+   "fundamento da República (art. 1º).",
+   "objetivo fundamental (art. 3º).",
+   "regra da separação dos Poderes (art. 2º)."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A igualdade entre os Estados está no art. 4º, V, entre os princípios que regem a República nas relações internacionais. B erra: o art. 1º não traz a igualdade entre os Estados. C erra: o art. 3º não traz a igualdade entre os Estados. D erra: o art. 2º trata só dos Poderes da União. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: princípios das relações internacionais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "V - igualdade entre os Estados;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "igualdade"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "termo": "igualdade entre"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 2º",
+    "termo": "igualdade"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-19",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Em uma palestra, um servidor afirmou que \"garantir a segurança nacional\" é objetivo fundamental da República previsto no art. 3º, II, da Constituição Federal. A afirmação está",
+  "options": [
+   "correta, pois a segurança nacional é exatamente o objetivo do inciso II do art. 3º.",
+   "incorreta, pois o inciso II do art. 3º trata de garantir o desenvolvimento nacional.",
+   "correta, pois a segurança nacional é o primeiro objetivo listado no art. 3º da CF.",
+   "incorreta, pois a segurança nacional é fundamento da República previsto no art. 1º."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 3º, II, fixa como objetivo garantir o desenvolvimento nacional; o art. 3º não fala em segurança nacional. A erra: o inciso II fala em desenvolvimento nacional. C erra: o primeiro objetivo é construir uma sociedade livre, justa e solidária. D erra: o art. 1º também não traz a segurança nacional. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: objetivos fundamentais (art. 3º, II)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "trecho": "II - garantir o desenvolvimento nacional;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "termo": "segurança"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "segurança"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-20",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Os arts. 1º, 3º e 4º da Constituição Federal enumeram, em seus incisos, respectivamente, quantos fundamentos, objetivos fundamentais e princípios das relações internacionais?",
+  "options": [
+   "5, 4 e 10.",
+   "4, 5 e 10.",
+   "5, 3 e 9.",
+   "6, 4 e 8."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 1º tem 5 incisos (soberania a pluralismo político), o art. 3º tem 4 (construir a promover) e o art. 4º tem 10 (independência nacional a concessão de asilo político). B erra: troca o número de fundamentos (5) pelo de objetivos (4). C erra: o art. 3º tem 4 objetivos e o art. 4º tem 10 princípios. D erra: o art. 1º tem 5 fundamentos e o art. 4º tem 10 princípios. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: arts. 1º, 3º e 4º (estrutura)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "trecho": "V - o pluralismo político."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "trecho": "IV - promover o bem de todos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "X - concessão de asilo político."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "VI -"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "XI -"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-21",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Conforme o art. 1º, IV, da Constituição Federal, constitui fundamento da República Federativa do Brasil:",
+  "options": [
+   "os valores sociais do trabalho e da livre iniciativa.",
+   "a valorização do trabalho e a livre concorrência.",
+   "a função social da propriedade e da empresa.",
+   "os valores sociais da família e da propriedade."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 1º, IV, traz como fundamento os valores sociais do trabalho e da livre iniciativa. B erra: livre concorrência não é fundamento do art. 1º. C erra: função social da propriedade não está no art. 1º. D erra: o inciso IV fala em trabalho e livre iniciativa. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: fundamentos (art. 1º, IV)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "trecho": "IV - os valores sociais do trabalho e da livre iniciativa;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "livre concorrência"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "função social"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "família"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-22",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Ao se posicionar em fóruns internacionais sobre violações em outros países, a República Federativa do Brasil deve observar, segundo o art. 4º da Constituição Federal, entre outros, o princípio da",
+  "options": [
+   "prevalência dos interesses econômicos.",
+   "supremacia das grandes potências.",
+   "primazia do interesse público.",
+   "prevalência dos direitos humanos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 4º, II, prevê a prevalência dos direitos humanos entre os princípios das relações internacionais. A erra: o art. 4º não fala em interesses econômicos. B erra: o art. 4º prevê igualdade entre os Estados, não supremacia de potências. C erra: esse princípio não está no art. 4º. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: princípios das relações internacionais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "II - prevalência dos direitos humanos;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "econômicos"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "potências"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "interesse público"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-23",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "\"Independência nacional\" e \"garantir o desenvolvimento nacional\" aparecem na Constituição Federal, respectivamente, como",
+  "options": [
+   "fundamento da República e objetivo fundamental.",
+   "objetivo fundamental e princípio das relações internacionais.",
+   "princípio das relações internacionais e objetivo fundamental.",
+   "fundamento da República e princípio das relações internacionais."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A independência nacional é princípio das relações internacionais (art. 4º, I); garantir o desenvolvimento nacional é objetivo fundamental (art. 3º, II). A erra: a independência nacional não é fundamento do art. 1º. B erra: inverte a classificação dos dois. D erra: erra as duas classificações. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: objetivos × princípios internacionais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "I - independência nacional;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "trecho": "II - garantir o desenvolvimento nacional;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "independência"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "termo": "desenvolvimento"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-24",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Sobre o art. 4º da Constituição Federal, é correto afirmar que",
+  "options": [
+   "o repúdio ao racismo aparece no mesmo inciso que o repúdio ao terrorismo.",
+   "o asilo político só pode ser concedido a nacionais de países latino-americanos.",
+   "a não-intervenção é princípio que rege as relações entre a União e os Municípios.",
+   "a integração com os povos da América Latina restringe-se ao campo econômico."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 4º, VIII, reúne num só inciso o repúdio ao terrorismo e ao racismo. B erra: o inciso X prevê a concessão de asilo político sem essa restrição. C erra: o art. 4º trata das relações internacionais, não das relações entre os entes. D erra: o parágrafo único fala em integração econômica, política, social e cultural. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: princípios das relações internacionais",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "VIII - repúdio ao terrorismo e ao racismo;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "Municípios"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-25",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Nos termos do art. 3º, I, da Constituição Federal, é objetivo fundamental da República construir uma sociedade",
+  "options": [
+   "fraterna, pluralista e sem preconceitos.",
+   "livre, justa e solidária.",
+   "livre, igualitária e soberana.",
+   "justa, próspera e democrática."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 3º, I, fala em construir uma sociedade livre, justa e solidária. A erra: essa expressão não está no art. 3º, I. C erra: o inciso fala em sociedade livre, justa e solidária. D erra: próspera e democrática não aparecem no inciso I. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: objetivos fundamentais (art. 3º, I)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "trecho": "I - construir uma sociedade livre, justa e solidária;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "termo": "fraterna"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "termo": "igualitária"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "termo": "próspera"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-26",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Segundo o art. 3º, IV, da Constituição Federal, a promoção do bem de todos deve ocorrer sem preconceitos de",
+  "options": [
+   "origem, raça, religião e convicção política, apenas.",
+   "origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.",
+   "raça, sexo e cor, sendo essas as únicas hipóteses previstas.",
+   "origem e nacionalidade, ressalvadas as distinções feitas em lei."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 3º, IV, cita origem, raça, sexo, cor e idade e acrescenta quaisquer outras formas de discriminação: a lista é exemplificativa. A erra: religião e convicção política não estão escritas no inciso, e ele não diz \"apenas\". C erra: o inciso traz outras hipóteses e termina com quaisquer outras formas de discriminação. D erra: o inciso não fala em nacionalidade nem ressalva distinções legais. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: objetivos fundamentais (art. 3º, IV)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "trecho": "sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "termo": "religião"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "termo": "nacionalidade"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "termo": "apenas"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-27",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "A dignidade da pessoa humana está prevista, na Constituição Federal, como",
+  "options": [
+   "objetivo fundamental (art. 3º, I).",
+   "princípio das relações internacionais (art. 4º, II).",
+   "fundamento da República (art. 1º, III).",
+   "regra da separação dos Poderes (art. 2º)."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A dignidade da pessoa humana é fundamento da República, no art. 1º, III. A erra: o art. 3º, I, trata de construir uma sociedade livre, justa e solidária. B erra: o art. 4º, II, trata da prevalência dos direitos humanos. D erra: o art. 2º trata só dos Poderes da União. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: fundamentos (art. 1º, III)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "trecho": "III - a dignidade da pessoa humana;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 3º",
+    "termo": "dignidade"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "dignidade"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-28",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Sobre a soberania, a cidadania e o pluralismo político, é correto afirmar, segundo a Constituição Federal, que",
+  "options": [
+   "apenas a soberania é fundamento; os outros dois são objetivos.",
+   "os três são princípios que regem as relações internacionais.",
+   "apenas a cidadania é fundamento; os outros dois são princípios.",
+   "os três são fundamentos da República Federativa do Brasil."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Soberania (I), cidadania (II) e pluralismo político (V) são fundamentos do art. 1º. A erra: cidadania e pluralismo político também são fundamentos do art. 1º. B erra: nenhum deles está no art. 4º. C erra: soberania e pluralismo político também são fundamentos. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: fundamentos (art. 1º)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "trecho": "I - a soberania;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "trecho": "II - a cidadania;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "trecho": "V - o pluralismo político."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "soberania"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "cidadania"
+   }
+  ]
+ },
+ {
+  "id": "dir-princ-29",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_403",
+  "tipo": "abcd",
+  "text": "Considere as afirmativas sobre os arts. 1º, 2º e 4º da Constituição Federal: I. A República Federativa do Brasil constitui-se em Estado Democrático de Direito. II. Legislativo, Executivo e Judiciário são Poderes da União, independentes e harmônicos entre si. III. A integração com os povos da América Latina buscada pela República restringe-se aos aspectos econômicos. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I, II e III.",
+   "I e II, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I está no caput do art. 1º e II reproduz o art. 2º. III erra: o parágrafo único do art. 4º fala em integração econômica, política, social e cultural. A erra: a afirmativa II também está correta (art. 2º). B erra: a III está errada, e a I está correta. C erra: a III está errada. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: arts. 1º, 2º e 4º",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 1º",
+    "trecho": "constitui-se em Estado Democrático de Direito"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 2º",
+    "trecho": "independentes e harmônicos entre si"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "trecho": "integração econômica, política, social e cultural"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 4º",
+    "termo": "restringe"
+   }
+  ]
+ }
+]

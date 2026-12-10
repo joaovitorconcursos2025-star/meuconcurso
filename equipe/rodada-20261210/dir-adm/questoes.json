@@ -1,0 +1,129 @@
+[
+ {
+  "id": "dir-adm-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_407",
+  "tipo": "abcd",
+  "text": "Projeto de lei de iniciativa da Mesa de uma Câmara Municipal pretende fixar, para os cargos de técnico legislativo, vencimentos superiores aos pagos pelo Poder Executivo municipal para cargos de atribuições iguais. À luz do art. 37 da Constituição Federal, a proposta",
+  "options": [
+   "contraria a Constituição, pois os vencimentos dos cargos do Poder Legislativo não poderão ser superiores aos pagos pelo Poder Executivo.",
+   "é válida, pois a autonomia do Poder Legislativo permite fixar vencimentos acima dos pagos pelo Poder Executivo.",
+   "é válida, desde que os vencimentos não ultrapassem o dobro dos pagos pelo Poder Executivo para cargos iguais.",
+   "contraria a Constituição apenas porque a remuneração dos servidores só pode ser fixada por decreto do Prefeito."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 37, XII, da Constituição dispõe que os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo. B e C contrariam esse inciso; C ainda inventa um limite do dobro. D erra porque a remuneração dos servidores é fixada ou alterada por lei específica (art. 37, X), e não por decreto. Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vencimentos do Legislativo e do Executivo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 37",
+    "trecho": "XII - os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 37",
+    "trecho": "somente poderão ser fixados ou alterados por lei específica"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 37",
+    "termo": "dobro"
+   }
+  ]
+ },
+ {
+  "id": "dir-adm-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_407",
+  "tipo": "abcd",
+  "text": "Considerando o art. 37 da Constituição Federal, analise as afirmativas a seguir. I. É garantido ao servidor público civil o direito à livre associação sindical. II. O direito de greve será exercido nos termos e nos limites definidos em lei específica. III. A contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público independe de lei, bastando ato do chefe do Poder. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I reproduz o art. 37, VI, e II reproduz o art. 37, VII. III está errada: pelo art. 37, IX, é a lei que estabelecerá os casos de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público. Por isso A é incompleta e B e D incluem a afirmativa falsa. Modelo: Câmara Municipal de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Associação sindical, greve e contratação temporária",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 37",
+    "trecho": "VI - é garantido ao servidor público civil o direito à livre associação sindical;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 37",
+    "trecho": "VII - o direito de greve será exercido nos termos e nos limites definidos em lei específica;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 37",
+    "trecho": "IX - a lei estabelecerá os casos de contratação por tempo determinado"
+   }
+  ]
+ },
+ {
+  "id": "dir-adm-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_407",
+  "tipo": "abcd",
+  "text": "Lei municipal concedeu aos servidores um adicional de 10% sobre o vencimento e, depois, uma gratificação de 5% calculada sobre o vencimento já acrescido daquele adicional. Segundo o art. 37 da Constituição Federal, essa forma de cálculo",
+  "options": [
+   "é válida, pois os acréscimos pecuniários podem ser acumulados sempre que previstos em lei do próprio Município.",
+   "é inválida, pois os acréscimos pecuniários percebidos por servidor não serão computados nem acumulados para fins de acréscimos ulteriores.",
+   "é válida, desde que o total dos acréscimos não ultrapasse o subsídio do Governador do respectivo Estado.",
+   "é inválida apenas porque as gratificações de servidores municipais dependem de autorização em lei federal."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 37, XIV, da Constituição dispõe que os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados para fins de concessão de acréscimos ulteriores: a gratificação não pode incidir sobre o vencimento já acrescido do adicional. A contraria esse inciso. C inventa uma condição de validade. D erra o motivo: não há exigência de lei federal. Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Vedação ao efeito cascata dos acréscimos",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 37",
+    "trecho": "os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados para fins de concessão de acréscimos ulteriores"
+   }
+  ]
+ }
+]

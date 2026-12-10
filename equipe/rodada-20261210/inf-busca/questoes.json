@@ -1,0 +1,138 @@
+[
+ {
+  "id": "inf-busca-01",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Para montar o cartaz de uma campanha, um servidor pesquisou imagens no Google e quer ver apenas resultados com predominância da cor verde. Segundo a Central de Ajuda da Pesquisa Google, ele deve usar, na aba Imagens, as Ferramentas de pesquisa e o filtro",
+  "options": [
+   "Direitos de uso.",
+   "Cor.",
+   "Ao pé da letra.",
+   "Duração."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A Central de Ajuda do Google lista, entre as ferramentas de pesquisa de Imagens, Tamanho, Cor, Tipo, Tempo e Direitos de uso; o filtro Cor restringe as imagens pela cor. A (Direitos de uso) mostra imagens com informações de licença. C (Ao pé da letra) é ferramenta dos resultados da Web para palavras exatas. D (Duração) é filtro de Vídeos. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Google Imagens: filtro Cor",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — \"Restringir os resultados da pesquisa com filtros\"",
+    "url": "https://support.google.com/websearch/answer/142143?hl=pt-BR",
+    "regra": "Em Imagens, as ferramentas de pesquisa incluem Tamanho, Cor, Tipo, Tempo e Direitos de uso; \"Ao pé da letra\" é ferramenta da Web; Duração é filtro de Vídeos."
+   }
+  ]
+ },
+ {
+  "id": "inf-busca-02",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Uma servidora pesquisou no Google vídeos de um curso sobre atendimento ao público e quer ver somente vídeos que tenham legendas (closed captions). Segundo a Central de Ajuda da Pesquisa Google, ela deve usar, na aba Vídeos, as Ferramentas de pesquisa e o filtro",
+  "options": [
+   "Tempo.",
+   "Direitos de uso.",
+   "Tipo.",
+   "Closed captions."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. A Central de Ajuda do Google lista, entre as ferramentas de Vídeos, Duração, Tempo, Qualidade, Closed captions e Fonte; o filtro Closed captions restringe aos vídeos com legenda. A (Tempo) filtra por data de publicação. B (Direitos de uso) e C (Tipo) são ferramentas da aba Imagens. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Google Vídeos: filtro Closed captions",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — \"Restringir os resultados da pesquisa com filtros\"",
+    "url": "https://support.google.com/websearch/answer/142143?hl=pt-BR",
+    "regra": "Em Vídeos, as ferramentas de pesquisa incluem Duração, Tempo, Qualidade, Closed captions e Fonte; Direitos de uso e Tipo ficam em Imagens."
+   }
+  ]
+ },
+ {
+  "id": "inf-busca-03",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "No buscador Bing, um servidor quer resultados em que a palavra subsídio apareça no CORPO do texto da página. Segundo a ajuda oficial do Bing sobre palavras-chave de pesquisa avançadas, a consulta adequada é",
+  "options": [
+   "inbody:subsídio",
+   "intitle:subsídio",
+   "language:subsídio",
+   "loc:subsídio"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A ajuda oficial do Bing descreve inbody: para retornar páginas com o termo no corpo do texto, sem espaço depois dos dois-pontos. B (intitle:) procura o termo no título. C (language:) recebe o código de um idioma. D (loc:) recebe o código de um país ou região. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Bing: palavra-chave inbody:",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Palavras-chave de pesquisa avançadas\" (Bing)",
+    "url": "https://support.microsoft.com/pt-br/bing/advanced-search-keywords",
+    "regra": "inbody: retorna páginas com o termo no corpo do texto; intitle:, no título; language: recebe código de idioma; loc: recebe código de país/região; sem espaço depois dos dois-pontos."
+   }
+  ]
+ },
+ {
+  "id": "inf-busca-04",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_399",
+  "tipo": "abcd",
+  "text": "Um servidor pesquisou no Google o nome de uma lei municipal e quer ver apenas reportagens e matérias jornalísticas sobre o tema. Segundo a Central de Ajuda da Pesquisa Google, ele deve selecionar, entre os tipos de resultado exibidos junto à caixa de pesquisa, a opção",
+  "options": [
+   "Shopping.",
+   "Imagens.",
+   "Notícias.",
+   "Vídeos."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A Central de Ajuda do Google explica que os tipos de resultado (Todas, Imagens, Notícias, Vídeos, Livros, Shopping) ficam junto à caixa de pesquisa; para reportagens, o tipo é Notícias. A (Shopping) serve para compras. B (Imagens) e D (Vídeos) mostram outro tipo de conteúdo. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Google: tipos de resultado",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Central de Ajuda da Pesquisa Google — \"Restringir os resultados da pesquisa com filtros\"",
+    "url": "https://support.google.com/websearch/answer/142143?hl=pt-BR",
+    "regra": "Os tipos de resultado (Todas, Imagens, Notícias, Vídeos, Livros, Shopping) ficam junto à caixa de pesquisa; Shopping serve para compras."
+   }
+  ]
+ }
+]

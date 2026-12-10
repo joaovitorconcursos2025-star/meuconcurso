@@ -1,0 +1,1170 @@
+[
+ {
+  "id": "dir-orgadm-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "De acordo com o Decreto-Lei nº 200/1967, a Administração Indireta compreende categorias de entidades dotadas de personalidade jurídica própria. Integram essa categoria:",
+  "options": [
+   "as autarquias, as empresas públicas, as sociedades de economia mista e as fundações públicas.",
+   "as empresas públicas, as sociedades de economia mista, os Ministérios e as fundações privadas.",
+   "as autarquias, as fundações públicas, as secretarias e os serviços da Presidência da República.",
+   "os Ministérios, as autarquias, as empresas públicas e as sociedades de economia mista."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 4º, II, do DL 200/1967 lista na Administração Indireta, dotadas de personalidade jurídica própria: autarquias, empresas públicas, sociedades de economia mista e fundações públicas. A Administração Direta é formada pelos serviços integrados na estrutura da Presidência da República e dos Ministérios (art. 4º, I). B erra: Ministérios são Administração Direta, e o decreto-lei lista fundações públicas, não privadas. C erra: secretarias e serviços da Presidência são estrutura da Administração Direta, sem personalidade própria. D erra: os Ministérios integram a Administração Direta (art. 4º, I), não a Indireta. Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "dl200",
+    "artigo": "Art. 4º",
+    "trecho": "A Administração Indireta, que compreende as seguintes categorias de entidades, dotadas de personalidade jurídica própria"
+   },
+   {
+    "tipo": "lei",
+    "lei": "dl200",
+    "artigo": "Art. 4º",
+    "trecho": "d) fundações públicas."
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Segundo o Decreto-Lei nº 200/1967, as entidades compreendidas na Administração Indireta, quanto à sua relação com a Administração Direta,",
+  "options": [
+   "subordinam-se hierarquicamente ao Ministério que as criou, devendo cumprir suas ordens diretas.",
+   "vinculam-se sempre ao Ministério da Fazenda, qualquer que seja a sua principal atividade.",
+   "vinculam-se ao Ministério em cuja área de competência estiver enquadrada sua principal atividade.",
+   "não mantêm nenhum vínculo com a Administração Direta, em razão de sua autonomia."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Pelo parágrafo único do art. 4º do DL 200/1967, as entidades da Administração Indireta vinculam-se ao Ministério em cuja área de competência estiver enquadrada sua principal atividade: há vinculação (supervisão), e não hierarquia. A erra: o texto fala em vinculação, não em subordinação hierárquica. B erra: a vinculação é ao Ministério da área da principal atividade, não a um Ministério fixo. D erra: há vínculo expresso com o Ministério da área de competência. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "dl200",
+    "artigo": "Art. 4º",
+    "trecho": "As entidades compreendidas na Administração Indireta vinculam-se ao Ministério em cuja área de competência estiver enquadrada sua principal atividade."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "dl200",
+    "artigo": "Art. 4º",
+    "termo": "subordin"
+   },
+   {
+    "lei": "dl200",
+    "artigo": "Art. 4º",
+    "termo": "Fazenda"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Complete a definição legal do Decreto-Lei nº 200/1967: \"__________ – o serviço autônomo, criado por lei, com personalidade jurídica, patrimônio e receita próprios, para executar atividades típicas da Administração Pública, que requeiram, para seu melhor funcionamento, gestão administrativa e financeira descentralizada.\" A lacuna é corretamente preenchida por:",
+  "options": [
+   "Sociedade de Economia Mista",
+   "Empresa Pública",
+   "Fundação Pública",
+   "Autarquia"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 5º, I, do DL 200/1967 define a autarquia como o serviço autônomo, criado por lei, com personalidade jurídica, patrimônio e receita próprios, para executar atividades típicas da Administração Pública que requeiram gestão administrativa e financeira descentralizada. A erra: a sociedade de economia mista é entidade de direito privado, sob a forma de sociedade anônima (art. 5º, III). B erra: a empresa pública é definida como entidade de direito privado, com capital exclusivo do ente, para exploração de atividade econômica (art. 5º, II). C erra: a fundação pública é entidade de direito privado, sem fins lucrativos, criada em virtude de autorização legislativa (art. 5º, IV). Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "dl200",
+    "artigo": "Art. 5º",
+    "trecho": "Autarquia - o serviço autônomo, criado por lei, com personalidade jurídica, patrimônio e receita próprios"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-04",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "O Decreto-Lei nº 200/1967 define como a entidade dotada de personalidade jurídica de direito privado, sem fins lucrativos, criada em virtude de autorização legislativa, para o desenvolvimento de atividades que não exijam execução por órgãos ou entidades de direito público, com autonomia administrativa e patrimônio próprio. Trata-se da:",
+  "options": [
+   "empresa pública.",
+   "fundação pública.",
+   "sociedade de economia mista.",
+   "autarquia."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pelo art. 5º, IV, do DL 200/1967, fundação pública é a entidade de direito privado, sem fins lucrativos, criada em virtude de autorização legislativa, para atividades que não exijam execução por órgãos ou entidades de direito público, com autonomia administrativa e patrimônio próprio. A erra: a empresa pública se destina à exploração de atividade econômica, com capital exclusivo do ente (art. 5º, II). C erra: a sociedade de economia mista explora atividade econômica sob a forma de sociedade anônima (art. 5º, III). D erra: a autarquia é serviço autônomo criado por lei para atividades típicas da Administração (art. 5º, I). Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "dl200",
+    "artigo": "Art. 5º",
+    "trecho": "Fundação Pública - a entidade dotada de personalidade jurídica de direito privado, sem fins lucrativos, criada em virtude de autorização legislativa"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-05",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Nos termos do Decreto-Lei nº 200/1967, a fundação pública definida no inciso IV de seu art. 5º adquire personalidade jurídica com:",
+  "options": [
+   "a inscrição da escritura pública de sua constituição no Registro Civil de Pessoas Jurídicas.",
+   "a simples publicação da lei que autorizar a sua instituição no diário oficial.",
+   "a edição de decreto do Chefe do Poder Executivo que aprovar o seu regimento interno.",
+   "o arquivamento do seu estatuto social na Junta Comercial do Estado onde tiver sede."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O § 3º do art. 5º do DL 200/1967 dispõe que as entidades do inciso IV (fundações públicas) adquirem personalidade jurídica com a inscrição da escritura pública de sua constituição no Registro Civil de Pessoas Jurídicas. B erra: a lei apenas autoriza; a personalidade vem da inscrição da escritura no Registro Civil. C erra: o decreto-lei não condiciona a personalidade a decreto do Executivo. D erra: o registro previsto é o Registro Civil de Pessoas Jurídicas, não a Junta Comercial. Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "dl200",
+    "artigo": "Art. 5º",
+    "trecho": "adquirem personalidade jurídica com a inscrição da escritura pública de sua constituição no Registro Civil de Pessoas Jurídicas"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "dl200",
+    "artigo": "Art. 5º",
+    "termo": "Junta Comercial"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-06",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Conforme o Decreto-Lei nº 200/1967, no caso de sociedade de economia mista cuja atividade seja submetida a regime de monopólio estatal,",
+  "options": [
+   "a maioria acionária caberá à União apenas durante os primeiros dez anos.",
+   "o capital deverá ser dividido em partes iguais entre a União e os Estados.",
+   "a maioria acionária caberá apenas à União, em caráter permanente.",
+   "a maioria acionária poderá pertencer a particulares, desde que autorizados por lei."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O § 1º do art. 5º do DL 200/1967 prevê que, na sociedade de economia mista (inciso III) cuja atividade seja submetida a regime de monopólio estatal, a maioria acionária caberá apenas à União, em caráter permanente. A erra: o caráter é permanente; não há prazo de dez anos. B erra: o texto reserva a maioria acionária apenas à União, sem divisão com Estados. D erra: no monopólio a maioria acionária cabe apenas à União. Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "dl200",
+    "artigo": "Art. 5º",
+    "trecho": "quando a atividade fôr submetida a regime de monopólio estatal, a maioria acionária caberá apenas à União, em caráter permanente"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "dl200",
+    "artigo": "Art. 5º",
+    "termo": "dez anos"
+   },
+   {
+    "lei": "dl200",
+    "artigo": "Art. 5º",
+    "termo": "partes iguais"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-07",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "A Lei nº 13.303/2016 admite que, no capital de uma empresa pública municipal, haja participação de outras pessoas jurídicas de direito público interno e de entidades da administração indireta, desde que:",
+  "options": [
+   "a participação seja autorizada por decreto do Prefeito, a cada operação.",
+   "o Município detenha ao menos um terço do capital votante da empresa.",
+   "a maioria do capital votante permaneça em propriedade do Município.",
+   "a empresa seja transformada em sociedade anônima de capital aberto."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O parágrafo único do art. 3º da Lei 13.303/2016 admite, no capital da empresa pública, a participação de outras pessoas jurídicas de direito público interno e de entidades da administração indireta, desde que a maioria do capital votante permaneça em propriedade da União, do Estado, do DF ou do Município. A erra: a condição legal é a manutenção da maioria do capital votante, não decreto do Prefeito. B erra: a lei exige que a maioria do capital votante permaneça com o ente, não um terço. D erra: a lei não impõe essa transformação; a forma de S.A. é exigida da sociedade de economia mista. Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 3º",
+    "trecho": "Desde que a maioria do capital votante permaneça em propriedade da União, do Estado, do Distrito Federal ou do Município"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13303",
+    "artigo": "Art. 3º",
+    "termo": "um terço"
+   },
+   {
+    "lei": "l13303",
+    "artigo": "Art. 3º",
+    "termo": "decreto"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-08",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "O Município X, após lei autorizativa, constituiu entidade com personalidade jurídica de direito privado e patrimônio próprio, cujo capital social é integralmente detido pelo próprio Município, para explorar atividade econômica. Pela Lei nº 13.303/2016, essa entidade é:",
+  "options": [
+   "órgão da Administração Direta.",
+   "empresa pública.",
+   "autarquia.",
+   "sociedade de economia mista."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pelo art. 3º da Lei 13.303/2016, empresa pública é a entidade de direito privado, com criação autorizada por lei e patrimônio próprio, cujo capital social é integralmente detido pela União, pelos Estados, pelo DF ou pelos Municípios. A erra: órgão não tem personalidade jurídica própria, e a entidade descrita tem. C erra: a autarquia é de direito público e criada diretamente por lei, não entidade de direito privado com lei autorizativa. D erra: a sociedade de economia mista tem forma de S.A. e admite ações de particulares; aqui o capital é todo do Município. Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 3º",
+    "trecho": "cujo capital social é integralmente detido pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-09",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Lei municipal autorizou a criação de uma companhia, sob a forma de sociedade anônima, em que o Município detém a maioria das ações com direito a voto e investidores privados detêm as demais. À luz da Lei nº 13.303/2016, a entidade é:",
+  "options": [
+   "fundação pública.",
+   "autarquia em regime especial.",
+   "empresa pública.",
+   "sociedade de economia mista."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 4º da Lei 13.303/2016 define sociedade de economia mista como entidade de direito privado, com criação autorizada por lei, sob a forma de sociedade anônima, cujas ações com direito a voto pertençam em sua maioria ao ente federativo ou a entidade da administração indireta. A erra: fundação não tem acionistas nem forma de sociedade anônima. B erra: autarquia é pessoa de direito público, sem ações nem acionistas privados. C erra: na empresa pública o capital social é integralmente público; aqui há acionistas privados. Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 4º",
+    "trecho": "sob a forma de sociedade anônima, cujas ações com direito a voto pertençam em sua maioria à União, aos Estados, ao Distrito Federal, aos Municípios ou a entidade da administração indireta"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-10",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 13.303/2016, a pessoa jurídica que controla a sociedade de economia mista tem os deveres e as responsabilidades do acionista controlador estabelecidos na:",
+  "options": [
+   "Lei nº 6.404/1976, devendo exercer o controle no interesse exclusivo dos acionistas privados, afastado o interesse público.",
+   "Lei nº 6.404/1976, devendo exercer o controle no interesse da companhia, respeitado o interesse público que justificou sua criação.",
+   "Lei nº 8.666/1993, devendo exercer o controle no interesse exclusivo do ente federativo, ainda que contrário ao da companhia.",
+   "Lei nº 4.320/1964, devendo exercer o controle no interesse do Tribunal de Contas que fiscaliza a companhia e suas contas."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O § 1º do art. 4º da Lei 13.303/2016 atribui ao controlador os deveres e responsabilidades do acionista controlador da Lei 6.404/1976, devendo exercer o poder de controle no interesse da companhia, respeitado o interesse público que justificou sua criação. A erra: o controle deve respeitar o interesse público que justificou a criação. C erra: a lei citada é a Lei das S.A. (6.404/1976), e o controle se exerce no interesse da companhia. D erra: a lei de referência é a 6.404/1976, e o interesse é o da companhia. Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 4º",
+    "trecho": "deverá exercer o poder de controle no interesse da companhia, respeitado o interesse público que justificou sua criação"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13303",
+    "artigo": "Art. 4º",
+    "termo": "8.666"
+   },
+   {
+    "lei": "l13303",
+    "artigo": "Art. 4º",
+    "termo": "4.320"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-11",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "De acordo com a Lei nº 13.303/2016, a constituição de empresa pública ou de sociedade de economia mista depende de:",
+  "options": [
+   "prévia autorização legal que indique, de forma clara, relevante interesse coletivo ou imperativo de segurança nacional.",
+   "prévia autorização legal que indique, de forma clara, a ausência de empresas privadas no mesmo setor.",
+   "resolução do Tribunal de Contas que reconheça a viabilidade financeira da futura entidade estatal.",
+   "decreto do Chefe do Poder Executivo que demonstre a vantagem econômica e o lucro esperado para o ente."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O § 1º do art. 2º da Lei 13.303/2016 exige prévia autorização legal que indique, de forma clara, relevante interesse coletivo ou imperativo de segurança nacional, nos termos do art. 173 da CF. B erra: o motivo legal é relevante interesse coletivo ou imperativo de segurança nacional, e não a falta de concorrentes. C erra: não há essa exigência; o requisito é autorização legal prévia. D erra: a lei exige prévia autorização legal, não decreto, e o motivo é interesse coletivo ou segurança nacional. Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 2º",
+    "trecho": "dependerá de prévia autorização legal que indique, de forma clara, relevante interesse coletivo ou imperativo de segurança nacional"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13303",
+    "artigo": "Art. 2º",
+    "termo": "decreto"
+   },
+   {
+    "lei": "l13303",
+    "artigo": "Art. 2º",
+    "termo": "Tribunal de Contas"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-12",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "A Lei nº 13.303/2016, quanto à criação de subsidiárias de empresa pública e de sociedade de economia mista e à participação delas em empresa privada, estabelece que:",
+  "options": [
+   "independem de autorização legislativa, bastando a deliberação do conselho de administração da estatal.",
+   "dependem de autorização legislativa, e o objeto social da empresa privada deve ser diverso do da investidora.",
+   "dependem apenas de decreto do Chefe do Executivo, e o objeto social da empresa privada é livre.",
+   "dependem de autorização legislativa, e o objeto social da empresa privada deve estar relacionado ao da investidora."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O § 2º do art. 2º da Lei 13.303/2016 diz que depende de autorização legislativa a criação de subsidiárias de EP e SEM, assim como a participação delas em empresa privada, cujo objeto social deve estar relacionado ao da investidora (CF, art. 37, XX). A erra: a lei exige autorização legislativa. B erra: o objeto social deve estar relacionado ao da investidora, não ser diverso. C erra: não basta decreto, e o objeto deve guardar relação com o da investidora. Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 2º",
+    "trecho": "Depende de autorização legislativa a criação de subsidiárias de empresa pública e de sociedade de economia mista"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 2º",
+    "trecho": "cujo objeto social deve estar relacionado ao da investidora"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13303",
+    "artigo": "Art. 2º",
+    "termo": "conselho de administração"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-13",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Sobre a forma de surgimento das entidades da Administração Indireta, conforme o Decreto-Lei nº 200/1967 e a Lei nº 13.303/2016, assinale a afirmativa correta.",
+  "options": [
+   "A autarquia tem sua criação apenas autorizada por lei, ao passo que a empresa pública é criada pela própria lei.",
+   "Tanto a autarquia quanto a empresa pública podem ser criadas por decreto, dispensada qualquer lei.",
+   "A empresa pública é criada por lei complementar, e a autarquia, por decreto do Chefe do Executivo.",
+   "A autarquia é criada por lei, ao passo que a empresa pública tem sua criação autorizada por lei."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 5º, I, do DL 200/1967 define a autarquia como serviço autônomo 'criado por lei'; já o art. 3º da Lei 13.303/2016 define a empresa pública como entidade 'com criação autorizada por lei'. A erra: inverte as regras: a autarquia é criada por lei e a empresa pública tem criação autorizada por lei. B erra: as duas dependem de lei: uma é criada por lei, a outra tem criação autorizada por lei. C erra: não há exigência de lei complementar para a empresa pública, e a autarquia não nasce de decreto. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "dl200",
+    "artigo": "Art. 5º",
+    "trecho": "Autarquia - o serviço autônomo, criado por lei"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 3º",
+    "trecho": "com criação autorizada por lei e com patrimônio próprio"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-14",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Nos termos da Lei nº 13.303/2016, a sociedade de economia mista, ressalvado o disposto nessa lei, está sujeita ao regime previsto na:",
+  "options": [
+   "Lei nº 8.112/1990, devendo ser constituída sob a forma de sociedade anônima.",
+   "Lei nº 9.784/1999, devendo ser constituída sob a forma de sociedade limitada.",
+   "Lei nº 6.404/1976, devendo ser constituída sob a forma de sociedade anônima.",
+   "Lei nº 6.404/1976, podendo ser constituída sob qualquer forma societária admitida em direito."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 5º da Lei 13.303/2016 determina que a sociedade de economia mista será constituída sob a forma de sociedade anônima e, ressalvado o disposto na lei, estará sujeita ao regime da Lei 6.404/1976. A erra: a Lei 8.112/1990 é o estatuto dos servidores federais; o regime societário é o da Lei 6.404/1976. B erra: a lei de regência é a 6.404/1976 e a forma é a de sociedade anônima. D erra: a sociedade de economia mista deve ser constituída sob a forma de sociedade anônima. Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 5º",
+    "trecho": "A sociedade de economia mista será constituída sob a forma de sociedade anônima e, ressalvado o disposto nesta Lei, estará sujeita ao regime previsto na Lei nº 6.404"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13303",
+    "artigo": "Art. 5º",
+    "termo": "8.112"
+   },
+   {
+    "lei": "l13303",
+    "artigo": "Art. 5º",
+    "termo": "limitada"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-15",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Conforme a Lei nº 13.303/2016, a exploração de atividade econômica pelo Estado será exercida por meio de:",
+  "options": [
+   "empresa pública, sociedade de economia mista e suas subsidiárias.",
+   "autarquias, fundações públicas e órgãos da Administração Direta.",
+   "fundações públicas, empresas públicas e secretarias municipais.",
+   "autarquias em regime especial e consórcios públicos de direito público."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 2º da Lei 13.303/2016 dispõe que a exploração de atividade econômica pelo Estado será exercida por meio de empresa pública, de sociedade de economia mista e de suas subsidiárias. B erra: a lei indica EP, SEM e subsidiárias; autarquia executa atividade típica da Administração (DL 200, art. 5º, I). C erra: fundações e secretarias não são citadas; a lei fala em EP, SEM e subsidiárias. D erra: a lei não atribui a exploração de atividade econômica a essas figuras. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 2º",
+    "trecho": "A exploração de atividade econômica pelo Estado será exercida por meio de empresa pública, de sociedade de economia mista e de suas subsidiárias."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13303",
+    "artigo": "Art. 2º",
+    "termo": "autarquia"
+   },
+   {
+    "lei": "l13303",
+    "artigo": "Art. 2º",
+    "termo": "fundaç"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-16",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "A Lei nº 9.784/1999, para os seus fins, distingue órgão e entidade. Segundo essa lei, a unidade de atuação dotada de personalidade jurídica denomina-se:",
+  "options": [
+   "autoridade.",
+   "órgão.",
+   "repartição.",
+   "entidade."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 1º, § 2º, da Lei 9.784/1999 define órgão como a unidade de atuação integrante da estrutura da Administração direta e indireta (I) e entidade como a unidade de atuação dotada de personalidade jurídica (II). A erra: autoridade é o servidor ou agente público dotado de poder de decisão (art. 1º, § 2º, III), não uma unidade de atuação. B erra: órgão é a unidade de atuação integrante da estrutura da Administração (art. 1º, § 2º, I), sem a nota da personalidade jurídica. C erra: o termo não é definido no art. 1º, § 2º, da lei. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "trecho": "II - entidade - a unidade de atuação dotada de personalidade jurídica"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-17",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Quando o serviço público é executado pela própria Administração Direta, isto é, pelo próprio titular do serviço, sem transferência a outra pessoa, ocorre a chamada:",
+  "options": [
+   "descentralização por delegação.",
+   "descentralização por outorga.",
+   "execução centralizada.",
+   "privatização do serviço."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo o material do PNAP/CAPES (Flores, p. 35-36), a execução direta ou centralizada é a realizada pela Administração Direta, isto é, pelo próprio titular do serviço público; descentralizar é tirar a execução da Administração Direta. A erra: na delegação a execução é transferida a terceiro, ficando a titularidade com a Administração. B erra: na outorga a titularidade e a execução passam a outra pessoa da Administração Indireta. D erra: o enunciado descreve execução pelo próprio titular, não transferência ao setor privado. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "FLORES, Antonio Joreci. Administração Pública Brasileira. PNAP – MEC/CAPES/UAB (eduCAPES), p. 35-39",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/719512/2/Administra%c3%a7%c3%a3o%20p%c3%bablica%20brasileira.pdf",
+    "regra": "A execução centralizada é a realizada pela própria Administração Direta, titular do serviço público; descentralizar é retirar a execução da Administração Direta e passá-la a outra pessoa, por outorga ou delegação."
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-18",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "O Município Y, por lei específica, criou uma autarquia e a ela transferiu a titularidade e a execução do serviço de abastecimento de água. Essa forma de prestação é denominada:",
+  "options": [
+   "descentralização por outorga.",
+   "descentralização por delegação.",
+   "desconcentração administrativa.",
+   "execução centralizada."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Segundo o material do PNAP/CAPES (Flores, p. 36-38), na descentralização por outorga transfere-se a titularidade e a execução do serviço a uma entidade da Administração Indireta com personalidade de direito público, como a autarquia, que só por lei específica pode ser criada. B erra: na delegação só a execução é transferida; aqui foram transferidas titularidade e execução. C erra: desconcentração é a distribuição entre órgãos da própria Administração Direta, e a autarquia é outra pessoa jurídica. D erra: na execução centralizada o próprio titular executa o serviço, sem criar outra entidade. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "FLORES, Antonio Joreci. Administração Pública Brasileira. PNAP – MEC/CAPES/UAB (eduCAPES), p. 35-39",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/719512/2/Administra%c3%a7%c3%a3o%20p%c3%bablica%20brasileira.pdf",
+    "regra": "Na descentralização por outorga, transferem-se a titularidade e a execução do serviço a entidade da Administração Indireta de direito público (como a autarquia, criada por lei específica)."
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-19",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "O Município Z, por meio de concessão, transferiu a uma empresa privada a execução do serviço de transporte coletivo, mantendo consigo a titularidade do serviço. A situação caracteriza:",
+  "options": [
+   "desconcentração administrativa.",
+   "descentralização por outorga.",
+   "execução centralizada.",
+   "descentralização por delegação."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Segundo o material do PNAP/CAPES (Flores, p. 36), na delegação transfere-se apenas a execução do serviço público a terceiros, e a titularidade não sai das mãos da Administração; a particulares, isso se faz por concessão, permissão ou autorização. A erra: desconcentração ocorre entre órgãos da Administração Direta, e a concessionária é particular. B erra: na outorga também se transfere a titularidade, o que não ocorreu. C erra: o serviço não está sendo executado pelo próprio titular. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "FLORES, Antonio Joreci. Administração Pública Brasileira. PNAP – MEC/CAPES/UAB (eduCAPES), p. 35-39",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/719512/2/Administra%c3%a7%c3%a3o%20p%c3%bablica%20brasileira.pdf",
+    "regra": "Na descentralização por delegação, transfere-se só a execução do serviço a terceiro (a particular, por concessão, permissão ou autorização), e a titularidade permanece com a Administração."
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-20",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre a organização administrativa.\nI. A desconcentração transfere a execução de um serviço de um órgão para outro dentro da Administração Direta.\nII. Descentralizar significa retirar a execução do serviço da Administração Direta.\nIII. Na descentralização por delegação, a titularidade do serviço passa ao particular.\nEstá correto o que se afirma em:",
+  "options": [
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Segundo o material do PNAP/CAPES (Flores, p. 36-37): a desconcentração transfere a execução de um órgão para outro dentro da Administração Direta (I, certa); descentralizar é tirar a execução da Administração Direta (II, certa); na delegação a titularidade não sai das mãos da Administração (III, errada). A erra: I é verdadeira e III é falsa. B erra: III é falsa: na delegação a titularidade permanece com a Administração. D erra: III é falsa, porque a delegação transfere só a execução. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "FLORES, Antonio Joreci. Administração Pública Brasileira. PNAP – MEC/CAPES/UAB (eduCAPES), p. 35-39",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/719512/2/Administra%c3%a7%c3%a3o%20p%c3%bablica%20brasileira.pdf",
+    "regra": "Desconcentração: execução transferida de um órgão para outro dentro da Administração Direta. Descentralização: execução retirada da Administração Direta. Delegação: só a execução passa a terceiro; a titularidade fica com a Administração."
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-21",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Relacione os conceitos às descrições.\n1. Execução centralizada\n2. Outorga\n3. Delegação\n4. Desconcentração\n( ) Transfere a titularidade e a execução do serviço a entidade da Administração Indireta.\n( ) O próprio titular executa o serviço por sua Administração Direta.\n( ) Distribui a execução entre órgãos dentro da Administração Direta.\n( ) Transfere apenas a execução, mantida a titularidade com a Administração.\nA sequência correta, de cima para baixo, é:",
+  "options": [
+   "2, 4, 1, 3.",
+   "2, 1, 4, 3.",
+   "3, 1, 4, 2.",
+   "4, 1, 2, 3."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Segundo o material do PNAP/CAPES (Flores, p. 35-37): outorga transfere titularidade e execução; execução centralizada é a feita pelo próprio titular; desconcentração distribui a execução entre órgãos da Administração Direta; delegação transfere só a execução. Sequência: 2, 1, 4, 3. A erra: troca execução centralizada e desconcentração. C erra: troca outorga e delegação: quem transfere titularidade é a outorga. D erra: a primeira descrição é de outorga, não de desconcentração. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "FLORES, Antonio Joreci. Administração Pública Brasileira. PNAP – MEC/CAPES/UAB (eduCAPES), p. 35-39",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/719512/2/Administra%c3%a7%c3%a3o%20p%c3%bablica%20brasileira.pdf",
+    "regra": "Outorga = titularidade e execução transferidas; execução centralizada = o próprio titular executa; desconcentração = de um órgão para outro na Administração Direta; delegação = só a execução é transferida."
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-22",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Entre as entidades a seguir, possui personalidade jurídica de direito público:",
+  "options": [
+   "a autarquia.",
+   "a empresa pública.",
+   "a subsidiária de sociedade de economia mista.",
+   "a sociedade de economia mista."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. As autarquias são pessoas jurídicas de direito público, criadas para a prestação de serviço público (Flores, PNAP, p. 38). Já a empresa pública e a sociedade de economia mista são entidades dotadas de personalidade jurídica de direito privado (Lei 13.303/2016, arts. 3º e 4º). B erra: a empresa pública é entidade de direito privado (Lei 13.303/2016, art. 3º). C erra: as subsidiárias de estatais seguem o regime de direito privado das estatais (Lei 13.303/2016, art. 2º). D erra: a sociedade de economia mista é entidade de direito privado (Lei 13.303/2016, art. 4º). Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "FLORES, Antonio Joreci. Administração Pública Brasileira. PNAP – MEC/CAPES/UAB (eduCAPES), p. 35-39",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/719512/2/Administra%c3%a7%c3%a3o%20p%c3%bablica%20brasileira.pdf",
+    "regra": "Autarquias são pessoas jurídicas de direito público, criadas para prestar serviço público."
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 3º",
+    "trecho": "Empresa pública é a entidade dotada de personalidade jurídica de direito privado"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 4º",
+    "trecho": "Sociedade de economia mista é a entidade dotada de personalidade jurídica de direito privado"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-23",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Julgue os itens sobre empresa pública (EP) e sociedade de economia mista (SEM), segundo a Lei nº 13.303/2016, e marque V ou F.\n( ) Na EP, o capital social é integralmente detido pelo ente federativo.\n( ) A SEM pode adotar qualquer forma societária admitida em direito.\n( ) Ambas têm personalidade jurídica de direito privado e criação autorizada por lei.\nA sequência correta é:",
+  "options": [
+   "V, F, F.",
+   "V, F, V.",
+   "V, V, V.",
+   "F, F, V."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 3º da Lei 13.303/2016: na EP o capital social é integralmente detido pelo ente (V). Art. 4º: a SEM tem a forma de sociedade anônima (F). Arts. 3º e 4º: ambas são de direito privado, com criação autorizada por lei (V). A erra: o terceiro item é verdadeiro: ambas são de direito privado com criação autorizada por lei. C erra: o segundo item é falso: a SEM deve ter a forma de sociedade anônima. D erra: o primeiro item é verdadeiro (art. 3º). Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 3º",
+    "trecho": "com criação autorizada por lei e com patrimônio próprio, cujo capital social é integralmente detido"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 4º",
+    "trecho": "dotada de personalidade jurídica de direito privado, com criação autorizada por lei, sob a forma de sociedade anônima"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-24",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Conforme o Decreto-Lei nº 200/1967, assinale a alternativa INCORRETA.",
+  "options": [
+   "As entidades da Administração Indireta são dotadas de personalidade jurídica própria.",
+   "A Administração Direta compreende as autarquias e as fundações públicas, por serem pessoas de direito público.",
+   "As empresas públicas e as sociedades de economia mista integram a Administração Indireta.",
+   "A Administração Direta se constitui dos serviços integrados na estrutura administrativa da Presidência da República e dos Ministérios."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 4º do DL 200/1967 coloca autarquias e fundações públicas na Administração Indireta (inciso II, a e d), não na Direta, que se constitui dos serviços integrados na estrutura da Presidência da República e dos Ministérios (inciso I). Por isso a afirmativa sobre autarquias e fundações na Direta é a INCORRETA. A erra: está correta: art. 4º, II. C erra: está correta: art. 4º, II, b e c. D erra: está correta: é o texto do art. 4º, I. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "dl200",
+    "artigo": "Art. 4º",
+    "trecho": "A Administração Direta, que se constitui dos serviços integrados na estrutura administrativa da Presidência da República e dos Ministérios."
+   },
+   {
+    "tipo": "lei",
+    "lei": "dl200",
+    "artigo": "Art. 4º",
+    "trecho": "a) Autarquias;"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-25",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 13.303/2016, para que uma entidade seja sociedade de economia mista, o ente federativo (ou entidade da administração indireta) deve deter:",
+  "options": [
+   "a maioria das ações preferenciais, sem direito a voto.",
+   "a totalidade do capital social, sem exceção.",
+   "exatamente metade das ações, para garantir o equilíbrio.",
+   "a maioria das ações com direito a voto."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Pelo art. 4º da Lei 13.303/2016, na sociedade de economia mista as ações com direito a voto pertencem em sua maioria à União, aos Estados, ao DF, aos Municípios ou a entidade da administração indireta. A erra: a lei exige maioria das ações com direito a voto. B erra: a totalidade do capital é traço da empresa pública (art. 3º). C erra: metade não é maioria; a lei exige a maioria das ações com voto. Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 4º",
+    "trecho": "cujas ações com direito a voto pertençam em sua maioria"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l13303",
+    "artigo": "Art. 4º",
+    "termo": "preferenciais"
+   },
+   {
+    "lei": "l13303",
+    "artigo": "Art. 4º",
+    "termo": "metade"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-26",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Sobre a fundação pública definida no Decreto-Lei nº 200/1967, assinale a alternativa INCORRETA.",
+  "options": [
+   "Tem fins lucrativos, pois seus resultados são revertidos ao ente que a instituiu.",
+   "É criada em virtude de autorização legislativa.",
+   "Tem patrimônio próprio gerido pelos respectivos órgãos de direção.",
+   "É dotada de personalidade jurídica de direito privado."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 5º, IV, do DL 200/1967 define a fundação pública como entidade de direito privado, sem fins lucrativos, criada em virtude de autorização legislativa, com autonomia administrativa e patrimônio próprio gerido pelos respectivos órgãos de direção. A afirmação de que tem fins lucrativos é a INCORRETA. B erra: está correta: art. 5º, IV. C erra: está correta: art. 5º, IV. D erra: está correta: art. 5º, IV. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "dl200",
+    "artigo": "Art. 5º",
+    "trecho": "sem fins lucrativos, criada em virtude de autorização legislativa"
+   },
+   {
+    "tipo": "lei",
+    "lei": "dl200",
+    "artigo": "Art. 5º",
+    "trecho": "patrimônio próprio gerido pelos respectivos órgãos de direção"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-27",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "No Município W, a Secretaria de Obras não tem personalidade jurídica e integra a estrutura da Prefeitura; já o Serviço Autônomo de Água e Esgoto foi criado como autarquia, com personalidade jurídica própria. Pelas definições do art. 1º, § 2º, da Lei nº 9.784/1999, essas unidades são, respectivamente:",
+  "options": [
+   "entidade e órgão.",
+   "órgão e entidade.",
+   "entidade e entidade.",
+   "órgão e órgão."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 1º, § 2º, da Lei 9.784/1999 define órgão como unidade de atuação integrante da estrutura da Administração e entidade como unidade de atuação dotada de personalidade jurídica. A Secretaria é órgão; a autarquia é entidade. A erra: inverte as definições: a unidade com personalidade jurídica é a entidade. C erra: a Secretaria não tem personalidade jurídica, logo não é entidade. D erra: a autarquia tem personalidade jurídica, logo é entidade. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "trecho": "I - órgão - a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 1º",
+    "trecho": "II - entidade - a unidade de atuação dotada de personalidade jurídica"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-28",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Uma empresa pública municipal que presta serviço público de saneamento básico submete-se ao estatuto jurídico da Lei nº 13.303/2016?",
+  "options": [
+   "Sim, pois a lei abrange as estatais de todos os entes, ainda que prestem serviços públicos.",
+   "Não, pois a lei abrange apenas as empresas públicas e sociedades de economia mista da União.",
+   "Sim, mas somente se a atividade estiver sujeita ao regime de monopólio da União.",
+   "Não, pois a lei abrange apenas as estatais que exploram atividade econômica em sentido estrito."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 1º da Lei 13.303/2016 abrange toda e qualquer empresa pública e sociedade de economia mista da União, dos Estados, do DF e dos Municípios que explore atividade econômica, ainda que sujeita a monopólio da União ou seja de prestação de serviços públicos. B erra: a lei alcança União, Estados, DF e Municípios. C erra: o monopólio é só uma das hipóteses abrangidas, não condição para a incidência. D erra: o art. 1º inclui expressamente as que prestam serviços públicos. Modelo: Câmara Municipal de Mariana/MG · Auditor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Auditor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132724/instituto-consulplan-2025-camara-de-mariana-mg-auditor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 1º",
+    "trecho": "da União, dos Estados, do Distrito Federal e dos Municípios"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13303",
+    "artigo": "Art. 1º",
+    "trecho": "ainda que a atividade econômica esteja sujeita ao regime de monopólio da União ou seja de prestação de serviços públicos"
+   }
+  ]
+ },
+ {
+  "id": "dir-orgadm-29",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_410",
+  "tipo": "abcd",
+  "text": "Segundo o Decreto-Lei nº 200/1967, o enquadramento das entidades da Administração Indireta já existentes nas categorias definidas em seu art. 5º (autarquia, empresa pública, sociedade de economia mista e fundação pública) cabe:",
+  "options": [
+   "ao Tribunal de Contas da União.",
+   "ao Poder Judiciário.",
+   "ao Poder Executivo.",
+   "ao Poder Legislativo."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O § 2º do art. 5º do DL 200/1967 dispõe que o Poder Executivo enquadrará as entidades da Administração Indireta existentes nas categorias constantes do artigo. A erra: o decreto-lei não dá essa tarefa ao Tribunal de Contas. B erra: o enquadramento é tarefa do Poder Executivo, não do Judiciário. D erra: o § 2º do art. 5º atribui o enquadramento ao Poder Executivo. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Organização administrativa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "dl200",
+    "artigo": "Art. 5º",
+    "trecho": "O Poder Executivo enquadrará as entidades da Administração Indireta existentes nas categorias"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "dl200",
+    "artigo": "Art. 5º",
+    "termo": "Legislativo"
+   },
+   {
+    "lei": "dl200",
+    "artigo": "Art. 5º",
+    "termo": "Tribunal de Contas"
+   }
+  ]
+ }
+]

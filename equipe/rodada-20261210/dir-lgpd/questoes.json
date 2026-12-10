@@ -1,0 +1,162 @@
+[
+ {
+  "id": "dir-lgpd-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Sobre os direitos do titular previstos no art. 18 da Lei nº 13.709/2018 (LGPD), assinale a afirmativa INCORRETA.",
+  "options": [
+   "O titular pode obter do controlador a portabilidade dos dados a outro fornecedor, mediante requisição expressa.",
+   "O titular pode obter informação das entidades públicas e privadas com as quais o controlador compartilhou dados.",
+   "O requerimento do titular para exercer esses direitos será atendido sem custos para ele.",
+   "A portabilidade dos dados abrange também os dados que já tenham sido anonimizados pelo controlador."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 18, § 7º, da LGPD dispõe que a portabilidade não inclui dados que já tenham sido anonimizados pelo controlador; por isso D é a incorreta. A reproduz o inciso V (portabilidade mediante requisição expressa). B reproduz o inciso VII (informação sobre o uso compartilhado). C reproduz o § 5º (atendimento sem custos para o titular). Modelo: Câmara Municipal de Mariana/MG · Advogado · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Direitos do titular: portabilidade (INCORRETA)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Advogado",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132709/instituto-consulplan-2025-camara-de-mariana-mg-advogado-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 18",
+    "trecho": "não inclui dados que já tenham sido anonimizados pelo controlador"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 18",
+    "trecho": "será atendido sem custos para o titular"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 18",
+    "trecho": "VII - informação das entidades públicas e privadas com as quais o controlador realizou uso compartilhado de dados;"
+   }
+  ]
+ },
+ {
+  "id": "dir-lgpd-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Uma Câmara Municipal elaborou registros e relatórios que comprovam as medidas adotadas para cumprir a LGPD e demonstram a eficácia dessas medidas. Essa conduta concretiza, de modo mais direto, o princípio da",
+  "options": [
+   "responsabilização e prestação de contas.",
+   "qualidade dos dados.",
+   "livre acesso.",
+   "não discriminação."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pelo art. 6º, X, da LGPD, responsabilização e prestação de contas é a demonstração, pelo agente, da adoção de medidas eficazes e capazes de comprovar o cumprimento das normas de proteção de dados, inclusive da eficácia dessas medidas. B (qualidade dos dados) garante exatidão, clareza e atualização dos dados. C (livre acesso) garante consulta facilitada e gratuita ao titular. D (não discriminação) proíbe tratamento para fins discriminatórios ilícitos ou abusivos. Modelo: Câmara Municipal de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Princípio da responsabilização e prestação de contas",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 6º",
+    "trecho": "X - responsabilização e prestação de contas: demonstração, pelo agente, da adoção de medidas eficazes"
+   }
+  ]
+ },
+ {
+  "id": "dir-lgpd-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Nos termos do art. 46 da LGPD, as medidas de segurança, técnicas e administrativas, aptas a proteger os dados pessoais de acessos não autorizados e de situações acidentais ou ilícitas deverão ser observadas",
+  "options": [
+   "somente após o primeiro incidente de segurança comunicado à autoridade nacional.",
+   "apenas pelo operador, ficando o controlador dispensado de adotá-las.",
+   "desde a fase de concepção do produto ou do serviço até a sua execução.",
+   "exclusivamente quando houver tratamento de dados pessoais de crianças."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 46, § 2º, da LGPD determina que essas medidas sejam observadas desde a fase de concepção do produto ou do serviço até a sua execução. A inverte a lógica preventiva. B contraria o caput, que impõe o dever aos agentes de tratamento (controlador e operador). D restringe indevidamente um dever que vale para todo tratamento. Modelo: Câmara Municipal de Mariana/MG · Técnico de Informática · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Medidas de segurança desde a concepção",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Técnico de Informática",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132721/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-de-informatica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 46",
+    "trecho": "deverão ser observadas desde a fase de concepção do produto ou do serviço até a sua execução"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 46",
+    "trecho": "Os agentes de tratamento devem adotar medidas de segurança, técnicas e administrativas"
+   }
+  ]
+ },
+ {
+  "id": "dir-lgpd-04",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_415",
+  "tipo": "abcd",
+  "text": "Um cidadão pediu a uma empresa a correção de seus dados pessoais, mas a empresa não é agente de tratamento desses dados e não pode adotar a providência de imediato. Segundo a LGPD, a empresa enviará ao titular resposta em que poderá",
+  "options": [
+   "cobrar taxa do titular para localizar o verdadeiro agente de tratamento dos dados.",
+   "comunicar que não é agente de tratamento dos dados e indicar, sempre que possível, o agente.",
+   "arquivar o pedido sem resposta, pois somente a autoridade nacional responde ao titular.",
+   "eliminar de imediato todos os dados do titular de que disponha, sem comunicá-lo."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 18, § 4º, I, da LGPD prevê que, não sendo possível a adoção imediata da providência, a resposta ao titular poderá comunicar que não é agente de tratamento dos dados e indicar, sempre que possível, o agente. A contraria o § 5º (atendimento sem custos). C contraria o próprio § 4º, que manda responder. D não é a resposta prevista e ainda deixaria o titular sem informação. Modelo: Câmara Municipal de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Resposta quando não é agente de tratamento",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 18",
+    "trecho": "I - comunicar que não é agente de tratamento dos dados e indicar, sempre que possível, o agente; ou"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l13709",
+    "artigo": "Art. 18",
+    "trecho": "será atendido sem custos para o titular"
+   }
+  ]
+ }
+]

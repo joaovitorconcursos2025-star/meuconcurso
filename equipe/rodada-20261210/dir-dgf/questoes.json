@@ -1,0 +1,1298 @@
+[
+ {
+  "id": "dir-dgf-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Considere as afirmativas sobre o art. 5º da Constituição Federal: I. A prática do racismo constitui crime inafiançável e imprescritível. II. A ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático constitui crime inafiançável e imprescritível. III. A lei penal não retroagirá, salvo para beneficiar o réu. IV. O brasileiro nato pode ser extraditado em caso de tráfico ilícito de entorpecentes. Está correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV.",
+   "I, II e III, apenas."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. I reproduz o inciso XLII, II o XLIV e III o XL. IV erra: pelo inciso LI, nenhum brasileiro será extraditado, salvo o naturalizado; o nato nunca é extraditado. A erra: a afirmativa III também está correta (inciso XL). B erra: inclui a IV, que está errada, e exclui a I, que está correta. C erra: a IV está errada: só o naturalizado pode ser extraditado, nas hipóteses do inciso LI. Modelo: Câmara Municipal de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º: garantias penais e extradição",
+  "modelo": {
+   "orgao": "Câmara Municipal de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "XLII - a prática do racismo constitui crime inafiançável e imprescritível"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "XLIV - constitui crime inafiançável e imprescritível a ação de grupos armados"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "XL - a lei penal não retroagirá, salvo para beneficiar o réu;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "LI - nenhum brasileiro será extraditado, salvo o naturalizado"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Segundo o art. 5º, LV, da Constituição Federal, o contraditório e a ampla defesa, com os meios e recursos a ela inerentes, são assegurados",
+  "options": [
+   "aos litigantes, em processo judicial ou administrativo, e aos acusados em geral.",
+   "apenas aos acusados em processo penal, após o recebimento da denúncia.",
+   "aos litigantes em processo judicial, excluído o processo administrativo.",
+   "somente aos servidores públicos em processo administrativo disciplinar."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O inciso LV assegura o contraditório e a ampla defesa aos litigantes, em processo judicial ou administrativo, e aos acusados em geral. B erra: a garantia não se limita ao processo penal. C erra: o inciso LV inclui expressamente o processo administrativo. D erra: a garantia alcança todos os litigantes e acusados, não só servidores. Modelo: Câmara Municipal de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, LV: contraditório e ampla defesa",
+  "modelo": {
+   "orgao": "Câmara Municipal de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "LV - aos litigantes, em processo judicial ou administrativo, e aos acusados em geral"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "denúncia"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "disciplinar"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Em um processo, uma das partes juntou mensagens que obteve invadindo, sem autorização, o computador da outra parte. Segundo o art. 5º da Constituição Federal, essas provas",
+  "options": [
+   "são admissíveis, se confirmadas por outros elementos do processo.",
+   "são admissíveis, se o juiz considerar a prova relevante para o caso.",
+   "são inadmissíveis apenas se a outra parte for agente público.",
+   "são inadmissíveis, por terem sido obtidas por meios ilícitos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O inciso LVI diz que são inadmissíveis, no processo, as provas obtidas por meios ilícitos. A erra: a CF não prevê essa ressalva para provas ilícitas. B erra: a relevância da prova não afasta a vedação do inciso LVI. C erra: a vedação vale para qualquer prova obtida por meio ilícito. Modelo: Câmara Municipal de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, LVI: provas ilícitas",
+  "modelo": {
+   "orgao": "Câmara Municipal de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "LVI - são inadmissíveis, no processo, as provas obtidas por meios ilícitos;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "relevante"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "agente público"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-04",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Lei municipal determinou que o servidor só poderá levar ao Poder Judiciário qualquer lesão ou ameaça a direito depois de esgotar todas as instâncias administrativas. Esse dispositivo afronta, de forma direta, a garantia constitucional segundo a qual",
+  "options": [
+   "a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito.",
+   "a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada.",
+   "não haverá juízo ou tribunal de exceção, instituído para julgar um caso específico.",
+   "ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O inciso XXXV diz que a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito (inafastabilidade da jurisdição). B erra: o inciso XXXVI protege situações já consolidadas, não o acesso ao Judiciário. C erra: o inciso XXXVII veda tribunais de exceção, tema diferente do caso. D erra: o inciso II trata da legalidade; aqui há lei, e o problema é barrar o acesso ao Judiciário. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, XXXV: inafastabilidade da jurisdição",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "XXXV - a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito;"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-05",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Segundo o art. 5º, XXXIII, da Constituição Federal, o direito de receber dos órgãos públicos informações de interesse particular, coletivo ou geral ressalva apenas aquelas cujo sigilo seja imprescindível",
+  "options": [
+   "à preservação da imagem dos agentes políticos.",
+   "ao interesse exclusivo da Administração Pública.",
+   "à proteção das autoridades com foro especial.",
+   "à segurança da sociedade e do Estado."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O inciso XXXIII ressalva as informações cujo sigilo seja imprescindível à segurança da sociedade e do Estado. A erra: a CF não ressalva a imagem de agentes políticos nesse inciso. B erra: o inciso não fala em interesse exclusivo da Administração. C erra: o inciso não menciona autoridades com foro especial. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, XXXIII: direito à informação",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "agentes políticos"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "foro especial"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-06",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Um grupo de moradores pretende reunir-se pacificamente, sem armas, numa praça pública, e nenhuma outra reunião foi convocada antes para o mesmo local. Segundo a Constituição Federal, essa reunião",
+  "options": [
+   "depende de autorização prévia do Prefeito, que pode negá-la por conveniência.",
+   "independe de autorização, sendo apenas exigido prévio aviso à autoridade competente.",
+   "independe de aviso à autoridade, desde que reúna no máximo cem pessoas.",
+   "depende de licença da autoridade policial, pedida com 48 horas de antecedência."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O inciso XVI permite reunião pacífica, sem armas, em locais abertos ao público, independentemente de autorização, exigindo apenas prévio aviso à autoridade competente. A erra: a reunião independe de autorização. C erra: a CF exige prévio aviso e não fixa número de participantes. D erra: não há exigência de licença nem prazo fixado na CF. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, XVI: direito de reunião",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "independentemente de autorização"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "sendo apenas exigido prévio aviso à autoridade competente"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "cem"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "48 horas"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "licença da autoridade"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-07",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Segundo a Constituição Federal, as associações só poderão ser compulsoriamente dissolvidas",
+  "options": [
+   "por ato do Poder Executivo, após processo administrativo.",
+   "por decisão judicial, ainda que não transitada em julgado.",
+   "por decisão judicial, exigindo-se o trânsito em julgado.",
+   "por lei específica, aprovada pelo Congresso Nacional."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O inciso XIX exige decisão judicial para dissolver ou suspender associação e, no caso da dissolução, o trânsito em julgado. A erra: a dissolução depende de decisão judicial, não de ato do Executivo. B erra: para a dissolução, exige-se o trânsito em julgado. D erra: a CF exige decisão judicial, e não lei específica. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, XIX: dissolução de associações",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "XIX - as associações só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se, no primeiro caso, o trânsito em julgado;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "Poder Executivo"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "lei específica"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-08",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Considere as afirmativas sobre a liberdade de associação na Constituição Federal: I. É plena a liberdade de associação para fins lícitos, inclusive a de caráter paramilitar. II. Ninguém poderá ser compelido a associar-se ou a permanecer associado. III. A criação de associações independe de autorização, vedada a interferência estatal em seu funcionamento. Está correto o que se afirma em",
+  "options": [
+   "II e III, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. II reproduz o inciso XX e III o inciso XVIII. I erra: o inciso XVII veda a associação de caráter paramilitar. B erra: a I está errada, porque a associação paramilitar é vedada. C erra: a I está errada, e a II está correta. D erra: a I está errada. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, XVII a XX: liberdade de associação",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "XVII - é plena a liberdade de associação para fins lícitos, vedada a de caráter paramilitar;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "XX - ninguém poderá ser compelido a associar-se ou a permanecer associado;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "XVIII - a criação de associações e, na forma da lei, a de cooperativas independem de autorização"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-09",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "A falta de norma regulamentadora tem tornado inviável o exercício de um direito previsto na Constituição Federal. Para enfrentar essa omissão, o remédio constitucional cabível é o",
+  "options": [
+   "habeas data.",
+   "mandado de injunção.",
+   "habeas corpus.",
+   "mandado de segurança."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O inciso LXXI prevê o mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais. A erra: o habeas data serve para conhecer ou retificar dados da própria pessoa (inciso LXXII). C erra: o habeas corpus protege a liberdade de locomoção (inciso LXVIII). D erra: o mandado de segurança protege direito líquido e certo contra ilegalidade ou abuso de poder; a falta de norma é caso de injunção. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, LXXI: mandado de injunção",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "LXXI - conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-10",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Um servidor teve negado, por ato ilegal do Presidente da Câmara Municipal, um direito líquido e certo, comprovado por documentos. O caso não envolve liberdade de locomoção nem informações pessoais em bancos de dados. O remédio constitucional adequado é o",
+  "options": [
+   "habeas corpus.",
+   "habeas data.",
+   "mandado de injunção.",
+   "mandado de segurança."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O inciso LXIX prevê o mandado de segurança para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, contra ilegalidade ou abuso de poder de autoridade pública. A erra: o habeas corpus protege a liberdade de locomoção, que não está em jogo. B erra: o habeas data trata de informações pessoais em registros ou bancos de dados. C erra: não se trata de falta de norma regulamentadora. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, LXIX: mandado de segurança",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "LXIX - conceder-se-á mandado de segurança para proteger direito líquido e certo"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-11",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Nos termos da Constituição Federal, pode impetrar mandado de segurança coletivo:",
+  "options": [
+   "partido político com representação no Congresso Nacional.",
+   "qualquer cidadão no pleno gozo dos direitos políticos.",
+   "associação legalmente constituída há pelo menos seis meses.",
+   "partido político, mesmo sem representação no Congresso."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O inciso LXX, a, legitima o partido político com representação no Congresso Nacional; a alínea b, a organização sindical, a entidade de classe e a associação legalmente constituída e em funcionamento há pelo menos um ano. B erra: o cidadão é legitimado para a ação popular (LXXIII), não para o mandado de segurança coletivo. C erra: a CF exige funcionamento há pelo menos um ano. D erra: a CF exige representação no Congresso Nacional. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, LXX: mandado de segurança coletivo",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "a) partido político com representação no Congresso Nacional;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "em funcionamento há pelo menos um ano"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "seis meses"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-12",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Sobre a ação popular, é correto afirmar, segundo a Constituição Federal, que",
+  "options": [
+   "o autor vencido sempre arca com as custas e com o ônus da sucumbência.",
+   "somente o Ministério Público tem legitimidade para propô-la em juízo.",
+   "qualquer cidadão pode propô-la, e o autor, salvo comprovada má-fé, é isento de custas.",
+   "ela se destina apenas a proteger o meio ambiente e o patrimônio cultural."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O inciso LXXIII diz que qualquer cidadão é parte legítima para propor ação popular e que o autor, salvo comprovada má-fé, fica isento de custas judiciais e do ônus da sucumbência. A erra: o autor é isento, salvo comprovada má-fé. B erra: a CF dá a legitimidade a qualquer cidadão. D erra: também protege o patrimônio público e a moralidade administrativa, entre outros. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, LXXIII: ação popular",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "LXXIII - qualquer cidadão é parte legítima para propor ação popular"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "Ministério Público"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-13",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Segundo o art. 5º, LXXVII, da Constituição Federal, são gratuitas",
+  "options": [
+   "as ações de habeas corpus e habeas data.",
+   "as ações de mandado de segurança e injunção.",
+   "todas as ações propostas por servidores públicos.",
+   "as ações populares, inclusive as de má-fé."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O inciso LXXVII diz que são gratuitas as ações de habeas corpus e habeas data e, na forma da lei, os atos necessários ao exercício da cidadania. B erra: o inciso LXXVII não inclui esses remédios. C erra: a CF não prevê gratuidade geral para servidores. D erra: na ação popular, a má-fé comprovada afasta a isenção (LXXIII). Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, LXXVII: gratuidade",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "LXXVII - são gratuitas as ações de"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "servidores"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-14",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Sobre a extradição, a Constituição Federal estabelece que",
+  "options": [
+   "o brasileiro nato pode ser extraditado por crime comum, na forma da lei.",
+   "o estrangeiro pode ser extraditado por crime político ou de opinião.",
+   "o naturalizado pode ser extraditado por crime comum praticado antes da naturalização.",
+   "o brasileiro naturalizado não pode ser extraditado em nenhuma hipótese."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O inciso LI permite extraditar o naturalizado em caso de crime comum praticado antes da naturalização ou de comprovado envolvimento em tráfico ilícito de entorpecentes, na forma da lei. A erra: nenhum brasileiro nato será extraditado (inciso LI). B erra: o inciso LII veda a extradição de estrangeiro por crime político ou de opinião. D erra: o inciso LI admite a extradição do naturalizado em duas hipóteses. Modelo: Câmara Municipal de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, LI e LII: extradição",
+  "modelo": {
+   "orgao": "Câmara Municipal de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "salvo o naturalizado, em caso de crime comum, praticado antes da naturalização"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-15",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Sobre o art. 5º, XLV, da Constituição Federal, assinale a alternativa INCORRETA.",
+  "options": [
+   "O perdimento de bens alcança os sucessores sem qualquer limite.",
+   "Nenhuma pena passará da pessoa do condenado, segundo a CF.",
+   "A obrigação de reparar o dano pode estender-se aos sucessores.",
+   "A execução contra sucessores respeita o patrimônio transferido."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A afirmação incorreta é a do perdimento sem limite: pelo inciso XLV, a obrigação de reparar o dano e o perdimento de bens só chegam aos sucessores até o limite do valor do patrimônio transferido. B erra: está correta: é o início do inciso XLV. C erra: está correta: o inciso permite, nos termos da lei. D erra: está correta: o limite é o valor do patrimônio transferido. Modelo: Câmara Municipal de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, XLV: pessoalidade da pena",
+  "modelo": {
+   "orgao": "Câmara Municipal de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "até o limite do valor do patrimônio transferido"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "sem limite"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-16",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Segundo a Constituição Federal, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei, ninguém será preso senão",
+  "options": [
+   "por ordem verbal da autoridade policial competente, em casos de urgência comprovada.",
+   "em flagrante delito ou por ordem escrita e fundamentada de autoridade administrativa.",
+   "em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente.",
+   "após o trânsito em julgado de sentença penal condenatória, sem nenhuma outra exceção."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O inciso LXI só admite prisão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, ressalvados os casos militares. A erra: a CF exige ordem escrita e fundamentada de autoridade judiciária. B erra: a ordem tem de vir de autoridade judiciária, não administrativa. D erra: o inciso LXI admite prisão em flagrante e por ordem judicial antes do trânsito. Modelo: Câmara Municipal de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, LXI: prisão",
+  "modelo": {
+   "orgao": "Câmara Municipal de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "LXI - ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "ordem verbal"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "autoridade administrativa"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-17",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Segundo a Constituição Federal, o preso será informado de seus direitos, entre os quais o de",
+  "options": [
+   "falar apenas na presença do juiz, vedado o contato com a família.",
+   "ser solto em 24 horas, se não houver denúncia oferecida pelo MP.",
+   "permanecer calado, sendo-lhe assegurada a assistência da família e de advogado.",
+   "ter advogado dativo somente depois do recebimento da denúncia."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O inciso LXIII garante ao preso o direito de permanecer calado e a assistência da família e de advogado. A erra: a CF assegura a assistência da família. B erra: o inciso LXIII não prevê esse prazo. D erra: a assistência de advogado é assegurada desde a prisão. Modelo: Câmara Municipal de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, LXIII: direitos do preso",
+  "modelo": {
+   "orgao": "Câmara Municipal de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "LXIII - o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "24 horas"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "dativo"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-18",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "De acordo com o art. 5º, LVII, da Constituição Federal, ninguém será considerado culpado até",
+  "options": [
+   "a publicação da sentença condenatória de primeiro grau.",
+   "o trânsito em julgado de sentença penal condenatória.",
+   "o recebimento da denúncia pelo juiz competente.",
+   "o julgamento do recurso em segunda instância."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O inciso LVII fixa o trânsito em julgado da sentença penal condenatória como marco da culpa. A erra: a CF exige o trânsito em julgado. C erra: receber a denúncia não firma culpa. D erra: o marco constitucional é o trânsito em julgado. Modelo: Câmara Municipal de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, LVII: presunção de inocência",
+  "modelo": {
+   "orgao": "Câmara Municipal de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "LVII - ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "segunda instância"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "primeiro grau"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-19",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Segundo a Constituição Federal, o sigilo das comunicações telefônicas pode ser quebrado",
+  "options": [
+   "por requisição da autoridade policial, sem ordem judicial, em caso de urgência.",
+   "por ordem judicial, para fins de investigação criminal ou instrução processual penal.",
+   "por ordem judicial, para instruir qualquer processo civil ou administrativo.",
+   "por decisão do chefe do órgão público, quando o servidor usar telefone funcional."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O inciso XII admite a quebra do sigilo das comunicações telefônicas por ordem judicial, nas hipóteses e na forma da lei, para investigação criminal ou instrução processual penal. A erra: a CF exige ordem judicial. C erra: a finalidade tem de ser criminal: investigação ou instrução processual penal. D erra: a CF exige ordem judicial e finalidade penal. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, XII: sigilo das comunicações",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "autoridade policial"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "processo civil"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-20",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Para que um tratado internacional sobre direitos humanos seja equivalente às emendas constitucionais, deve ser aprovado, em cada Casa do Congresso Nacional,",
+  "options": [
+   "em dois turnos, por três quintos dos votos dos respectivos membros.",
+   "em turno único, por maioria absoluta dos votos dos respectivos membros.",
+   "em dois turnos, por dois terços dos votos dos respectivos membros.",
+   "em dois turnos, por maioria simples, presente a maioria dos membros."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O § 3º do art. 5º exige aprovação em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros. B erra: a CF exige dois turnos e três quintos. C erra: o quórum é de três quintos, não de dois terços. D erra: o quórum é de três quintos dos membros. Modelo: Câmara Municipal de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 5º, § 3º: tratados de direitos humanos",
+  "modelo": {
+   "orgao": "Câmara Municipal de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "trecho": "em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "dois terços"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "maioria absoluta"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 5º",
+    "termo": "turno único"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-21",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "NÃO é cargo privativo de brasileiro nato, segundo o art. 12, § 3º, da Constituição Federal:",
+  "options": [
+   "Ministro de Estado da Defesa.",
+   "Senador da República.",
+   "Oficial das Forças Armadas.",
+   "Presidente da Câmara dos Deputados."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O § 3º do art. 12 reserva ao nato, entre outros, os cargos de Presidente da Câmara dos Deputados, de Presidente do Senado Federal, de oficial das Forças Armadas e de Ministro de Estado da Defesa. O cargo de Senador não está na lista; só a Presidência do Senado é privativa de nato. A erra: é privativo de nato (art. 12, § 3º, VII). C erra: é privativo de nato (art. 12, § 3º, VI). D erra: é privativo de nato (art. 12, § 3º, II). Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 12, § 3º: cargos privativos de nato",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 12",
+    "trecho": "§ 3º São privativos de brasileiro nato os cargos:"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 12",
+    "trecho": "III - de Presidente do Senado Federal;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 12",
+    "termo": "Senador"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-22",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Ana nasceu na Itália, filha de mãe brasileira que lá morava sem estar a serviço do Brasil, e foi registrada em repartição brasileira competente. Segundo a Constituição Federal, Ana é",
+  "options": [
+   "brasileira naturalizada, pelo registro.",
+   "estrangeira, até que se naturalize.",
+   "brasileira nata, só após optar na maioridade.",
+   "brasileira nata, em razão do registro."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 12, I, c, considera nato o nascido no estrangeiro de pai brasileiro ou de mãe brasileira, desde que registrado em repartição brasileira competente (ou que venha a residir no Brasil e opte pela nacionalidade). A erra: o registro em repartição competente gera nacionalidade nata, não naturalização. B erra: Ana já é brasileira nata pelo registro. C erra: a opção após a maioridade é exigida só de quem não foi registrado e vem residir no Brasil. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 12, I, c: brasileiro nato",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 12",
+    "trecho": "desde que sejam registrados em repartição brasileira competente"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-23",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Segundo a Constituição Federal, para os originários de países de língua portuguesa, a aquisição da nacionalidade brasileira, na forma da lei, exige apenas",
+  "options": [
+   "residência por quinze anos ininterruptos e ausência de condenação penal.",
+   "residência por quatro anos ininterruptos e domínio da língua portuguesa.",
+   "residência por um ano ininterrupto e idoneidade moral.",
+   "residência por dois anos ininterruptos e reciprocidade com o país de origem."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 12, II, a, exige dos originários de países de língua portuguesa apenas residência por um ano ininterrupto e idoneidade moral. A erra: essa é a regra da alínea b, para estrangeiros de qualquer nacionalidade. B erra: a CF exige um ano e idoneidade moral. D erra: a CF exige um ano e idoneidade moral. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 12, II: naturalização",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 12",
+    "trecho": "exigidas aos originários de países de língua portuguesa apenas residência por um ano ininterrupto e idoneidade moral"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 12",
+    "termo": "quatro anos"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 12",
+    "termo": "dois anos"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-24",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Segundo o art. 12, § 4º, da Constituição Federal, será declarada a perda da nacionalidade do brasileiro que",
+  "options": [
+   "adquirir outra nacionalidade, em qualquer hipótese, ainda que por imposição da lei estrangeira.",
+   "fizer pedido expresso de perda perante autoridade brasileira competente, salvo se gerar apatridia.",
+   "residir no exterior por mais de dez anos seguidos, sem comunicar o fato à autoridade consular.",
+   "deixar de votar em três eleições consecutivas, sem justificar a ausência à Justiça Eleitoral."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 12, § 4º, II, prevê a perda de quem fizer pedido expresso de perda da nacionalidade perante autoridade brasileira competente, ressalvadas situações que acarretem apatridia. A erra: a CF não prevê perda automática por aquisição de outra nacionalidade. C erra: a CF não prevê perda por tempo de residência no exterior. D erra: faltar a eleições não gera perda da nacionalidade. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 12, § 4º: perda da nacionalidade",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 12",
+    "trecho": "II - fizer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente, ressalvadas situações que acarretem apatridia."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 12",
+    "termo": "dez anos"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 12",
+    "termo": "três eleições"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-25",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Segundo o art. 13 da Constituição Federal, são símbolos da República Federativa do Brasil",
+  "options": [
+   "a bandeira, o hino e a língua portuguesa.",
+   "a bandeira e o brasão da República, apenas.",
+   "a bandeira, o hino, o selo e a moeda nacional.",
+   "a bandeira, o hino, as armas e o selo nacionais."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 13, § 1º, lista como símbolos a bandeira, o hino, as armas e o selo nacionais; o § 2º permite símbolos próprios a Estados, DF e Municípios. A erra: a língua portuguesa é o idioma oficial (caput), não símbolo. B erra: a lista do § 1º tem quatro símbolos. C erra: a moeda não está entre os símbolos; faltam as armas. Modelo: Câmara Municipal de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 13: idioma e símbolos",
+  "modelo": {
+   "orgao": "Câmara Municipal de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 13",
+    "trecho": "§ 1º São símbolos da República Federativa do Brasil a bandeira, o hino, as armas e o selo nacionais."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 13",
+    "termo": "moeda"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 13",
+    "termo": "brasão"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-26",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "De acordo com o art. 14, § 1º, da Constituição Federal, o alistamento eleitoral e o voto são facultativos para",
+  "options": [
+   "os analfabetos, os maiores de setenta anos e os maiores de dezesseis e menores de dezoito anos.",
+   "os analfabetos, os maiores de sessenta e cinco anos e os maiores de dezesseis e menores de dezoito anos.",
+   "os maiores de dezesseis anos, os conscritos durante o serviço militar e os maiores de setenta anos.",
+   "os estrangeiros residentes no País, os analfabetos e os maiores de dezesseis e menores de dezoito anos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 14, § 1º, II, torna facultativos o alistamento e o voto para os analfabetos, os maiores de setenta anos e os maiores de dezesseis e menores de dezoito anos. B erra: a idade é de setenta anos, não sessenta e cinco. C erra: os conscritos não podem alistar-se durante o serviço militar obrigatório (§ 2º). D erra: os estrangeiros não podem alistar-se como eleitores (§ 2º). Modelo: Câmara Municipal de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 14: alistamento e voto",
+  "modelo": {
+   "orgao": "Câmara Municipal de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 14",
+    "trecho": "a) os analfabetos;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 14",
+    "trecho": "b) os maiores de setenta anos;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 14",
+    "trecho": "c) os maiores de dezesseis e menores de dezoito anos."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 14",
+    "termo": "sessenta e cinco"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-27",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Segundo o art. 16 da Constituição Federal, a lei que alterar o processo eleitoral",
+  "options": [
+   "entra em vigor na data da publicação, mas não se aplica à eleição que ocorra até seis meses da data de sua vigência.",
+   "só entra em vigor um ano depois de publicada, aplicando-se a partir daí a todas as eleições seguintes ao seu início.",
+   "entra em vigor na data da publicação e aplica-se de imediato a qualquer eleição, mesmo à que já esteja em curso.",
+   "entra em vigor na data da publicação, mas não se aplica à eleição que ocorra até um ano da data de sua vigência."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 16 diz que a lei que alterar o processo eleitoral entra em vigor na data de sua publicação, não se aplicando à eleição que ocorra até um ano da data de sua vigência. A erra: o prazo é de um ano, não de seis meses. B erra: a lei entra em vigor na publicação; o que se adia é a aplicação. C erra: a CF afasta a aplicação à eleição que ocorra até um ano da vigência. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 16: anterioridade eleitoral",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 16",
+    "trecho": "não se aplicando à eleição que ocorra até um ano da data de sua vigência"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 16",
+    "termo": "seis meses"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-28",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Segundo o art. 17 da Constituição Federal, os partidos políticos, após adquirirem personalidade jurídica, na forma da lei civil, registrarão seus estatutos",
+  "options": [
+   "no Tribunal Regional Eleitoral da sede.",
+   "no Congresso Nacional, por resolução.",
+   "no Tribunal Superior Eleitoral.",
+   "no Ministério da Justiça, por portaria."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 17, § 2º, manda registrar os estatutos no Tribunal Superior Eleitoral. A erra: a CF indica o Tribunal Superior Eleitoral. B erra: o registro não é feito no Congresso Nacional. D erra: o registro não é feito em órgão do Executivo. Modelo: Câmara Municipal de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 17: partidos políticos",
+  "modelo": {
+   "orgao": "Câmara Municipal de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 17",
+    "trecho": "registrarão seus estatutos no Tribunal Superior Eleitoral."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 17",
+    "termo": "Tribunal Regional"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 17",
+    "termo": "Congresso Nacional"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 17",
+    "termo": "Ministério da Justiça"
+   }
+  ]
+ },
+ {
+  "id": "dir-dgf-29",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_404",
+  "tipo": "abcd",
+  "text": "Segundo o art. 14, § 6º, da Constituição Federal, para concorrer a outro cargo, o Prefeito deve renunciar ao respectivo mandato até",
+  "options": [
+   "três meses antes do pleito.",
+   "seis meses antes do pleito.",
+   "um ano antes do pleito.",
+   "quatro meses antes do pleito."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 14, § 6º, exige que Presidente, Governadores e Prefeitos renunciem aos mandatos até seis meses antes do pleito para concorrer a outros cargos. A erra: o prazo é de seis meses. C erra: o prazo é de seis meses. D erra: o prazo é de seis meses. Modelo: Câmara Municipal de Itajubá/MG · Oficial Administrativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF art. 14, § 6º: desincompatibilização",
+  "modelo": {
+   "orgao": "Câmara Municipal de Itajubá/MG",
+   "cargo": "Oficial Administrativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 14",
+    "trecho": "devem renunciar aos respectivos mandatos até seis meses antes do pleito."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 14",
+    "termo": "três meses"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 14",
+    "termo": "quatro meses"
+   }
+  ]
+ }
+]

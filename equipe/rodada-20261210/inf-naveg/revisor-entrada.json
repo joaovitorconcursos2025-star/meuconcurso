@@ -1,0 +1,52 @@
+[
+ {
+  "id": "inf-naveg-01",
+  "text": "Ao comparar duas versões de um edital, uma servidora quer abrir, no Microsoft Edge, uma segunda guia com a mesma página que está aberta, sem digitar o endereço de novo. Pelos atalhos padrão do Edge para Windows, ela deve pressionar",
+  "options": [
+   "Ctrl + Shift + T.",
+   "Ctrl + Shift + D.",
+   "Ctrl + Shift + N.",
+   "Ctrl + Shift + K."
+  ]
+ },
+ {
+  "id": "inf-naveg-02",
+  "text": "Um servidor com baixa visão quer que o Microsoft Edge leia em voz alta o texto de uma notícia publicada no portal da Câmara. Pelos atalhos padrão do Edge para Windows, a combinação que inicia ou interrompe a Leitura em Voz Alta é",
+  "options": [
+   "F9.",
+   "Ctrl + Shift + U.",
+   "Ctrl + Shift + Y.",
+   "Ctrl + Shift + P."
+  ]
+ },
+ {
+  "id": "inf-naveg-03",
+  "text": "No Google Chrome para Windows, um usuário digitou apenas a palavra exemplo na barra de endereço. Pelos atalhos padrão do Chrome, se ele pressionar Ctrl + Enter, o navegador irá",
+  "options": [
+   "adicionar www. e .com ao nome digitado e abrir o site na guia atual.",
+   "pesquisar a palavra digitada em uma nova janela no modo anônimo.",
+   "salvar a página atual como favorito, com o nome digitado.",
+   "abrir o nome digitado em uma nova janela, mantendo a guia atual."
+  ]
+ },
+ {
+  "id": "inf-naveg-04",
+  "text": "Depois de pressionar várias vezes Ctrl e + para ampliar a tabela de diárias publicada no portal da Câmara, um servidor quer, com um único comando, voltar todo o conteúdo da página ao tamanho padrão no Google Chrome. Pelos atalhos padrão do Chrome para Windows, ele deve usar",
+  "options": [
+   "Ctrl + R.",
+   "F11.",
+   "Ctrl + 0.",
+   "Ctrl + Shift + B."
+  ]
+ },
+ {
+  "id": "inf-naveg-05",
+  "text": "O sistema de protocolo da Câmara abre o comprovante em uma janela pop-up, mas o Microsoft Edge do setor bloqueia essa janela. Segundo o suporte oficial da Microsoft, para liberar os pop-ups apenas desse sistema, mantendo o bloqueio nos demais sites, o servidor deve",
+  "options": [
+   "desativar o Microsoft Defender SmartScreen nas Configurações, em Privacidade, pesquisa e serviços.",
+   "ir às Configurações, em Permissões do site > Pop-ups e redirecionamentos, e adicionar o sistema à lista Permitir.",
+   "limpar os dados de navegação com Ctrl + Shift + Delete, o que desativa o bloqueio de pop-ups.",
+   "desativar o bloqueio de pop-ups para todos os sites, pois o Edge não aceita exceções por site."
+  ]
+ }
+]

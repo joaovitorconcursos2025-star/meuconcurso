@@ -1,0 +1,16 @@
+{
+ "aprovadas": [
+  "inf-redes-01",
+  "inf-redes-02",
+  "inf-redes-03",
+  "inf-redes-05"
+ ],
+ "vetadas": {
+  "inf-redes-04": "Repete fato já cobrado em duas questões do app no mesmo tópico ttop_397 (\".leg identifica os órgãos do Poder Legislativo\", com a mesma fonte Interlegis). A ordem proíbe repetir questão existente. Para voltar: cobrar outro aspecto (ex.: registro gratuito pelo Interlegis) só com página aberta que o diga."
+ },
+ "ajustes_sugeridos": {
+  "inf-redes-02": "Fato (HTTP transfere páginas entre servidor e cliente/navegador) já é a correta de duas questões do app; aprovada porque os distratores (roteador, navegador como DNS) são novos, mas não usar o mesmo fato de novo.",
+  "inf-redes-03": "DNS/endereço IP já aparecem em assertivas do app; formato de lacuna é novo. Sem veto.",
+  "inf-redes-05": "A regra de arrastar para o OneDrive no Explorador já aparece como alternativa verdadeira de uma questão EXCETO do app; aqui vira a correta. Aceitável, mas é o último uso deste fato."
+ }
+}

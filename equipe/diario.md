@@ -1,5 +1,49 @@
 # Diário da equipe
 
+## 2026-12-10 · Informática e Direito até 30: nenhum tópico abaixo de 30
+- **227 questões novas: 34 de Informática e 193 de Direito. Os 20 tópicos que estavam abaixo de 30 agora têm 30 ou mais. Com isso, todos os tópicos do edital, nas 7 matérias, têm 30 ou mais.** São 2 pacotes da Esteira, já publicados: cristalina-informatica-20261210 e cristalina-direito-20261210 (commit afb1e75, data-v 3f58250184). Revisão às cegas: 230 de 230 iguais ao gabarito. confere_esteira.py: 0 reprovadas nos 20 lotes. Engenheiro: JSON válido, checa_scripts OK, aplicarPacote 2x sem duplicar (+227 / +0), 0 tópicos novos. Foram 11 agentes: 2 analistas, 4 elaboradores, 4 revisores e 1 engenheiro.
+- Não houve relatório novo do mentor, então os tópicos foram escolhidos pela menor contagem. Português, RLM, RH, Técnico e Legislação já não tinham tópico abaixo de 30 e não tiveram pacote (isso não é falta). Todos os itens desta noite são **comuns aos dois cargos**.
+- **Informática** (34 de 36; antes → depois):
+  - Microsoft 365: 25→31
+  - Redes, Internet e intranet: 26→30
+  - Navegadores: 26→31
+  - Arquivos e pastas: 26→31
+  - Windows: 27→31
+  - Busca: 27→30
+  - Redes sociais: 27→31
+  - Segurança: 28→31
+  - Bases: páginas oficiais da Microsoft, do Google/Chrome e do CERT.br já citadas nos arquivos de banca. **Ressalva:** hoje nem o elaborador nem o revisor conseguiram reabrir essas páginas (o proxy deu 403). As regras foram conferidas pelos registros de abertura das rodadas de 02, 03, 07 e 09/12.
+  - Modelos só de formato, dos arquivos equipe/banca/informatica-*.md.
+- **Direito Adm. e Constitucional** (193 de 194):
+  - **CF: princípios fundamentais** (arts. 1º-4º): 4→33
+  - **CF: direitos e garantias** (art. 5º, nacionalidade, direitos políticos, partidos): 4→33
+  - **CF: organização dos Poderes** (arts. 44-134): 4→33
+  - **CF: ordem social** (arts. 193-232): 4→33
+  - **Organização administrativa** (DL 200 arts. 4º-5º, Lei 13.303 arts. 1º-5º, Lei 9.784 art. 1º § 2º; 6 questões com base na apostila PNAP/CAPES "Administração Pública Brasileira", eduCAPES, aberta pelo revisor): 4→33
+  - **Improbidade** (Lei 8.429, só texto vigente pós-Lei 14.230/2021: dolo, arts. 9º-13, 17-B, 21, 23; nada do art. 17): 4→33
+  - Licitações 27→31, LAI 27→31, LGPD 27→31, CF administração pública 28→31, Lei 9.784 28→31, CF direitos sociais 29→30.
+  - Fontes novas: blocos acrescentados em equipe/fontes/federal/cf.txt e os arquivos novos l8429.txt, dl200.txt e l13303.txt. Os revisores conferiram no Planalto (versão compilada):
+    - 57 trechos dos arts. 1º-17: só uma diferença de grafia, "habeas-corpus" com hífen no LXXVII, que não afeta nenhuma base;
+    - 10 artigos dos Títulos IV e VIII, todos iguais;
+    - 11 dispositivos da Lei 8.429, mais o DL 200 e a Lei 13.303, todos iguais.
+  - O art. 15 da CF não foi gravado: o Senado traz um inciso III-A cuja emenda não foi identificada. **Não há questão nova sobre suspensão de direitos políticos.**
+- **Provas reais usadas como modelo, todas só de formato** (nenhum gabarito oficial foi conferido hoje): Câmara de Mariana 2025 Corregedor Legislativo ([prova](https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf)), Auditor e Agente Legislativo; Câmara de Itajubá 2024 Oficial Administrativo ([prova](https://arquivos.qconcursos.com/prova/arquivo_prova/109985/instituto-consulplan-2024-camara-de-itajuba-mg-oficial-administrativo-prova.pdf)); Câmara de BH 2024 Coordenador do Processo Legislativo ([prova](https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf)) e Consultor; Câmara de Araraquara 2025 Analista Legislativo; Câmara de Cotia 2024 ASP ([prova](https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf)).
+- **Pesquisa de banca:** 6 arquivos novos: direito-cf-principios-fundamentais, direito-cf-direitos-garantias, direito-cf-organizacao-poderes, direito-cf-ordem-social, direito-organizacao-administrativa e direito-improbidade.
+  - O que a banca mais cobra: separar fundamento, objetivo e princípio das relações internacionais (arts. 1º, 3º e 4º); art. 15 e cargos privativos de brasileiro nato; CPI (1/3), imunidades, PEC, veto, MP e impeachment; autarquia "vinculada, não subordinada"; tipo de improbidade em caso prático e multas trocadas no art. 12.
+  - Bloqueios: os gabaritos de Mariana 2025 (arquivo_gabarito/132709), BH 2024, Cotia e Araraquara não abriram. A próxima pesquisa, se houver, deve conferir as letras de Mariana Q16, 17, 19, 20, 21, 35, 37 e 40.
+- **Vetadas (3):**
+  - inf-redes-04: repetia ".leg = Poder Legislativo", que já está no app.
+  - inf-busca-02: o nome do filtro de vídeos do Google ficou incerto.
+  - dir-soc-02: era quase igual a uma questão do app sobre o art. 11.
+  - Nenhum tópico ficou abaixo de 30 por causa dos vetos.
+- **Ainda abaixo de 30: nenhum tópico.** Mapa em equipe/mapa-menos-30.md. Pela regra de 07/12, a equipe não tem mais pacote a fazer até o João mandar nova regra ou um relatório do mentor apontar tópico com acerto abaixo de 50%.
+- **Recomendação de estudo para hoje:**
+  1. CF princípios fundamentais e Poderes (66 novas): fundamentos (SOCIDIVAPLU) × objetivos × relações internacionais; CPI, imunidades, PEC (3/5, dois turnos), veto (30 dias), MP (60+60), impeachment.
+  2. Improbidade (29): só com dolo; arts. 9º (enriquecimento), 10 (dano ao erário) e 11 (princípios, rol taxativo); multas do art. 12; prescrição de 8 anos.
+  3. Direitos e garantias (29): incisos do art. 5º, cargos de brasileiro nato, condições de elegibilidade e idades do art. 14.
+  4. Organização administrativa e ordem social: autarquia × fundação × EP × SEM; princípios do SUS e da seguridade.
+- **Pedido:** gerar um relatório novo para o mentor (botão "Relatório para o mentor"). Agora que o banco está completo, só ele pode apontar o que reforçar nos últimos 10 dias.
+
 ## 2026-12-09 (tarde) · Raciocínio Lógico completo até 30 (pedido do João: "termina logo rlm")
 - **Todos os 17 tópicos de Raciocínio Lógico agora têm 30 ou mais.** O pacote único cristalina-raciocinio-logico-30-20261209 tem 307 questões e já está publicado (commit 8ac2629, data-v 598c3e3e63). Revisão às cegas e confere_esteira.py com 0 reprovadas nos 17 lotes. Engenheiro: JSON válido, checa_scripts OK, aplicarPacote 2x sem duplicar (+307 / +0), 0 tópicos novos. Foram 11 agentes: 5 elaboradores, 5 revisores e 1 engenheiro, sem analista.
 - Antes → depois: Geometria analítica 2→33, Polinômios 2→33, Lógica qualitativa 3→32, PA e PG 3→33, Conjuntos 3→33, Geometria plana e espacial 3→33, Equações e inequações 3→32, Matrizes, determinantes e sistemas 3→33, Lógica dedutiva 4→30, Conjuntos numéricos 23→31, Trigonometria 26→31, Funções 26→31, Sequências 26→31, Regra de três 26→31, Razões especiais 26→31, Regressão 27→31, Combinatória 27→31.

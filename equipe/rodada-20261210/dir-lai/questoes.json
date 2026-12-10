@@ -1,0 +1,188 @@
+[
+ {
+  "id": "dir-lai-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 12.527/2011 (Lei de Acesso à Informação), as informações que puderem colocar em risco a segurança do Presidente e do Vice-Presidente da República e respectivos cônjuges e filhos(as) serão",
+  "options": [
+   "classificadas como ultrassecretas, com sigilo de 25 anos, contados a partir do término do último mandato exercido.",
+   "classificadas como reservadas e ficarão sob sigilo até o término do mandato em exercício ou do último mandato, em caso de reeleição.",
+   "classificadas como secretas, com sigilo de 15 anos, vedada qualquer extensão em caso de reeleição do titular.",
+   "mantidas em sigilo permanente, pois não se submetem aos graus de classificação previstos na lei."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 24, § 2º, da LAI dispõe que essas informações serão classificadas como reservadas e ficarão sob sigilo até o término do mandato em exercício ou do último mandato, em caso de reeleição. A e C trocam o grau de sigilo e criam prazos que o parágrafo não prevê (25 e 15 anos são os prazos máximos gerais de ultrassecreta e secreta, no § 1º). D erra porque a LAI não prevê sigilo permanente: transcorrido o prazo, a informação se torna de acesso público (§ 4º). Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Sigilo: segurança do Presidente e do Vice-Presidente",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 24",
+    "trecho": "serão classificadas como reservadas e ficarão sob sigilo até o término do mandato em exercício ou do último mandato"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 24",
+    "trecho": "a informação tornar-se-á, automaticamente, de acesso público"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 24",
+    "termo": "permanente"
+   }
+  ]
+ },
+ {
+  "id": "dir-lai-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Carla pediu à Câmara Municipal acesso ao texto de uma resolução que já está publicada, para consulta de qualquer pessoa, no portal oficial da Casa. Carla dispõe de computador e internet. Segundo a Lei nº 12.527/2011, a Câmara",
+  "options": [
+   "deverá entregar cópia impressa autenticada, pois a lei veda que o órgão apenas indique onde está a informação.",
+   "deverá indeferir o pedido, pois informação já publicada não pode ser objeto de pedido de acesso.",
+   "poderá exigir que Carla declare os motivos do pedido, uma vez que a informação já está disponível ao público.",
+   "poderá informar a Carla, por escrito, o lugar e a forma de consultar a informação, o que a desonera do fornecimento direto."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 11, § 6º, da LAI prevê que, se a informação estiver disponível ao público em meio de acesso universal, serão informados ao requerente, por escrito, o lugar e a forma de consultá-la, o que desonera o órgão do fornecimento direto, salvo se o requerente declarar não dispor de meios. A contraria esse parágrafo. B nega o direito de pedir. C contraria o art. 10, § 3º, que veda exigências sobre os motivos do pedido. Modelo: Câmara Municipal de Mariana/MG · Técnico em Segurança do Trabalho · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Informação já disponível ao público",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Técnico em Segurança do Trabalho",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132722/instituto-consulplan-2025-camara-de-mariana-mg-tecnico-em-seguranca-do-trabalho-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "trecho": "serão informados ao requerente, por escrito, o lugar e a forma pela qual se poderá consultar, obter ou reproduzir a referida informação"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 11",
+    "trecho": "desonerará o órgão ou entidade pública da obrigação de seu fornecimento direto"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 10",
+    "trecho": "São vedadas quaisquer exigências relativas aos motivos determinantes da solicitação de informações de interesse público."
+   }
+  ]
+ },
+ {
+  "id": "dir-lai-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 12.527/2011, a classificação de informação em qualquer grau de sigilo deverá ser formalizada em decisão que conterá, no mínimo, os elementos a seguir, EXCETO:",
+  "options": [
+   "o nome e o CPF dos cidadãos que já pediram acesso àquela informação.",
+   "o assunto sobre o qual versa a informação.",
+   "a indicação do prazo de sigilo ou do evento que defina o seu termo final.",
+   "a identificação da autoridade que a classificou."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 28 da LAI exige que a decisão de classificação contenha, no mínimo: assunto sobre o qual versa a informação; fundamento da classificação; indicação do prazo de sigilo, ou do evento que defina seu termo final; e identificação da autoridade que a classificou. B, C e D estão no artigo. A relação de quem pediu a informação não é elemento da decisão. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Decisão de classificação de sigilo (EXCETO)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 28",
+    "trecho": "I - assunto sobre o qual versa a informação;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 28",
+    "trecho": "IV - identificação da autoridade que a classificou."
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 28",
+    "trecho": "III - indicação do prazo de sigilo, contado em anos, meses ou dias, ou do evento que defina o seu termo final"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l12527",
+    "artigo": "Art. 28",
+    "termo": "CPF"
+   }
+  ]
+ },
+ {
+  "id": "dir-lai-04",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_414",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 12.527/2011, o consentimento expresso da pessoa a que se referem informações pessoais relativas à intimidade, vida privada, honra e imagem NÃO será exigido quando essas informações forem necessárias",
+  "options": [
+   "à produção de reportagem jornalística sobre a vida particular da pessoa.",
+   "ao atendimento de pedido de qualquer cidadão que apresente seus motivos.",
+   "ao cumprimento de ordem judicial ou à defesa de direitos humanos.",
+   "à divulgação em campanha publicitária do órgão que detém os dados."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 31, § 3º, da LAI dispensa o consentimento quando as informações forem necessárias, entre outras hipóteses, ao cumprimento de ordem judicial (III) e à defesa de direitos humanos (IV). A, B e D não estão entre as hipóteses do parágrafo; fora delas, o acesso de terceiros depende de previsão legal ou de consentimento expresso (§ 1º, II). Modelo: Prefeitura de Nova Iguaçu/RJ · Analista de Controle Interno de Projetos · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Informações pessoais: dispensa de consentimento",
+  "modelo": {
+   "orgao": "Prefeitura de Nova Iguaçu/RJ",
+   "cargo": "Analista de Controle Interno de Projetos",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/128836/instituto-consulplan-2025-prefeitura-de-nova-iguacu-rj-analista-de-controle-interno-de-projetos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 31",
+    "trecho": "III - ao cumprimento de ordem judicial;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l12527",
+    "artigo": "Art. 31",
+    "trecho": "IV - à defesa de direitos humanos; ou"
+   }
+  ]
+ }
+]

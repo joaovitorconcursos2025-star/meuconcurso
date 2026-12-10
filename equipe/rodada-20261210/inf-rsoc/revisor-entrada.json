@@ -1,0 +1,42 @@
+[
+ {
+  "id": "inf-rsoc-01",
+  "text": "Um servidor da Câmara mantém perfil em uma rede social profissional, usada para divulgar currículo e contatos de trabalho. Segundo o fascículo Redes Sociais da Cartilha de Segurança para Internet do CERT.br, nesse tipo de rede ele deve",
+  "options": [
+   "divulgar detalhes dos processos internos em que trabalha, para mostrar experiência.",
+   "aceitar todos os pedidos de conexão, pois rede profissional não oferece risco.",
+   "manter um tom formal e avaliar se as publicações podem prejudicar a carreira.",
+   "usar a mesma senha de outras redes, por ser um perfil de uso apenas profissional."
+  ]
+ },
+ {
+  "id": "inf-rsoc-02",
+  "text": "Uma servidora viu, no perfil restrito de uma colega, fotos de uma festa de família e pensou em repassá-las a um grupo de mensagens. Considerando os cuidados com a privacidade alheia do fascículo Redes Sociais da Cartilha do CERT.br, analise as condutas a seguir. I. Não repassar conteúdo publicado em perfil de acesso restrito. II. Não divulgar a rotina de outras pessoas. III. Publicar imagens de terceiros sem autorização, desde que o perfil próprio seja privado. Está de acordo com a Cartilha o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ },
+ {
+  "id": "inf-rsoc-03",
+  "text": "Um servidor quer criar um perfil em rede social para o filho de 7 anos, em nome da criança, para publicar suas fotos. Segundo o fascículo Redes Sociais da Cartilha de Segurança para Internet do CERT.br, a orientação adequada é",
+  "options": [
+   "criar o perfil, desde que a senha seja forte e a verificação em duas etapas esteja ativa.",
+   "criar o perfil público, para que os familiares acompanhem as fotos com facilidade.",
+   "criar o perfil e marcar a localização das fotos, para registrar os lugares visitados.",
+   "respeitar o limite de idade fixado pelo site e não criar perfil em nome da criança."
+  ]
+ },
+ {
+  "id": "inf-rsoc-04",
+  "text": "Um servidor passou a receber, em seu perfil, comentários ofensivos e repetidos de um mesmo usuário. Segundo o fascículo Redes Sociais da Cartilha de Segurança para Internet do CERT.br, uma conduta recomendada é",
+  "options": [
+   "responder com ofensas no mesmo tom, para desestimular novos comentários.",
+   "usar os recursos da plataforma para silenciar, bloquear ou denunciar o perfil.",
+   "tornar o perfil público, para que outros usuários vejam os ataques.",
+   "compartilhar os comentários em grupos, pedindo que outros denunciem."
+  ]
+ }
+]

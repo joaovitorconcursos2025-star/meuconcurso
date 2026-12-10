@@ -1,0 +1,32 @@
+[
+ {
+  "id": "inf-seg-01",
+  "text": "Depois de abrir um anexo suspeito, um servidor teve a senha do sistema da Câmara usada por terceiros. A perícia encontrou no computador um programa que registrava cada tecla digitada e enviava esses dados ao atacante. Segundo a Cartilha de Segurança para Internet, esse spyware é o",
+  "options": [
+   "screenlogger.",
+   "keylogger.",
+   "adware.",
+   "rootkit."
+  ]
+ },
+ {
+  "id": "inf-seg-02",
+  "text": "Um técnico quer revisar, no aplicativo Segurança do Windows, as configurações que protegem o computador contra aplicativos, arquivos, sites e downloads potencialmente perigosos. Segundo a documentação da Microsoft, ele deve abrir a área",
+  "options": [
+   "Desempenho e integridade do dispositivo.",
+   "Proteção de conta.",
+   "Segurança do dispositivo.",
+   "Controle de aplicativos e do navegador."
+  ]
+ },
+ {
+  "id": "inf-seg-03",
+  "text": "Sobre os aplicativos de segurança, segundo a Cartilha de Segurança para Internet, analise as afirmativas a seguir. I. O antispyware é um exemplo de ferramenta antimalware. II. Os antivírus passaram também a englobar as funcionalidades das demais ferramentas antimalware. III. O antispyware é o programa projetado para apresentar propagandas ao usuário. Está correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ }
+]

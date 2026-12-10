@@ -1,0 +1,10 @@
+{
+ "aprovadas": [
+  "inf-rsoc-01",
+  "inf-rsoc-02",
+  "inf-rsoc-03",
+  "inf-rsoc-04"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {}
+}

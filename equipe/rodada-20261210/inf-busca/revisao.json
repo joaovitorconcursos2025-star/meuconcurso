@@ -1,0 +1,11 @@
+{
+ "aprovadas": [
+  "inf-busca-01",
+  "inf-busca-03",
+  "inf-busca-04"
+ ],
+ "vetadas": {
+  "inf-busca-02": "Dúvida real de rótulo/plataforma: segundo equipe/banca/informatica-busca.md (G2), o texto da página 142143 veio na versão Android e o analista liberou só tipos de resultado, Ferramentas e filtros de Imagens; o filtro \"Closed captions\" (e a ausência de \"Tipo\") em Vídeos não foi confirmado para computador nem com rótulo pt-BR. Página não pôde ser reaberta hoje (rede bloqueada). Para voltar: abrir a página na versão computador e conferir o nome exato do filtro."
+ },
+ "ajustes_sugeridos": {}
+}

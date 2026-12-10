@@ -1,0 +1,14 @@
+{
+ "aprovadas": [
+  "inf-m365-01",
+  "inf-m365-02",
+  "inf-m365-03",
+  "inf-m365-04",
+  "inf-m365-05",
+  "inf-m365-06"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "inf-m365-04": "Confirmado pela revisão de 02/12 (página PowerPoint pt-BR aberta): Ctrl+Shift+D copia o slide; Ctrl+D duplica objetos (e também duplica o slide quando a miniatura está selecionada). A alternativa C (slide em branco ao final) é falsa de qualquer modo; B verdadeira. Se reescrever a explanation, mencionar que Ctrl+D também duplica slide selecionado nas miniaturas."
+ }
+}

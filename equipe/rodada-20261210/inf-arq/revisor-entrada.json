@@ -1,0 +1,52 @@
+[
+ {
+  "id": "inf-arq-01",
+  "text": "Sobre a correção de aplicativos e programas que não funcionam corretamente no Windows 11, segundo o Suporte Microsoft, analise as afirmativas a seguir. I. Em Configurações > Aplicativos > Aplicativos instalados, nas Opções avançadas do aplicativo, a orientação é usar Reparar e, se a opção não existir ou não resolver, usar Redefinir. II. Nem todos os aplicativos oferecem Opções avançadas. III. A orientação é sempre usar primeiro Redefinir e, só se ele falhar, Reparar. Está correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ]
+ },
+ {
+  "id": "inf-arq-02",
+  "text": "Um programa de folha de pagamento instalado em um computador da Câmara, com Windows, passou a apresentar erros. Segundo o Suporte Microsoft, para tentar corrigi-lo pelo Painel de Controle, o técnico deve acessar Programas > Programas e Recursos, clicar com o botão direito no programa e selecionar",
+  "options": [
+   "Propriedades e, em seguida, a guia Compactar.",
+   "Renomear e, em seguida, a opção Reinstalar.",
+   "Reparar ou, se essa opção não aparecer, Alterar.",
+   "Fixar no Acesso rápido e depois Atualizar."
+  ]
+ },
+ {
+  "id": "inf-arq-03",
+  "text": "No Explorador de Arquivos do Windows 11 de uma servidora, sumiu o painel lateral em que ficam o Acesso rápido, o OneDrive e as unidades do computador. Segundo o Suporte Microsoft, para voltar a exibi-lo, ela deve selecionar",
+  "options": [
+   "Exibir > Mostrar > Itens ocultos.",
+   "Classificar > Data de modificação.",
+   "Exibir > Mostrar > Caixas de seleção de item.",
+   "Exibir > Mostrar > Painel de navegação."
+  ]
+ },
+ {
+  "id": "inf-arq-04",
+  "text": "Uma servidora está na pasta \"Contratos 2026\", no Explorador de Arquivos do Windows 11, e quer ir direto, pelo teclado, para a caixa de pesquisa da janela, a fim de procurar um arquivo pelo nome. Segundo o Suporte Microsoft, o atalho que seleciona a caixa de pesquisa é",
+  "options": [
+   "Ctrl + N.",
+   "Ctrl + F.",
+   "Alt + D.",
+   "Alt + Enter."
+  ]
+ },
+ {
+  "id": "inf-arq-05",
+  "text": "No Windows 11 de um servidor, os links de e-mail (mailto) clicados nas páginas abrem em um aplicativo que ele não usa, e ele quer que passem a abrir no Outlook, já instalado. Segundo o Suporte Microsoft, ele deve",
+  "options": [
+   "abrir Configurações > Aplicativos > Aplicativos padrão e definir o aplicativo padrão para esse tipo de link.",
+   "renomear a extensão dos arquivos do Outlook para .mailto no Explorador de Arquivos.",
+   "desinstalar o navegador, pois os links de e-mail sempre abrem no navegador padrão.",
+   "compactar o Outlook em uma pasta .zip e fixá-la no Acesso rápido do Explorador."
+  ]
+ }
+]

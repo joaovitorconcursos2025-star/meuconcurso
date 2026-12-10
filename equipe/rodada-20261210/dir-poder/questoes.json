@@ -1,0 +1,1484 @@
+[
+ {
+  "id": "dir-poder-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Um grupo de cidadãos apresenta denúncia contra o Presidente da República pela prática de crime de responsabilidade. De acordo com a Constituição Federal, o rito exige que:",
+  "options": [
+   "o Senado Federal autorize a instauração do processo, por maioria absoluta, e o Supremo Tribunal Federal o julgue.",
+   "a Câmara dos Deputados autorize a instauração do processo, por maioria absoluta, e o Senado Federal o julgue.",
+   "a Câmara dos Deputados autorize a instauração do processo, por dois terços, e o Supremo Tribunal Federal o julgue.",
+   "a Câmara dos Deputados autorize a instauração do processo, por dois terços de seus membros, e o Senado Federal o julgue."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Compete privativamente à Câmara 'autorizar, por dois terços de seus membros, a instauração de processo contra o Presidente' (art. 51, I); admitida a acusação, o Presidente é julgado 'perante o Senado Federal, nos crimes de responsabilidade' (art. 86). A erra: quem autoriza é a Câmara (art. 51, I), por dois terços, e o julgamento do crime de responsabilidade cabe ao Senado, não ao STF (art. 86). B erra: o quórum de autorização é de dois terços dos membros da Câmara, não de maioria absoluta. C erra: o STF julga o Presidente nas infrações penais comuns; nos crimes de responsabilidade o julgamento é do Senado. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: impeachment do Presidente (arts. 51, I, e 86)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 51",
+    "trecho": "autorizar, por dois terços de seus membros, a instauração de processo contra o Presidente e o Vice-Presidente da República"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 86",
+    "trecho": "ou perante o Senado Federal, nos crimes de responsabilidade"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 51",
+    "termo": "maioria absoluta"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "No julgamento do Presidente da República por crime de responsabilidade, a Constituição Federal estabelece que a condenação:",
+  "options": [
+   "depende da maioria absoluta dos votos do Senado e limita-se à perda do cargo, com inabilitação, por oito anos, para função pública.",
+   "depende de dois terços dos votos do Senado e limita-se à perda do cargo, com inabilitação, por cinco anos, para função pública.",
+   "depende de dois terços dos votos do Senado e limita-se à perda do cargo, com inabilitação, por oito anos, para função pública.",
+   "depende de dois terços dos votos da Câmara e limita-se à perda do cargo, sem inabilitação para o exercício de função pública."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 52, parágrafo único: preside o julgamento o Presidente do STF, 'limitando-se a condenação, que somente será proferida por dois terços dos votos do Senado Federal, à perda do cargo, com inabilitação, por oito anos, para o exercício de função pública', sem prejuízo das demais sanções judiciais. A erra: o parágrafo único do art. 52 exige dois terços dos votos do Senado. B erra: a inabilitação é de oito anos, não de cinco. D erra: quem condena é o Senado, e a perda do cargo vem acompanhada de inabilitação por oito anos. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: julgamento do Presidente pelo Senado (art. 52, parágrafo único)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 52",
+    "trecho": "que somente será proferida por dois terços dos votos do Senado Federal, à perda do cargo, com inabilitação, por oito anos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 52",
+    "termo": "maioria absoluta"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 52",
+    "termo": "cinco anos"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Considere as afirmativas sobre o afastamento do Presidente da República processado, nos termos da Constituição Federal.\nI. Nas infrações penais comuns, ele ficará suspenso de suas funções se recebida a denúncia ou queixa-crime pelo Supremo Tribunal Federal.\nII. Nos crimes de responsabilidade, a suspensão ocorre logo após a autorização da Câmara dos Deputados, antes de qualquer ato do Senado.\nIII. Se, decorrido o prazo de cento e oitenta dias, o julgamento não estiver concluído, cessará o afastamento, sem prejuízo do prosseguimento do processo.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta (art. 86, § 1º, I). II está errada: nos crimes de responsabilidade a suspensão se dá 'após a instauração do processo pelo Senado Federal' (art. 86, § 1º, II), não com a simples autorização da Câmara. III está correta (art. 86, § 2º). Por isso A (só I) está incompleta e C e D incluem a afirmativa II, que é falsa. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: suspensão das funções do Presidente (art. 86, §§ 1º e 2º)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 86",
+    "trecho": "nas infrações penais comuns, se recebida a denúncia ou queixa-crime pelo Supremo Tribunal Federal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 86",
+    "trecho": "nos crimes de responsabilidade, após a instauração do processo pelo Senado Federal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 86",
+    "trecho": "Se, decorrido o prazo de cento e oitenta dias, o julgamento não estiver concluído, cessará o afastamento do Presidente"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-04",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Sobre as prerrogativas do Presidente da República previstas na Constituição Federal, assinale a afirmativa correta.",
+  "options": [
+   "Nas infrações comuns, ele pode ser preso antes de sobrevir sentença condenatória, se houver flagrante.",
+   "Nas infrações penais comuns, ele é julgado pelo Superior Tribunal de Justiça, após autorização da Câmara.",
+   "A acusação contra ele é admitida pelo voto da maioria absoluta dos membros da Câmara dos Deputados.",
+   "Na vigência do mandato, ele não pode ser responsabilizado por atos estranhos ao exercício de suas funções."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 86, § 4º: 'O Presidente da República, na vigência de seu mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções.' A erra: pelo art. 86, § 3º, enquanto não sobrevier sentença condenatória, nas infrações comuns, o Presidente não estará sujeito a prisão. B erra: nas infrações penais comuns o julgamento é perante o Supremo Tribunal Federal (art. 86, caput). C erra: a acusação é admitida por dois terços da Câmara dos Deputados (art. 86, caput). Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: prerrogativas do Presidente (art. 86, §§ 3º e 4º)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 86",
+    "trecho": "na vigência de seu mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 86",
+    "trecho": "Enquanto não sobrevier sentença condenatória, nas infrações comuns, o Presidente da República não estará sujeito a prisão"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 86",
+    "termo": "Superior Tribunal de Justiça"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 86",
+    "termo": "maioria absoluta"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-05",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "O art. 85 da Constituição Federal define como crimes de responsabilidade os atos do Presidente da República que atentem contra a Constituição e, especialmente, contra os bens ali listados. NÃO consta dessa lista:",
+  "options": [
+   "a autonomia do Banco Central do Brasil.",
+   "a existência da União.",
+   "a lei orçamentária.",
+   "o cumprimento das leis e das decisões judiciais."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 85 lista: existência da União; livre exercício dos Poderes, do Ministério Público e dos Poderes das unidades da Federação; direitos políticos, individuais e sociais; segurança interna; probidade na administração; lei orçamentária; cumprimento das leis e das decisões judiciais. A autonomia do Banco Central não está entre esses incisos. B erra: consta do art. 85, I. C erra: consta do art. 85, VI. D erra: consta do art. 85, VII. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: crimes de responsabilidade (art. 85)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 85",
+    "trecho": "I - a existência da União;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 85",
+    "trecho": "VI - a lei orçamentária;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 85",
+    "trecho": "VII - o cumprimento das leis e das decisões judiciais."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 85",
+    "termo": "Banco Central"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-06",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Em caso de impedimento do Presidente e do Vice-Presidente da República, ou de vacância dos respectivos cargos, serão sucessivamente chamados ao exercício da Presidência, nesta ordem, os Presidentes:",
+  "options": [
+   "do Senado Federal, da Câmara dos Deputados e do Supremo Tribunal Federal.",
+   "do Supremo Tribunal Federal, da Câmara dos Deputados e do Senado Federal.",
+   "da Câmara dos Deputados, do Senado Federal e do Supremo Tribunal Federal.",
+   "da Câmara dos Deputados, do Supremo Tribunal Federal e do Senado Federal."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 80: são chamados 'o Presidente da Câmara dos Deputados, o do Senado Federal e o do Supremo Tribunal Federal', nessa ordem. A erra: inverte a ordem: o Presidente da Câmara vem antes do Presidente do Senado. B erra: o Presidente do STF é o último da linha, não o primeiro. D erra: o Presidente do Senado é o segundo, antes do Presidente do STF. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: linha sucessória da Presidência (art. 80)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 80",
+    "trecho": "serão sucessivamente chamados ao exercício da Presidência o Presidente da Câmara dos Deputados, o do Senado Federal e o do Supremo Tribunal Federal"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-07",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Suponha que os cargos de Presidente e de Vice-Presidente da República fiquem vagos, sendo a última vaga aberta no terceiro ano do mandato presidencial. Nos termos da Constituição Federal:",
+  "options": [
+   "far-se-á eleição direta para ambos os cargos noventa dias depois de aberta a última vaga, pelo voto popular.",
+   "far-se-á eleição para ambos os cargos noventa dias depois da última vaga, pelo Congresso Nacional, na forma da lei.",
+   "far-se-á eleição para ambos os cargos trinta dias depois da última vaga, pelo Congresso Nacional, na forma da lei.",
+   "o Presidente da Câmara dos Deputados exercerá a Presidência até o fim do mandato, sem nova eleição."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O terceiro ano está nos últimos dois anos do período presidencial; pelo art. 81, § 1º, 'a eleição para ambos os cargos será feita trinta dias depois da última vaga, pelo Congresso Nacional, na forma da lei'. A erra: a eleição direta em noventa dias é a regra para a vacância nos dois primeiros anos (art. 81, caput); no terceiro ano aplica-se o § 1º. B erra: na vacância dos últimos dois anos o prazo é de trinta dias, não de noventa. D erra: o Presidente da Câmara só exerce o cargo temporariamente (art. 80); a CF manda fazer eleição indireta. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: dupla vacância (art. 81)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 81",
+    "trecho": "Ocorrendo a vacância nos últimos dois anos do período presidencial, a eleição para ambos os cargos será feita trinta dias depois da última vaga, pelo Congresso Nacional"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 81",
+    "trecho": "far-se-á eleição noventa dias depois de aberta a última vaga"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-08",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "O Presidente da República pode delegar as atribuições mencionadas nos incisos VI, XII e XXV, primeira parte, do art. 84 da Constituição Federal, observados os limites traçados nas delegações, a:",
+  "options": [
+   "Ministros de Estado, ao Vice-Presidente da República ou ao Presidente da Câmara dos Deputados.",
+   "Ministros de Estado, ao Presidente do Supremo Tribunal Federal ou ao Advogado-Geral da União.",
+   "Governadores de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União.",
+   "Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 84, parágrafo único: as atribuições dos incisos VI, XII e XXV, primeira parte, podem ser delegadas 'aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União'. A erra: o Vice-Presidente e o Presidente da Câmara não constam do parágrafo único do art. 84. B erra: o Presidente do STF não está entre os delegatários; o correto é o Procurador-Geral da República. C erra: Governadores não recebem delegação do art. 84; os delegatários são os Ministros de Estado, o PGR e o AGU. Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: delegação de atribuições do Presidente (art. 84)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 84",
+    "trecho": "aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 84",
+    "termo": "Governador"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 84",
+    "termo": "Vice-Presidente"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-09",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre a composição do Poder Legislativo da União.\nI. Cada legislatura terá a duração de quatro anos.\nII. Cada Estado e o Distrito Federal elegerão até três Senadores, com mandato de oito anos.\nIII. O número total de Deputados será estabelecido por lei complementar, de modo que nenhuma unidade da Federação tenha menos de oito ou mais de setenta Deputados.\nIV. Cada Território elegerá dois Deputados.\nEstão corretas as afirmativas",
+  "options": [
+   "I e III, apenas.",
+   "I, II e III, apenas.",
+   "II e IV, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta (art. 44, parágrafo único). II está errada: cada Estado e o DF elegem três Senadores, e não 'até três' (art. 46, § 1º). III está correta (art. 45, § 1º). IV está errada: cada Território elege quatro Deputados (art. 45, § 2º). Assim, B inclui II, C inclui II e IV e D inclui IV, todas falsas. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: composição da Câmara e do Senado (arts. 44 a 46)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 44",
+    "trecho": "Cada legislatura terá a duração de quatro anos."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 46",
+    "trecho": "Cada Estado e o Distrito Federal elegerão três Senadores, com mandato de oito anos."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 45",
+    "trecho": "nenhuma daquelas unidades da Federação tenha menos de oito ou mais de setenta Deputados"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 45",
+    "trecho": "Cada Território elegerá quatro Deputados."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 46",
+    "termo": "até três"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 45",
+    "termo": "dois Deputados"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-10",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Segundo a Constituição Federal, a representação de cada Estado e do Distrito Federal no Senado Federal será renovada:",
+  "options": [
+   "de quatro em quatro anos, alternadamente, por um e dois terços.",
+   "de oito em oito anos, de forma integral, com todos os Senadores eleitos juntos.",
+   "de quatro em quatro anos, sempre pela metade das cadeiras de cada unidade.",
+   "de dois em dois anos, alternadamente, por um terço das cadeiras."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 46, § 2º: 'A representação de cada Estado e do Distrito Federal será renovada de quatro em quatro anos, alternadamente, por um e dois terços.' B erra: o mandato é de oito anos, mas a renovação ocorre a cada quatro anos, alternando um e dois terços. C erra: a renovação é alternada por um e dois terços, não pela metade. D erra: a periodicidade é de quatro em quatro anos. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: renovação do Senado (art. 46)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 46",
+    "trecho": "será renovada de quatro em quatro anos, alternadamente, por um e dois terços"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 46",
+    "termo": "metade"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 46",
+    "termo": "dois em dois"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-11",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Salvo disposição constitucional em contrário, as deliberações de cada Casa do Congresso Nacional e de suas Comissões serão tomadas:",
+  "options": [
+   "por maioria absoluta dos votos, presentes dois terços de seus membros.",
+   "por maioria dos votos, presente um terço de seus membros.",
+   "por três quintos dos votos, presente a maioria absoluta de seus membros.",
+   "por maioria dos votos, presente a maioria absoluta de seus membros."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 47: 'as deliberações de cada Casa e de suas Comissões serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros'. A erra: o art. 47 exige maioria dos votos com a presença da maioria absoluta, sem falar em dois terços. B erra: o quórum de presença é a maioria absoluta dos membros, não um terço. C erra: três quintos é o quórum da emenda constitucional (art. 60, § 2º), não a regra geral. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: quórum geral de deliberação (art. 47)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 47",
+    "trecho": "serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 47",
+    "termo": "dois terços"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 47",
+    "termo": "um terço"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 47",
+    "termo": "três quintos"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-12",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Acerca das imunidades dos Deputados e Senadores, analise as afirmativas.\nI. São invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos.\nII. Desde a posse, serão submetidos a julgamento perante o Supremo Tribunal Federal.\nIII. Desde a expedição do diploma, não poderão ser presos, salvo em flagrante de crime inafiançável, caso em que os autos serão remetidos em vinte e quatro horas à Casa respectiva.\nIV. Na hipótese de prisão em flagrante, a Casa resolverá sobre a prisão pelo voto de dois terços de seus membros.\nEstá correto apenas o que se afirma em",
+  "options": [
+   "I e II.",
+   "I e III.",
+   "II e IV.",
+   "I, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta (art. 53, caput). II está errada: o foro no STF vale 'desde a expedição do diploma', e não desde a posse (art. 53, § 1º). III está correta (art. 53, § 2º). IV está errada: a Casa decide 'pelo voto da maioria de seus membros', não por dois terços (art. 53, § 2º). Logo, A, C e D incluem afirmativas falsas. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: imunidades parlamentares (art. 53)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 53",
+    "trecho": "são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 53",
+    "trecho": "desde a expedição do diploma, serão submetidos a julgamento perante o Supremo Tribunal Federal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 53",
+    "trecho": "os autos serão remetidos dentro de vinte e quatro horas à Casa respectiva, para que, pelo voto da maioria de seus membros, resolva sobre a prisão"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 53",
+    "termo": "posse"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 53",
+    "termo": "dois terços"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-13",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Nos termos da Constituição Federal, o Congresso Nacional reunir-se-á, anualmente, na Capital Federal, nos períodos de:",
+  "options": [
+   "2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro.",
+   "1º de fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro.",
+   "15 de fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro.",
+   "2 de fevereiro a 30 de junho e de 1º de agosto a 22 de dezembro."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 57, caput (redação da EC 50/2006): o Congresso reúne-se 'de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro'. B erra: as datas do art. 57 são 2/2 a 17/7 e 1º/8 a 22/12. C erra: antiga redação, alterada pela EC 50/2006; hoje são 2/2 a 17/7 e 1º/8 a 22/12. D erra: o primeiro período termina em 17 de julho, não em 30 de junho. Modelo: Câmara de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: sessão legislativa (art. 57)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 57",
+    "trecho": "de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 57",
+    "termo": "30 de junho"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 57",
+    "termo": "15 de dezembro"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-14",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, serão criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de:",
+  "options": [
+   "um quinto de seus membros, para a apuração de fato determinado e por prazo certo.",
+   "maioria absoluta de seus membros, para a apuração de fato determinado e por prazo certo.",
+   "um terço de seus membros, para a apuração de fato determinado e por prazo certo.",
+   "dois terços de seus membros, para a apuração de fato determinado e por prazo indeterminado."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 58, § 3º: as CPIs são criadas 'mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo'. A erra: o requerimento exige um terço dos membros, não um quinto. B erra: a CF não exige maioria absoluta: basta o requerimento de um terço. D erra: o quórum é de um terço e a CPI funciona por prazo certo. Modelo: Câmara de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: criação de CPI (art. 58, § 3º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 58",
+    "trecho": "mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 58",
+    "termo": "um quinto"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 58",
+    "termo": "maioria absoluta"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 58",
+    "termo": "dois terços"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-15",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Ao final dos trabalhos, uma comissão parlamentar de inquérito do Senado Federal reúne indícios de crimes praticados por particulares. Conforme a Constituição Federal, suas conclusões serão, se for o caso:",
+  "options": [
+   "julgadas pelo Plenário da Casa, que aplicará diretamente as sanções penais cabíveis aos infratores.",
+   "remetidas ao Tribunal de Contas da União, a quem cabe julgar e punir criminalmente os responsáveis.",
+   "encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores.",
+   "enviadas à Polícia Federal, a quem a Constituição atribui promover a ação penal contra os infratores."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 58, § 3º: as conclusões da CPI são, se for o caso, 'encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores'. A erra: a CPI investiga, mas não julga nem aplica pena; as conclusões vão ao Ministério Público. B erra: o TCU não tem competência criminal; a remessa prevista é ao Ministério Público. D erra: quem promove a responsabilidade civil ou criminal, segundo o § 3º, é o Ministério Público. Modelo: Câmara de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: conclusões da CPI (art. 58, § 3º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 58",
+    "trecho": "encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 58",
+    "termo": "Tribunal de Contas"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 58",
+    "termo": "Polícia Federal"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-16",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "O processo legislativo, conforme o art. 59 da Constituição Federal, compreende a elaboração das espécies normativas abaixo, EXCETO:",
+  "options": [
+   "leis delegadas.",
+   "resoluções.",
+   "medidas provisórias.",
+   "decretos regulamentares."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 59 lista emendas à Constituição, leis complementares, leis ordinárias, leis delegadas, medidas provisórias, decretos legislativos e resoluções. Decreto regulamentar é ato do Executivo para a fiel execução das leis (art. 84, IV), fora do processo legislativo. A erra: consta do art. 59, IV. B erra: consta do art. 59, VII. C erra: consta do art. 59, V. Modelo: Câmara de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: espécies do processo legislativo (art. 59)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 59",
+    "trecho": "IV - leis delegadas;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 59",
+    "trecho": "V - medidas provisórias;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 59",
+    "trecho": "VII - resoluções."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 84",
+    "trecho": "expedir decretos e regulamentos para sua fiel execução"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 59",
+    "termo": "decretos regulamentares"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-17",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Entre os legitimados a apresentar proposta de emenda à Constituição Federal, figura(m):",
+  "options": [
+   "mais da metade das Assembleias Legislativas, manifestando-se cada uma pela maioria relativa de seus membros.",
+   "um quinto, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal, isoladamente.",
+   "mais da metade das Câmaras Municipais, manifestando-se cada uma pela maioria absoluta de seus membros.",
+   "o Supremo Tribunal Federal, em matéria relativa à organização e ao funcionamento do Poder Judiciário."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 60: a Constituição pode ser emendada mediante proposta de um terço, no mínimo, dos membros da Câmara ou do Senado; do Presidente da República; ou 'de mais da metade das Assembléias Legislativas das unidades da Federação, manifestando-se, cada uma delas, pela maioria relativa de seus membros'. B erra: a proposta parlamentar exige um terço, no mínimo, dos membros de uma das Casas (art. 60, I). C erra: Câmaras Municipais não estão entre os legitimados do art. 60. D erra: o STF não tem iniciativa de emenda constitucional. Modelo: Câmara de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: iniciativa de emenda constitucional (art. 60)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 60",
+    "trecho": "de mais da metade das Assembléias Legislativas das unidades da Federação, manifestando-se, cada uma delas, pela maioria relativa de seus membros"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 60",
+    "trecho": "de um terço, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 60",
+    "termo": "um quinto"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 60",
+    "termo": "Câmaras Municipais"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 60",
+    "termo": "Supremo"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-18",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Sobre a tramitação de proposta de emenda à Constituição Federal, analise as afirmativas.\nI. A proposta será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros.\nII. A Constituição não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio.\nIII. A matéria de proposta de emenda rejeitada poderá ser objeto de nova proposta na mesma sessão legislativa, mediante requerimento da maioria absoluta dos membros de qualquer das Casas.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta (art. 60, § 2º). II está correta (art. 60, § 1º). III está errada: para emenda constitucional não há essa exceção; a matéria de proposta rejeitada ou havida por prejudicada 'não pode ser objeto de nova proposta na mesma sessão legislativa' (art. 60, § 5º). A exceção da maioria absoluta existe só para projeto de lei (art. 67). Por isso A está incompleta e C e D incluem III. Modelo: Câmara de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: tramitação da emenda constitucional (art. 60, §§ 1º, 2º e 5º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 60",
+    "trecho": "em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 60",
+    "trecho": "A Constituição não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 60",
+    "trecho": "não pode ser objeto de nova proposta na mesma sessão legislativa"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 60",
+    "termo": "maioria absoluta"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-19",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Segundo a Constituição Federal, não será objeto de deliberação a proposta de emenda tendente a abolir:",
+  "options": [
+   "a forma republicana de governo.",
+   "a separação dos Poderes.",
+   "o sistema presidencialista de governo.",
+   "o voto obrigatório para maiores de dezoito anos."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 60, § 4º: são cláusulas pétreas a forma federativa de Estado; o voto direto, secreto, universal e periódico; a separação dos Poderes; e os direitos e garantias individuais. A erra: a forma republicana não está no § 4º do art. 60; a cláusula pétrea é a forma federativa de Estado. C erra: o sistema de governo não consta do rol do art. 60, § 4º. D erra: o que é protegido é o voto direto, secreto, universal e periódico; a obrigatoriedade não está no rol. Modelo: Câmara de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: cláusulas pétreas (art. 60, § 4º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 60",
+    "trecho": "III - a separação dos Poderes;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 60",
+    "trecho": "II - o voto direto, secreto, universal e periódico;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 60",
+    "termo": "republicana"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 60",
+    "termo": "presidencialista"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 60",
+    "termo": "obrigatório"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-20",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "A iniciativa popular de lei federal pode ser exercida pela apresentação à Câmara dos Deputados de projeto de lei subscrito por, no mínimo:",
+  "options": [
+   "um por cento do eleitorado nacional, distribuído por cinco Estados ao menos, com não menos de três décimos por cento dos eleitores de cada um.",
+   "cinco por cento do eleitorado nacional, distribuído por nove Estados ao menos, com não menos de um décimo por cento dos eleitores de cada um.",
+   "um por cento do eleitorado nacional, distribuído por três Estados ao menos, com não menos de meio por cento dos eleitores de cada um.",
+   "dois por cento do eleitorado nacional, distribuído por cinco Estados ao menos, com não menos de três décimos por cento dos eleitores de cada um."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 61, § 2º: projeto 'subscrito por, no mínimo, um por cento do eleitorado nacional, distribuído pelo menos por cinco Estados, com não menos de três décimos por cento dos eleitores de cada um deles'. B erra: os números corretos são 1% do eleitorado, cinco Estados e 0,3% em cada um. C erra: exige-se distribuição por pelo menos cinco Estados, com três décimos por cento em cada. D erra: o mínimo é de um por cento do eleitorado nacional, não dois. Modelo: Câmara de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: iniciativa popular (art. 61, § 2º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 61",
+    "trecho": "subscrito por, no mínimo, um por cento do eleitorado nacional, distribuído pelo menos por cinco Estados, com não menos de três décimos por cento"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 61",
+    "termo": "nove Estados"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 61",
+    "termo": "três Estados"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 61",
+    "termo": "dois por cento"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 61",
+    "termo": "cinco por cento"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-21",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Considere as afirmativas sobre medidas provisórias.\nI. Em caso de relevância e urgência, o Presidente da República poderá adotá-las, com força de lei, devendo submetê-las de imediato ao Congresso Nacional.\nII. É vedada a sua edição sobre direito penal, processual penal e processual civil.\nIII. É permitida a sua edição sobre partidos políticos e direito eleitoral, desde que demonstrada a urgência.\nIV. Se não forem convertidas em lei no prazo de sessenta dias, prorrogável uma vez por igual período, perderão eficácia desde a edição.\nEstá correto apenas o que se afirma em",
+  "options": [
+   "I e II.",
+   "I, II e IV.",
+   "II, III e IV.",
+   "I, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta (art. 62, caput). II está correta (art. 62, § 1º, I, 'b'). III está errada: partidos políticos e direito eleitoral estão entre as matérias vedadas (art. 62, § 1º, I, 'a'), e a urgência não afasta a vedação. IV está correta (art. 62, § 3º, ressalvados os §§ 11 e 12). Assim, A está incompleta e C e D incluem III. Modelo: Câmara de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: medidas provisórias (art. 62)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 62",
+    "trecho": "Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 62",
+    "trecho": "b) direito penal, processual penal e processual civil;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 62",
+    "trecho": "a) nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 62",
+    "trecho": "perderão eficácia, desde a edição, se não forem convertidas em lei no prazo de sessenta dias, prorrogável"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-22",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "A discussão e a votação dos projetos de lei de iniciativa do Presidente da República, do Supremo Tribunal Federal e dos Tribunais Superiores terão início:",
+  "options": [
+   "no Senado Federal.",
+   "na Câmara dos Deputados.",
+   "em sessão conjunta do Congresso Nacional.",
+   "na Casa escolhida pelo autor da iniciativa."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 64: esses projetos 'terão início na Câmara dos Deputados'. A erra: o art. 64 fixa a Câmara dos Deputados como Casa iniciadora desses projetos. C erra: não há sessão conjunta para o início desses projetos; começam na Câmara. D erra: a CF não deixa a escolha ao autor: o início é na Câmara dos Deputados. Modelo: Câmara de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: Casa iniciadora (art. 64)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 64",
+    "trecho": "do Supremo Tribunal Federal e dos Tribunais Superiores terão início na Câmara dos Deputados"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 64",
+    "termo": "Senado"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 64",
+    "termo": "sessão conjunta"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-23",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Recebido o projeto de lei aprovado, o Presidente da República considera um de seus dispositivos contrário ao interesse público. Nos termos da Constituição Federal, ele:",
+  "options": [
+   "poderá vetar isoladamente palavras ou expressões do dispositivo, no prazo de quinze dias úteis do recebimento.",
+   "poderá vetá-lo em parte, em quinze dias úteis, comunicando os motivos ao Presidente da Câmara dos Deputados.",
+   "poderá vetá-lo em parte, em quinze dias úteis, alcançando o veto texto integral de artigo, parágrafo, inciso ou alínea.",
+   "deverá devolvê-lo à Casa iniciadora, que decidirá sobre a supressão do dispositivo em votação única."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 66, § 1º: o Presidente que considerar o projeto, no todo ou em parte, inconstitucional ou contrário ao interesse público 'vetá-lo-á total ou parcialmente, no prazo de quinze dias úteis' e comunicará os motivos ao Presidente do Senado em 48 horas; § 2º: o veto parcial abrange texto integral de artigo, parágrafo, inciso ou alínea. A erra: o veto parcial 'somente abrangerá texto integral de artigo, de parágrafo, de inciso ou de alínea' (§ 2º); não se vetam palavras soltas. B erra: os motivos do veto são comunicados, em quarenta e oito horas, ao Presidente do Senado Federal (§ 1º). D erra: a CF não prevê devolução: o Presidente sanciona ou veta, total ou parcialmente. Modelo: Câmara de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: veto parcial (art. 66, §§ 1º e 2º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 66",
+    "trecho": "vetá-lo-á total ou parcialmente, no prazo de quinze dias úteis"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 66",
+    "trecho": "O veto parcial somente abrangerá texto integral de artigo, de parágrafo, de inciso ou de alínea."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 66",
+    "termo": "Presidente da Câmara"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-24",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Quanto à sanção e ao veto de projetos de lei, a Constituição Federal estabelece que:",
+  "options": [
+   "decorrido o prazo de quinze dias, o silêncio do Presidente da República importará veto total.",
+   "o veto será apreciado separadamente por cada Casa, dentro de sessenta dias de seu recebimento.",
+   "o veto só poderá ser rejeitado pelo voto de dois terços dos Deputados e Senadores, em sessão conjunta.",
+   "decorrido o prazo de quinze dias, o silêncio do Presidente da República importará sanção."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 66, § 3º: 'Decorrido o prazo de quinze dias, o silêncio do Presidente da República importará sanção.' § 4º: o veto é apreciado em sessão conjunta, em trinta dias, e só pode ser rejeitado pela maioria absoluta dos Deputados e Senadores. A erra: o silêncio importa sanção, não veto (§ 3º). B erra: o veto é apreciado em sessão conjunta, dentro de trinta dias (§ 4º). C erra: a rejeição exige maioria absoluta dos Deputados e Senadores (§ 4º). Modelo: Câmara de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: sanção tácita e apreciação do veto (art. 66, §§ 3º e 4º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 66",
+    "trecho": "Decorrido o prazo de quinze dias, o silêncio do Presidente da República importará sanção."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 66",
+    "trecho": "só podendo ser rejeitado pelo voto da maioria absoluta dos Deputados e Senadores"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 66",
+    "termo": "dois terços"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 66",
+    "termo": "sessenta dias"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-25",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Sobre o Tribunal de Contas da União, segundo a Constituição Federal, é correto afirmar que ele:",
+  "options": [
+   "é integrado por nove Ministros, tem sede no Distrito Federal e auxilia o Congresso Nacional no controle externo.",
+   "é integrado por onze Ministros, tem sede no Distrito Federal e auxilia o Congresso Nacional no controle externo.",
+   "é integrado por nove Ministros, tem sede no Distrito Federal e exerce o controle interno do Poder Executivo.",
+   "é integrado por sete Ministros, tem sede no Distrito Federal e julga as contas anuais do Presidente."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 73: o TCU, 'integrado por nove Ministros, tem sede no Distrito Federal'; art. 71: o controle externo, a cargo do Congresso Nacional, é exercido com o auxílio do TCU; art. 49, IX: o Congresso julga anualmente as contas do Presidente. Modelo usado só como formato (Mariana, questão sobre TCU). B erra: o TCU tem nove Ministros (art. 73); onze é a composição do STF. C erra: o TCU auxilia o Congresso no controle externo (art. 71); controle interno é outro sistema. D erra: são nove Ministros, e quem julga as contas do Presidente é o Congresso Nacional (art. 49, IX). Modelo: Câmara de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: Tribunal de Contas da União (arts. 49, IX, 71 e 73)",
+  "modelo": {
+   "orgao": "Câmara de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 73",
+    "trecho": "O Tribunal de Contas da União, integrado por nove Ministros, tem sede no Distrito Federal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 71",
+    "trecho": "O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da União"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 49",
+    "trecho": "julgar anualmente as contas prestadas pelo Presidente da República"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 73",
+    "termo": "onze"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 73",
+    "termo": "sete Ministros"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 71",
+    "termo": "controle interno"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-26",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Nos termos do art. 92 da Constituição Federal, são órgãos do Poder Judiciário, EXCETO:",
+  "options": [
+   "o Conselho Nacional de Justiça.",
+   "o Tribunal Superior do Trabalho.",
+   "o Tribunal de Contas da União.",
+   "os Tribunais e Juízes Militares."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 92 lista STF, CNJ, STJ, TST, TRFs e Juízes Federais, Tribunais e Juízes do Trabalho, Eleitorais, Militares e dos Estados e do DF e Territórios. O TCU não integra o Judiciário: auxilia o Congresso no controle externo (art. 71). A erra: consta do art. 92, I-A. B erra: consta do art. 92, II-A. D erra: consta do art. 92, VI. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: órgãos do Poder Judiciário (art. 92)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 92",
+    "trecho": "I-A o Conselho Nacional de Justiça;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 92",
+    "trecho": "II-A - o Tribunal Superior do Trabalho;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 92",
+    "trecho": "VI - os Tribunais e Juízes Militares;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 92",
+    "termo": "Tribunal de Contas"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-27",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Entre as garantias dos juízes previstas no art. 95 da Constituição Federal, está a:",
+  "options": [
+   "vitaliciedade, adquirida no primeiro grau após três anos de exercício no cargo.",
+   "inamovibilidade, salvo por motivo de interesse público, na forma da Constituição.",
+   "irredutibilidade de subsídio, sem qualquer ressalva prevista na própria Constituição.",
+   "estabilidade, adquirida após estágio probatório de três anos de efetivo exercício."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 95: os juízes gozam de vitaliciedade (no primeiro grau, após dois anos de exercício), 'inamovibilidade, salvo por motivo de interesse público, na forma do art. 93, VIII' e irredutibilidade de subsídio, com as ressalvas do inciso III. A erra: no primeiro grau a vitaliciedade é adquirida após dois anos de exercício (art. 95, I). C erra: a irredutibilidade tem ressalvas expressas (arts. 37, X e XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I). D erra: a garantia dos juízes é a vitaliciedade, não a estabilidade dos servidores. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: garantias da magistratura (art. 95)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 95",
+    "trecho": "inamovibilidade, salvo por motivo de interesse público"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 95",
+    "trecho": "só será adquirida após dois anos de exercício"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 95",
+    "termo": "três anos"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 95",
+    "termo": "estabilidade"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-28",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "Quanto à composição do Supremo Tribunal Federal, a Constituição Federal estabelece que:",
+  "options": [
+   "tem onze Ministros, com mais de trinta e cinco e menos de setenta anos, nomeados após aprovação pela maioria simples do Senado.",
+   "tem trinta e três Ministros, com mais de trinta e cinco e menos de setenta anos, nomeados após aprovação do Senado.",
+   "tem onze Ministros, com mais de trinta e cinco e menos de setenta e cinco anos, nomeados após aprovação do Senado.",
+   "tem onze Ministros, com mais de trinta e cinco e menos de setenta anos, nomeados após aprovação pela maioria absoluta do Senado."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 101: o STF 'compõe-se de onze Ministros, escolhidos dentre cidadãos com mais de trinta e cinco e menos de setenta anos de idade' (EC 122/2022); parágrafo único: nomeação pelo Presidente da República 'depois de aprovada a escolha pela maioria absoluta do Senado Federal'. A erra: a escolha é aprovada pela maioria absoluta do Senado Federal. B erra: trinta e três é o número mínimo de Ministros do STJ (art. 104); o STF tem onze. C erra: desde a EC 122/2022 o limite é de menos de setenta anos de idade. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: composição do STF (art. 101)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 101",
+    "trecho": "compõe-se de onze Ministros, escolhidos dentre cidadãos com mais de trinta e cinco e menos de setenta anos de idade"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 101",
+    "trecho": "depois de aprovada a escolha pela maioria absoluta do Senado Federal"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 104",
+    "trecho": "compõe-se de, no mínimo, trinta e três Ministros"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 101",
+    "termo": "maioria simples"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 101",
+    "termo": "setenta e cinco"
+   }
+  ]
+ },
+ {
+  "id": "dir-poder-29",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_408",
+  "tipo": "abcd",
+  "text": "O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado. São princípios institucionais do Ministério Público, segundo a Constituição Federal:",
+  "options": [
+   "a unidade, a hierarquia e a independência funcional.",
+   "a legalidade, a indivisibilidade e a vitaliciedade.",
+   "a unidade, a indivisibilidade e a independência funcional.",
+   "a unidade, a divisibilidade e a subordinação funcional."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 127, § 1º: 'São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional.' A erra: hierarquia não é princípio institucional do MP; o correto é indivisibilidade. B erra: legalidade e vitaliciedade não estão no § 1º do art. 127. D erra: o MP é indivisível e tem independência funcional, não subordinação. Modelo: Câmara de Belo Horizonte/MG · Coordenador do Processo Legislativo · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: Ministério Público (art. 127)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Coordenador do Processo Legislativo",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108321/instituto-consulplan-2024-camara-de-belo-horizonte-mg-coordenador-do-processo-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 127",
+    "trecho": "São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 127",
+    "termo": "hierarquia"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 127",
+    "termo": "vitaliciedade"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 127",
+    "termo": "subordinação"
+   }
+  ]
+ }
+]

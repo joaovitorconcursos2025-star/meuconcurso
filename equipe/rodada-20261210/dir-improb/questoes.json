@@ -1,0 +1,1155 @@
+[
+ {
+  "id": "dir-improb-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Após as alterações da Lei nº 14.230/2021, a Lei nº 8.429/1992 considera atos de improbidade administrativa, ressalvados os tipos previstos em leis especiais:",
+  "options": [
+   "as condutas dolosas dos arts. 9º e 11 e as culposas do art. 10 da lei.",
+   "as condutas dolosas ou culposas tipificadas nos arts. 9º, 10 e 11 da lei.",
+   "as condutas dolosas tipificadas nos arts. 9º, 10 e 11 da lei.",
+   "qualquer irregularidade administrativa, independentemente de dolo ou culpa."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 1º, § 1º, da Lei 8.429/1992 (redação da Lei 14.230/2021) define como atos de improbidade as condutas dolosas tipificadas nos arts. 9º, 10 e 11, ressalvados tipos de leis especiais. A erra: a modalidade culposa do art. 10 foi suprimida; hoje todas exigem dolo. B erra: a culpa não basta: só condutas dolosas configuram improbidade. D erra: a lei exige dolo e tipificação nos arts. 9º, 10 e 11. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 1º",
+    "trecho": "Consideram-se atos de improbidade administrativa as condutas dolosas tipificadas nos arts. 9º, 10 e 11 desta Lei"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8429",
+    "artigo": "Art. 1º",
+    "termo": "culposa"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Para os fins da Lei de Improbidade Administrativa (Lei nº 8.429/1992), considera-se dolo:",
+  "options": [
+   "a mera assunção do risco de causar dano, presumida pelo exercício do cargo ou da função.",
+   "a conduta praticada com negligência, imprudência ou imperícia que cause prejuízo à Administração.",
+   "a simples voluntariedade do agente ao praticar o ato, ainda que sem intenção de alcançar resultado ilícito.",
+   "a vontade livre e consciente de alcançar o resultado ilícito tipificado, não bastando a voluntariedade do agente."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 1º, § 2º, da Lei 8.429/1992 considera dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts. 9º, 10 e 11, não bastando a voluntariedade do agente. A erra: o dolo não se presume do exercício da função (art. 1º, § 3º). B erra: negligência, imprudência e imperícia descrevem culpa, não dolo. C erra: a lei diz expressamente que não basta a voluntariedade do agente. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 1º",
+    "trecho": "Considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts. 9º, 10 e 11 desta Lei, não bastando a voluntariedade do agente."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8429",
+    "artigo": "Art. 1º",
+    "termo": "negligência"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Um servidor da Câmara Municipal assinou parecer dentro de suas competências, sem que se comprovasse qualquer intenção de obter fim ilícito. Segundo a Lei nº 8.429/1992, o mero exercício da função, sem comprovação de ato doloso com fim ilícito,",
+  "options": [
+   "afasta a responsabilidade por ato de improbidade administrativa.",
+   "configura improbidade, pois o dolo é presumido no serviço público.",
+   "caracteriza improbidade culposa, punida apenas com multa civil.",
+   "gera responsabilidade objetiva por improbidade, se houver prejuízo."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 1º, § 3º, da Lei 8.429/1992 dispõe que o mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por ato de improbidade administrativa. B erra: o dolo precisa ser comprovado, não é presumido. C erra: não existe mais improbidade culposa; a lei exige dolo. D erra: não há responsabilidade objetiva; sem dolo com fim ilícito, afasta-se a improbidade. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 1º",
+    "trecho": "sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por ato de improbidade administrativa"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8429",
+    "artigo": "Art. 1º",
+    "termo": "objetiva"
+   },
+   {
+    "lei": "l8429",
+    "artigo": "Art. 1º",
+    "termo": "presumid"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-04",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Uma associação privada sem fins lucrativos recebe subvenção do Município para manter projeto social. Constatado desvio doloso de bens dessa associação, à luz da Lei nº 8.429/1992,",
+  "options": [
+   "incide a lei apenas se a associação tiver sido criada por lei municipal específica e com capital público.",
+   "não incide a lei, porque a associação não integra a administração direta nem a indireta do Município.",
+   "incide apenas a legislação penal, pois a improbidade só protege o patrimônio de pessoas de direito público.",
+   "os atos estão sujeitos às sanções da lei, por se tratar de entidade privada que recebe subvenção de ente público."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 1º, § 6º, da Lei 8.429/1992 sujeita às sanções da lei os atos de improbidade praticados contra o patrimônio de entidade privada que receba subvenção, benefício ou incentivo, fiscal ou creditício, de entes públicos ou governamentais. A erra: a lei não exige criação por lei nem capital público; basta o recebimento de subvenção. B erra: a lei alcança entidade privada que receba subvenção, benefício ou incentivo de ente público (art. 1º, § 6º). C erra: a improbidade também protege o patrimônio de entidades privadas subvencionadas. Modelo: Câmara Municipal de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 1º",
+    "trecho": "de entidade privada que receba subvenção, benefício ou incentivo, fiscal ou creditício, de entes públicos ou governamentais"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-05",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Uma organização privada celebrou termo de parceria com o Município e recebeu recursos públicos. Quanto a esses recursos, a Lei nº 8.429/1992 estabelece que o particular que celebra com a administração convênio, contrato de repasse, contrato de gestão, termo de parceria ou ajuste equivalente:",
+  "options": [
+   "sujeita-se às sanções previstas na lei.",
+   "sujeita-se à lei somente se for pessoa física.",
+   "não se sujeita à lei, por não ser agente público.",
+   "sujeita-se apenas ao ressarcimento, sem outras sanções."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O parágrafo único do art. 2º da Lei 8.429/1992 diz que, quanto a recursos de origem pública, sujeita-se às sanções da lei o particular, pessoa física ou jurídica, que celebra com a administração convênio, contrato de repasse, contrato de gestão, termo de parceria, termo de cooperação ou ajuste equivalente. B erra: a lei alcança o particular pessoa física ou jurídica. C erra: o parágrafo único do art. 2º sujeita expressamente esse particular às sanções. D erra: a lei não restringe ao ressarcimento; ele se sujeita às sanções da lei. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 2º",
+    "trecho": "sujeita-se às sanções previstas nesta Lei o particular, pessoa física ou jurídica, que celebra com a administração pública convênio"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-06",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Um empresário, sem ser agente público, convenceu dolosamente um servidor municipal a praticar ato de improbidade, do qual participou. Pela Lei nº 8.429/1992, as disposições da lei aplicam-se a esse empresário:",
+  "options": [
+   "apenas se tiver obtido proveito econômico superior ao do servidor.",
+   "integralmente, como se agente público fosse, inclusive com perda de cargo.",
+   "de modo nenhum, pois a lei só alcança quem ocupa cargo ou emprego público.",
+   "no que couber, por ter induzido ou concorrido dolosamente para a prática do ato."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 3º da Lei 8.429/1992 manda aplicar as disposições da lei, no que couber, àquele que, mesmo não sendo agente público, induza ou concorra dolosamente para a prática do ato de improbidade. A erra: a lei não exige proveito maior que o do agente; basta induzir ou concorrer dolosamente. B erra: a lei manda aplicar suas disposições 'no que couber', não como se fosse agente público. C erra: a lei alcança também quem, sem ser agente público, induz ou concorre dolosamente. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 3º",
+    "trecho": "As disposições desta Lei são aplicáveis, no que couber, àquele que, mesmo não sendo agente público, induza ou concorra dolosamente para a prática do ato de improbidade."
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-07",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Imputado ato de improbidade a uma pessoa jurídica de direito privado, seus sócios, cotistas, diretores e colaboradores, segundo a Lei nº 8.429/1992,",
+  "options": [
+   "não respondem em nenhuma hipótese, ainda que tenham participado e se beneficiado do ato.",
+   "respondem apenas se forem sócios majoritários, ainda que sem participação no ato.",
+   "não respondem, salvo se comprovadas participação e benefícios diretos, nos limites da sua participação.",
+   "respondem sempre, de forma solidária e ilimitada, pelo ato imputado à pessoa jurídica."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 3º, § 1º, da Lei 8.429/1992 dispõe que sócios, cotistas, diretores e colaboradores de pessoa jurídica de direito privado não respondem pelo ato imputado à pessoa jurídica, salvo se, comprovadamente, houver participação e benefícios diretos, caso em que respondem nos limites da sua participação. A erra: há ressalva: respondem se comprovadas participação e benefícios diretos. B erra: a lei não usa o critério de sócio majoritário, e exige participação e benefícios diretos. D erra: a regra é a não responsabilização, salvo participação e benefícios diretos comprovados. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 3º",
+    "trecho": "salvo se, comprovadamente, houver participação e benefícios diretos, caso em que responderão nos limites da sua participação"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8429",
+    "artigo": "Art. 3º",
+    "termo": "solidári"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-08",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 8.429/1992, as sanções dessa lei não se aplicarão à pessoa jurídica caso o ato de improbidade seja também sancionado como ato lesivo à administração pública de que trata a:",
+  "options": [
+   "Lei nº 12.527/2011.",
+   "Lei nº 12.846/2013.",
+   "Lei nº 9.784/1999.",
+   "Lei nº 14.133/2021."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 3º, § 2º, da Lei 8.429/1992 afasta as sanções da lei para a pessoa jurídica quando o ato também for sancionado como ato lesivo à administração pública da Lei 12.846/2013 (Lei Anticorrupção). A erra: a Lei 12.527/2011 é a Lei de Acesso à Informação. C erra: a Lei 9.784/1999 trata do processo administrativo federal. D erra: a Lei 14.133/2021 é a de licitações; o art. 3º, § 2º, cita a Lei 12.846/2013. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 3º",
+    "trecho": "também sancionado como ato lesivo à administração pública de que trata a Lei nº 12.846"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8429",
+    "artigo": "Art. 3º",
+    "termo": "14.133"
+   },
+   {
+    "lei": "l8429",
+    "artigo": "Art. 3º",
+    "termo": "9.784"
+   },
+   {
+    "lei": "l8429",
+    "artigo": "Art. 3º",
+    "termo": "12.527"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-09",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "O Diretor-Geral de uma Câmara Municipal tomou conhecimento de indícios de ato de improbidade praticado por servidor. Conforme a Lei nº 8.429/1992, a autoridade que conhecer dos fatos:",
+  "options": [
+   "deverá aguardar a condenação criminal do servidor para só então comunicar os fatos.",
+   "representará ao Tribunal de Contas, que julgará o ato e aplicará as sanções da lei.",
+   "aplicará diretamente ao servidor a perda da função e a suspensão dos direitos políticos.",
+   "representará ao Ministério Público competente, para as providências necessárias."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 7º da Lei 8.429/1992 dispõe que, se houver indícios de ato de improbidade, a autoridade que conhecer dos fatos representará ao Ministério Público competente, para as providências necessárias. A erra: a lei manda representar havendo indícios, sem esperar decisão criminal. B erra: a representação é ao Ministério Público, e as sanções são aplicadas em ação judicial. C erra: a autoridade administrativa não aplica essas sanções; ela representa ao Ministério Público. Modelo: Câmara Municipal de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 7º",
+    "trecho": "a autoridade que conhecer dos fatos representará ao Ministério Público competente, para as providências necessárias"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8429",
+    "artigo": "Art. 7º",
+    "termo": "Tribunal de Contas"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-10",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Um servidor que causou dano ao erário faleceu, deixando herança. Segundo a Lei nº 8.429/1992, seus herdeiros:",
+  "options": [
+   "estão sujeitos apenas à obrigação de reparar o dano até o limite do valor da herança.",
+   "respondem por todas as sanções, inclusive multa civil, com seu próprio patrimônio.",
+   "ficam livres de qualquer obrigação, pois a responsabilidade se extingue com a morte.",
+   "devem reparar o dano em dobro, até o limite do patrimônio pessoal de cada um."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 8º da Lei 8.429/1992 dispõe que o sucessor ou o herdeiro daquele que causar dano ao erário ou se enriquecer ilicitamente está sujeito apenas à obrigação de repará-lo até o limite do valor da herança ou do patrimônio transferido. B erra: o sucessor fica sujeito apenas à obrigação de reparar, e só até o limite da herança. C erra: a obrigação de reparar o dano alcança os herdeiros, até o limite da herança. D erra: a lei não prevê reparação em dobro nem atinge o patrimônio pessoal além da herança. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 8º",
+    "trecho": "estão sujeitos apenas à obrigação de repará-lo até o limite do valor da herança ou do patrimônio transferido"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8429",
+    "artigo": "Art. 8º",
+    "termo": "dobro"
+   },
+   {
+    "lei": "l8429",
+    "artigo": "Art. 8º",
+    "termo": "multa"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-11",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Um servidor municipal, de forma dolosa, levou um trator do Município para executar serviço em sua própria chácara, durante o fim de semana. Pela Lei nº 8.429/1992, a conduta, em tese, constitui ato de improbidade que:",
+  "options": [
+   "causa lesão ao erário, na modalidade de permitir o uso por terceiro.",
+   "importa enriquecimento ilícito, ainda que não envolva dinheiro.",
+   "não configura improbidade, por não haver dinheiro envolvido.",
+   "atenta apenas contra os princípios da administração."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 9º, IV, da Lei 8.429/1992 tipifica como enriquecimento ilícito utilizar, em obra ou serviço particular, qualquer bem móvel de propriedade ou à disposição das entidades do art. 1º. Quem apenas permite o uso por outrem incide no art. 10, XIII (lesão ao erário). A erra: o próprio agente utilizou o bem; 'permitir que se utilize' é o tipo do art. 10, XIII. C erra: a lei fala em qualquer tipo de vantagem patrimonial indevida, não só dinheiro. D erra: utilizar bem público em serviço particular está no rol do art. 9º (enriquecimento ilícito), e não só no art. 11. Modelo: Câmara Municipal de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 9º",
+    "trecho": "IV - utilizar, em obra ou serviço particular, qualquer bem móvel, de propriedade ou à disposição de qualquer das entidades referidas no art. 1º desta Lei"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-12",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "O chefe do almoxarifado de uma Prefeitura, dolosamente e causando perda patrimonial efetiva, permitiu que um empreiteiro usasse máquinas do Município em obra particular. Pela Lei nº 8.429/1992, o chefe praticou, em tese, ato de improbidade que:",
+  "options": [
+   "causa lesão ao erário, ainda que o chefe nada tenha recebido.",
+   "atenta contra os princípios, sem previsão específica.",
+   "importa enriquecimento ilícito do próprio chefe.",
+   "não é improbidade, pois quem usou foi um particular."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 10, XIII, da Lei 8.429/1992 tipifica como ato que causa lesão ao erário permitir que se utilize, em obra ou serviço particular, veículos, máquinas, equipamentos ou material das entidades do art. 1º. O uso pelo próprio agente está no art. 9º, IV. B erra: há tipo específico no art. 10, XIII. C erra: o chefe não usou o bem nem consta vantagem para ele; ele permitiu o uso por terceiro (art. 10, XIII). D erra: permitir que terceiro use bens públicos em obra particular é tipo do art. 10. Modelo: Câmara Municipal de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 10",
+    "trecho": "XIII - permitir que se utilize, em obra ou serviço particular, veículos, máquinas, equipamentos ou material de qualquer natureza"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-13",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Um servidor da área de compras recebeu, de empresa interessada em contrato com o Município, um presente de alto valor a título de gratificação. Pela Lei nº 8.429/1992, a conduta dolosa enquadra-se, em tese, como ato de improbidade que:",
+  "options": [
+   "causa lesão ao erário.",
+   "atenta contra os princípios da administração.",
+   "importa enriquecimento ilícito.",
+   "não é improbidade, se o contrato não for assinado."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 9º, I, da Lei 8.429/1992 tipifica como enriquecimento ilícito receber dinheiro, bem ou qualquer vantagem econômica, a título de comissão, percentagem, gratificação ou presente, de quem tenha interesse que possa ser atingido ou amparado por ação ou omissão decorrente das atribuições do agente. A erra: receber presente de quem tem interesse em ato do agente está no art. 9º, I (enriquecimento ilícito). B erra: há tipo específico no art. 9º, I, que é o enriquecimento ilícito. D erra: o tipo se consuma com o recebimento da vantagem, não exige o contrato. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 9º",
+    "trecho": "a título de comissão, percentagem, gratificação ou presente de quem tenha interesse, direto ou indireto"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-14",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Um agente público adquiriu, no exercício do cargo e em razão dele, bens de valor desproporcional à evolução do seu patrimônio e à sua renda. Segundo a Lei nº 8.429/1992, essa conduta, decorrente dos atos descritos no art. 9º:",
+  "options": [
+   "configura enriquecimento ilícito de forma absoluta, sem que o agente possa demonstrar a origem lícita.",
+   "configura lesão ao erário, dispensada a prova de que os bens decorrem dos atos do art. 9º.",
+   "configura enriquecimento ilícito, assegurada ao agente a demonstração da licitude da origem dessa evolução.",
+   "não configura improbidade, porque a variação patrimonial só interessa à Receita Federal."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 9º, VII, da Lei 8.429/1992 tipifica adquirir, no exercício e em razão do cargo, bens decorrentes dos atos do caput cujo valor seja desproporcional à evolução do patrimônio ou à renda do agente, assegurada a demonstração pelo agente da licitude da origem dessa evolução. A erra: a lei assegura ao agente a demonstração da licitude da origem. B erra: o tipo está no art. 9º, VII, e exige bens decorrentes dos atos do caput. D erra: a lei tipifica a conduta como enriquecimento ilícito. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 9º",
+    "trecho": "assegurada a demonstração pelo agente da licitude da origem dessa evolução"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-15",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Após a Lei nº 14.230/2021, o ato de improbidade que causa lesão ao erário (art. 10 da Lei nº 8.429/1992) exige:",
+  "options": [
+   "ação ou omissão dolosa ou culposa que gere perda patrimonial presumida.",
+   "ação ou omissão dolosa que enseje, efetiva e comprovadamente, perda patrimonial.",
+   "ação ou omissão culposa, desde que a culpa seja grave e o dano provável.",
+   "qualquer ação ou omissão, sendo dispensável a perda patrimonial efetiva."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O caput do art. 10 da Lei 8.429/1992 (redação da Lei 14.230/2021) exige ação ou omissão dolosa que enseje, efetiva e comprovadamente, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação dos bens ou haveres das entidades do art. 1º. A erra: a culpa não basta, e a perda patrimonial tem de ser efetiva e comprovada. C erra: o texto vigente exige conduta dolosa, não culposa. D erra: a perda patrimonial efetiva e comprovada é elemento do art. 10. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 10",
+    "trecho": "qualquer ação ou omissão dolosa, que enseje, efetiva e comprovadamente, perda patrimonial"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8429",
+    "artigo": "Art. 10",
+    "termo": "culpos"
+   },
+   {
+    "lei": "l8429",
+    "artigo": "Art. 10",
+    "termo": "presumid"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-16",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Um servidor, dolosamente, dispensou de forma indevida a licitação para contratar empresa, acarretando perda patrimonial efetiva ao Município. Segundo a Lei nº 8.429/1992, essa conduta está tipificada, em tese, entre os atos que:",
+  "options": [
+   "não configuram improbidade.",
+   "causam lesão ao erário.",
+   "atentam só contra princípios.",
+   "importam enriquecimento ilícito."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 10, VIII, da Lei 8.429/1992 tipifica como lesão ao erário frustrar a licitude de processo licitatório ou de processo seletivo para parcerias, ou dispensá-los indevidamente, acarretando perda patrimonial efetiva. A erra: a lei tipifica expressamente a dispensa indevida com perda patrimonial efetiva. C erra: há tipo específico no art. 10, VIII, que exige perda patrimonial efetiva. D erra: não há relato de vantagem para o agente; a dispensa indevida com perda efetiva está no art. 10, VIII. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 10",
+    "trecho": "ou dispensá-los indevidamente, acarretando perda patrimonial efetiva"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-17",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 8.429/1992, a mera perda patrimonial decorrente da atividade econômica:",
+  "options": [
+   "acarretará improbidade se o prejuízo superar o valor do contrato administrativo.",
+   "acarretará improbidade culposa, punida com multa de até 24 vezes a remuneração.",
+   "acarretará sempre improbidade por lesão ao erário, independentemente de dolo.",
+   "não acarretará improbidade, salvo se comprovado ato doloso praticado com essa finalidade."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 10, § 2º, da Lei 8.429/1992 dispõe que a mera perda patrimonial decorrente da atividade econômica não acarretará improbidade administrativa, salvo se comprovado ato doloso praticado com essa finalidade. A erra: o critério legal é o dolo com essa finalidade, não o valor do prejuízo. B erra: não há improbidade culposa, e a multa de até 24 vezes é sanção do art. 11. C erra: a lei diz o contrário: a mera perda não gera improbidade, salvo dolo comprovado. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 10",
+    "trecho": "A mera perda patrimonial decorrente da atividade econômica não acarretará improbidade administrativa, salvo se comprovado ato doloso praticado com essa finalidade."
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-18",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Conforme a redação atual da Lei nº 8.429/1992, constitui ato de improbidade que atenta contra os princípios da administração pública a ação ou omissão dolosa que viole os deveres de:",
+  "options": [
+   "honestidade, imparcialidade e legalidade, caracterizada por uma das condutas listadas nos incisos.",
+   "legalidade e moralidade, sendo suficiente a conduta culposa caracterizada por qualquer irregularidade.",
+   "honestidade, imparcialidade, legalidade e lealdade às instituições, em rol meramente exemplificativo.",
+   "eficiência, economicidade e publicidade, independentemente de enquadramento em inciso."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O caput do art. 11 da Lei 8.429/1992 (redação da Lei 14.230/2021) exige ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, 'caracterizada por uma das seguintes condutas', o que torna o rol taxativo. B erra: exige-se dolo e uma das condutas listadas, não qualquer irregularidade. C erra: o texto vigente não menciona a lealdade às instituições, e as condutas são as listadas nos incisos. D erra: os deveres citados são honestidade, imparcialidade e legalidade, e a conduta deve estar nos incisos. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 11",
+    "trecho": "a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, caracterizada por uma das seguintes condutas"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8429",
+    "artigo": "Art. 11",
+    "termo": "lealdade"
+   },
+   {
+    "lei": "l8429",
+    "artigo": "Art. 11",
+    "termo": "exemplificativ"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-19",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "O Presidente de uma Câmara Municipal, dolosamente e com o fim de beneficiar a família, nomeou seu sobrinho (parente colateral de terceiro grau) para cargo em comissão. Pela Lei nº 8.429/1992, a conduta constitui, em tese, ato de improbidade que:",
+  "options": [
+   "causa lesão ao erário, mesmo sem perda patrimonial.",
+   "atenta contra os princípios da administração pública.",
+   "importa enriquecimento ilícito da autoridade nomeante.",
+   "não é improbidade, pois o parentesco vai até o 2º grau."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 11, XI, da Lei 8.429/1992 tipifica nomear cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante, para cargo em comissão ou de confiança ou função gratificada. A erra: o nepotismo está no art. 11, XI, e o art. 10 exige perda patrimonial efetiva. C erra: o tipo do nepotismo está no art. 11, XI, não no art. 9º. D erra: a lei alcança parentes até o terceiro grau, inclusive. Modelo: Câmara Municipal de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 11",
+    "trecho": "XI - nomear cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8429",
+    "artigo": "Art. 11",
+    "termo": "segundo grau"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-20",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 8.429/1992, a mera nomeação ou indicação política por parte dos detentores de mandatos eletivos:",
+  "options": [
+   "configura improbidade apenas se o indicado não tiver formação superior compatível com o cargo.",
+   "não configura improbidade, sendo necessária a aferição de dolo com finalidade ilícita por parte do agente.",
+   "configura improbidade culposa, punível com multa civil e proibição de contratar com o poder público.",
+   "configura improbidade automaticamente, por ofensa ao princípio da impessoalidade administrativa."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 11, § 5º, da Lei 8.429/1992 dispõe que não se configurará improbidade a mera nomeação ou indicação política por parte dos detentores de mandatos eletivos, sendo necessária a aferição de dolo com finalidade ilícita por parte do agente. A erra: a lei não usa esse critério; exige dolo com finalidade ilícita. C erra: não há improbidade culposa no texto vigente. D erra: a lei afasta a improbidade da mera nomeação política e exige dolo com fim ilícito. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 11",
+    "trecho": "Não se configurará improbidade a mera nomeação ou indicação política por parte dos detentores de mandatos eletivos, sendo necessária a aferição de dolo com finalidade ilícita por parte do agente."
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-21",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Um gestor deixou de prestar contas a que estava obrigado. Segundo a redação atual da Lei nº 8.429/1992, essa omissão configura ato de improbidade que atenta contra os princípios quando o agente:",
+  "options": [
+   "atrasa a entrega por qualquer motivo, ainda que não disponha de condições para isso.",
+   "deixa de prestá-las por culpa, mesmo sem intenção de ocultar irregularidades.",
+   "é Chefe do Poder Executivo, pois só este tem o dever de prestar contas.",
+   "dispõe das condições para prestá-las e se omite com vistas a ocultar irregularidades."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 11, VI, da Lei 8.429/1992 tipifica deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades. A erra: a lei exige que o agente disponha de condições para prestar as contas. B erra: exige-se dolo, com a finalidade de ocultar irregularidades. C erra: a lei alcança quem esteja obrigado a prestar contas, não só o Chefe do Executivo. Modelo: Câmara Municipal de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 11",
+    "trecho": "VI - deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-22",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Conforme a Lei nº 8.429/1992, os atos de improbidade que atentam contra os princípios da administração pública (art. 11):",
+  "options": [
+   "exigem lesividade relevante e independem de dano ao erário e de enriquecimento ilícito.",
+   "exigem o enriquecimento ilícito do agente público, comprovado em perícia contábil.",
+   "exigem a comprovação de dano ao erário, sem o qual não podem ser sancionados.",
+   "dispensam qualquer lesividade, bastando a violação formal de uma norma legal qualquer."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 11, § 4º, da Lei 8.429/1992 dispõe que esses atos exigem lesividade relevante ao bem jurídico tutelado para serem sancionados e independem do reconhecimento da produção de danos ao erário e de enriquecimento ilícito dos agentes públicos. B erra: independem do enriquecimento ilícito dos agentes. C erra: o § 4º do art. 11 diz que independem do reconhecimento de dano ao erário. D erra: a lei exige lesividade relevante ao bem jurídico tutelado. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 11",
+    "trecho": "exigem lesividade relevante ao bem jurídico tutelado para serem passíveis de sancionamento e independem do reconhecimento da produção de danos ao erário"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-23",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Relacione o tipo de ato de improbidade à multa civil prevista no art. 12 da Lei nº 8.429/1992.\n1. Enriquecimento ilícito (art. 9º)\n2. Lesão ao erário (art. 10)\n3. Atentado aos princípios (art. 11)\n( ) multa de até 24 vezes o valor da remuneração percebida pelo agente\n( ) multa equivalente ao valor do acréscimo patrimonial\n( ) multa equivalente ao valor do dano\nA sequência correta, de cima para baixo, é:",
+  "options": [
+   "3, 2, 1.",
+   "1, 3, 2.",
+   "3, 1, 2.",
+   "2, 1, 3."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 12 da Lei 8.429/1992: inciso I (art. 9º) – multa equivalente ao valor do acréscimo patrimonial; inciso II (art. 10) – multa equivalente ao valor do dano; inciso III (art. 11) – multa de até 24 vezes o valor da remuneração do agente. Sequência: 3, 1, 2. A erra: troca as multas dos arts. 9º e 10: acréscimo patrimonial é do art. 9º; valor do dano é do art. 10. B erra: a multa de até 24 vezes a remuneração é a do art. 11, não a do art. 9º. D erra: a multa de até 24 vezes é do art. 11, e a equivalente ao dano é do art. 10. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 12",
+    "trecho": "pagamento de multa civil equivalente ao valor do acréscimo patrimonial"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 12",
+    "trecho": "pagamento de multa civil equivalente ao valor do dano"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 12",
+    "trecho": "pagamento de multa civil de até 24 (vinte e quatro) vezes o valor da remuneração percebida pelo agente"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-24",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Um servidor foi condenado, em primeira instância, por ato de improbidade, com perda da função pública. Ainda cabe recurso. Segundo a Lei nº 8.429/1992, as sanções previstas no art. 12:",
+  "options": [
+   "somente poderão ser executadas após o trânsito em julgado da sentença condenatória.",
+   "podem ser executadas logo após a sentença de primeira instância, ainda que haja recurso.",
+   "podem ser executadas pela própria Administração assim que instaurado o inquérito civil.",
+   "somente poderão ser executadas após confirmação pelo Supremo Tribunal Federal, em todos os casos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 12, § 9º, da Lei 8.429/1992 dispõe que as sanções previstas no artigo somente poderão ser executadas após o trânsito em julgado da sentença condenatória. B erra: a execução das sanções exige trânsito em julgado. C erra: a Administração não executa as sanções antes do trânsito em julgado. D erra: o marco é o trânsito em julgado, não a confirmação pelo STF. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 12",
+    "trecho": "As sanções previstas neste artigo somente poderão ser executadas após o trânsito em julgado da sentença condenatória."
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-25",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Conforme a Lei nº 8.429/1992, a posse e o exercício de agente público ficam condicionados à apresentação de declaração de imposto de renda. O agente público que se recusar a prestar essa declaração dentro do prazo determinado, ou que prestar declaração falsa, será apenado com:",
+  "options": [
+   "suspensão de até 90 dias, convertida em multa.",
+   "multa civil de até 24 vezes a remuneração.",
+   "demissão, sem prejuízo de outras sanções cabíveis.",
+   "advertência por escrito, na primeira ocorrência."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 13, § 3º, da Lei 8.429/1992 pune com demissão, sem prejuízo de outras sanções, o agente público que se recusar a prestar a declaração dos bens dentro do prazo determinado ou que prestar declaração falsa. A erra: a lei prevê demissão, não suspensão. B erra: essa é a multa do art. 12, III, e não a pena do art. 13, § 3º. D erra: a pena prevista no art. 13, § 3º, é a demissão. Modelo: Câmara Municipal de Mariana/MG · Agente Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Agente Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132717/instituto-consulplan-2025-camara-de-mariana-mg-agente-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 13",
+    "trecho": "Será apenado com a pena de demissão, sem prejuízo de outras sanções cabíveis, o agente público que se recusar a prestar a declaração dos bens"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8429",
+    "artigo": "Art. 13",
+    "termo": "advertência"
+   },
+   {
+    "lei": "l8429",
+    "artigo": "Art. 13",
+    "termo": "suspensão"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-26",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "O Ministério Público pretende celebrar acordo de não persecução civil com investigado por improbidade. Segundo a Lei nº 8.429/1992, do acordo devem advir, ao menos, os seguintes resultados:",
+  "options": [
+   "o pagamento de metade do dano e a prestação de serviços à comunidade pelo prazo de um ano.",
+   "a confissão pública do investigado e a sua exoneração do cargo efetivo que ocupa.",
+   "o integral ressarcimento do dano e a suspensão dos direitos políticos por oito anos.",
+   "o integral ressarcimento do dano e a reversão à pessoa jurídica lesada da vantagem indevida obtida."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 17-B, I e II, da Lei 8.429/1992 exige que do acordo de não persecução civil advenham, ao menos, o integral ressarcimento do dano e a reversão à pessoa jurídica lesada da vantagem indevida obtida, ainda que oriunda de agentes privados. A erra: a lei exige ressarcimento integral do dano, e não metade. B erra: a lei não lista esses resultados mínimos no art. 17-B. C erra: o segundo resultado mínimo é a reversão da vantagem indevida, não a suspensão de direitos. Modelo: Câmara Municipal de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 17-B",
+    "trecho": "I - o integral ressarcimento do dano;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 17-B",
+    "trecho": "II - a reversão à pessoa jurídica lesada da vantagem indevida obtida"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8429",
+    "artigo": "Art. 17-B",
+    "termo": "metade"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-27",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "As contas de um ex-Presidente de Câmara foram aprovadas pelo Tribunal de Contas. Mesmo assim, foi proposta ação de improbidade contra ele. Segundo a Lei nº 8.429/1992, a aplicação das sanções:",
+  "options": [
+   "depende de nova análise das contas pela própria Câmara Municipal.",
+   "depende da prévia rejeição das contas pelo Tribunal de Contas competente.",
+   "independe da aprovação ou rejeição das contas pelo Tribunal ou Conselho de Contas.",
+   "fica impedida, pois a aprovação das contas faz coisa julgada administrativa."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. O art. 21, II, da Lei 8.429/1992 dispõe que a aplicação das sanções independe da aprovação ou rejeição das contas pelo órgão de controle interno ou pelo Tribunal ou Conselho de Contas. A erra: a lei não condiciona as sanções a novo julgamento das contas. B erra: não há essa dependência no art. 21, II. D erra: a lei diz que a aplicação das sanções independe da aprovação ou rejeição das contas. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 21",
+    "trecho": "da aprovação ou rejeição das contas pelo órgão de controle interno ou pelo Tribunal ou Conselho de Contas"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-28",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "De acordo com a redação atual da Lei nº 8.429/1992, a ação para a aplicação das sanções nela previstas prescreve em:",
+  "options": [
+   "10 anos, contados da data em que o fato se tornou conhecido pelo Ministério Público competente.",
+   "8 anos, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência.",
+   "8 anos, contados da data do ajuizamento da ação de improbidade administrativa pelo Ministério Público.",
+   "5 anos, contados do término do exercício de mandato, de cargo em comissão ou de função de confiança."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O art. 23 da Lei 8.429/1992 (redação da Lei 14.230/2021) fixa a prescrição em 8 anos, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência. A erra: o prazo é de 8 anos, contado do fato, e não do conhecimento pelo MP. C erra: o ajuizamento interrompe a prescrição (art. 23, § 4º, I); o prazo conta do fato. D erra: esse era o regime anterior à Lei 14.230/2021; hoje são 8 anos a partir do fato. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 23",
+    "trecho": "prescreve em 8 (oito) anos, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8429",
+    "artigo": "Art. 23",
+    "termo": "5 (cinco) anos"
+   },
+   {
+    "lei": "l8429",
+    "artigo": "Art. 23",
+    "termo": "10 (dez)"
+   }
+  ]
+ },
+ {
+  "id": "dir-improb-29",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_411",
+  "tipo": "abcd",
+  "text": "Segundo a Lei nº 8.429/1992, interrompida a prescrição pelo ajuizamento da ação de improbidade, o prazo recomeça a correr do dia da interrupção:",
+  "options": [
+   "pela metade do prazo previsto no caput do art. 23, isto é, 4 anos.",
+   "pelo dobro do prazo previsto no caput do art. 23, isto é, 16 anos.",
+   "pelo prazo integral previsto no caput do art. 23, isto é, 8 anos.",
+   "por um quarto do prazo previsto no caput do art. 23, isto é, 2 anos."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 23, § 5º, da Lei 8.429/1992 dispõe que, interrompida a prescrição, o prazo recomeça a correr do dia da interrupção pela metade do prazo do caput (8 anos), ou seja, 4 anos. O ajuizamento da ação é marco interruptivo (§ 4º, I). B erra: a lei não prevê dobro; o prazo recomeça pela metade. C erra: a lei manda recomeçar pela metade do prazo, não pelo prazo integral. D erra: a fração legal é a metade, não um quarto. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Improbidade administrativa (Lei 8.429/1992)",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 23",
+    "trecho": "Interrompida a prescrição, o prazo recomeça a correr do dia da interrupção, pela metade do prazo previsto no caput deste artigo."
+   },
+   {
+    "tipo": "lei",
+    "lei": "l8429",
+    "artigo": "Art. 23",
+    "trecho": "I - pelo ajuizamento da ação de improbidade administrativa;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "l8429",
+    "artigo": "Art. 23",
+    "termo": "dobro"
+   },
+   {
+    "lei": "l8429",
+    "artigo": "Art. 23",
+    "termo": "um quarto"
+   }
+  ]
+ }
+]

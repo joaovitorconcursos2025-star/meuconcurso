@@ -1,0 +1,138 @@
+[
+ {
+  "id": "inf-win-01",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_395",
+  "tipo": "abcd",
+  "text": "Ao redigir uma mensagem de felicitação no Windows 11, uma servidora quer inserir um emoji usando o próprio recurso do sistema, pelo teclado. Segundo o Suporte Microsoft, ela deve pressionar",
+  "options": [
+   "tecla Windows + V.",
+   "tecla Windows + R.",
+   "tecla Windows + I.",
+   "tecla Windows + ponto (.)."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Pela lista oficial de atalhos do Windows, a tecla Windows + ponto (.) abre o painel de emojis. A (Windows + V) abre o histórico da área de transferência. B (Windows + R) abre a caixa Executar. C (Windows + I) abre Configurações. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Windows: painel de emojis",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Atalhos de teclado no Windows\"",
+    "url": "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+    "regra": "Win+ponto abre o painel de emojis; Win+V abre o histórico da área de transferência; Win+R abre Executar; Win+I abre Configurações."
+   }
+  ]
+ },
+ {
+  "id": "inf-win-02",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_395",
+  "tipo": "abcd",
+  "text": "Um técnico precisa abrir, no Windows 10, a caixa de diálogo em que se digita o nome de um programa ou comando para executá-lo. Segundo o Suporte Microsoft, o atalho que abre a caixa Executar é",
+  "options": [
+   "tecla Windows + R.",
+   "tecla Windows + E.",
+   "tecla Windows + L.",
+   "tecla Windows + X."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pela lista oficial de atalhos do Windows, a tecla Windows + R abre a caixa Executar. B (Windows + E) abre o Explorador de Arquivos. C (Windows + L) bloqueia o computador. D (Windows + X) abre o menu Link Rápido. Modelo: CISBAF/RJ · Assistente Administrativo V · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Windows: caixa Executar",
+  "modelo": {
+   "orgao": "CISBAF/RJ",
+   "cargo": "Assistente Administrativo V",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/134752/instituto-consulplan-2025-cisbaf-rj-assistente-administrativo-v-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Atalhos de teclado no Windows\"",
+    "url": "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+    "regra": "Win+R abre Executar; Win+E abre o Explorador de Arquivos; Win+L bloqueia o computador; Win+X abre o menu Link Rápido."
+   }
+  ]
+ },
+ {
+  "id": "inf-win-03",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_395",
+  "tipo": "abcd",
+  "text": "Um servidor quer abrir, pelo teclado, o menu Link Rápido do Windows 11, que reúne atalhos para ferramentas como o Gerenciador de Dispositivos e o Gerenciador de Tarefas. Segundo o Suporte Microsoft, ele deve pressionar",
+  "options": [
+   "tecla Windows + Tab.",
+   "tecla Windows + D.",
+   "tecla Windows + X.",
+   "tecla Windows + M."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Pela lista oficial de atalhos do Windows, a tecla Windows + X abre o menu Link Rápido. A (Windows + Tab) abre a Visão de Tarefas. B (Windows + D) mostra e oculta a área de trabalho. D (Windows + M) minimiza todas as janelas. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Windows: menu Link Rápido",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Atalhos de teclado no Windows\"",
+    "url": "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+    "regra": "Win+X abre o menu Link Rápido; Win+Tab abre a Visão de tarefas; Win+D mostra e oculta a área de trabalho; Win+M minimiza todas as janelas."
+   }
+  ]
+ },
+ {
+  "id": "inf-win-04",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_395",
+  "tipo": "abcd",
+  "text": "Uma servidora quer capturar apenas uma parte da tela do Windows 11, a tabela de um relatório, para colá-la em seguida em um e-mail. Segundo o Suporte Microsoft, o atalho que captura uma região da tela para a área de transferência é",
+  "options": [
+   "tecla Windows + PrtScn.",
+   "tecla Windows + Shift + S.",
+   "tecla Windows + ponto (.).",
+   "tecla Windows + V."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Pela lista oficial de atalhos do Windows, a tecla Windows + Shift + S captura uma região da tela e a envia para a área de transferência. A (Windows + PrtScn) captura a tela inteira e salva o arquivo na subpasta Capturas de tela da pasta Imagens. C (Windows + ponto) abre o painel de emojis. D (Windows + V) abre o histórico da área de transferência. Modelo: Prefeitura de Divinópolis/MG · Calculista Judicial/Digitador · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Windows: captura de uma região da tela",
+  "modelo": {
+   "orgao": "Prefeitura de Divinópolis/MG",
+   "cargo": "Calculista Judicial/Digitador",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/121315/instituto-consulplan-2024-prefeitura-de-divinopolis-mg-calculista-judicial-digitador-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Atalhos de teclado no Windows\"",
+    "url": "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+    "regra": "Win+Shift+S captura uma região da tela para a área de transferência; Win+PrtScn captura a tela inteira e salva em Imagens > Capturas de tela; Win+ponto abre o painel de emojis; Win+V abre o histórico da área de transferência."
+   }
+  ]
+ }
+]

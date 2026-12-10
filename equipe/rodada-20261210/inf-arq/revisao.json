@@ -1,0 +1,15 @@
+{
+ "aprovadas": [
+  "inf-arq-01",
+  "inf-arq-02",
+  "inf-arq-03",
+  "inf-arq-04",
+  "inf-arq-05"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "inf-arq-01": "Base (repair-apps) confirmada pelo resumo P4 de equipe/banca/informatica-arquivos-pastas.md (página aberta pelo analista), que traz Reparar → Redefinir e \"nem todos os apps têm Opções avançadas\". Página não reaberta hoje.",
+  "inf-arq-02": "Mesma base P4: Painel de Controle > Programas > Programas e Recursos, botão direito > Reparar; se não aparecer, Alterar. Não reaberta hoje.",
+  "inf-arq-05": "Página change-default-apps foi aberta pelo revisor de 07/12 (\"trazem a regra citada\"); não reaberta hoje. O Windows 11 mostra \"Escolher padrões por tipo de link\" ao fim de Aplicativos padrão; regra coerente."
+ }
+}

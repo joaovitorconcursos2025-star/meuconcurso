@@ -1,0 +1,134 @@
+[
+ {
+  "id": "dir-pad-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Um interessado interpôs, dentro do prazo, recurso administrativo perante órgão incompetente para apreciá-lo. Segundo a Lei nº 9.784/1999, nessa situação",
+  "options": [
+   "o recurso será conhecido e julgado pelo próprio órgão que o recebeu, em atenção ao formalismo moderado.",
+   "o recurso não será conhecido, e o interessado perderá definitivamente o direito de recorrer da decisão.",
+   "o órgão deverá remeter o recurso ao Poder Judiciário, a quem caberá definir a autoridade competente.",
+   "o recurso não será conhecido, mas será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. O art. 63, II, da Lei nº 9.784/1999 manda não conhecer o recurso interposto perante órgão incompetente, e o § 1º determina que, nesse caso, seja indicada ao recorrente a autoridade competente, com devolução do prazo para recurso. A contraria o caput do art. 63. B ignora a devolução do prazo. C inventa remessa ao Judiciário. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Recurso perante órgão incompetente",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 63",
+    "trecho": "II - perante órgão incompetente;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 63",
+    "trecho": "será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso"
+   }
+  ]
+ },
+ {
+  "id": "dir-pad-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Ao analisar recurso administrativo, o órgão competente verificou que a decisão poderá resultar em agravamento da situação do recorrente. Segundo a Lei nº 9.784/1999, antes da decisão, o recorrente",
+  "options": [
+   "deverá ser cientificado, para que formule suas alegações antes da decisão.",
+   "deverá depositar caução equivalente ao valor do possível agravamento.",
+   "não precisa ser ouvido, pois já apresentou suas razões no recurso.",
+   "poderá apenas desistir do recurso, vedadas novas alegações."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. O art. 64, parágrafo único, da Lei nº 9.784/1999 dispõe que, se da decisão puder decorrer gravame à situação do recorrente, este deverá ser cientificado para que formule suas alegações antes da decisão. B contraria o art. 56, § 2º: salvo exigência legal, o recurso independe de caução. C e D contrariam o dever de cientificar o recorrente. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Possível gravame ao recorrente",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 64",
+    "trecho": "este deverá ser cientificado para que formule suas alegações antes da decisão"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 56",
+    "trecho": "Salvo exigência legal, a interposição de recurso administrativo independe de caução."
+   }
+  ]
+ },
+ {
+  "id": "dir-pad-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_413",
+  "tipo": "abcd",
+  "text": "Sobre o recurso administrativo na Lei nº 9.784/1999, analise as afirmativas a seguir. I. Salvo disposição legal diversa, o recurso tramitará no máximo por três instâncias administrativas. II. Quando a lei não fixar prazo diferente, o recurso deverá ser decidido no prazo máximo de trinta dias, a partir do recebimento dos autos pelo órgão competente, prorrogável por igual período, ante justificativa explícita. III. O não conhecimento do recurso impede a Administração de rever de ofício o ato ilegal, ainda que não tenha ocorrido preclusão administrativa. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. I reproduz o art. 57, e II reproduz o art. 59, §§ 1º e 2º. III está errada: pelo art. 63, § 2º, o não conhecimento do recurso não impede a Administração de rever de ofício o ato ilegal, desde que não ocorrida preclusão administrativa. Por isso A é incompleta e B e D incluem a afirmativa falsa. Modelo: Câmara Municipal de Mariana/MG · Corregedor Legislativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Instâncias, prazo de decisão e revisão de ofício",
+  "modelo": {
+   "orgao": "Câmara Municipal de Mariana/MG",
+   "cargo": "Corregedor Legislativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/132714/instituto-consulplan-2025-camara-de-mariana-mg-corregedor-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 57",
+    "trecho": "O recurso administrativo tramitará no máximo por três instâncias administrativas, salvo disposição legal diversa."
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 59",
+    "trecho": "o recurso administrativo deverá ser decidido no prazo máximo de trinta dias, a partir do recebimento dos autos pelo órgão competente"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 59",
+    "trecho": "poderá ser prorrogado por igual período, ante justificativa explícita"
+   },
+   {
+    "tipo": "lei",
+    "lei": "l9784",
+    "artigo": "Art. 63",
+    "trecho": "O não conhecimento do recurso não impede a Administração de rever de ofício o ato ilegal"
+   }
+  ]
+ }
+]

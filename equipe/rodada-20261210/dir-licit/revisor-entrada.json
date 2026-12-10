@@ -1,0 +1,42 @@
+[
+ {
+  "id": "dir-licit-01",
+  "text": "A Câmara Municipal fictícia de Campo Verde realizou, há quatro meses, licitação para aquisição de mobiliário, mas não surgiram licitantes interessados. A Administração pretende agora contratar diretamente, mantendo todas as condições definidas no edital anterior. Segundo a Lei nº 14.133/2021, essa contratação",
+  "options": [
+   "é inexigível, porque a falta de interessados demonstra, por si só, a inviabilidade de competição.",
+   "é vedada, pois a Administração deve obrigatoriamente repetir a licitação antes de contratar.",
+   "é dispensável, pois a licitação foi realizada há menos de 1 ano e nela não surgiram licitantes interessados.",
+   "só será dispensável se o novo contrato alterar as condições do edital para atrair interessados."
+  ]
+ },
+ {
+  "id": "dir-licit-02",
+  "text": "Na aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha, a Lei nº 14.133/2021 prevê a inexigibilidade de licitação, devendo ser observados os requisitos a seguir, EXCETO:",
+  "options": [
+   "realização de pregão eletrônico entre os proprietários de imóveis da região, pelo menor preço.",
+   "avaliação prévia do bem, de seu estado de conservação, dos custos de adaptações e do prazo de amortização.",
+   "certificação da inexistência de imóveis públicos vagos e disponíveis que atendam ao objeto.",
+   "justificativas que demonstrem a singularidade do imóvel e que evidenciem vantagem para a Administração."
+  ]
+ },
+ {
+  "id": "dir-licit-03",
+  "text": "O Município fictício de Lagoa Serena precisa adquirir peças de reposição de um equipamento, que só podem ser fornecidas por um representante comercial exclusivo. Segundo a Lei nº 14.133/2021, essa contratação",
+  "options": [
+   "é dispensável em razão do valor, sem necessidade de comprovar a exclusividade do representante.",
+   "deve ser precedida de concorrência, pois a exclusividade do fornecedor não afasta o dever de licitar.",
+   "é inexigível, bastando a declaração verbal do servidor que solicitou a compra sobre a exclusividade.",
+   "é inexigível, e a inviabilidade de competição deve ser demonstrada, por exemplo, por atestado de exclusividade."
+  ]
+ },
+ {
+  "id": "dir-licit-04",
+  "text": "Segundo a Lei nº 14.133/2021, os valores-limite de dispensa de licitação em razão do valor (art. 75, I e II), para compras, obras e serviços contratados por consórcio público ou por autarquia ou fundação qualificadas como agências executivas, serão",
+  "options": [
+   "reduzidos pela metade, em razão do maior controle sobre essas entidades.",
+   "duplicados, por expressa previsão da própria lei.",
+   "triplicados, desde que haja autorização do Tribunal de Contas competente.",
+   "os mesmos aplicáveis aos demais órgãos, sem nenhum acréscimo."
+  ]
+ }
+]

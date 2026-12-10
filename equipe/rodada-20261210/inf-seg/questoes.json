@@ -1,0 +1,104 @@
+[
+ {
+  "id": "inf-seg-01",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Depois de abrir um anexo suspeito, um servidor teve a senha do sistema da Câmara usada por terceiros. A perícia encontrou no computador um programa que registrava cada tecla digitada e enviava esses dados ao atacante. Segundo a Cartilha de Segurança para Internet, esse spyware é o",
+  "options": [
+   "screenlogger.",
+   "keylogger.",
+   "adware.",
+   "rootkit."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. A Cartilha define keylogger como o tipo de spyware que captura e armazena as teclas digitadas pelo usuário. A (screenlogger) armazena a posição do cursor e a tela apresentada no monitor. C (adware) é projetado para apresentar propagandas. D (rootkit) é o conjunto de programas e técnicas para esconder e assegurar a presença de um invasor. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Keylogger",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CERT.br/NIC.br — Cartilha de Segurança para Internet 4.0",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Spyware monitora as atividades e envia a terceiros; keylogger captura e armazena as teclas digitadas; screenlogger armazena a posição do cursor e a tela; adware apresenta propagandas; rootkit esconde e assegura a presença do invasor."
+   }
+  ]
+ },
+ {
+  "id": "inf-seg-02",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Um técnico quer revisar, no aplicativo Segurança do Windows, as configurações que protegem o computador contra aplicativos, arquivos, sites e downloads potencialmente perigosos. Segundo a documentação da Microsoft, ele deve abrir a área",
+  "options": [
+   "Desempenho e integridade do dispositivo.",
+   "Proteção de conta.",
+   "Segurança do dispositivo.",
+   "Controle de aplicativos e do navegador."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Na visão geral do aplicativo Segurança do Windows, a área Controle de aplicativos e do navegador reúne a proteção contra aplicativos, arquivos, sites e downloads potencialmente perigosos. A trata da saúde e do desempenho do sistema. B trata da proteção da conta e da entrada no Windows. C trata de recursos do hardware, como isolamento de núcleo e TPM. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Segurança do Windows: Controle de aplicativos e do navegador",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Visão geral do aplicativo Segurança do Windows\"",
+    "url": "https://support.microsoft.com/pt-br/Windows/Security/windows-security/windows-security-app-overview",
+    "regra": "Áreas do Segurança do Windows: Proteção contra vírus e ameaças; Proteção de conta; Firewall e proteção de rede; Controle de aplicativos e do navegador (proteção contra aplicativos, arquivos, sites e downloads potencialmente perigosos); Segurança do dispositivo; Desempenho e integridade do dispositivo."
+   }
+  ]
+ },
+ {
+  "id": "inf-seg-03",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_402",
+  "tipo": "abcd",
+  "text": "Sobre os aplicativos de segurança, segundo a Cartilha de Segurança para Internet, analise as afirmativas a seguir. I. O antispyware é um exemplo de ferramenta antimalware. II. Os antivírus passaram também a englobar as funcionalidades das demais ferramentas antimalware. III. O antispyware é o programa projetado para apresentar propagandas ao usuário. Está correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A Cartilha define antimalware como as ferramentas que procuram detectar e anular ou remover códigos maliciosos, citando antivírus, antispyware, antirootkit e antitrojan como exemplos, e registra que os antivírus passaram a englobar as funcionalidades dos demais. I e II estão corretas. III confunde o antispyware (ferramenta de proteção) com o adware, spyware que apresenta propagandas. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Antimalware e anti-spyware (assertivas)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "CERT.br/NIC.br — Cartilha de Segurança para Internet 4.0",
+    "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+    "regra": "Antimalware: ferramentas que procuram detectar e anular ou remover códigos maliciosos; antivírus, antispyware, antirootkit e antitrojan são exemplos; os antivírus passaram a englobar as funcionalidades dos demais. Adware apresenta propagandas."
+   }
+  ]
+ }
+]

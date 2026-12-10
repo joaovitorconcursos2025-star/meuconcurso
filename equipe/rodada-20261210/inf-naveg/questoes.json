@@ -1,0 +1,172 @@
+[
+ {
+  "id": "inf-naveg-01",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Ao comparar duas versões de um edital, uma servidora quer abrir, no Microsoft Edge, uma segunda guia com a mesma página que está aberta, sem digitar o endereço de novo. Pelos atalhos padrão do Edge para Windows, ela deve pressionar",
+  "options": [
+   "Ctrl + Shift + T.",
+   "Ctrl + Shift + D.",
+   "Ctrl + Shift + N.",
+   "Ctrl + Shift + K."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Na lista oficial de atalhos do Edge, Ctrl + Shift + K duplica a guia atual. A (Ctrl + Shift + T) reabre a última guia fechada. B (Ctrl + Shift + D) salva todas as guias abertas como favoritos em uma nova pasta. C (Ctrl + Shift + N) abre uma nova janela InPrivate. Modelo: Câmara Municipal de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Edge: duplicar guia",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Keyboard shortcuts in Microsoft Edge\"",
+    "url": "https://support.microsoft.com/en-gb/edge/keyboard-shortcuts-in-microsoft-edge",
+    "regra": "Ctrl+Shift+K duplica a guia atual; Ctrl+Shift+T reabre a última guia fechada; Ctrl+Shift+D salva todas as guias abertas como favoritos em nova pasta; Ctrl+Shift+N abre nova janela InPrivate."
+   }
+  ]
+ },
+ {
+  "id": "inf-naveg-02",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Um servidor com baixa visão quer que o Microsoft Edge leia em voz alta o texto de uma notícia publicada no portal da Câmara. Pelos atalhos padrão do Edge para Windows, a combinação que inicia ou interrompe a Leitura em Voz Alta é",
+  "options": [
+   "F9.",
+   "Ctrl + Shift + U.",
+   "Ctrl + Shift + Y.",
+   "Ctrl + Shift + P."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Na lista oficial de atalhos do Edge, Ctrl + Shift + U inicia ou para a Leitura em Voz Alta (Read Aloud). A (F9) entra ou sai da Leitura Avançada (Immersive Reader), que exibe a página sem distrações, mas não a lê. C (Ctrl + Shift + Y) abre as Coleções. D (Ctrl + Shift + P) imprime pela caixa de diálogo do sistema. Modelo: Câmara Municipal de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Edge: Leitura em Voz Alta",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Keyboard shortcuts in Microsoft Edge\"",
+    "url": "https://support.microsoft.com/en-gb/edge/keyboard-shortcuts-in-microsoft-edge",
+    "regra": "Ctrl+Shift+U inicia ou para a Leitura em Voz Alta; F9 entra ou sai da Leitura Avançada; Ctrl+Shift+Y abre as Coleções; Ctrl+Shift+P imprime pela caixa de diálogo do sistema."
+   }
+  ]
+ },
+ {
+  "id": "inf-naveg-03",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "No Google Chrome para Windows, um usuário digitou apenas a palavra exemplo na barra de endereço. Pelos atalhos padrão do Chrome, se ele pressionar Ctrl + Enter, o navegador irá",
+  "options": [
+   "adicionar www. e .com ao nome digitado e abrir o site na guia atual.",
+   "pesquisar a palavra digitada em uma nova janela no modo anônimo.",
+   "salvar a página atual como favorito, com o nome digitado.",
+   "abrir o nome digitado em uma nova janela, mantendo a guia atual."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. A Ajuda oficial do Chrome informa que digitar o nome de um site e pressionar Ctrl + Enter adiciona www. e .com ao nome e o abre na guia atual. B confunde com a janela anônima (Ctrl + Shift + N). C confunde com Ctrl + D, que salva a página atual como favorito. D inventa a abertura em nova janela, que é tarefa de Ctrl + N. Modelo: Câmara Municipal de Cotia/SP · Agente Contábil · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Chrome: Ctrl + Enter na barra de endereço",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Agente Contábil",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123195/instituto-consulplan-2024-camara-de-cotia-sp-agente-contabil-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Ajuda do Google Chrome — \"Atalhos de teclado do Chrome\"",
+    "url": "https://support.google.com/chrome/answer/157179?hl=pt-br",
+    "regra": "Nome do site + Ctrl+Enter adiciona www. e .com ao nome e o abre na guia atual; Ctrl+D salva a página como favorito; Ctrl+Shift+N abre janela anônima; Ctrl+N abre nova janela."
+   }
+  ]
+ },
+ {
+  "id": "inf-naveg-04",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "Depois de pressionar várias vezes Ctrl e + para ampliar a tabela de diárias publicada no portal da Câmara, um servidor quer, com um único comando, voltar todo o conteúdo da página ao tamanho padrão no Google Chrome. Pelos atalhos padrão do Chrome para Windows, ele deve usar",
+  "options": [
+   "Ctrl + R.",
+   "F11.",
+   "Ctrl + 0.",
+   "Ctrl + Shift + B."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A Ajuda oficial do Chrome indica Ctrl + 0 para retornar tudo na página ao tamanho padrão. A (Ctrl + R) atualiza a página atual. B (F11) ativa o modo de tela cheia. D (Ctrl + Shift + B) exibe ou oculta a barra de favoritos. Modelo: Câmara Municipal de Cotia/SP · Agente de Licitações, Compras e Contratos · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Chrome: zoom padrão",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Agente de Licitações, Compras e Contratos",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123197/instituto-consulplan-2024-camara-de-cotia-sp-agente-de-licitacoes-compras-e-contratos-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Ajuda do Google Chrome — \"Atalhos de teclado do Chrome\"",
+    "url": "https://support.google.com/chrome/answer/157179?hl=pt-br",
+    "regra": "Ctrl+0 retorna tudo na página para o tamanho padrão; Ctrl+R atualiza a página; F11 ativa a tela cheia; Ctrl+Shift+B exibe ou oculta a barra de favoritos."
+   }
+  ]
+ },
+ {
+  "id": "inf-naveg-05",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_398",
+  "tipo": "abcd",
+  "text": "O sistema de protocolo da Câmara abre o comprovante em uma janela pop-up, mas o Microsoft Edge do setor bloqueia essa janela. Segundo o suporte oficial da Microsoft, para liberar os pop-ups apenas desse sistema, mantendo o bloqueio nos demais sites, o servidor deve",
+  "options": [
+   "desativar o Microsoft Defender SmartScreen nas Configurações, em Privacidade, pesquisa e serviços.",
+   "ir às Configurações, em Permissões do site > Pop-ups e redirecionamentos, e adicionar o sistema à lista Permitir.",
+   "limpar os dados de navegação com Ctrl + Shift + Delete, o que desativa o bloqueio de pop-ups.",
+   "desativar o bloqueio de pop-ups para todos os sites, pois o Edge não aceita exceções por site."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. O suporte da Microsoft informa que o bloqueio de pop-ups vem ativado por padrão e que, em Configurações > Privacidade, pesquisa e serviços > Permissões do site > Pop-ups e redirecionamentos, é possível adicionar um site à lista Permitir. A confunde com o SmartScreen, que protege contra phishing e malware. C confunde com a limpeza de dados, que não altera o bloqueio. D nega a lista de exceções que a própria página descreve. Modelo: Câmara Municipal de Cotia/SP · Assistente de Serviço de Pessoal · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Edge: permitir pop-ups de um site",
+  "modelo": {
+   "orgao": "Câmara Municipal de Cotia/SP",
+   "cargo": "Assistente de Serviço de Pessoal",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/123201/instituto-consulplan-2024-camara-de-cotia-sp-assistente-de-servico-de-pessoal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Block pop-ups in Microsoft Edge\"",
+    "url": "https://support.microsoft.com/en-us/edge/block-pop-ups-in-microsoft-edge",
+    "regra": "O bloqueio de pop-ups do Edge vem ativado por padrão; em Configurações > Privacidade, pesquisa e serviços > Permissões do site > Pop-ups e redirecionamentos, pode-se adicionar um site à lista Permitir."
+   }
+  ]
+ }
+]

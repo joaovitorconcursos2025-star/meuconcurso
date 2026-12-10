@@ -1,0 +1,42 @@
+[
+ {
+  "id": "inf-win-01",
+  "text": "Ao redigir uma mensagem de felicitação no Windows 11, uma servidora quer inserir um emoji usando o próprio recurso do sistema, pelo teclado. Segundo o Suporte Microsoft, ela deve pressionar",
+  "options": [
+   "tecla Windows + V.",
+   "tecla Windows + R.",
+   "tecla Windows + I.",
+   "tecla Windows + ponto (.)."
+  ]
+ },
+ {
+  "id": "inf-win-02",
+  "text": "Um técnico precisa abrir, no Windows 10, a caixa de diálogo em que se digita o nome de um programa ou comando para executá-lo. Segundo o Suporte Microsoft, o atalho que abre a caixa Executar é",
+  "options": [
+   "tecla Windows + R.",
+   "tecla Windows + E.",
+   "tecla Windows + L.",
+   "tecla Windows + X."
+  ]
+ },
+ {
+  "id": "inf-win-03",
+  "text": "Um servidor quer abrir, pelo teclado, o menu Link Rápido do Windows 11, que reúne atalhos para ferramentas como o Gerenciador de Dispositivos e o Gerenciador de Tarefas. Segundo o Suporte Microsoft, ele deve pressionar",
+  "options": [
+   "tecla Windows + Tab.",
+   "tecla Windows + D.",
+   "tecla Windows + X.",
+   "tecla Windows + M."
+  ]
+ },
+ {
+  "id": "inf-win-04",
+  "text": "Uma servidora quer capturar apenas uma parte da tela do Windows 11, a tabela de um relatório, para colá-la em seguida em um e-mail. Segundo o Suporte Microsoft, o atalho que captura uma região da tela para a área de transferência é",
+  "options": [
+   "tecla Windows + PrtScn.",
+   "tecla Windows + Shift + S.",
+   "tecla Windows + ponto (.).",
+   "tecla Windows + V."
+  ]
+ }
+]

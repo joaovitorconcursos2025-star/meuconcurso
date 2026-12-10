@@ -1,0 +1,32 @@
+[
+ {
+  "id": "dir-pad-01",
+  "text": "Um interessado interpôs, dentro do prazo, recurso administrativo perante órgão incompetente para apreciá-lo. Segundo a Lei nº 9.784/1999, nessa situação",
+  "options": [
+   "o recurso será conhecido e julgado pelo próprio órgão que o recebeu, em atenção ao formalismo moderado.",
+   "o recurso não será conhecido, e o interessado perderá definitivamente o direito de recorrer da decisão.",
+   "o órgão deverá remeter o recurso ao Poder Judiciário, a quem caberá definir a autoridade competente.",
+   "o recurso não será conhecido, mas será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso."
+  ]
+ },
+ {
+  "id": "dir-pad-02",
+  "text": "Ao analisar recurso administrativo, o órgão competente verificou que a decisão poderá resultar em agravamento da situação do recorrente. Segundo a Lei nº 9.784/1999, antes da decisão, o recorrente",
+  "options": [
+   "deverá ser cientificado, para que formule suas alegações antes da decisão.",
+   "deverá depositar caução equivalente ao valor do possível agravamento.",
+   "não precisa ser ouvido, pois já apresentou suas razões no recurso.",
+   "poderá apenas desistir do recurso, vedadas novas alegações."
+  ]
+ },
+ {
+  "id": "dir-pad-03",
+  "text": "Sobre o recurso administrativo na Lei nº 9.784/1999, analise as afirmativas a seguir. I. Salvo disposição legal diversa, o recurso tramitará no máximo por três instâncias administrativas. II. Quando a lei não fixar prazo diferente, o recurso deverá ser decidido no prazo máximo de trinta dias, a partir do recebimento dos autos pelo órgão competente, prorrogável por igual período, ante justificativa explícita. III. O não conhecimento do recurso impede a Administração de rever de ofício o ato ilegal, ainda que não tenha ocorrido preclusão administrativa. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II e III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ]
+ }
+]

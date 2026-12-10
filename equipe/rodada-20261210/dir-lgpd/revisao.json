@@ -1,0 +1,10 @@
+{
+ "aprovadas": [
+  "dir-lgpd-01",
+  "dir-lgpd-02",
+  "dir-lgpd-03",
+  "dir-lgpd-04"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {}
+}

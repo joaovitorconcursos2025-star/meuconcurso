@@ -1,0 +1,31 @@
+# Brief comum · Elaborador · rodada 10/12/2026
+Você é ELABORADOR da equipe do João (concurso Câmara Municipal de Cristalina-GO, Instituto Consulplan, prova 20/12/2026). Português do Brasil. Sem perguntas. Sem commit. Repositório: /home/claude/meuconcurso.
+
+Leia antes: equipe/skills/esteira-questoes-edital/SKILL.md; sua ordem em equipe/rodada-20261210/ordens.json (pelo slug); o arquivo de pesquisa de banca da sua matéria (equipe/banca/...); como exemplo de formato, 3 itens de equipe/rodada-20261122/questoes.json. Confira no conteudo.json as questões que JÁ existem no seu tópico (mesmo topicoRef) para não repetir enunciado nem ideia.
+
+Entregue: equipe/rodada-20261210/<slug>/questoes.json — lista com o número de questões da sua ordem (campo "escrever"; o mínimo aprovado é o campo "faltam"), ids "<slug>-01", "<slug>-02"…. Cada questão:
+{id, materiaRef, topicoRef, subtopicoRef (o da ordem, ou omita se null), tipo:"abcd", text, options[4], correct (0-3), veCorrect:1, explanation, banca:"Inédita · gêmea de prova Consulplan", ano:"2026", nivel:"medio" (ou "superior" se o item for só do Analista), assunto (curto), modelo:{orgao,cargo,ano,url}, base:[...], ausentes:[...] (opcional, só leis)}
+
+Regras:
+- TODA questão cabe no ITEM DO EDITAL da ordem (palavras do edital). Na dúvida, não faça.
+- Gêmea: mesmo assunto, formato e pegadinha de uma prova REAL da Consulplan listada no arquivo de banca, com texto 100% próprio (não copie enunciado). `modelo.url` = link da prova real que está no arquivo de banca. Se a prova-modelo não tem gabarito oficial confirmado, ela serve só de FORMATO: não diga na explanation que "o gabarito oficial" foi tal letra.
+- 4 alternativas, uma única correta, sem "todas/nenhuma das anteriores". Gabarito distribuído por slug: as 4 letras quase iguais (diferença máxima de 2 entre a mais e a menos usada), sem ciclo. Misture formatos (direta, caso prático, EXCETO/INCORRETA, assertivas I–III/IV com alternativas combinadas).
+- `base` prova o gabarito: lei → {"tipo":"lei","lei":"<id>","artigo":"Art. 29-A","trecho":"<literal, copiado do arquivo de fonte>"} (municipal: lo/ri/est em equipe/fontes/leis.json, artigo exatamente como lá, ex.: "Art. 5º"; federal: equipe/fontes/federal/<id>.txt, trecho de no máximo ~120 caracteres, copiado do arquivo); conta → {"tipo":"conta","expr":"..."} (só aritmética; o resultado tem de ser o primeiro número da alternativa correta e de nenhuma errada); regra → {"tipo":"regra","fonte":"<obra/página oficial>","url":"https://...","regra":"<com suas palavras>"} (url oficial que o Analista abriu e listou; nada de cursinho).
+- `ausentes` (leis): para distrator que troca número/órgão, {"lei","artigo","termo"} com o termo errado que NÃO aparece no artigo.
+- explanation: "Gabarito X." + a regra/artigo + por que cada distrator erra + no fim "Modelo: <órgão> · <cargo> · <ano> — <url>".
+- Ao terminar rode: python3 equipe/ferramentas/confere_esteira.py equipe/rodada-20261210/<slug>/questoes.json <revisor falso> — crie um revisor falso temporário no scratchpad /tmp/claude-0/-home-claude-meuconcurso/fa51b97f-5b32-54dc-a3b6-ddd433760114/scratchpad/ com {id: correct} só para testar formato/base/duplicatas; corrija até 0 reprovadas. Apague o falso depois (não grave revisor.json na pasta da rodada). Legislação Específica: rode também confere.py (formato do confere.py: base [[lei, artigo, trecho]] — converta num arquivo temporário).
+Resposta final: até 10 linhas (nº de questões, distribuição do gabarito, formatos, artigos/regras usados, problemas).
+
+Lições das rodadas anteriores (04/12):
+- base regra: a URL citada tem de conter de fato a regra (em 03/12, 12 questões de RH citavam página da Enap que não trazia o autor/conceito: "base fraca"). Se não achou fonte oficial que traga a regra, não faça a questão.
+- modelo: só caderno identificado (órgão, cargo, ano, link do PDF). Nada de Estude Grátis/órgão não informado.
+- Alternativa correta não pode ser a única com detalhe que a entrega (número por extenso, alternativa muito mais longa etc.).
+- Explanation sem afirmação falsa nem imprecisa (em 03/12 caiu uma por dizer "decretada pela União" em vez de "pelo Presidente da República").
+
+Regras próprias desta rodada (10/12, foco nos tópicos com menos de 30 — pacotes cristalina-informatica-20261210 e cristalina-direito-20261210):
+- Cada slug da sua ordem é um tópico; faça um de cada vez, cada um no seu próprio equipe/rodada-20261210/<slug>/questoes.json, ids "<slug>-01", "<slug>-02"…, quantidade = campo "escrever" da ordem.
+- Gabarito por slug: com 2-6 questões, letras todas diferentes ou quase (nenhuma letra 3 vezes); com 29, diferença máxima de 2 entre a letra mais e a menos usada.
+- Base: Direito → só "lei" com trecho literal do arquivo equipe/fontes/federal/<id>.txt (veja o campo "lei" da ordem; se precisar gravar artigos novos, siga equipe/rodada-20261210/brief-lei-federal.md ANTES de escrever as questões). Jurisprudência/doutrina nunca é gabarito, exceto em dir-orgadm, onde conceito sem texto legal pode usar base "regra" de material público (Enap, eduCAPES/PNAP, universidade federal) que você ABRA e que contenha a regra. Informática → "regra" com página oficial (Microsoft Support/Learn pt-BR, ajuda do Edge/Chrome/Firefox, Pesquisa Google/Bing, cartilha.cert.br) que já esteja citada no arquivo de banca do tópico ou que você abra e que CONTENHA a regra (limite ~8 aberturas na internet). Nada de LibreOffice, Linux, outro navegador, nem de cursinho.
+- Modelo: prova REAL da Consulplan com link de caderno registrado no arquivo de banca do tópico. Se o arquivo de banca da sua ordem ainda não existir (os analistas estão gravando agora), escreva primeiro as questões e, no fim, abra o arquivo; se ainda não houver, use como FORMATO um caderno já registrado em equipe/banca/direito-cf-direitos-sociais.md ou tp-direito-administrativo.md (ex.: Câmara de Mariana · Corregedor Legislativo · 2025, Câmara de Itajubá · Oficial Administrativo · 2024) — sem citar gabarito oficial.
+- Não repita enunciado nem ideia das questões já existentes no tópico (leia no conteudo.json pelo topicoRef; concurso "Câmara de Cristalina — Analista de RH").
+- Alternativas de tamanho parecido; dados suficientes e resposta única; distrator de lei troca prazo/órgão/número com "ausentes" quando der.

@@ -395,3 +395,356 @@ III - mediante procedimento de avaliação periódica de desempenho, na forma de
 § 2º Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço. (Redação dada pela Emenda Constitucional nº 19, de 1998)
 § 3º Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo. (Redação dada pela Emenda Constitucional nº 19, de 1998)
 § 4º Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade. (Incluído pela Emenda Constitucional nº 19, de 1998)
+--- Acréscimo de 10/12/2026 (Elaborador D1): arts. 1º, 2º, 3º, 4º, 5º (caput, incisos escolhidos e §§ 1º a 4º), 12, 13, 14 (parcial), 16 e 17 (parcial) ---
+Fonte: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm (Planalto e Câmara recusados nesta sessão: proxy/permissão). Texto redigido conforme a grafia do Planalto e conferido
+palavra por palavra, dispositivo a dispositivo, em duas leituras: (1) Senado, legis.senado.leg.br/norma/579494/publicacao/16434817 (texto atualizado); (2) cópia do texto do Planalto (com notas Vide/Redação)
+publicada pelo TCE-PI: https://www.tcepi.tc.br/wp-content/uploads/2025/09/Constituicao-Federal-de-1988.pdf . Onde o Senado diverge só por padronização editorial (maiúsculas, "de mãe", "a ampla defesa", ponto/vírgula), vale a grafia do Planalto (2).
+No art. 5º, gravados só os incisos listados (cada um inteiro); XLIII omitido (divergência de espaçamento não resolvida). Art. 14: omitidos §§ 9º, 12 e 13. Art. 17: omitidos §§ 1º, 3º, 5º a 8º.
+NÃO gravado: art. 15 (o Senado traz inciso III-A, "prisão provisória, durante o período de recolhimento", ausente na leitura (2); emenda não identificada). Data de captura: 10/12/2026.
+Art. 1º A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como fundamentos:
+I - a soberania;
+II - a cidadania;
+III - a dignidade da pessoa humana;
+IV - os valores sociais do trabalho e da livre iniciativa; (Vide Lei nº 13.874, de 2019)
+V - o pluralismo político.
+Parágrafo único. Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos desta Constituição.
+Art. 2º São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário.
+Art. 3º Constituem objetivos fundamentais da República Federativa do Brasil:
+I - construir uma sociedade livre, justa e solidária;
+II - garantir o desenvolvimento nacional;
+III - erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais;
+IV - promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.
+Art. 4º A República Federativa do Brasil rege-se nas suas relações internacionais pelos seguintes princípios:
+I - independência nacional;
+II - prevalência dos direitos humanos;
+III - autodeterminação dos povos;
+IV - não-intervenção;
+V - igualdade entre os Estados;
+VI - defesa da paz;
+VII - solução pacífica dos conflitos;
+VIII - repúdio ao terrorismo e ao racismo;
+IX - cooperação entre os povos para o progresso da humanidade;
+X - concessão de asilo político.
+Parágrafo único. A República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações.
+Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes:
+I - homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição;
+II - ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei;
+III - ninguém será submetido a tortura nem a tratamento desumano ou degradante;
+IV - é livre a manifestação do pensamento, sendo vedado o anonimato;
+V - é assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem;
+VI - é inviolável a liberdade de consciência e de crença, sendo assegurado o livre exercício dos cultos religiosos e garantida, na forma da lei, a proteção aos locais de culto e a suas liturgias;
+IX - é livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença;
+X - são invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado o direito a indenização pelo dano material ou moral decorrente de sua violação;
+XI - a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial;
+XII - é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal;
+XIII - é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer;
+XV - é livre a locomoção no território nacional em tempo de paz, podendo qualquer pessoa, nos termos da lei, nele entrar, permanecer ou dele sair com seus bens;
+XVI - todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente;
+XVII - é plena a liberdade de associação para fins lícitos, vedada a de caráter paramilitar;
+XVIII - a criação de associações e, na forma da lei, a de cooperativas independem de autorização, sendo vedada a interferência estatal em seu funcionamento;
+XIX - as associações só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se, no primeiro caso, o trânsito em julgado;
+XX - ninguém poderá ser compelido a associar-se ou a permanecer associado;
+XXV - no caso de iminente perigo público, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano;
+XXXIII - todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado;
+XXXV - a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito;
+XXXVI - a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada;
+XXXVII - não haverá juízo ou tribunal de exceção;
+XXXIX - não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal;
+XL - a lei penal não retroagirá, salvo para beneficiar o réu;
+XLII - a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei;
+XLIV - constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático;
+XLV - nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido;
+LI - nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum, praticado antes da naturalização, ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei;
+LII - não será concedida extradição de estrangeiro por crime político ou de opinião;
+LV - aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e ampla defesa, com os meios e recursos a ela inerentes;
+LVI - são inadmissíveis, no processo, as provas obtidas por meios ilícitos;
+LVII - ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória;
+LXI - ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei;
+LXIII - o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado;
+LXVII - não haverá prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel;
+LXVIII - conceder-se-á "habeas-corpus" sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder;
+LXIX - conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por "habeas-corpus" ou "habeas-data", quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público;
+LXX - o mandado de segurança coletivo pode ser impetrado por:
+a) partido político com representação no Congresso Nacional;
+b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados;
+LXXI - conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania;
+LXXII - conceder-se-á "habeas-data":
+a) para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público;
+b) para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo;
+LXXIII - qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência;
+LXXIV - o Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos;
+LXXVII - são gratuitas as ações de "habeas-corpus" e "habeas-data", e, na forma da lei, os atos necessários ao exercício da cidadania.
+LXXVIII - a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação. (Incluído pela Emenda Constitucional nº 45, de 2004)
+LXXIX - é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais. (Incluído pela Emenda Constitucional nº 115, de 2022)
+§ 1º As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.
+§ 2º Os direitos e garantias expressos nesta Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.
+§ 3º Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais. (Incluído pela Emenda Constitucional nº 45, de 2004)
+§ 4º O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão. (Incluído pela Emenda Constitucional nº 45, de 2004)
+Art. 12. São brasileiros:
+I - natos:
+a) os nascidos na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país;
+b) os nascidos no estrangeiro, de pai brasileiro ou mãe brasileira, desde que qualquer deles esteja a serviço da República Federativa do Brasil;
+c) os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira, desde que sejam registrados em repartição brasileira competente ou venham a residir na República Federativa do Brasil e optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira; (Redação dada pela Emenda Constitucional nº 54, de 2007)
+II - naturalizados:
+a) os que, na forma da lei, adquiram a nacionalidade brasileira, exigidas aos originários de países de língua portuguesa apenas residência por um ano ininterrupto e idoneidade moral;
+b) os estrangeiros de qualquer nacionalidade, residentes na República Federativa do Brasil há mais de quinze anos ininterruptos e sem condenação penal, desde que requeiram a nacionalidade brasileira. (Redação dada pela Emenda Constitucional de Revisão nº 3, de 1994)
+§ 1º Aos portugueses com residência permanente no País, se houver reciprocidade em favor de brasileiros, serão atribuídos os direitos inerentes ao brasileiro, salvo os casos previstos nesta Constituição. (Redação dada pela Emenda Constitucional de Revisão nº 3, de 1994)
+§ 2º A lei não poderá estabelecer distinção entre brasileiros natos e naturalizados, salvo nos casos previstos nesta Constituição.
+§ 3º São privativos de brasileiro nato os cargos:
+I - de Presidente e Vice-Presidente da República;
+II - de Presidente da Câmara dos Deputados;
+III - de Presidente do Senado Federal;
+IV - de Ministro do Supremo Tribunal Federal;
+V - da carreira diplomática;
+VI - de oficial das Forças Armadas.
+VII - de Ministro de Estado da Defesa. (Incluído pela Emenda Constitucional nº 23, de 1999)
+§ 4º - Será declarada a perda da nacionalidade do brasileiro que:
+I - tiver cancelada sua naturalização, por sentença judicial, em virtude de fraude relacionada ao processo de naturalização ou de atentado contra a ordem constitucional e o Estado Democrático; (Redação dada pela Emenda Constitucional nº 131, de 2023)
+II - fizer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente, ressalvadas situações que acarretem apatridia. (Redação dada pela Emenda Constitucional nº 131, de 2023)
+§ 5º A renúncia da nacionalidade, nos termos do inciso II do § 4º deste artigo, não impede o interessado de readquirir sua nacionalidade brasileira originária, nos termos da lei. (Incluído pela Emenda Constitucional nº 131, de 2023)
+Art. 13. A língua portuguesa é o idioma oficial da República Federativa do Brasil.
+§ 1º São símbolos da República Federativa do Brasil a bandeira, o hino, as armas e o selo nacionais.
+§ 2º Os Estados, o Distrito Federal e os Municípios poderão ter símbolos próprios.
+Art. 14. A soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos, e, nos termos da lei, mediante:
+I - plebiscito;
+II - referendo;
+III - iniciativa popular.
+§ 1º O alistamento eleitoral e o voto são:
+I - obrigatórios para os maiores de dezoito anos;
+II - facultativos para:
+a) os analfabetos;
+b) os maiores de setenta anos;
+c) os maiores de dezesseis e menores de dezoito anos.
+§ 2º Não podem alistar-se como eleitores os estrangeiros e, durante o período do serviço militar obrigatório, os conscritos.
+§ 3º São condições de elegibilidade, na forma da lei:
+I - a nacionalidade brasileira;
+II - o pleno exercício dos direitos políticos;
+III - o alistamento eleitoral;
+IV - o domicílio eleitoral na circunscrição;
+V - a filiação partidária;
+VI - a idade mínima de:
+a) trinta e cinco anos para Presidente e Vice-Presidente da República e Senador;
+b) trinta anos para Governador e Vice-Governador de Estado e do Distrito Federal;
+c) vinte e um anos para Deputado Federal, Deputado Estadual ou Distrital, Prefeito, Vice-Prefeito e juiz de paz;
+d) dezoito anos para Vereador.
+§ 4º São inelegíveis os inalistáveis e os analfabetos.
+§ 5º O Presidente da República, os Governadores de Estado e do Distrito Federal, os Prefeitos e quem os houver sucedido, ou substituído no curso dos mandatos poderão ser reeleitos para um único período subseqüente. (Redação dada pela Emenda Constitucional nº 16, de 1997)
+§ 6º Para concorrerem a outros cargos, o Presidente da República, os Governadores de Estado e do Distrito Federal e os Prefeitos devem renunciar aos respectivos mandatos até seis meses antes do pleito.
+§ 7º São inelegíveis, no território de jurisdição do titular, o cônjuge e os parentes consangüíneos ou afins, até o segundo grau ou por adoção, do Presidente da República, de Governador de Estado ou Território, do Distrito Federal, de Prefeito ou de quem os haja substituído dentro dos seis meses anteriores ao pleito, salvo se já titular de mandato eletivo e candidato à reeleição.
+§ 8º O militar alistável é elegível, atendidas as seguintes condições:
+I - se contar menos de dez anos de serviço, deverá afastar-se da atividade;
+II - se contar mais de dez anos de serviço, será agregado pela autoridade superior e, se eleito, passará automaticamente, no ato da diplomação, para a inatividade.
+§ 10 - O mandato eletivo poderá ser impugnado ante a Justiça Eleitoral no prazo de quinze dias contados da diplomação, instruída a ação com provas de abuso do poder econômico, corrupção ou fraude.
+§ 11 - A ação de impugnação de mandato tramitará em segredo de justiça, respondendo o autor, na forma da lei, se temerária ou de manifesta má-fé.
+Art. 16. A lei que alterar o processo eleitoral entrará em vigor na data de sua publicação, não se aplicando à eleição que ocorra até um ano da data de sua vigência. (Redação dada pela Emenda Constitucional nº 4, de 1993)
+Art. 17. É livre a criação, fusão, incorporação e extinção de partidos políticos, resguardados a soberania nacional, o regime democrático, o pluripartidarismo, os direitos fundamentais da pessoa humana e observados os seguintes preceitos:
+I - caráter nacional;
+II - proibição de recebimento de recursos financeiros de entidade ou governo estrangeiros ou de subordinação a estes;
+III - prestação de contas à Justiça Eleitoral;
+IV - funcionamento parlamentar de acordo com a lei.
+§ 2º Os partidos políticos, após adquirirem personalidade jurídica, na forma da lei civil, registrarão seus estatutos no Tribunal Superior Eleitoral.
+§ 4º É vedada a utilização pelos partidos políticos de organização paramilitar.
+
+Acréscimo de 10/12/2026 (Elaborador D2 — Título IV e Título VIII): arts. 44, 45, 46, 47, 49, 51, 52, 53, 57, 58, 59, 60, 61, 62, 64, 66, 69, 71, 73, 76, 77, 80, 81, 84, 85, 86, 92, 95, 101, 103, 104, 127, 128, 131, 132, 133, 134, 193, 194, 195, 196, 198, 199, 201, 203, 205, 206, 207, 208, 210, 211, 212, 215, 216, 217, 220, 224, 225, 226, 227, 228, 229, 230, 231 e 232.
+Fonte: https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm (texto compilado do Planalto; o endereço constituicao.htm não abriu nesta sessão). Data de captura: 10/12/2026. Duas leituras do Planalto conferidas dispositivo a dispositivo.
+Vários artigos estão PARCIAIS: só caput e os incisos/parágrafos indicados, cada um inteiro e literal; os demais dispositivos não foram gravados.
+
+Art. 44. O Poder Legislativo é exercido pelo Congresso Nacional, que se compõe da Câmara dos Deputados e do Senado Federal.
+Parágrafo único. Cada legislatura terá a duração de quatro anos.
+Art. 45. A Câmara dos Deputados compõe-se de representantes do povo, eleitos, pelo sistema proporcional, em cada Estado, em cada Território e no Distrito Federal.
+§ 1º O número total de Deputados, bem como a representação por Estado e pelo Distrito Federal, será estabelecido por lei complementar, proporcionalmente à população, procedendo-se aos ajustes necessários, no ano anterior às eleições, para que nenhuma daquelas unidades da Federação tenha menos de oito ou mais de setenta Deputados.
+§ 2º Cada Território elegerá quatro Deputados.
+Art. 46. O Senado Federal compõe-se de representantes dos Estados e do Distrito Federal, eleitos segundo o princípio majoritário.
+§ 1º Cada Estado e o Distrito Federal elegerão três Senadores, com mandato de oito anos.
+§ 2º A representação de cada Estado e do Distrito Federal será renovada de quatro em quatro anos, alternadamente, por um e dois terços.
+§ 3º Cada Senador será eleito com dois suplentes.
+Art. 47. Salvo disposição constitucional em contrário, as deliberações de cada Casa e de suas Comissões serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros.
+Art. 49. É da competência exclusiva do Congresso Nacional: (parcial: incisos V e IX)
+V - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;
+IX - julgar anualmente as contas prestadas pelo Presidente da República e apreciar os relatórios sobre a execução dos planos de governo;
+Art. 51. Compete privativamente à Câmara dos Deputados: (parcial: incisos I e II)
+I - autorizar, por dois terços de seus membros, a instauração de processo contra o Presidente e o Vice-Presidente da República e os Ministros de Estado;
+II - proceder à tomada de contas do Presidente da República, quando não apresentadas ao Congresso Nacional dentro de sessenta dias após a abertura da sessão legislativa;
+Art. 52. Compete privativamente ao Senado Federal: (parcial: inciso V e parágrafo único)
+V - autorizar operações externas de natureza financeira, de interesse da União, dos Estados, do Distrito Federal, dos Territórios e dos Municípios;
+Parágrafo único. Nos casos previstos nos incisos I e II, funcionará como Presidente o do Supremo Tribunal Federal, limitando-se a condenação, que somente será proferida por dois terços dos votos do Senado Federal, à perda do cargo, com inabilitação, por oito anos, para o exercício de função pública, sem prejuízo das demais sanções judiciais cabíveis.
+Art. 53. Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos. (parcial: caput e §§ 1º e 2º) (Redação dada pela Emenda Constitucional nº 35, de 2001)
+§ 1º Os Deputados e Senadores, desde a expedição do diploma, serão submetidos a julgamento perante o Supremo Tribunal Federal.
+§ 2º Desde a expedição do diploma, os membros do Congresso Nacional não poderão ser presos, salvo em flagrante de crime inafiançável. Nesse caso, os autos serão remetidos dentro de vinte e quatro horas à Casa respectiva, para que, pelo voto da maioria de seus membros, resolva sobre a prisão.
+Art. 57. O Congresso Nacional reunir-se-á, anualmente, na Capital Federal, de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro. (parcial: caput) (Redação dada pela Emenda Constitucional nº 50, de 2006)
+Art. 58. (parcial: § 3º)
+§ 3º As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos das respectivas Casas, serão criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores.
+Art. 59. O processo legislativo compreende a elaboração de: (parcial: caput e incisos)
+I - emendas à Constituição;
+II - leis complementares;
+III - leis ordinárias;
+IV - leis delegadas;
+V - medidas provisórias;
+VI - decretos legislativos;
+VII - resoluções.
+Art. 60. A Constituição poderá ser emendada mediante proposta: (parcial: caput, incisos e §§ 1º, 2º, 4º e 5º)
+I - de um terço, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal;
+II - do Presidente da República;
+III - de mais da metade das Assembléias Legislativas das unidades da Federação, manifestando-se, cada uma delas, pela maioria relativa de seus membros.
+§ 1º A Constituição não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio.
+§ 2º A proposta será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros.
+§ 4º Não será objeto de deliberação a proposta de emenda tendente a abolir:
+I - a forma federativa de Estado;
+II - o voto direto, secreto, universal e periódico;
+III - a separação dos Poderes;
+IV - os direitos e garantias individuais.
+§ 5º A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa.
+Art. 61. (parcial: § 2º)
+§ 2º A iniciativa popular pode ser exercida pela apresentação à Câmara dos Deputados de projeto de lei subscrito por, no mínimo, um por cento do eleitorado nacional, distribuído pelo menos por cinco Estados, com não menos de três décimos por cento dos eleitores de cada um deles.
+Art. 62. Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional. (parcial: caput, § 1º, I, "a" e "b", e § 3º) (Redação dada pela Emenda Constitucional nº 32, de 2001)
+§ 1º É vedada a edição de medidas provisórias sobre matéria:
+I - relativa a:
+a) nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral;
+b) direito penal, processual penal e processual civil;
+§ 3º As medidas provisórias, ressalvado o disposto nos §§ 11 e 12 perderão eficácia, desde a edição, se não forem convertidas em lei no prazo de sessenta dias, prorrogável, nos termos do § 7º, uma vez por igual período, devendo o Congresso Nacional disciplinar, por decreto legislativo, as relações jurídicas delas decorrentes.
+Art. 64. A discussão e votação dos projetos de lei de iniciativa do Presidente da República, do Supremo Tribunal Federal e dos Tribunais Superiores terão início na Câmara dos Deputados. (parcial: caput)
+Art. 66. (parcial: §§ 1º a 4º)
+§ 1º Se o Presidente da República considerar o projeto, no todo ou em parte, inconstitucional ou contrário ao interesse público, vetá-lo-á total ou parcialmente, no prazo de quinze dias úteis, contados da data do recebimento, e comunicará, dentro de quarenta e oito horas, ao Presidente do Senado Federal os motivos do veto.
+§ 2º O veto parcial somente abrangerá texto integral de artigo, de parágrafo, de inciso ou de alínea.
+§ 3º Decorrido o prazo de quinze dias, o silêncio do Presidente da República importará sanção.
+§ 4º O veto será apreciado em sessão conjunta, dentro de trinta dias a contar de seu recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos Deputados e Senadores. (Redação dada pela Emenda Constitucional nº 76, de 2013)
+Art. 69. As leis complementares serão aprovadas por maioria absoluta.
+Art. 71. O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da União, ao qual compete: (parcial: caput)
+Art. 73. O Tribunal de Contas da União, integrado por nove Ministros, tem sede no Distrito Federal, quadro próprio de pessoal e jurisdição em todo o território nacional, exercendo, no que couber, as atribuições previstas no art. 96. (parcial: caput)
+Art. 76. O Poder Executivo é exercido pelo Presidente da República, auxiliado pelos Ministros de Estado.
+Art. 77. A eleição do Presidente e do Vice-Presidente da República realizar-se-á, simultaneamente, no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato presidencial vigente. (parcial: caput)
+Art. 80. Em caso de impedimento do Presidente e do Vice-Presidente, ou vacância dos respectivos cargos, serão sucessivamente chamados ao exercício da Presidência o Presidente da Câmara dos Deputados, o do Senado Federal e o do Supremo Tribunal Federal.
+Art. 81. Vagando os cargos de Presidente e Vice-Presidente da República, far-se-á eleição noventa dias depois de aberta a última vaga. (parcial: caput e § 1º)
+§ 1º Ocorrendo a vacância nos últimos dois anos do período presidencial, a eleição para ambos os cargos será feita trinta dias depois da última vaga, pelo Congresso Nacional, na forma da lei.
+Art. 84. Compete privativamente ao Presidente da República: (parcial: inciso IV e parágrafo único)
+IV - sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução;
+Parágrafo único. O Presidente da República poderá delegar as atribuições mencionadas nos incisos VI, XII e XXV, primeira parte, aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União, que observarão os limites traçados nas respectivas delegações.
+Art. 85. São crimes de responsabilidade os atos do Presidente da República que atentem contra a Constituição Federal e, especialmente, contra: (parcial: caput e incisos)
+I - a existência da União;
+II - o livre exercício do Poder Legislativo, do Poder Judiciário, do Ministério Público e dos Poderes constitucionais das unidades da Federação;
+III - o exercício dos direitos políticos, individuais e sociais;
+IV - a segurança interna do País;
+V - a probidade na administração;
+VI - a lei orçamentária;
+VII - o cumprimento das leis e das decisões judiciais.
+Art. 86. Admitida a acusação contra o Presidente da República, por dois terços da Câmara dos Deputados, será ele submetido a julgamento perante o Supremo Tribunal Federal, nas infrações penais comuns, ou perante o Senado Federal, nos crimes de responsabilidade.
+§ 1º O Presidente ficará suspenso de suas funções:
+I - nas infrações penais comuns, se recebida a denúncia ou queixa-crime pelo Supremo Tribunal Federal;
+II - nos crimes de responsabilidade, após a instauração do processo pelo Senado Federal.
+§ 2º Se, decorrido o prazo de cento e oitenta dias, o julgamento não estiver concluído, cessará o afastamento do Presidente, sem prejuízo do regular prosseguimento do processo.
+§ 3º Enquanto não sobrevier sentença condenatória, nas infrações comuns, o Presidente da República não estará sujeito a prisão.
+§ 4º O Presidente da República, na vigência de seu mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções.
+Art. 92. São órgãos do Poder Judiciário: (parcial: caput, incisos e § 1º)
+I - o Supremo Tribunal Federal;
+I-A o Conselho Nacional de Justiça;
+II - o Superior Tribunal de Justiça;
+II-A - o Tribunal Superior do Trabalho;
+III - os Tribunais Regionais Federais e Juízes Federais;
+IV - os Tribunais e Juízes do Trabalho;
+V - os Tribunais e Juízes Eleitorais;
+VI - os Tribunais e Juízes Militares;
+VII - os Tribunais e Juízes dos Estados e do Distrito Federal e Territórios.
+§ 1º O Supremo Tribunal Federal, o Conselho Nacional de Justiça e os Tribunais Superiores têm sede na Capital Federal.
+Art. 95. Os juízes gozam das seguintes garantias: (parcial: caput e incisos)
+I - vitaliciedade, que, no primeiro grau, só será adquirida após dois anos de exercício, dependendo a perda do cargo, nesse período, de deliberação do tribunal a que o juiz estiver vinculado, e, nos demais casos, de sentença judicial transitada em julgado;
+II - inamovibilidade, salvo por motivo de interesse público, na forma do art. 93, VIII;
+III - irredutibilidade de subsídio, ressalvado o disposto nos arts. 37, X e XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I. (Redação dada pela Emenda Constitucional nº 19, de 1998)
+Art. 101. O Supremo Tribunal Federal compõe-se de onze Ministros, escolhidos dentre cidadãos com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada. (Redação dada pela Emenda Constitucional nº 122, de 2022)
+Parágrafo único. Os Ministros do Supremo Tribunal Federal serão nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal.
+Art. 103. Podem propor a ação direta de inconstitucionalidade e a ação declaratória de constitucionalidade: (parcial: caput e incisos IV, V, VII, VIII e IX)
+IV - a Mesa de Assembléia Legislativa ou da Câmara Legislativa do Distrito Federal; (Redação dada pela Emenda Constitucional nº 45, de 2004)
+V - o Governador de Estado ou do Distrito Federal; (Redação dada pela Emenda Constitucional nº 45, de 2004)
+VII - o Conselho Federal da Ordem dos Advogados do Brasil;
+VIII - partido político com representação no Congresso Nacional;
+IX - confederação sindical ou entidade de classe de âmbito nacional.
+Art. 104. O Superior Tribunal de Justiça compõe-se de, no mínimo, trinta e três Ministros. (parcial: caput)
+Art. 127. O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis. (parcial: caput e § 1º)
+§ 1º São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional.
+Art. 128. (parcial: § 1º)
+§ 1º O Ministério Público da União tem por chefe o Procurador-Geral da República, nomeado pelo Presidente da República dentre integrantes da carreira, maiores de trinta e cinco anos, após a aprovação de seu nome pela maioria absoluta dos membros do Senado Federal, para mandato de dois anos, permitida a recondução.
+Art. 131. (parcial: § 1º)
+§ 1º A Advocacia-Geral da União tem por chefe o Advogado-Geral da União, de livre nomeação pelo Presidente da República dentre cidadãos maiores de trinta e cinco anos, de notável saber jurídico e reputação ilibada.
+Art. 132. Os Procuradores dos Estados e do Distrito Federal, organizados em carreira, na qual o ingresso dependerá de concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as suas fases, exercerão a representação judicial e a consultoria jurídica das respectivas unidades federadas. (parcial: caput)
+Art. 133. O advogado é indispensável à administração da justiça, sendo inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei.
+Art. 134. A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, como expressão e instrumento do regime democrático, fundamentalmente, a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita, aos necessitados, na forma do inciso LXXIV do art. 5º desta Constituição Federal. (parcial: caput) (Redação dada pela Emenda Constitucional nº 80, de 2014)
+Art. 193. A ordem social tem como base o primado do trabalho, e como objetivo o bem-estar e a justiça sociais. (parcial: caput)
+Art. 194. A seguridade social compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social. (parcial: caput e parágrafo único, I a V e VII)
+Parágrafo único. Compete ao Poder Público, nos termos da lei, organizar a seguridade social, com base nos seguintes objetivos:
+I - universalidade da cobertura e do atendimento;
+II - uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais;
+III - seletividade e distributividade na prestação dos benefícios e serviços;
+IV - irredutibilidade do valor dos benefícios;
+V - eqüidade na forma de participação no custeio;
+VII - caráter democrático e descentralizado da administração, mediante gestão quadripartite, com participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos órgãos colegiados. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+Art. 195. (parcial: §§ 5º, 6º e 7º)
+§ 5º Nenhum benefício ou serviço da seguridade social poderá ser criado, majorado ou estendido sem a correspondente fonte de custeio total.
+§ 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, "b".
+§ 7º São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.
+Art. 196. A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação.
+Art. 198. As ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada e constituem um sistema único, organizado de acordo com as seguintes diretrizes: (parcial: caput e incisos)
+I - descentralização, com direção única em cada esfera de governo;
+II - atendimento integral, com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais;
+III - participação da comunidade.
+Art. 199. A assistência à saúde é livre à iniciativa privada. (parcial: caput e §§ 1º e 2º)
+§ 1º As instituições privadas poderão participar de forma complementar do sistema único de saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as sem fins lucrativos.
+§ 2º É vedada a destinação de recursos públicos para auxílios ou subvenções às instituições privadas com fins lucrativos.
+Art. 201. (parcial: §§ 2º, 6º e 7º, caput e I)
+§ 2º Nenhum benefício que substitua o salário de contribuição ou o rendimento do trabalho do segurado terá valor mensal inferior ao salário mínimo.
+§ 6º A gratificação natalina dos aposentados e pensionistas terá por base o valor dos proventos do mês de dezembro de cada ano.
+§ 7º É assegurada aposentadoria no regime geral de previdência social, nos termos da lei, obedecidas as seguintes condições:
+I - 65 (sessenta e cinco) anos de idade, se homem, e 62 (sessenta e dois) anos de idade, se mulher, observado tempo mínimo de contribuição; (Redação dada pela Emenda Constitucional nº 103, de 2019)
+Art. 203. A assistência social será prestada a quem dela necessitar, independentemente de contribuição à seguridade social, e tem por objetivos: (parcial: caput e inciso V)
+V - a garantia de um salário mínimo de benefício mensal à pessoa portadora de deficiência e ao idoso que comprovem não possuir meios de prover à própria manutenção ou de tê-la provida por sua família, conforme dispuser a lei.
+Art. 205. A educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração da sociedade, visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.
+Art. 206. O ensino será ministrado com base nos seguintes princípios: (parcial: caput e incisos I a IV, VI e VII)
+I - igualdade de condições para o acesso e permanência na escola;
+II - liberdade de aprender, ensinar, pesquisar e divulgar o pensamento, a arte e o saber;
+III - pluralismo de idéias e de concepções pedagógicas, e coexistência de instituições públicas e privadas de ensino;
+IV - gratuidade do ensino público em estabelecimentos oficiais;
+VI - gestão democrática do ensino público, na forma da lei;
+VII - garantia de padrão de qualidade.
+Art. 207. As universidades gozam de autonomia didático-científica, administrativa e de gestão financeira e patrimonial, e obedecerão ao princípio de indissociabilidade entre ensino, pesquisa e extensão. (parcial: caput)
+Art. 208. O dever do Estado com a educação será efetivado mediante a garantia de: (parcial: caput, incisos I e IV e §§ 1º e 2º)
+I - educação básica obrigatória e gratuita dos 4 (quatro) aos 17 (dezessete) anos de idade, assegurada inclusive sua oferta gratuita para todos os que a ela não tiveram acesso na idade própria; (Redação dada pela Emenda Constitucional nº 59, de 2009)
+IV - educação infantil, em creche e pré-escola, às crianças até 5 (cinco) anos de idade; (Redação dada pela Emenda Constitucional nº 53, de 2006)
+§ 1º O acesso ao ensino obrigatório e gratuito é direito público subjetivo.
+§ 2º O não-oferecimento do ensino obrigatório pelo Poder Público, ou sua oferta irregular, importa responsabilidade da autoridade competente.
+Art. 210. (parcial: §§ 1º e 2º)
+§ 1º O ensino religioso, de matrícula facultativa, constituirá disciplina dos horários normais das escolas públicas de ensino fundamental.
+§ 2º O ensino fundamental regular será ministrado em língua portuguesa, assegurada às comunidades indígenas também a utilização de suas línguas maternas e processos próprios de aprendizagem.
+Art. 211. (parcial: §§ 2º e 3º)
+§ 2º Os Municípios atuarão prioritariamente no ensino fundamental e na educação infantil.
+§ 3º Os Estados e o Distrito Federal atuarão prioritariamente no ensino fundamental e médio.
+Art. 212. A União aplicará, anualmente, nunca menos de dezoito, e os Estados, o Distrito Federal e os Municípios vinte e cinco por cento, no mínimo, da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino. (parcial: caput)
+Art. 215. O Estado garantirá a todos o pleno exercício dos direitos culturais e acesso às fontes da cultura nacional, e apoiará e incentivará a valorização e a difusão das manifestações culturais. (parcial: caput)
+Art. 216. (parcial: § 5º)
+§ 5º Ficam tombados todos os documentos e os sítios detentores de reminiscências históricas dos antigos quilombos.
+Art. 217. É dever do Estado fomentar práticas desportivas formais e não-formais, como direito de cada um, observados: (parcial: caput e §§ 1º e 2º)
+§ 1º O Poder Judiciário só admitirá ações relativas à disciplina e às competições desportivas após esgotarem-se as instâncias da justiça desportiva, regulada em lei.
+§ 2º A justiça desportiva terá o prazo máximo de sessenta dias, contados da instauração do processo, para proferir decisão final.
+Art. 220. A manifestação do pensamento, a criação, a expressão e a informação, sob qualquer forma, processo ou veículo não sofrerão qualquer restrição, observado o disposto nesta Constituição. (parcial: caput e §§ 2º, 5º e 6º)
+§ 2º É vedada toda e qualquer censura de natureza política, ideológica e artística.
+§ 5º Os meios de comunicação social não podem, direta ou indiretamente, ser objeto de monopólio ou oligopólio.
+§ 6º A publicação de veículo impresso de comunicação independe de licença de autoridade.
+Art. 224. Para os efeitos do disposto neste capítulo, o Congresso Nacional instituirá, como seu órgão auxiliar, o Conselho de Comunicação Social, na forma da lei.
+Art. 225. Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações. (parcial: caput, § 1º, IV, e §§ 3º, 4º e 6º)
+§ 1º Para assegurar a efetividade desse direito, incumbe ao Poder Público:
+IV - exigir, na forma da lei, para instalação de obra ou atividade potencialmente causadora de significativa degradação do meio ambiente, estudo prévio de impacto ambiental, a que se dará publicidade;
+§ 3º As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.
+§ 4º A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira são patrimônio nacional, e sua utilização far-se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais.
+§ 6º As usinas que operem com reator nuclear deverão ter sua localização definida em lei federal, sem o que não poderão ser instaladas.
+Art. 226. A família, base da sociedade, tem especial proteção do Estado. (parcial: caput e §§ 1º, 3º, 5º e 6º)
+§ 1º O casamento é civil e gratuita a celebração.
+§ 3º Para efeito da proteção do Estado, é reconhecida a união estável entre o homem e a mulher como entidade familiar, devendo a lei facilitar sua conversão em casamento.
+§ 5º Os direitos e deveres referentes à sociedade conjugal são exercidos igualmente pelo homem e pela mulher.
+§ 6º O casamento civil pode ser dissolvido pelo divórcio. (Redação dada pela Emenda Constitucional nº 66, de 2010)
+Art. 227. É dever da família, da sociedade e do Estado assegurar à criança, ao adolescente e ao jovem, com absoluta prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão. (parcial: caput e § 6º) (Redação dada pela Emenda Constitucional nº 65, de 2010)
+§ 6º Os filhos, havidos ou não da relação do casamento, ou por adoção, terão os mesmos direitos e qualificações, proibidas quaisquer designações discriminatórias relativas à filiação.
+Art. 228. São penalmente inimputáveis os menores de dezoito anos, sujeitos às normas da legislação especial.
+Art. 229. Os pais têm o dever de assistir, criar e educar os filhos menores, e os filhos maiores têm o dever de ajudar e amparar os pais na velhice, carência ou enfermidade.
+Art. 230. A família, a sociedade e o Estado têm o dever de amparar as pessoas idosas, assegurando sua participação na comunidade, defendendo sua dignidade e bem-estar e garantindo-lhes o direito à vida.
+§ 1º Os programas de amparo aos idosos serão executados preferencialmente em seus lares.
+§ 2º Aos maiores de sessenta e cinco anos é garantida a gratuidade dos transportes coletivos urbanos.
+Art. 231. São reconhecidos aos índios sua organização social, costumes, línguas, crenças e tradições, e os direitos originários sobre as terras que tradicionalmente ocupam, competindo à União demarcá-las, proteger e fazer respeitar todos os seus bens. (parcial: caput e § 4º)
+§ 4º As terras de que trata este artigo são inalienáveis e indisponíveis, e os direitos sobre elas, imprescritíveis.
+Art. 232. Os índios, suas comunidades e organizações são partes legítimas para ingressar em juízo em defesa de seus direitos e interesses, intervindo o Ministério Público em todos os atos do processo.

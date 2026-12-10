@@ -1,0 +1,42 @@
+[
+ {
+  "id": "inf-busca-01",
+  "text": "Para montar o cartaz de uma campanha, um servidor pesquisou imagens no Google e quer ver apenas resultados com predominância da cor verde. Segundo a Central de Ajuda da Pesquisa Google, ele deve usar, na aba Imagens, as Ferramentas de pesquisa e o filtro",
+  "options": [
+   "Direitos de uso.",
+   "Cor.",
+   "Ao pé da letra.",
+   "Duração."
+  ]
+ },
+ {
+  "id": "inf-busca-02",
+  "text": "Uma servidora pesquisou no Google vídeos de um curso sobre atendimento ao público e quer ver somente vídeos que tenham legendas (closed captions). Segundo a Central de Ajuda da Pesquisa Google, ela deve usar, na aba Vídeos, as Ferramentas de pesquisa e o filtro",
+  "options": [
+   "Tempo.",
+   "Direitos de uso.",
+   "Tipo.",
+   "Closed captions."
+  ]
+ },
+ {
+  "id": "inf-busca-03",
+  "text": "No buscador Bing, um servidor quer resultados em que a palavra subsídio apareça no CORPO do texto da página. Segundo a ajuda oficial do Bing sobre palavras-chave de pesquisa avançadas, a consulta adequada é",
+  "options": [
+   "inbody:subsídio",
+   "intitle:subsídio",
+   "language:subsídio",
+   "loc:subsídio"
+  ]
+ },
+ {
+  "id": "inf-busca-04",
+  "text": "Um servidor pesquisou no Google o nome de uma lei municipal e quer ver apenas reportagens e matérias jornalísticas sobre o tema. Segundo a Central de Ajuda da Pesquisa Google, ele deve selecionar, entre os tipos de resultado exibidos junto à caixa de pesquisa, a opção",
+  "options": [
+   "Shopping.",
+   "Imagens.",
+   "Notícias.",
+   "Vídeos."
+  ]
+ }
+]

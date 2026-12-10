@@ -1,0 +1,214 @@
+[
+ {
+  "id": "inf-m365-01",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), as células E2 a E6 contêm, respectivamente, 80, a palavra isento, 120, 100 e 40. Na célula E8, um servidor digitou a fórmula =MÉDIASE(E2:E6;\">80\"). O valor exibido em E8 será",
+  "options": [
+   "100",
+   "110",
+   "220",
+   "#VALOR!"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. MÉDIASE calcula a média aritmética apenas das células do intervalo que atendem ao critério. O critério \">80\" é estrito: o 80 não entra; a palavra \"isento\" não é um número maior que 80 e também não entra; o 40 fica de fora. Restam 120 e 100: (120 + 100) / 2 = 110. A (100) é a média com o 80 incluído, como se o critério fosse \">=80\". C (220) é a soma, e não a média. D erra porque o texto no intervalo não gera erro: apenas não atende ao critério. Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: MÉDIASE com texto no intervalo",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "(120+100)/2"
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Função MÉDIASE\"",
+    "url": "https://support.microsoft.com/pt-br/office/m%C3%A9diase-fun%C3%A7%C3%A3o-m%C3%A9diase-faec8e2e-0dec-4308-af69-f5576d8ac642",
+    "regra": "MÉDIASE retorna a média aritmética das células de um intervalo que atendem a um critério informado."
+   }
+  ]
+ },
+ {
+  "id": "inf-m365-02",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), as células F2 a F7 contêm as notas de um treinamento: 6,5; 7; 8,5; 7; 9,5 e 4. O resultado da fórmula =CONT.SE(F2:F7;\">=7\") é",
+  "options": [
+   "2",
+   "6",
+   "32",
+   "4"
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. CONT.SE conta quantas células do intervalo atendem ao critério. Com \">=7\", entram 7; 8,5; 7 e 9,5: são 4 células (as 6 notas menos 6,5 e 4). A (2) seria o resultado de \">7\", que exclui as notas iguais a 7. B (6) conta todas as células preenchidas, como faria CONT.VALORES. D (32) é a soma das notas que atendem ao critério, papel de SOMASE, e não uma contagem. Modelo: Prefeitura de João Ramalho/SP · Fiscal Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: CONT.SE com operador de comparação",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Fiscal Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137290/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-fiscal-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "conta",
+    "expr": "6-2"
+   },
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Função CONT.SE\"",
+    "url": "https://support.microsoft.com/pt-br/office/cont-se-fun%C3%A7%C3%A3o-cont-se-e0de10c6-f885-4e71-abb4-1f464816df34",
+    "regra": "CONT.SE conta o número de células de um intervalo que atendem a um critério; o critério pode conter operador de comparação entre aspas."
+   }
+  ]
+ },
+ {
+  "id": "inf-m365-03",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Word (Microsoft 365, configuração padrão, idioma português-Brasil), uma assessora revisa a minuta de um projeto de resolução e quer deixar, ao lado de um parágrafo, uma observação para o autor, sem alterar o texto da minuta. O atalho de teclado que insere um comentário é",
+  "options": [
+   "Ctrl+Alt+M.",
+   "Ctrl+Shift+E.",
+   "Ctrl+F.",
+   "F7."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Segundo a página oficial de atalhos do Word, Ctrl+Alt+M insere um comentário. B (Ctrl+Shift+E) ativa ou desativa o controle de alterações, que registra as mudanças feitas no próprio texto. C (Ctrl+F) exibe o painel Navegação, usado para localizar trechos. D (F7) abre o painel Editor, de ortografia e gramática. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Word: atalho de comentário",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Atalhos de teclado do Word\"",
+    "url": "https://support.microsoft.com/pt-br/office/atalhos-de-teclado-do-word-95ef89dd-7142-4b50-afb2-f762f663ceb2",
+    "regra": "Ctrl+Alt+M insere um comentário; Ctrl+Shift+E ativa ou desativa o controle de alterações; Ctrl+F exibe o painel Navegação; F7 exibe o painel Editor."
+   }
+  ]
+ },
+ {
+  "id": "inf-m365-04",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft PowerPoint (Microsoft 365, configuração padrão, idioma português-Brasil), durante a criação de uma apresentação, os atalhos de teclado a seguir estão corretamente associados às suas funções, EXCETO:",
+  "options": [
+   "Ctrl+M: adicionar um novo slide.",
+   "Ctrl+Shift+D: fazer uma cópia do slide selecionado.",
+   "Ctrl+D: adicionar um novo slide em branco ao final.",
+   "Ctrl+K: inserir um hiperlink."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. A associação errada é a de Ctrl+D: segundo a página oficial de atalhos do PowerPoint, Ctrl+D duplica os objetos selecionados, e não cria slide em branco. As demais estão corretas: Ctrl+M adiciona um novo slide (A); Ctrl+Shift+D faz uma cópia do slide selecionado (B); Ctrl+K insere um hiperlink (D). Modelo: Prefeitura de João Ramalho/SP · Assistente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "PowerPoint: atalhos de criação (EXCETO)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Assistente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137280/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-assistente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Usar atalhos de teclado para criar apresentações do PowerPoint\"",
+    "url": "https://support.microsoft.com/pt-br/office/usar-atalhos-de-teclado-para-criar-apresenta%C3%A7%C3%B5es-do-powerpoint-ebb3d20e-dcd4-444f-a38e-bb5c5ed180f4",
+    "regra": "Ctrl+M adiciona um novo slide; Ctrl+Shift+D faz uma cópia do slide selecionado; Ctrl+D duplica os objetos selecionados; Ctrl+K insere um hiperlink."
+   }
+  ]
+ },
+ {
+  "id": "inf-m365-05",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "No Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), um servidor posicionou o cursor na célula logo abaixo de uma coluna de valores e quer inserir, com um único atalho, a fórmula de soma desses valores. O atalho adequado é",
+  "options": [
+   "Alt+=",
+   "Ctrl+;",
+   "Ctrl+1",
+   "F4"
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Pela página oficial de atalhos do Excel, Alt+= insere a fórmula de soma (AutoSoma). B (Ctrl+;) insere a data atual. C (Ctrl+1) abre a caixa Formatar Células. D (F4), durante a edição de uma fórmula, alterna entre referências absolutas e relativas. Modelo: Prefeitura de Vermelho Novo/MG · Agente Administrativo · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: atalho de AutoSoma",
+  "modelo": {
+   "orgao": "Prefeitura de Vermelho Novo/MG",
+   "cargo": "Agente Administrativo",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/136760/instituto-consulplan-2025-prefeitura-de-vermelho-novo-mg-agente-administrativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Atalhos de teclado no Excel\"",
+    "url": "https://support.microsoft.com/pt-br/office/atalhos-de-teclado-no-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+    "regra": "Alt+= insere a fórmula de soma; Ctrl+; insere a data atual; Ctrl+1 abre Formatar Células; F4, ao editar uma fórmula, alterna entre referências absolutas e relativas."
+   }
+  ]
+ },
+ {
+  "id": "inf-m365-06",
+  "materiaRef": "mmat_35",
+  "topicoRef": "ttop_396",
+  "tipo": "abcd",
+  "text": "Sobre atalhos de teclado do Microsoft Excel (Microsoft 365, configuração padrão, idioma português-Brasil), analise as afirmativas a seguir. I. Ctrl+1 abre a caixa de diálogo Formatar Células. II. Ctrl+Page Down leva à próxima planilha da pasta de trabalho. III. Ctrl+Shift+: (dois-pontos) insere a data atual na célula. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I e II estão corretas, conforme a página oficial de atalhos do Excel: Ctrl+1 abre Formatar Células e Ctrl+Page Down vai para a próxima planilha. III está errada: Ctrl+Shift+: insere a hora atual; quem insere a data atual é Ctrl+;. Por isso A (só I) é incompleta e C e D incluem a afirmativa falsa. Modelo: Prefeitura de João Ramalho/SP · Secretário do Paço Municipal · 2025 — https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "Excel: atalhos (assertivas)",
+  "modelo": {
+   "orgao": "Prefeitura de João Ramalho/SP",
+   "cargo": "Secretário do Paço Municipal",
+   "ano": "2025",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137286/instituto-consulplan-2025-prefeitura-de-joao-ramalho-sp-secretario-do-paco-municipal-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "regra",
+    "fonte": "Suporte Microsoft — \"Atalhos de teclado no Excel\"",
+    "url": "https://support.microsoft.com/pt-br/office/atalhos-de-teclado-no-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+    "regra": "Ctrl+1 abre Formatar Células; Ctrl+Page Down vai para a próxima planilha; Ctrl+Shift+: insere a hora atual; Ctrl+; insere a data atual."
+   }
+  ]
+ }
+]

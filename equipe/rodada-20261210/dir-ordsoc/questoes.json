@@ -1,0 +1,1477 @@
+[
+ {
+  "id": "dir-ordsoc-01",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Compete ao Poder Público, nos termos da lei, organizar a seguridade social com base em objetivos fixados na Constituição Federal. Analise.\nI. Universalidade da cobertura e do atendimento.\nII. Seletividade e distributividade na prestação dos benefícios e serviços.\nIII. Irredutibilidade do valor dos benefícios.\nIV. Gestão centralizada na União, sem participação dos trabalhadores nos órgãos colegiados.\nSão objetivos da seguridade social apenas os itens",
+  "options": [
+   "I e II.",
+   "I, II e III.",
+   "II, III e IV.",
+   "I, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I, II e III reproduzem os incisos I, III e IV do parágrafo único do art. 194. IV está errado: a administração é democrática e descentralizada, 'mediante gestão quadripartite, com participação dos trabalhadores, dos empregadores, dos aposentados e do Governo' (inciso VII). Assim, A está incompleta e C e D incluem IV. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: objetivos da seguridade social (art. 194, parágrafo único)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 194",
+    "trecho": "I - universalidade da cobertura e do atendimento;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 194",
+    "trecho": "III - seletividade e distributividade na prestação dos benefícios e serviços;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 194",
+    "trecho": "IV - irredutibilidade do valor dos benefícios;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 194",
+    "trecho": "caráter democrático e descentralizado da administração, mediante gestão quadripartite"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-02",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "A Constituição Federal fixa como objetivo da seguridade social o caráter democrático e descentralizado da administração, mediante gestão quadripartite, com participação, nos órgãos colegiados:",
+  "options": [
+   "dos trabalhadores, dos empregadores, dos sindicatos e do Governo.",
+   "dos trabalhadores, dos aposentados, do Ministério Público e do Governo.",
+   "dos empregadores, dos aposentados, das entidades filantrópicas e do Governo.",
+   "dos trabalhadores, dos empregadores, dos aposentados e do Governo."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 194, parágrafo único, VII: 'caráter democrático e descentralizado da administração, mediante gestão quadripartite, com participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos órgãos colegiados'. A erra: os sindicatos não compõem a gestão quadripartite; o quarto segmento são os aposentados. B erra: o Ministério Público não integra a gestão; faltam os empregadores. C erra: as entidades filantrópicas não estão no inciso VII; faltam os trabalhadores. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: gestão quadripartite da seguridade (art. 194, VII)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 194",
+    "trecho": "com participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos órgãos colegiados"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 194",
+    "termo": "sindicatos"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 194",
+    "termo": "Ministério Público"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 194",
+    "termo": "filantrópicas"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-03",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Segundo a Constituição Federal, nenhum benefício ou serviço da seguridade social poderá ser criado, majorado ou estendido sem:",
+  "options": [
+   "a prévia autorização do Senado Federal.",
+   "a aprovação em referendo popular.",
+   "a correspondente fonte de custeio total.",
+   "o parecer favorável do Tribunal de Contas."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 195, § 5º: 'Nenhum benefício ou serviço da seguridade social poderá ser criado, majorado ou estendido sem a correspondente fonte de custeio total.' A erra: o § 5º do art. 195 não exige autorização do Senado, e sim fonte de custeio. B erra: não há exigência de referendo; a condição é a fonte de custeio total. D erra: o TCU não aprova a criação de benefícios; a exigência constitucional é a fonte de custeio. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: regra da contrapartida (art. 195, § 5º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 195",
+    "trecho": "sem a correspondente fonte de custeio total"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 195",
+    "termo": "Senado"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 195",
+    "termo": "referendo"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 195",
+    "termo": "Tribunal de Contas"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-04",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Uma lei que institui nova contribuição social para a seguridade social é publicada em 10 de março. De acordo com a Constituição Federal, essa contribuição poderá ser exigida:",
+  "options": [
+   "somente no exercício financeiro seguinte ao da publicação, respeitados também noventa dias.",
+   "imediatamente, na data da publicação, por se tratar de tributo vinculado à seguridade.",
+   "após decorridos quarenta e cinco dias da publicação, sem aguardar o exercício seguinte.",
+   "após decorridos noventa dias da publicação, sem precisar aguardar o exercício financeiro seguinte."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 195, § 6º: as contribuições sociais 'só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, \"b\"'. A erra: o § 6º afasta expressamente a anterioridade do exercício (art. 150, III, 'b'). B erra: a contribuição só pode ser exigida após noventa dias da publicação. C erra: o prazo é de noventa dias, não de quarenta e cinco. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: anterioridade nonagesimal das contribuições sociais (art. 195, § 6º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 195",
+    "trecho": "só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 195",
+    "termo": "quarenta e cinco"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-05",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "De acordo com o art. 195, § 7º, da Constituição Federal, são isentas de contribuição para a seguridade social:",
+  "options": [
+   "todas as associações sem fins lucrativos, independentemente de exigências legais.",
+   "as microempresas optantes por regime tributário simplificado, na forma da lei.",
+   "as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.",
+   "as instituições privadas de saúde com fins lucrativos conveniadas ao sistema único."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 195, § 7º: 'São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.' A erra: a regra alcança só as entidades beneficentes de assistência social, e ainda condicionada às exigências da lei. B erra: o § 7º não trata de microempresas. D erra: o dispositivo beneficia entidades beneficentes de assistência social, não instituições com fins lucrativos. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: entidades beneficentes de assistência social (art. 195, § 7º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 195",
+    "trecho": "São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 195",
+    "termo": "microempresas"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 195",
+    "termo": "fins lucrativos"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-06",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Segundo o art. 196 da Constituição Federal, a saúde é:",
+  "options": [
+   "direito dos contribuintes da seguridade e dever do Estado, garantido por políticas sociais, com acesso condicionado à contribuição.",
+   "direito de todos e dever exclusivo dos Municípios, garantido por políticas locais, com acesso prioritário aos residentes.",
+   "direito dos cidadãos de baixa renda e dever do Estado, garantido por políticas assistenciais, com acesso seletivo às ações e serviços.",
+   "direito de todos e dever do Estado, garantido por políticas sociais e econômicas, com acesso universal e igualitário às ações e serviços."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 196: 'A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação.' A erra: a saúde é direito de todos, sem exigência de contribuição; o acesso é universal. B erra: o dever é do Estado (todas as esferas), e o acesso é universal e igualitário. C erra: o art. 196 não restringe a saúde a quem tem baixa renda; o acesso é universal. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: direito à saúde (art. 196)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 196",
+    "trecho": "A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 196",
+    "trecho": "ao acesso universal e igualitário às ações e serviços"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 196",
+    "termo": "contribuintes"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 196",
+    "termo": "baixa renda"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 196",
+    "termo": "Municípios"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-07",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "As ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada e constituem um sistema único, organizado de acordo com as seguintes diretrizes:",
+  "options": [
+   "direção única nacional exercida pela União; atendimento integral; participação da comunidade.",
+   "descentralização, com direção única em cada esfera de governo; atendimento só preventivo; participação da comunidade.",
+   "descentralização, com direção única em cada esfera de governo; atendimento integral; participação da comunidade.",
+   "descentralização, com direção única em cada esfera de governo; atendimento integral; gestão só por servidores de carreira."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 198: diretrizes do SUS: 'I - descentralização, com direção única em cada esfera de governo; II - atendimento integral, com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais; III - participação da comunidade.' A erra: a primeira diretriz é a descentralização, com direção única em cada esfera de governo, e não direção nacional da União. B erra: o atendimento é integral, com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais. D erra: a terceira diretriz é a participação da comunidade. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: diretrizes do SUS (art. 198)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 198",
+    "trecho": "I - descentralização, com direção única em cada esfera de governo;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 198",
+    "trecho": "II - atendimento integral, com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 198",
+    "trecho": "III - participação da comunidade."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 198",
+    "termo": "União"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 198",
+    "termo": "servidores de carreira"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-08",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Quanto à participação das instituições privadas no sistema único de saúde, a Constituição Federal prevê que ela se dá:",
+  "options": [
+   "de forma complementar, mediante contrato de direito público ou convênio, com preferência às entidades filantrópicas e às sem fins lucrativos.",
+   "de forma substitutiva, mediante contrato de direito privado, com preferência às empresas de maior capacidade instalada.",
+   "de forma complementar, mediante concessão por prazo indeterminado, com preferência às empresas com fins lucrativos.",
+   "de forma exclusiva nos Municípios sem hospital público, mediante simples autorização, sem ordem de preferência."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 199: a assistência à saúde é livre à iniciativa privada; § 1º: as instituições privadas 'poderão participar de forma complementar do sistema único de saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as sem fins lucrativos'. B erra: a participação é complementar, por contrato de direito público ou convênio, com preferência às filantrópicas e às sem fins lucrativos. C erra: não se fala em concessão, e a preferência é das entidades filantrópicas e das sem fins lucrativos. D erra: o § 1º não limita a participação a Municípios sem hospital nem dispensa contrato ou convênio. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: participação complementar da iniciativa privada no SUS (art. 199, § 1º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 199",
+    "trecho": "poderão participar de forma complementar do sistema único de saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as sem fins lucrativos"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 199",
+    "termo": "substitutiva"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 199",
+    "termo": "concessão"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 199",
+    "termo": "direito privado"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-09",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "O Prefeito de um Município pretende repassar subvenção, com recursos públicos, a um hospital privado com fins lucrativos da cidade. À luz da Constituição Federal, essa destinação:",
+  "options": [
+   "é permitida, desde que autorizada por lei municipal específica e precedida de licitação.",
+   "é permitida, desde que o hospital atenda pacientes do sistema único de saúde.",
+   "é permitida, desde que aprovada pelo conselho municipal de saúde.",
+   "é vedada, pois a Constituição proíbe recursos públicos para auxílios ou subvenções a instituições privadas com fins lucrativos."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 199, § 2º: 'É vedada a destinação de recursos públicos para auxílios ou subvenções às instituições privadas com fins lucrativos.' A erra: a vedação do § 2º é absoluta para instituições com fins lucrativos; lei local não a afasta. B erra: atender pacientes do SUS não afasta a proibição de auxílios ou subvenções. C erra: a aprovação do conselho não supera a vedação constitucional. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: vedação de subvenção a instituição privada com fins lucrativos (art. 199, § 2º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 199",
+    "trecho": "É vedada a destinação de recursos públicos para auxílios ou subvenções às instituições privadas com fins lucrativos."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 199",
+    "termo": "licitação"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 199",
+    "termo": "conselho"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-10",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Nos termos da Constituição Federal, nenhum benefício que substitua o salário de contribuição ou o rendimento do trabalho do segurado terá valor mensal inferior:",
+  "options": [
+   "à metade do salário mínimo.",
+   "à última remuneração do segurado.",
+   "ao salário mínimo.",
+   "ao piso salarial da categoria."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 201, § 2º: 'Nenhum benefício que substitua o salário de contribuição ou o rendimento do trabalho do segurado terá valor mensal inferior ao salário mínimo.' A erra: o piso é o salário mínimo inteiro. B erra: a CF não garante a última remuneração; o piso é o salário mínimo. D erra: o parâmetro constitucional é o salário mínimo, não o piso da categoria. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: piso dos benefícios previdenciários (art. 201, § 2º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 201",
+    "trecho": "terá valor mensal inferior ao salário mínimo"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 201",
+    "termo": "metade"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 201",
+    "termo": "piso salarial"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 201",
+    "termo": "última remuneração"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-11",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Sobre a previdência social na Constituição Federal, analise as afirmativas.\nI. A gratificação natalina dos aposentados e pensionistas terá por base o valor dos proventos do mês de dezembro de cada ano.\nII. No regime geral, assegura-se aposentadoria aos 65 anos de idade, se homem, e aos 62 anos, se mulher, observado tempo mínimo de contribuição.\nIII. No regime geral, a idade exigida para a aposentadoria é a mesma para homens e mulheres: 65 anos.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta (art. 201, § 6º). II está correta (art. 201, § 7º, I, na redação da EC 103/2019). III está errada: a CF diferencia as idades, 65 anos para o homem e 62 para a mulher. Logo, A está incompleta e C e D incluem III. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: gratificação natalina e idade de aposentadoria no RGPS (art. 201, §§ 6º e 7º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 201",
+    "trecho": "A gratificação natalina dos aposentados e pensionistas terá por base o valor dos proventos do mês de dezembro de cada ano."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 201",
+    "trecho": "65 (sessenta e cinco) anos de idade, se homem, e 62 (sessenta e dois) anos de idade, se mulher, observado tempo mínimo de contribuição"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-12",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Entre os objetivos da assistência social, a Constituição Federal prevê a garantia de benefício mensal no valor de:",
+  "options": [
+   "meio salário mínimo à pessoa com deficiência e ao idoso que comprovem não possuir meios de prover à própria manutenção nem de tê-la provida pela família.",
+   "um salário mínimo à pessoa com deficiência e ao idoso que comprovem não possuir meios de prover à própria manutenção nem de tê-la provida pela família.",
+   "um salário mínimo a todo idoso, independentemente de renda própria ou familiar, desde que resida no País há mais de dez anos.",
+   "um salário mínimo à pessoa com deficiência que tenha contribuído para a seguridade social por, no mínimo, doze meses."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 203, V: 'a garantia de um salário mínimo de benefício mensal à pessoa portadora de deficiência e ao idoso que comprovem não possuir meios de prover à própria manutenção ou de tê-la provida por sua família, conforme dispuser a lei'; o caput diz que a assistência é prestada independentemente de contribuição. A erra: o benefício é de um salário mínimo, não de meio. C erra: o benefício depende de comprovar a falta de meios próprios ou da família; a CF não fala em tempo de residência. D erra: a assistência social independe de contribuição à seguridade (art. 203, caput). Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: benefício assistencial de prestação continuada (art. 203, V)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 203",
+    "trecho": "a garantia de um salário mínimo de benefício mensal à pessoa portadora de deficiência e ao idoso que comprovem não possuir meios de prover à própria manutenção"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 203",
+    "trecho": "independentemente de contribuição à seguridade social"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 203",
+    "termo": "meio salário"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 203",
+    "termo": "doze meses"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 203",
+    "termo": "dez anos"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-13",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Conforme o art. 205 da Constituição Federal, a educação é direito de todos e dever:",
+  "options": [
+   "do Estado e da família, sendo promovida e incentivada com a colaboração da sociedade.",
+   "exclusivo do Estado, sendo vedada a participação da sociedade em sua promoção.",
+   "da família, cabendo ao Estado atuação apenas supletiva, com a colaboração da sociedade.",
+   "do Estado e da sociedade, cabendo à família atuação apenas supletiva e voluntária."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 205: 'A educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração da sociedade, visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.' B erra: o dever é também da família, e a sociedade colabora na promoção e no incentivo. C erra: o Estado tem dever próprio, não meramente supletivo. D erra: a família tem dever direto; a sociedade é que colabora. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: educação como direito e dever (art. 205)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 205",
+    "trecho": "direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração da sociedade"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 205",
+    "termo": "exclusivo"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 205",
+    "termo": "supletiva"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-14",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "O ensino será ministrado com base em princípios fixados no art. 206 da Constituição Federal. Assinale a alternativa que NÃO corresponde a um desses princípios.",
+  "options": [
+   "igualdade de condições para o acesso e permanência na escola.",
+   "pluralismo de ideias e de concepções pedagógicas.",
+   "gratuidade do ensino em todos os estabelecimentos, públicos ou particulares.",
+   "gestão democrática do ensino público, na forma da lei."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 206, IV: a gratuidade é 'do ensino público em estabelecimentos oficiais'. A Constituição admite a coexistência de instituições públicas e privadas (inciso III), sem impor gratuidade às particulares. A erra: é o inciso I do art. 206. B erra: é parte do inciso III do art. 206. D erra: é o inciso VI do art. 206. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: princípios do ensino (art. 206)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 206",
+    "trecho": "IV - gratuidade do ensino público em estabelecimentos oficiais;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 206",
+    "trecho": "I - igualdade de condições para o acesso e permanência na escola;"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 206",
+    "trecho": "VI - gestão democrática do ensino público, na forma da lei;"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 206",
+    "termo": "todos os estabelecimentos"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 206",
+    "termo": "particulares"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-15",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Segundo a Constituição Federal, as universidades:",
+  "options": [
+   "gozam de autonomia didático-científica, administrativa e de gestão financeira e patrimonial, com indissociabilidade entre ensino, extensão e assistência estudantil.",
+   "gozam de autonomia didático-científica, administrativa e de gestão financeira e patrimonial, com indissociabilidade entre ensino, pesquisa e extensão.",
+   "gozam apenas de autonomia didático-científica, ficando sua gestão financeira e patrimonial subordinada ao Ministério da Educação.",
+   "gozam de autonomia administrativa plena, inclusive para legislar sobre diretrizes e bases da educação nacional."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 207: 'As universidades gozam de autonomia didático-científica, administrativa e de gestão financeira e patrimonial, e obedecerão ao princípio de indissociabilidade entre ensino, pesquisa e extensão.' A erra: o tripé indissociável é ensino, pesquisa e extensão. C erra: a autonomia inclui a gestão administrativa, financeira e patrimonial. D erra: autonomia universitária não dá poder de legislar; o art. 207 trata de autonomia de gestão. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: autonomia universitária (art. 207)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 207",
+    "trecho": "autonomia didático-científica, administrativa e de gestão financeira e patrimonial, e obedecerão ao princípio de indissociabilidade entre ensino, pesquisa e extensão"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 207",
+    "termo": "assistência estudantil"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 207",
+    "termo": "Ministério da Educação"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-16",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "O dever do Estado com a educação será efetivado mediante a garantia de educação básica obrigatória e gratuita:",
+  "options": [
+   "dos 6 aos 14 anos de idade, assegurada a oferta gratuita para todos os que não tiveram acesso na idade própria.",
+   "dos 4 aos 14 anos de idade, assegurada a oferta gratuita para todos os que não tiveram acesso na idade própria.",
+   "do nascimento aos 17 anos de idade, sem oferta gratuita a quem não teve acesso na idade própria.",
+   "dos 4 aos 17 anos de idade, assegurada a oferta gratuita para todos os que não tiveram acesso na idade própria."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 208, I (EC 59/2009): 'educação básica obrigatória e gratuita dos 4 (quatro) aos 17 (dezessete) anos de idade, assegurada inclusive sua oferta gratuita para todos os que a ela não tiveram acesso na idade própria'. A erra: a faixa constitucional da educação básica obrigatória é dos 4 aos 17 anos, não dos 6 aos 14. B erra: o limite superior é 17 anos, não 14. C erra: a obrigatoriedade começa aos 4 anos, e a CF assegura a oferta gratuita a quem não teve acesso na idade própria. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: educação básica obrigatória (art. 208, I)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 208",
+    "trecho": "educação básica obrigatória e gratuita dos 4 (quatro) aos 17 (dezessete) anos de idade"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 208",
+    "termo": "14"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 208",
+    "termo": "nascimento"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-17",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Considere as afirmativas sobre o dever do Estado com a educação.\nI. Garante-se educação infantil, em creche e pré-escola, às crianças até 5 anos de idade.\nII. O acesso ao ensino obrigatório e gratuito é direito público subjetivo.\nIII. O não oferecimento do ensino obrigatório pelo Poder Público, ou sua oferta irregular, importa responsabilidade da autoridade competente.\nIV. A educação infantil, em creche e pré-escola, é garantida às crianças até 6 anos de idade.\nEstá correto apenas o que se afirma em",
+  "options": [
+   "I, II e III.",
+   "II e IV.",
+   "I e III.",
+   "III e IV."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta (art. 208, IV, redação da EC 53/2006). II está correta (art. 208, § 1º). III está correta (art. 208, § 2º). IV está errada: o limite é de 5 anos, não 6. Por isso B e D incluem IV, e C deixa de fora a afirmativa II. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: educação infantil e direito público subjetivo (art. 208)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 208",
+    "trecho": "educação infantil, em creche e pré-escola, às crianças até 5 (cinco) anos de idade"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 208",
+    "trecho": "O acesso ao ensino obrigatório e gratuito é direito público subjetivo."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 208",
+    "trecho": "importa responsabilidade da autoridade competente"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 208",
+    "termo": "6 (seis)"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-18",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "De acordo com a Constituição Federal, o ensino religioso, de matrícula ________, constituirá disciplina dos horários normais das escolas públicas de ensino ________. As lacunas são preenchidas, respectivamente, por:",
+  "options": [
+   "obrigatória; fundamental",
+   "facultativa; fundamental",
+   "facultativa; médio",
+   "obrigatória; médio"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 210, § 1º: 'O ensino religioso, de matrícula facultativa, constituirá disciplina dos horários normais das escolas públicas de ensino fundamental.' A erra: a matrícula no ensino religioso é facultativa. C erra: o § 1º refere-se ao ensino fundamental. D erra: erra os dois termos: a matrícula é facultativa e o nível é o fundamental. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: ensino religioso (art. 210, § 1º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 210",
+    "trecho": "O ensino religioso, de matrícula facultativa, constituirá disciplina dos horários normais das escolas públicas de ensino fundamental."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 210",
+    "termo": "obrigatória"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 210",
+    "termo": "médio"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-19",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Ao elaborar o plano municipal de educação, a Secretaria de Educação de Cristalina-GO deve observar que, segundo a Constituição Federal, os Municípios atuarão prioritariamente:",
+  "options": [
+   "no ensino médio e na educação infantil.",
+   "no ensino fundamental e no ensino médio.",
+   "na educação superior e no ensino médio.",
+   "no ensino fundamental e na educação infantil."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 211, § 2º: 'Os Municípios atuarão prioritariamente no ensino fundamental e na educação infantil.' § 3º: Estados e DF atuarão prioritariamente no ensino fundamental e médio. A erra: o ensino médio é prioridade dos Estados e do DF (art. 211, § 3º). B erra: essa é a prioridade dos Estados e do Distrito Federal (§ 3º). C erra: nenhum desses níveis é prioridade municipal. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: atuação prioritária dos Municípios no ensino (art. 211, § 2º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 211",
+    "trecho": "Os Municípios atuarão prioritariamente no ensino fundamental e na educação infantil."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 211",
+    "trecho": "Os Estados e o Distrito Federal atuarão prioritariamente no ensino fundamental e médio."
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 211",
+    "termo": "superior"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-20",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Na manutenção e no desenvolvimento do ensino, a União aplicará, anualmente, nunca menos de ________, e os Estados, o Distrito Federal e os Municípios, ________, no mínimo, da receita resultante de impostos, compreendida a proveniente de transferências. Completam as lacunas:",
+  "options": [
+   "vinte e cinco por cento; dezoito por cento",
+   "quinze por cento; vinte e cinco por cento",
+   "dezoito por cento; vinte e cinco por cento",
+   "dezoito por cento; quinze por cento"
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 212: 'A União aplicará, anualmente, nunca menos de dezoito, e os Estados, o Distrito Federal e os Municípios vinte e cinco por cento, no mínimo, da receita resultante de impostos'. A erra: inverte os percentuais: 18% é da União e 25% dos demais entes. B erra: o mínimo da União é de dezoito por cento. D erra: o mínimo de Estados, DF e Municípios é de vinte e cinco por cento. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: aplicação mínima em manutenção e desenvolvimento do ensino (art. 212)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 212",
+    "trecho": "A União aplicará, anualmente, nunca menos de dezoito, e os Estados, o Distrito Federal e os Municípios vinte e cinco por cento, no mínimo"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 212",
+    "termo": "quinze"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-21",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Sobre a cultura na Constituição Federal, é correto afirmar que:",
+  "options": [
+   "ficam tombados todos os documentos e os sítios detentores de reminiscências históricas dos antigos quilombos.",
+   "o tombamento dos sítios de antigos quilombos depende de lei municipal específica para cada sítio.",
+   "o Estado garantirá o pleno exercício dos direitos culturais apenas aos brasileiros natos.",
+   "a difusão das manifestações culturais é vedada ao Poder Público, cabendo à iniciativa privada."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 216, § 5º: 'Ficam tombados todos os documentos e os sítios detentores de reminiscências históricas dos antigos quilombos.' Art. 215: o Estado garantirá a todos o pleno exercício dos direitos culturais e apoiará e incentivará a difusão das manifestações culturais. B erra: o tombamento é feito pela própria Constituição (art. 216, § 5º), sem depender de lei local. C erra: o art. 215 garante esses direitos 'a todos'. D erra: o Estado 'apoiará e incentivará a valorização e a difusão das manifestações culturais' (art. 215). Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: cultura e quilombos (arts. 215 e 216, § 5º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 216",
+    "trecho": "Ficam tombados todos os documentos e os sítios detentores de reminiscências históricas dos antigos quilombos."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 215",
+    "trecho": "O Estado garantirá a todos o pleno exercício dos direitos culturais"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 216",
+    "termo": "lei municipal"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 215",
+    "termo": "natos"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-22",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Um atleta punido em competição oficial pretende questionar a punição no Poder Judiciário. Segundo a Constituição Federal:",
+  "options": [
+   "o Judiciário só admitirá a ação após esgotadas as instâncias da justiça desportiva, que tem prazo máximo de noventa dias para decisão final.",
+   "o Judiciário só admitirá a ação após esgotadas as instâncias da justiça desportiva, que tem prazo máximo de sessenta dias para decisão final.",
+   "o Judiciário admitirá a ação de imediato, pois a justiça desportiva integra o Poder Judiciário e dispensa instância própria.",
+   "o Judiciário só admitirá a ação após recurso administrativo ao Ministério do Esporte, que decidirá em sessenta dias."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 217, § 1º: o Judiciário 'só admitirá ações relativas à disciplina e às competições desportivas após esgotarem-se as instâncias da justiça desportiva'; § 2º: a justiça desportiva tem 'o prazo máximo de sessenta dias, contados da instauração do processo, para proferir decisão final'. A erra: o prazo da justiça desportiva é de sessenta dias, contados da instauração do processo. C erra: a justiça desportiva não integra o Judiciário, e suas instâncias devem ser esgotadas antes. D erra: a CF exige o esgotamento da justiça desportiva, não recurso a ministério. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: justiça desportiva (art. 217, §§ 1º e 2º)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 217",
+    "trecho": "só admitirá ações relativas à disciplina e às competições desportivas após esgotarem-se as instâncias da justiça desportiva"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 217",
+    "trecho": "A justiça desportiva terá o prazo máximo de sessenta dias"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 217",
+    "termo": "noventa"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 217",
+    "termo": "Ministério"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-23",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Analise as afirmativas sobre a comunicação social na Constituição Federal.\nI. É vedada toda e qualquer censura de natureza política, ideológica e artística.\nII. Os meios de comunicação social não podem, direta ou indiretamente, ser objeto de monopólio ou oligopólio.\nIII. A publicação de veículo impresso de comunicação depende de licença da autoridade competente.\nEstá correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta (art. 220, § 2º). II está correta (art. 220, § 5º). III está errada: 'A publicação de veículo impresso de comunicação independe de licença de autoridade' (art. 220, § 6º). Assim, B, C e D incluem a afirmativa III. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: comunicação social (art. 220)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 220",
+    "trecho": "É vedada toda e qualquer censura de natureza política, ideológica e artística."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 220",
+    "trecho": "não podem, direta ou indiretamente, ser objeto de monopólio ou oligopólio"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 220",
+    "trecho": "A publicação de veículo impresso de comunicação independe de licença de autoridade."
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-24",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Para os efeitos do capítulo da comunicação social, a Constituição Federal determina a instituição do Conselho de Comunicação Social, na forma da lei, como órgão auxiliar:",
+  "options": [
+   "da Presidência da República.",
+   "do Ministério das Comunicações.",
+   "do Supremo Tribunal Federal.",
+   "do Congresso Nacional."
+  ],
+  "correct": 3,
+  "veCorrect": 1,
+  "explanation": "Gabarito D. Art. 224: 'o Congresso Nacional instituirá, como seu órgão auxiliar, o Conselho de Comunicação Social, na forma da lei'. A erra: o art. 224 vincula o Conselho ao Congresso Nacional. B erra: o Conselho não é órgão de ministério; auxilia o Congresso. C erra: o Conselho não auxilia o Judiciário; é órgão auxiliar do Congresso. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: Conselho de Comunicação Social (art. 224)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 224",
+    "trecho": "o Congresso Nacional instituirá, como seu órgão auxiliar, o Conselho de Comunicação Social"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 224",
+    "termo": "Presidência"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 224",
+    "termo": "Ministério"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 224",
+    "termo": "Supremo"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-25",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "A respeito da proteção ao meio ambiente na Constituição Federal, analise as afirmativas.\nI. Incumbe ao Poder Público exigir, na forma da lei, estudo prévio de impacto ambiental para instalação de obra ou atividade potencialmente causadora de significativa degradação do meio ambiente, a que se dará publicidade.\nII. As pessoas jurídicas que pratiquem condutas lesivas ao meio ambiente sujeitam-se apenas a sanções administrativas, e não penais.\nIII. A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira são patrimônio nacional.\nIV. As usinas que operem com reator nuclear deverão ter sua localização definida em lei estadual.\nEstão corretas as afirmativas",
+  "options": [
+   "I e III, apenas.",
+   "I, II e III, apenas.",
+   "II e IV, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. I está correta (art. 225, § 1º, IV). II está errada: os infratores, 'pessoas físicas ou jurídicas', sujeitam-se a sanções penais e administrativas, independentemente da obrigação de reparar os danos (§ 3º). III está correta (§ 4º). IV está errada: a localização é definida em lei federal (§ 6º). Por isso B, C e D incluem afirmativas falsas. Modelo: Câmara de Araraquara/SP · Analista Legislativo · 2025 — https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: meio ambiente (art. 225)",
+  "modelo": {
+   "orgao": "Câmara de Araraquara/SP",
+   "cargo": "Analista Legislativo",
+   "ano": "2025",
+   "url": "https://mapastatic.s3.amazonaws.com/67dd6273cae3b88aea0858c3/instituto-consulplan-2025-camara-de-araraquara-sp-analista-legislativo-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 225",
+    "trecho": "estudo prévio de impacto ambiental, a que se dará publicidade"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 225",
+    "trecho": "sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 225",
+    "trecho": "o Pantanal Mato-Grossense e a Zona Costeira são patrimônio nacional"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 225",
+    "trecho": "deverão ter sua localização definida em lei federal"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 225",
+    "termo": "lei estadual"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-26",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Nos termos do art. 226 da Constituição Federal, assinale a afirmativa correta.",
+  "options": [
+   "O casamento civil pode ser dissolvido pelo divórcio.",
+   "O casamento é civil, sendo onerosa a sua celebração.",
+   "O divórcio exige prévia separação judicial por mais de um ano.",
+   "Os deveres conjugais cabem preponderantemente ao marido."
+  ],
+  "correct": 0,
+  "veCorrect": 1,
+  "explanation": "Gabarito A. Art. 226, § 6º (EC 66/2010): 'O casamento civil pode ser dissolvido pelo divórcio.' § 1º: celebração gratuita; § 5º: igualdade entre homem e mulher na sociedade conjugal. B erra: o § 1º diz que o casamento é civil e gratuita a celebração. C erra: a exigência de separação prévia saiu do texto com a EC 66/2010. D erra: os direitos e deveres da sociedade conjugal são exercidos igualmente pelo homem e pela mulher (§ 5º). Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: família e casamento (art. 226)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 226",
+    "trecho": "O casamento civil pode ser dissolvido pelo divórcio."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 226",
+    "trecho": "O casamento é civil e gratuita a celebração."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 226",
+    "trecho": "são exercidos igualmente pelo homem e pela mulher"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 226",
+    "termo": "separação judicial"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 226",
+    "termo": "onerosa"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 226",
+    "termo": "preponderantemente"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-27",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Quanto à proteção da criança e do adolescente na Constituição Federal, assinale a alternativa correta.",
+  "options": [
+   "São penalmente inimputáveis os menores de dezesseis anos, sujeitos às normas da legislação especial.",
+   "Os filhos adotivos têm os mesmos direitos dos demais, salvo quanto à sucessão, regulada em lei.",
+   "Os filhos, havidos ou não do casamento, ou por adoção, têm os mesmos direitos, proibidas designações discriminatórias.",
+   "Assegurar os direitos da criança com absoluta prioridade é dever exclusivo do Estado."
+  ],
+  "correct": 2,
+  "veCorrect": 1,
+  "explanation": "Gabarito C. Art. 227, § 6º: 'Os filhos, havidos ou não da relação do casamento, ou por adoção, terão os mesmos direitos e qualificações, proibidas quaisquer designações discriminatórias relativas à filiação.' Art. 228: inimputáveis os menores de dezoito anos. A erra: a inimputabilidade penal vai até os dezoito anos (art. 228). B erra: o § 6º do art. 227 iguala todos os filhos, sem exceção sucessória. D erra: o dever é da família, da sociedade e do Estado (art. 227, caput). Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: filiação e inimputabilidade (arts. 227, § 6º, e 228)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 227",
+    "trecho": "terão os mesmos direitos e qualificações, proibidas quaisquer designações discriminatórias relativas à filiação"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 228",
+    "trecho": "São penalmente inimputáveis os menores de dezoito anos"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 227",
+    "trecho": "É dever da família, da sociedade e do Estado assegurar à criança"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 228",
+    "termo": "dezesseis"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 227",
+    "termo": "exclusivo"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 227",
+    "termo": "sucessão"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-28",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Segundo a Constituição Federal, aos maiores de ________ anos é garantida a gratuidade dos transportes coletivos urbanos, e os programas de amparo aos idosos serão executados preferencialmente ________. Completam as lacunas:",
+  "options": [
+   "sessenta; em seus lares",
+   "sessenta e cinco; em seus lares",
+   "sessenta e cinco; em instituições de longa permanência",
+   "setenta; em instituições públicas"
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. Art. 230, § 1º: 'Os programas de amparo aos idosos serão executados preferencialmente em seus lares.' § 2º: 'Aos maiores de sessenta e cinco anos é garantida a gratuidade dos transportes coletivos urbanos.' A erra: a idade constitucional para a gratuidade é de sessenta e cinco anos. C erra: os programas são executados preferencialmente nos lares dos idosos. D erra: erra a idade (65) e o local preferencial (os lares). Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: proteção à pessoa idosa (art. 230)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 230",
+    "trecho": "Aos maiores de sessenta e cinco anos é garantida a gratuidade dos transportes coletivos urbanos."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 230",
+    "trecho": "serão executados preferencialmente em seus lares"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 230",
+    "termo": "setenta"
+   },
+   {
+    "lei": "cf",
+    "artigo": "Art. 230",
+    "termo": "instituições"
+   }
+  ]
+ },
+ {
+  "id": "dir-ordsoc-29",
+  "materiaRef": "mmat_36",
+  "topicoRef": "ttop_409",
+  "tipo": "abcd",
+  "text": "Sobre os direitos dos índios na Constituição Federal, analise as afirmativas.\nI. Compete à União demarcar as terras tradicionalmente ocupadas pelos índios, proteger e fazer respeitar todos os seus bens.\nII. Essas terras são inalienáveis e indisponíveis, e os direitos sobre elas, imprescritíveis.\nIII. Os índios, suas comunidades e organizações são partes legítimas para ingressar em juízo em defesa de seus direitos e interesses, intervindo o Ministério Público em todos os atos do processo.\nIV. Os direitos sobre as terras indígenas prescrevem após vinte anos sem ocupação tradicional.\nEstá correto apenas o que se afirma em",
+  "options": [
+   "I e II.",
+   "I, II e III.",
+   "II, III e IV.",
+   "I, III e IV."
+  ],
+  "correct": 1,
+  "veCorrect": 1,
+  "explanation": "Gabarito B. I está correta (art. 231, caput). II está correta (art. 231, § 4º). III está correta (art. 232). IV está errada: os direitos sobre essas terras são imprescritíveis (art. 231, § 4º). Logo, A está incompleta e C e D incluem IV. Modelo: Câmara de Belo Horizonte/MG · Consultor Legislativo – Saúde Pública · 2024 — https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf",
+  "banca": "Inédita · gêmea de prova Consulplan",
+  "ano": "2026",
+  "nivel": "medio",
+  "assunto": "CF: índios (arts. 231 e 232)",
+  "modelo": {
+   "orgao": "Câmara de Belo Horizonte/MG",
+   "cargo": "Consultor Legislativo – Saúde Pública",
+   "ano": "2024",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/108317/instituto-consulplan-2024-camara-de-belo-horizonte-mg-consultor-legislativo-area-de-saude-publica-prova.pdf"
+  },
+  "base": [
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 231",
+    "trecho": "competindo à União demarcá-las, proteger e fazer respeitar todos os seus bens"
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 231",
+    "trecho": "As terras de que trata este artigo são inalienáveis e indisponíveis, e os direitos sobre elas, imprescritíveis."
+   },
+   {
+    "tipo": "lei",
+    "lei": "cf",
+    "artigo": "Art. 232",
+    "trecho": "são partes legítimas para ingressar em juízo em defesa de seus direitos e interesses, intervindo o Ministério Público em todos os atos do processo"
+   }
+  ],
+  "ausentes": [
+   {
+    "lei": "cf",
+    "artigo": "Art. 231",
+    "termo": "vinte anos"
+   }
+  ]
+ }
+]

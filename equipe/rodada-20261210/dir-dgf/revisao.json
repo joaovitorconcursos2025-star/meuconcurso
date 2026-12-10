@@ -1,0 +1,37 @@
+{
+ "aprovadas": [
+  "dir-dgf-01",
+  "dir-dgf-02",
+  "dir-dgf-03",
+  "dir-dgf-04",
+  "dir-dgf-05",
+  "dir-dgf-06",
+  "dir-dgf-07",
+  "dir-dgf-08",
+  "dir-dgf-09",
+  "dir-dgf-10",
+  "dir-dgf-11",
+  "dir-dgf-12",
+  "dir-dgf-13",
+  "dir-dgf-14",
+  "dir-dgf-15",
+  "dir-dgf-16",
+  "dir-dgf-17",
+  "dir-dgf-18",
+  "dir-dgf-19",
+  "dir-dgf-20",
+  "dir-dgf-21",
+  "dir-dgf-22",
+  "dir-dgf-23",
+  "dir-dgf-24",
+  "dir-dgf-25",
+  "dir-dgf-26",
+  "dir-dgf-27",
+  "dir-dgf-28",
+  "dir-dgf-29"
+ ],
+ "vetadas": {},
+ "ajustes_sugeridos": {
+  "dir-dgf-13": "Sem efeito na questão: em cf.txt o inciso LXXVII está grafado \"habeas-corpus\"/\"habeas-data\" (com hífen e aspas); o Planalto compilado traz habeas corpus/habeas data em itálico, sem hífen. Mesmas palavras; o trecho da base não alcança essa parte. Sugere-se padronizar cf.txt."
+ }
+}
