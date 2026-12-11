@@ -1,5 +1,15 @@
 # Diário da equipe
 
+## 2026-12-11 · Rodada sem pacote: nenhum tópico abaixo de 30
+- **Nenhuma questão nova hoje, e isso não é falta.** Recontagem no conteudo.json (75 pacotes, 4.407 questões no total; 73 tópicos do concurso "Câmara de Cristalina — Analista de RH", Redação fora): **0 tópicos abaixo de 30**. Os menores têm 30: Fonologia/acentuação/ortografia, Estrutura e formação das palavras, Regência, Semântica e estilística, Lógica dedutiva, Redes/Internet/intranet. Os tópicos com poucas questões que aparecem no arquivo são de outros concursos (Auxiliar de Serviços Gerais, TJ GO, Bacen) e ficam fora da regra.
+- Não chegou relatório novo do mentor (nenhum commit depois de 10/12), então nenhum tópico com acerto < 50% foi reaberto. Pela regra de 07/12, nenhum agente foi acionado (0 subagentes) e nada foi publicado no app.
+- **Ainda abaixo de 30: nenhum tópico.** Mapa em equipe/mapa-menos-30.md.
+- **Recomendação de estudo para hoje (faltam 9 dias):**
+  1. Simulado cronometrado com questões das 7 matérias, para medir o ritmo de prova.
+  2. Revisar os erros do simulado nos tópicos que entraram por último: CF (princípios, Poderes, direitos e garantias), Improbidade e Organização administrativa.
+  3. Legislação Específica (Lei Orgânica, Regimento, Estatuto): é exclusiva do concurso e pesa na classificação.
+- **Pedido ao João:** gerar o "Relatório para o mentor" no app. Só ele pode reabrir tópicos (acerto < 50%) nesta reta final. Sem relatório e sem regra nova, as próximas rodadas também não terão trabalho; a tarefa pode ser pausada se ele quiser e desligada depois de 20/12.
+
 ## 2026-12-10 · Informática e Direito até 30: nenhum tópico abaixo de 30
 - **227 questões novas: 34 de Informática e 193 de Direito. Os 20 tópicos que estavam abaixo de 30 agora têm 30 ou mais. Com isso, todos os tópicos do edital, nas 7 matérias, têm 30 ou mais.** São 2 pacotes da Esteira, já publicados: cristalina-informatica-20261210 e cristalina-direito-20261210 (commit afb1e75, data-v 3f58250184). Revisão às cegas: 230 de 230 iguais ao gabarito. confere_esteira.py: 0 reprovadas nos 20 lotes. Engenheiro: JSON válido, checa_scripts OK, aplicarPacote 2x sem duplicar (+227 / +0), 0 tópicos novos. Foram 11 agentes: 2 analistas, 4 elaboradores, 4 revisores e 1 engenheiro.
 - Não houve relatório novo do mentor, então os tópicos foram escolhidos pela menor contagem. Português, RLM, RH, Técnico e Legislação já não tinham tópico abaixo de 30 e não tiveram pacote (isso não é falta). Todos os itens desta noite são **comuns aos dois cargos**.
