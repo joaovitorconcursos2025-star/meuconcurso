@@ -1,5 +1,15 @@
 # Diário da equipe
 
+## 2026-12-12 · Rodada sem pacote: nenhum tópico abaixo de 30
+- **Nenhuma questão nova hoje, e isso não é falta.** Recontagem no conteudo.json (75 pacotes, 4.407 questões; 73 tópicos do concurso "Câmara de Cristalina — Analista de RH", sendo 69 objetivos depois de tirar os 4 de Redação, com 2.716 questões): **0 tópicos abaixo de 30**. Os menores continuam com 30: Fonologia/acentuação/ortografia e Estrutura e formação das palavras (só Técnico), Regência, Semântica e estilística (só Analista), Lógica dedutiva e Redes/Internet/intranet.
+- Não chegou relatório novo do mentor (nenhum commit depois de 11/12), então nenhum tópico com acerto < 50% foi reaberto. Pela regra de 07/12, nenhum agente foi acionado (0 subagentes) e nada foi publicado no app.
+- **Ainda abaixo de 30: nenhum tópico.** Mapa em equipe/mapa-menos-30.md.
+- **Recomendação de estudo para hoje (faltam 8 dias):**
+  1. Simulado cronometrado com as 7 matérias, no tempo real da prova. Depois, anotar os tópicos com mais erros.
+  2. Legislação Específica (Lei Orgânica, Regimento Interno, Estatuto): é exclusiva deste concurso, então vale revisar prazos, quóruns e competências.
+  3. Revisar os erros nos tópicos de Direito que entraram em 10/12: CF (princípios, Poderes, direitos e garantias), Improbidade e Organização administrativa.
+- **Pedido ao João:** gerar o "Relatório para o mentor" no app. Sem ele, a equipe não tem o que reforçar; com ele, a próxima rodada reabre os tópicos com acerto < 50%. A tarefa pode ser pausada se ele quiser e deve ser desligada depois de 20/12.
+
 ## 2026-12-11 · Rodada sem pacote: nenhum tópico abaixo de 30
 - **Nenhuma questão nova hoje, e isso não é falta.** Recontagem no conteudo.json (75 pacotes, 4.407 questões no total; 73 tópicos do concurso "Câmara de Cristalina — Analista de RH", Redação fora): **0 tópicos abaixo de 30**. Os menores têm 30: Fonologia/acentuação/ortografia, Estrutura e formação das palavras, Regência, Semântica e estilística, Lógica dedutiva, Redes/Internet/intranet. Os tópicos com poucas questões que aparecem no arquivo são de outros concursos (Auxiliar de Serviços Gerais, TJ GO, Bacen) e ficam fora da regra.
 - Não chegou relatório novo do mentor (nenhum commit depois de 10/12), então nenhum tópico com acerto < 50% foi reaberto. Pela regra de 07/12, nenhum agente foi acionado (0 subagentes) e nada foi publicado no app.

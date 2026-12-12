@@ -1,4 +1,9 @@
-# Assuntos com menos de 30 questões no app (atualizado 11/12/2026, recontagem sem pacote novo)
+# Assuntos com menos de 30 questões no app (atualizado 12/12/2026, recontagem sem pacote novo)
+
+Recontagem de 12/12: 0 tópicos abaixo de 30. São 73 tópicos do concurso "Câmara de Cristalina — Analista de RH"; tirando os 4 de Redação, ficam 69 tópicos objetivos, com 2.716 questões. Mínimo 30: pt_fon, pt_morf, ttop_375, ttop_377, ttop_379, ttop_397 e outros. Nada mudou desde 10/12.
+
+---
+Registro de 11/12:
 
 Recontagem de 11/12: 73 tópicos do concurso "Câmara de Cristalina — Analista de RH" (Redação fora), 2.716 questões com topicoRef nesses tópicos; mínimo 30 (pt_fon, pt_morf, ttop_375, ttop_377, ttop_379, ttop_397 e outros). Nada mudou desde 10/12.
 
