@@ -20,7 +20,18 @@
     "qualidade_antes_da_meta": true,
     "faltas_a_compensar": {},
     "formato_enxuto": "Pedido do João em 01/12 (limite de uso): Comandante faz as ordens (sem Distribuidor); Analista só para item sem arquivo em equipe/banca (no máx. 3 por noite, ~25 buscas cada); 4 Elaboradores (Português; RLM+Informática; Direito+Legislação; RH+TP); 4 Revisores às cegas (mesmos pares, Legislação separada se preciso); 1 Engenheiro. Vetada sai sem voltar ao Elaborador se a matéria ainda tiver 20+.",
-    "foco_menos_de_30": "Pedido do João em 07/12: só tópicos com menos de 30 questões no app (equipe/mapa-menos-30.md); todo o resto cancelado, inclusive Bacen e tarefas paradas. Ver EQUIPE.md. Vários tópicos por matéria por noite, cada um até 30 (pedido do João, 07/12 tarde). Português concluído em 07/12."
+    "foco_menos_de_30": "Pedido do João em 07/12: só tópicos com menos de 30 questões no app (equipe/mapa-menos-30.md); todo o resto cancelado, inclusive Bacen e tarefas paradas. Ver EQUIPE.md. Vários tópicos por matéria por noite, cada um até 30 (pedido do João, 07/12 tarde). Português concluído em 07/12.",
+    "subtopicos_especificas": {
+      "desde": "2026-12-13",
+      "materias": [
+        "mmat_38",
+        "mTP"
+      ],
+      "meta": 30,
+      "teto_agentes": null,
+      "ordem": "acerto<50% do mentor; depois menor contagem; publicar lote a lote até completar",
+      "contador": "equipe/ferramentas/conta_subtopicos.py"
+    }
   },
   "banco_atual": {
     "legislacao_especifica": {
