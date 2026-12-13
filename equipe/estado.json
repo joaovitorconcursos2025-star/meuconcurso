@@ -1,6 +1,6 @@
 {
   "prova": "2026-12-20",
-  "atualizado": "2026-12-12",
+  "atualizado": "2026-12-13",
   "regras": {
     "min_questoes_por_materia_por_noite": 20,
     "materias_objetivas": [
@@ -855,6 +855,11 @@
     },
     {
       "data": "2026-12-12",
+      "motivo": "recontagem: 0 tópicos do Analista de RH/Técnico abaixo de 30 (mínimo 30); sem relatório novo do mentor",
+      "agentes": 0
+    },
+    {
+      "data": "2026-12-13",
       "motivo": "recontagem: 0 tópicos do Analista de RH/Técnico abaixo de 30 (mínimo 30); sem relatório novo do mentor",
       "agentes": 0
     }

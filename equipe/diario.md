@@ -1,5 +1,15 @@
 # Diário da equipe
 
+## 2026-12-13 · Rodada sem pacote: nenhum tópico abaixo de 30
+- **Nenhuma questão nova hoje, e isso não é falta.** A recontagem no conteudo.json deu o mesmo de ontem: 75 pacotes e 4.407 questões no total. O concurso "Câmara de Cristalina — Analista de RH" tem 69 tópicos objetivos (Redação fora), com 2.716 questões, e **0 tópicos abaixo de 30**. Os menores têm 30: Regência, Semântica e estilística (só Analista), Fonologia/acentuação/ortografia e Estrutura e formação das palavras (só Técnico), Lógica dedutiva, Redes/Internet/intranet, Sites de busca e CF: direitos sociais.
+- Não chegou relatório novo do mentor (nenhum commit depois de 12/12), então nenhum tópico foi reaberto. Pela regra de 07/12, nenhum agente foi acionado (0 subagentes) e nada foi publicado no app.
+- **Ainda abaixo de 30: nenhum tópico.** Mapa em equipe/mapa-menos-30.md.
+- **Recomendação de estudo para hoje (faltam 7 dias):**
+  1. Simulado cronometrado com as 7 matérias, no tempo real da prova. Depois, anotar os tópicos com mais erros.
+  2. Legislação Específica (Lei Orgânica, Regimento Interno, Estatuto): prazos, quóruns e competências.
+  3. Revisar os erros nos tópicos que estão no mínimo de 30 questões: Regência, Semântica e estilística, Lógica dedutiva, Redes/Internet e CF: direitos sociais.
+- **Pedido ao João:** gerar o "Relatório para o mentor" no app. Sem ele, a equipe não tem o que reforçar. A tarefa pode ser pausada se ele quiser e deve ser desligada depois de 20/12.
+
 ## 2026-12-12 · Rodada sem pacote: nenhum tópico abaixo de 30
 - **Nenhuma questão nova hoje, e isso não é falta.** Recontagem no conteudo.json (75 pacotes, 4.407 questões; 73 tópicos do concurso "Câmara de Cristalina — Analista de RH", sendo 69 objetivos depois de tirar os 4 de Redação, com 2.716 questões): **0 tópicos abaixo de 30**. Os menores continuam com 30: Fonologia/acentuação/ortografia e Estrutura e formação das palavras (só Técnico), Regência, Semântica e estilística (só Analista), Lógica dedutiva e Redes/Internet/intranet.
 - Não chegou relatório novo do mentor (nenhum commit depois de 11/12), então nenhum tópico com acerto < 50% foi reaberto. Pela regra de 07/12, nenhum agente foi acionado (0 subagentes) e nada foi publicado no app.
